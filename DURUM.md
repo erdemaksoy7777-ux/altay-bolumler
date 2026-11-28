@@ -14,7 +14,7 @@
 - Video: https://raw.githubusercontent.com/erdemaksoy7777-ux/altay-bolumler/main/bolum02/bolum02.mp4
 - Başlık: GÜN 2/60 – Yavrunun Peşinde Kurtlar | Altay #Shorts (hedef saat 19:00, çocuklara özel değil)
 - Açıklama: bolum02/aciklama.txt
-- Instagram: 19:00 görevi yayınlayacak.
+- Instagram: bölüm 2 Instagram'da yayınlandı, medya id 18487241335119354 (28.11; ilk yorum id 17980095225161431).
 
 ## Öğrenilen dersler
 - Bölüm 1 (46 sn) YouTube analizi: izleyicilerin %83'ü ilk 3 sn'de kaydı, ortalama izlenme 12-13 sn (%27), 173 Shorts görüntülemesi, etkileşim 0. Oyun kuralı 15. sn'de, A/B çağrısı 31. sn'den sonra geldiği için çoğu izleyici çağrıyı duymadı.
