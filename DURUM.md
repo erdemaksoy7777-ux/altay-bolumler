@@ -10,7 +10,7 @@
 - Kanallar: YouTube (Windsor hesap 129064), Instagram 0danimptorluk (Windsor hesap 17841450896670598)
 
 ## Bölüm 2 yayın durumu (28.11)
-- **YouTube yüklenemedi**: Windsor upload_video 3 denemede (aralarda 70-90 sn) "YouTube rate-limited the upload" hatası verdi. Video yüklenmedi; yine de elle yüklemeden önce YouTube Studio'da kopya olmadığını kontrol et.
+- YouTube: kullanıcı elle yükledi, 28.11 ~19:09'da yayında. (Sabahki otomatik deneme:) Windsor upload_video 3 denemede (aralarda 70-90 sn) "YouTube rate-limited the upload" hatası verdi.
 - Video: https://raw.githubusercontent.com/erdemaksoy7777-ux/altay-bolumler/main/bolum02/bolum02.mp4
 - Başlık: GÜN 2/60 – Yavrunun Peşinde Kurtlar | Altay #Shorts (hedef saat 19:00, çocuklara özel değil)
 - Açıklama: bolum02/aciklama.txt
@@ -29,3 +29,10 @@
 - Bölüm 2 v2 (28.11, kullanıcı kalite artışı istedi): 30 sn, bolum02/bolum02.mp4 güncel sürümdür (eskisi bolum02/v1/). Ses bolum02/ses_v2.wav, sahne kaynak/scene02v2.html, müzik+efekt kaynak/ses_efekt02.py (tamamen sentez, telifsiz). Sonraki bölümlerde bu kalite seviyesini koru: yakın plan, parçacık/sis, kamera sarsıntısı, müzik + efekt.
 - Artlist ücretsiz denemede üretimler indirilemiyor; videoda kullanılmadı.
 - Bölüm 2 v3 (28.11): kullanıcı virgül/noktalarda es istedi (hızlı okuma yavan geliyor). kaynak/es_ekle.py ile virgülde ~0,4 sn, cümle sonunda ~0,6 sn es; 34 sn; ses bolum02/ses_v3.wav, sahne kaynak/scene02v3.html. Sonraki bölümlerde de bu esleri uygula.
+
+## YENİ KALIP (Bölüm 3'ten itibaren, kullanıcı onayı 28.11) – eski 30-35 sn kuralının yerine geçer
+- Bölüm 2 ilk 1 saat (YouTube Studio): 132 görüntüleme (129 Shorts akışı), izlemeye devam %35,5 (Bölüm 1 ~%17), kaydıran %64,5, 2 beğeni, 0 abone, 0,3 saat izlenme (ortalama ~8 sn, tahmini).
+- Süre 20-25 sn, 40-55 kelime; virgül/nokta esleri kalsın (cümle sayısını azalt).
+- 0-3 sn kriz/seçim sorusu; A/B seçenekleri en geç 8. saniyede ekranda görünsün ve sona kadar kalsın; anlatımda A/B sonda.
+- "Ben Altay, N. gün" ve oyun kuralı açılışta uzun anlatılmaz: gün HUD'da; kural sonda tek kısa cümle ya da yalnız ekran yazısı.
+- Önceki oy sonucu en fazla tek kısa cümle.
