@@ -2,7 +2,7 @@
 
 - Son hazırlanan bölüm: 2 (28.11.2026; 19:00 yayını için). Bölüm 1: Instagram medya id 17998742472100586, YouTube video id 8PVLImXc_W0 (kullanıcı elle yükledi)
 - Bölüm 1 oyu: A = kafile yürüsün, B = yavruyu bekleyelim. Sonuç: A 0 - B 0 (yalnızca kanal sahibinin soru yorumları vardı, sayılmadı) → kural gereği A
-- BEKLEYEN OYLAMA (Bölüm 2): A = atlılarla geri dönüp yavruyu kurtaralım, B = kampı koruyalım
+- BEKLEYEN OYLAMA (Bölüm 2): A = yavruyu kurtaralım (atlılarla geri dön), B = kampı koruyalım
 - Sayaçlar (28.11 sabah): NÜFUS 0 (YT 0 + IG 0), HAZİNE 1 (IG 1 beğeni; YouTube beğeni verisi Windsor'da henüz boş döndü, 0 sayıldı)
 - Hikâye durumu: kafile yürüdü; yavru at geride kaldı, peşinde kurt sürüsü; anası kampta; karanlıkta bilinmeyen bir atlı (kırmızı gözlü siluet) izliyor
 - Bölüm 3 notu (plan: Geçit): önce Bölüm 2 oyunu işle; plan kancası "Erzağımız üç güne yetiyor, geçit ise yedi gün.", bitiş "Geçidin ortasında biri bizi bekliyordu." 
@@ -26,3 +26,5 @@
 - Transkript için uzun imzalı bağlantıyı elle kopyalama; ses.wav'ı depoya push edip raw bağlantısını kullan.
 - Ses seviyesi: tek geçiş loudnorm -17 LUFS veriyor; sıkıştırma + iki geçiş loudnorm + hafif kazanç/limiter ile -14'e yaklaş.
 - Windsor deneme planı yalnızca son 30 günün verisini okur; daha eski tarih aralığı isteme.
+- Bölüm 2 v2 (28.11, kullanıcı kalite artışı istedi): 30 sn, bolum02/bolum02.mp4 güncel sürümdür (eskisi bolum02/v1/). Ses bolum02/ses_v2.wav, sahne kaynak/scene02v2.html, müzik+efekt kaynak/ses_efekt02.py (tamamen sentez, telifsiz). Sonraki bölümlerde bu kalite seviyesini koru: yakın plan, parçacık/sis, kamera sarsıntısı, müzik + efekt.
+- Artlist ücretsiz denemede üretimler indirilemiyor; videoda kullanılmadı.
