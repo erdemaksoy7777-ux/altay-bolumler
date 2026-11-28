@@ -11,14 +11,14 @@ def open_page(p):
     errs = []
     pg.on('pageerror', lambda e: errs.append(str(e)))
     pg.on('console', lambda m: errs.append(m.text) if m.type == 'error' else None)
-    pg.goto('file://' + str(HERE / 'scene.html') + os.environ.get('Q',''))
+    pg.goto('file://' + str(HERE / os.environ.get('SCENE','scene.html')) + os.environ.get('Q',''))
     pg.wait_for_function('window.READY===true')
     return b, pg, errs
 
 with sync_playwright() as p:
     b, pg, errs = open_page(p)
     if mode == 'stills':
-        outdir = HERE / 'stills'; outdir.mkdir(exist_ok=True)
+        outdir = pathlib.Path(os.environ.get('STILLS', HERE / 'stills')); outdir.mkdir(exist_ok=True)
         for ts in sys.argv[2:]:
             t = float(ts)
             data = pg.evaluate("(t)=>{draw(t);return cv.toDataURL('image/png').slice(22)}", t)
