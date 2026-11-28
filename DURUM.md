@@ -36,3 +36,4 @@
 - 0-3 sn kriz/seçim sorusu; A/B seçenekleri en geç 8. saniyede ekranda görünsün ve sona kadar kalsın; anlatımda A/B sonda.
 - "Ben Altay, N. gün" ve oyun kuralı açılışta uzun anlatılmaz: gün HUD'da; kural sonda tek kısa cümle ya da yalnız ekran yazısı.
 - Önceki oy sonucu en fazla tek kısa cümle.
+- Bölüm 3 TASLAK (28.11 akşam, A kazanmış varsayımıyla, YAYINLANMADI, yayına hazır sayılmaz): taslak/bolum03/, kaynak/scene03_taslak.html, kaynak/ses_efekt03_taslak.py (21 sn). Yarın oylar sayıldıktan sonra: A çıkarsa güncel NÜFUS/HAZİNE ile yeniden render edip bolum03/ olarak kullanılabilir; B çıkarsa açılış değiştirilmeli.
