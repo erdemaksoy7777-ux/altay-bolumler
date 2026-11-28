@@ -2,7 +2,7 @@ import sys, numpy as np
 from scipy.io import wavfile
 from scipy.signal import butter, sosfilt, resample_poly
 NEW=lambda t:t
-SR=48000; DUR=26.0; N=int(SR*DUR); rs=np.random.default_rng(2)
+SR=48000; DUR=28.5; N=int(SR*DUR); rs=np.random.default_rng(2)
 def T(d): return np.arange(int(SR*d))/SR
 def filt(x,f,kind): return sosfilt(butter(2,f,kind,fs=SR,output='sos'),x)
 def env(n,a,r):
@@ -39,17 +39,17 @@ t=T(DUR)
 pad=sum(tone(f*(1+d),t) for f in (73.42,110.0,146.83) for d in (-.003,.003))
 add(filt(pad,700,'low')*env(N,.05,1.2),0,.022)
 w=filt(rs.standard_normal(N),[250,1100],'band')*(.6+.4*np.sin(2*np.pi*.23*t))
-add(w*env(N,.2,1.0)*np.interp(t,[0,12.35,12.549999999999999,14.4,14.700000000000001,DUR],[.6,.6,3.0,3.0,1,1]),0,.05)
+add(w*env(N,.2,1.0),0,.06)
 add(neigh(),.1,.08); add(neigh(.8),2.4,.07)
-for at in np.arange(.1,4.05,.9): add(drum(),at,.3)
-for at in np.arange(4.05,7.25,.24): add(drum(90,.2),at,.22)
-for at in np.arange(7.25,12.35,.42): add(drum(),at,.34)
-for at in np.arange(7.25,12.35,.36):
+for at in np.arange(.1,3.95,.9): add(drum(),at,.3)
+for at in np.arange(3.95,7.25,.24): add(drum(90,.2),at,.22)
+for at in np.arange(7.25,12.6,.42): add(drum(),at,.34)
+for at in np.arange(7.25,12.6,.36):
     for o,g in ((0,1),(.09,.7),(.2,.85)): add(hoof(),at+o,.15*g)
-for at in np.arange(12.35,16.55,.5): add(drum(),at,.30)
-add(drum(40,1.4),16.55,.7); add(howl(390,2.2),16.55+.2,.08)
-for at in np.arange(19.7,DUR-.6,.85): add(drum(48,.3),at,.28); add(drum(44,.3),at+.2,.18)
-for x in [4.05, 7.25, 12.35, 14.4, 16.55, 19.599999999999998]: add(whoosh(),x-.28,.16); add(drum(50,.6),x,.22)
+add(drum(40,1.4),12.6,.7); add(howl(390,2.2),12.6+.2,.08)
+for at in np.arange(15.85,DUR-.6,.85): add(drum(48,.3),at,.28); add(drum(44,.3),at+.2,.18)
+add(drum(40,1.0),15.85+1.4,.5); add(howl(440,1.8),19.95+1.6,.05)
+for x in [3.95, 7.25, 12.6, 15.75]: add(whoosh(),x-.28,.16); add(drum(50,.6),x,.22)
 # anlatim: sesle muzigi kisarak birlestir
 sr,v=wavfile.read(sys.argv[1]); v=v.astype(float)/32768
 v=resample_poly(v,SR,sr); v=filt(v,70,'high'); v=np.pad(v,(0,max(0,N-len(v))))[:N]

@@ -645,45 +645,47 @@ function s6(t,u){
     drawSky([[0,'#1b2a5c'],[.5,'#6d4f8e'],[1,'#f0a868']],760);mountains(780,300,'#6a62a0',2,0,'#f4f1ff',1100);
     ctx.fillStyle=lg(0,760,0,1920,[[0,'#9a9a4c'],[1,'#3f5028']]);ctx.fillRect(-80,760,W+160,1200);
     const road=(pts,col,w)=>{ctx.strokeStyle=col;ctx.lineWidth=w;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(...pts[0]);ctx.bezierCurveTo(...pts[1],...pts[2],...pts[3]);ctx.stroke();};
-    const onA=t>=19.7&&t<20.9,onB=t>=20.9&&t<22.8;
+    const onA=t>=15.85&&t<19.95,onB=t>=19.95&&t<24.15;
     road([[540,1250],[520,1080],[250,960],[260,790]],onA?'#ffd23f':'#d2b27a',70);
     road([[540,1250],[600,1080],[1060,1020],[880,780]],onB?'#ffd23f':'#d2b27a',70);
     poly([[60,800],[190,520],[250,800]],'#3a2f58');poly([[270,800],[330,540],[470,800]],'#3a2f58');
     horse(545,1140-Math.abs(Math.sin(t*3))*5,1.25,onB?1:-1,{body:'#2a1f1c',mane:'#120d0a',rim:'rgba(255,214,150,.8)',rider:{robe:'#1f4a95',hat:'#1c3f86',hero:true},phase:t*3,amp:.3});
     const lab=(s,x,col)=>{circ(x,690,52,col);ctx.font='900 66px '+FONT;ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillStyle='#fff';ctx.fillText(s,x,693);};
     lab('A',260,'#1f5fc4');lab('B',880,'#a63c2e');
+    if(onA){horse(260,880,.8,1,{body:'#04050f',mane:'#04050f',eye:'#04050f',rim:'rgba(255,90,60,.9)',amp:0,rider:{robe:'#04050f',hat:'#04050f'}});circ(258,767,10,'#04050f');eyes(258,767,.5,1,'#ff4a2a');bigText('YOL KISA',420,96,'#ffffff',1);bigText('AMA PUSU RİSKİ!',535,96,'#ff6a4a',1);}
+    if(onB){sack(800,950,.75,false);sack(900,1010,.7,false);sack(720,1030,.65,false);bigText('PUSU YOK',420,96,'#ffffff',1);bigText('AMA AÇLIK!',535,96,'#ff6a4a',1);}
   });snow(t,50,-40,.5);
 }
 function card3(t){
   if(t<7.5)return;const p=easeBack(seg(t,7.5,7.9));
-  const big=t>=19.7;
+  const big=t>=15.85;
   ctx.save();ctx.globalAlpha=clamp(p);
   const y=big?1330:284;
   rr(60,y,960,big?470:96,40);ctx.fillStyle='rgba(12,16,42,.94)';ctx.fill();ctx.lineWidth=5;ctx.strokeStyle='#e8c14a';ctx.stroke();ctx.textBaseline='middle';
   if(!big){ctx.textAlign='center';ctx.font='900 50px '+FONT;ctx.fillStyle='#fff';ctx.fillText('A: Geçit   ·   B: Uzun yol',540,y+50);}
-  else{[['A','Geçide girelim','#1f5fc4',y+40,t<20.9],['B','Uzun yoldan dolaşalım','#a63c2e',y+180,t>=20.9&&t<22.8]].forEach(o=>{
-      rr(105,o[3],870,116,58);ctx.fillStyle=o[2];ctx.fill();if(o[4]){ctx.lineWidth=8;ctx.strokeStyle='#ffd23f';ctx.stroke();}
-      circ(170,o[3]+58,40,'#fff');ctx.font='900 54px '+FONT;ctx.fillStyle=o[2];ctx.textAlign='center';ctx.fillText(o[0],170,o[3]+61);
-      ctx.textAlign='left';ctx.font='900 50px '+FONT;ctx.fillStyle='#fff';ctx.fillText(o[1],232,o[3]+61);});
-    ctx.textAlign='center';ctx.font='900 46px '+FONT;ctx.fillStyle='#ffd23f';ctx.fillText('A veya B yaz',540,y+355);
-    ctx.font='700 36px '+FONT;ctx.fillStyle='#d9d0bd';ctx.fillText('Abone = can  ·  Beğeni = altın',540,y+425);}
+  else{[['A','Geçide girelim','Yol kısa · pusu riski','#1f5fc4',y+30,t>=15.85&&t<19.95],['B','Uzun yoldan dolaş','Pusu yok · açlık riski','#a63c2e',y+185,t>=19.95&&t<24.15]].forEach(o=>{
+      rr(105,o[4],870,138,50);ctx.fillStyle=o[3];ctx.fill();if(o[5]){ctx.lineWidth=8;ctx.strokeStyle='#ffd23f';ctx.stroke();}
+      circ(172,o[4]+69,42,'#fff');ctx.font='900 56px '+FONT;ctx.fillStyle=o[3];ctx.textAlign='center';ctx.fillText(o[0],172,o[4]+72);
+      ctx.textAlign='left';ctx.font='900 52px '+FONT;ctx.fillStyle='#fff';ctx.fillText(o[1],236,o[4]+46);ctx.font='700 40px '+FONT;ctx.fillStyle='#ffe9a8';ctx.fillText(o[2],236,o[4]+101);});
+    ctx.textAlign='center';ctx.font='900 46px '+FONT;ctx.fillStyle='#ffd23f';ctx.fillText('A veya B yaz',540,y+372);
+    ctx.font='700 34px '+FONT;ctx.fillStyle='#d9d0bd';ctx.fillText('Abone = can  ·  Beğeni = altın',540,y+432);}
   ctx.restore();
 }
-const DUR_ALL=26.0;
-const WORDS=[["İkinci", 0.1, 0.4], ["günde,", 0.4, 0.8], ["A", 1.2, 1.4], ["şıkkı", 1.4, 1.7], ["seçildi:", 1.7, 2.3], ["Yavruyu", 2.5, 2.9], ["kurtardık.", 2.9, 3.6], ["Ama", 4.15, 4.35], ["biz", 4.35, 4.55], ["dönene", 4.55, 4.85], ["kadar,", 4.85, 5.25], ["kamptan", 5.55, 5.95], ["erzak", 5.95, 6.25], ["çalındı!", 6.25, 6.75], ["Elimizde", 7.5, 7.9], ["üç", 7.9, 8.1], ["günlük", 8.1, 8.5], ["yiyecek", 8.5, 8.9], ["kaldı.", 8.9, 9.2], ["Önümüzde,", 9.85, 10.35], ["yedi", 10.65, 10.85], ["günlük", 10.85, 11.35], ["geçit.", 11.35, 11.75], ["Dönersek,", 12.6, 13.2], ["kış", 13.4, 13.7], ["yakalar.", 13.7, 14.2], ["İlerlersek,", 14.6, 15.3], ["açlık.", 15.5, 15.9], ["Ve", 16.75, 16.85], ["geçidin", 16.85, 17.15], ["ortasında,", 17.15, 17.85], ["biri", 18.15, 18.35], ["bizi", 18.35, 18.55], ["bekliyor.", 18.55, 19.15]];
+const DUR_ALL=28.5;
+const WORDS=[["İkinci", 0.1, 0.4], ["günde,", 0.4, 0.8], ["A", 1.3, 1.6], ["şıkkı", 1.6, 1.8], ["seçildi:", 1.8, 2.3], ["Yavruyu", 2.3, 2.7], ["kurtardık.", 2.7, 3.3], ["Ama", 4.15, 4.35], ["biz", 4.35, 4.55], ["dönene", 4.55, 4.85], ["kadar,", 4.85, 5.25], ["kamptan", 5.65, 5.95], ["erzak", 5.95, 6.25], ["çalındı!", 6.25, 6.75], ["Elimizde", 7.5, 7.9], ["üç", 7.9, 8.0], ["günlük", 8.0, 8.3], ["yiyecek", 8.3, 8.7], ["kaldı.", 8.7, 9.1], ["Önümüzde,", 9.85, 10.35], ["yedi", 10.85, 11.15], ["günlük", 11.15, 11.45], ["geçit.", 11.45, 11.95], ["Ve", 12.8, 12.9], ["geçidin", 12.9, 13.3], ["ortasında,", 13.3, 13.9], ["biri", 14.2, 14.4], ["bizi", 14.4, 14.6], ["bekliyor.", 14.6, 15.2]];
 const CH=(()=>{const ch=[];let cur=[],len=0;WORDS.forEach((w,i)=>{const prev=cur.length?WORDS[cur[cur.length-1]][0]:'';
   if(cur.length&&(len+1+w[0].length>20||cur.length>=3||/[.,:?!]$/.test(prev))){ch.push(cur);cur=[];len=0;}cur.push(i);len+=w[0].length+1;});ch.push(cur);return ch;})();
 function cap(t){
-  if(t>=19.7-.1)return;let idx=-1;WORDS.forEach((w,i)=>{if(t>=w[1]-.1)idx=i;});if(idx<0)return;
+  if(t>=15.85-.1)return;let idx=-1;WORDS.forEach((w,i)=>{if(t>=w[1]-.1)idx=i;});if(idx<0)return;
   const ch=CH.find(c=>c.includes(idx));if(t>WORDS[ch[ch.length-1]][2]+.4)return;
-  const y=t>=19.5?1230:1520;
+  const y=1520;
   ctx.save();ctx.translate(540,y);ctx.font='900 74px '+FONT;ctx.textBaseline='middle';
   const txt=ch.map(i=>WORDS[i][0]),wd=txt.map(w=>ctx.measureText(w).width),sp=ctx.measureText(' ').width+6,tot=wd.reduce((a,b)=>a+b,0)+sp*(txt.length-1);
   if(tot>940)ctx.scale(940/tot,940/tot);rr(-tot/2-34,-62,tot+68,124,40);ctx.fillStyle='rgba(10,8,24,.66)';ctx.fill();
   let cx=-tot/2;ctx.textAlign='left';ctx.lineJoin='round';txt.forEach((w,j)=>{ctx.lineWidth=12;ctx.strokeStyle='#0a0818';ctx.strokeText(w,cx,4);ctx.fillStyle=ch[j]===idx?'#ffd23f':'#fff';ctx.fillText(w,cx,4);cx+=wd[j]+sp;});
   ctx.restore();
 }
-const SC=[[0, 4.05, "s2a"], [4.05, 7.25, "s2b"], [7.25, 12.35, "s1"], [12.35, 14.4, "s3"], [14.4, 16.55, "s4"], [16.55, 19.599999999999998, "s5"], [19.599999999999998, 26.0, "s6"]];
+const SC=[[0, 3.95, "s2a"], [3.95, 7.25, "s2b"], [7.25, 12.6, "s1"], [12.6, 15.75, "s5"], [15.75, 28.5, "s6"]];
 const FN={s1,s2a,s2b,s3,s4,s5,s6};
 function draw(T){
   ctx.clearRect(0,0,W,H);
