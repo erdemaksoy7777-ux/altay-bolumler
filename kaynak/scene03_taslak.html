@@ -693,7 +693,7 @@ function draw(T){
   ctx.save();ctx.translate(540+Math.sin(T*83)*sk,960+Math.cos(T*97)*sk);ctx.scale(punch,punch);ctx.translate(-540,-960);FN[sc[2]](T,seg(T,sc[0],sc[1]));ctx.restore();
   ctx.fillStyle=rg(540,960,380,1200,[[0,'rgba(0,0,0,0)'],[1,'rgba(0,0,0,.55)']]);ctx.fillRect(0,0,W,H);
   hud(T+1);
-  if(sc[2]==='s1'){bigText('ERZAK 3 GÜN',420,110,'#ffd23f',1);if(T>=sc[0]+2.6)bigText('GEÇİT 7 GÜN!',545,110,'#ff6a4a',1);}
+  if(sc[2]==='s1'){bigText('ERZAK 3 GÜN',468,110,'#ffd23f',1);if(T>=sc[0]+2.6)bigText('GEÇİT 7 GÜN!',590,110,'#ff6a4a',1);}
   if(sc[2]==='s2a'){bigText('2. GÜN: A ŞIKKI',420,108,'#ffd23f',1);if(T>=2.4)bigText('YAVRU KURTULDU',545,86,'#ffffff',1);}
   if(sc[2]==='s2b')bigText('ERZAK ÇALINDI!',420,100,'#ff6a4a',1);
   cap(T);card3(T);
