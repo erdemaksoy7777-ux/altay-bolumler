@@ -40,3 +40,4 @@
 - KULLANICI KURALI (28.11, her bölümde): açılış, önceki oylamada seçilen şıkla başlar ("İkinci günde A şıkkı seçildi: Yavruyu kurtardık."), SONRA hikâyeye girilir. Bu, "ilk 3 sn kriz sorusu" kuralının yerine geçer. Anlatım yavan olmasın: ama/ve ile bağlanan, olay anlatan cümleler. Süre ~26 sn olabilir. Hiç oy yoksa "siz seçtiniz" deme; "A şıkkı seçildi" de ve açıklamada oy gelmediğini belirt.
 - Bölüm 3 taslağı v2 (26 sn): taslak/bolum03/bolum03_taslak.mp4, ses ses_v2.wav (yayınlanmadı).
 - Bölüm 3 taslak v3 (28.5 sn): kullanıcı kuralı: A ve B şıklarının SONUCU/BEDELİ hem anlatımda hem kartta açık olmalı (örn. 'A: Geçide girelim. Yol kısa, ama pusu olabilir. B: ... Pusu yok, ama halk aç kalır.').
+- KULLANICI ONAYI (28.11): Bölüm 3 taslak v3'ü beğendi. Sonraki bölümlerde bu yapıyı ve anlatımı örnek al; Bölüm 3'te A kazanırsa (ya da oy yoksa) bu taslağı güncel NÜFUS/HAZİNE ile yeniden render edip aynen kullan.
