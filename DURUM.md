@@ -9,6 +9,13 @@
 - Durum tablosu: NÜFUS = YouTube abone + Instagram takipçi; HAZİNE = toplam beğeni (1 beğeni = 1 altın); Halk güveni, Erzak, Asker, İtibar, Hain şüphesi başlangıç 50/50/0/0/0 gibi hikâyeye göre tutulur
 - Kanallar: YouTube (Windsor hesap 129064), Instagram 0danimptorluk (Windsor hesap 17841450896670598)
 
+## Bölüm 2 yayın durumu (28.11)
+- **YouTube yüklenemedi**: Windsor upload_video 3 denemede (aralarda 70-90 sn) "YouTube rate-limited the upload" hatası verdi. Video yüklenmedi; yine de elle yüklemeden önce YouTube Studio'da kopya olmadığını kontrol et.
+- Video: https://raw.githubusercontent.com/erdemaksoy7777-ux/altay-bolumler/main/bolum02/bolum02.mp4
+- Başlık: GÜN 2/60 – Yavrunun Peşinde Kurtlar | Altay #Shorts (hedef saat 19:00, çocuklara özel değil)
+- Açıklama: bolum02/aciklama.txt
+- Instagram: 19:00 görevi yayınlayacak.
+
 ## Öğrenilen dersler
 - Bölüm 1 (46 sn) YouTube analizi: izleyicilerin %83'ü ilk 3 sn'de kaydı, ortalama izlenme 12-13 sn (%27), 173 Shorts görüntülemesi, etkileşim 0. Oyun kuralı 15. sn'de, A/B çağrısı 31. sn'den sonra geldiği için çoğu izleyici çağrıyı duymadı.
 - Bölüm 2'den itibaren: 30-35 sn, 75-90 kelime, ilk 3 sn'de kriz/seçim sorusu, oyun kuralı ~10. sn, A/B oylaması sonda. Bölüm 1 olduğu gibi kalır.
