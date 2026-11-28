@@ -28,3 +28,4 @@
 - Windsor deneme planı yalnızca son 30 günün verisini okur; daha eski tarih aralığı isteme.
 - Bölüm 2 v2 (28.11, kullanıcı kalite artışı istedi): 30 sn, bolum02/bolum02.mp4 güncel sürümdür (eskisi bolum02/v1/). Ses bolum02/ses_v2.wav, sahne kaynak/scene02v2.html, müzik+efekt kaynak/ses_efekt02.py (tamamen sentez, telifsiz). Sonraki bölümlerde bu kalite seviyesini koru: yakın plan, parçacık/sis, kamera sarsıntısı, müzik + efekt.
 - Artlist ücretsiz denemede üretimler indirilemiyor; videoda kullanılmadı.
+- Bölüm 2 v3 (28.11): kullanıcı virgül/noktalarda es istedi (hızlı okuma yavan geliyor). kaynak/es_ekle.py ile virgülde ~0,4 sn, cümle sonunda ~0,6 sn es; 34 sn; ses bolum02/ses_v3.wav, sahne kaynak/scene02v3.html. Sonraki bölümlerde de bu esleri uygula.

@@ -2,7 +2,10 @@
 import sys, numpy as np
 from scipy.io import wavfile
 from scipy.signal import butter, sosfilt, resample_poly
-SR=48000; DUR=30.0; N=int(SR*DUR); rs=np.random.default_rng(2)
+import json, os
+H=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'harita02.json')))
+NEW=lambda old: float(np.interp(old,[p[1] for p in H],[p[0] for p in H]))
+SR=48000; DUR=H[-1][0]; N=int(SR*DUR); rs=np.random.default_rng(2)
 def T(d): return np.arange(int(SR*d))/SR
 def filt(x,f,kind): return sosfilt(butter(2,f,kind,fs=SR,output='sos'),x)
 def env(n,a,r):
@@ -10,14 +13,14 @@ def env(n,a,r):
     e[:na]*=np.linspace(0,1,na)[:n]; e[-nr:]*=np.linspace(1,0,nr)[-n:]; return e
 mix=np.zeros(N); 
 def add(x,at,g=1.0):
-    i=int(at*SR); j=min(N,i+len(x))
+    i=int(NEW(at)*SR); j=min(N,i+len(x))
     if j>i: mix[i:j]+=g*x[:j-i]
 def tone(f,t,h=(1,.5,.25,.12)): return sum(a*np.sin(2*np.pi*f*(k+1)*t) for k,a in enumerate(h))
 # 1) dusuk pad (re minor), gerilimle yukselir
 t=T(DUR)
 pad=sum(tone(f*(1+d),t) for f in (73.42,110.0,146.83) for d in (-.003,.003))
 pad=filt(pad,700,'low')*(0.7+0.3*np.sin(2*np.pi*.17*t))
-pad*=np.interp(t,[0,3,14,21,30],[.9,.6,1.0,1.3,.9])*env(N,.05,1.2)
+pad*=np.interp(t,[0,NEW(3),NEW(14),NEW(21),DUR],[.9,.6,1.0,1.3,.9])*env(N,.05,1.2)
 add(pad,0,.022)
 # 2) ruzgar
 w=filt(rs.standard_normal(N),[250,900],'band')*(.6+.4*np.sin(2*np.pi*.11*t+1))
