@@ -41,3 +41,4 @@
 - Bölüm 3 taslağı v2 (26 sn): taslak/bolum03/bolum03_taslak.mp4, ses ses_v2.wav (yayınlanmadı).
 - Bölüm 3 taslak v3 (28.5 sn): kullanıcı kuralı: A ve B şıklarının SONUCU/BEDELİ hem anlatımda hem kartta açık olmalı (örn. 'A: Geçide girelim. Yol kısa, ama pusu olabilir. B: ... Pusu yok, ama halk aç kalır.').
 - KULLANICI ONAYI (28.11): Bölüm 3 taslak v3'ü beğendi. Sonraki bölümlerde bu yapıyı ve anlatımı örnek al; Bölüm 3'te A kazanırsa (ya da oy yoksa) bu taslağı güncel NÜFUS/HAZİNE ile yeniden render edip aynen kullan.
+- DÜZELTME (28.11 21:00, YouTube Studio): Bölüm 2 ortalama görüntüleme süresi 0:14 (önceki ~8 sn tahmini yanlıştı), aktif izlenme 45, beğeni 2, paylaşım 0, devam %35,4. Bölüm 1'de ort. 12-13 sn idi (46 sn video). Kitle tutma eğrisi ~2 gün sonra gelecek; gelince hangi saniyede düşüş olduğuna bak.
