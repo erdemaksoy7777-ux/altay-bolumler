@@ -104,3 +104,7 @@
 - 2: https://www.tiktok.com/@0danimparatorluk/video/7713626625094618375
 - 3: https://www.tiktok.com/@0danimparatorluk/video/7713627803211599156
 - Bölüm 4 ve sonrası için TikTok'a paylaşım kararı henüz sorulacak; onaysız ekleme. Bölüm 3 oyu sayılırken TikTok yorumlarına da bak.
+
+## KULLANICI KARARI (29.11 ~19:25) – TikTok yeniden AÇIK
+- Kullanıcı "Tiktokuda ekle" dedi: Bölüm 4'ten itibaren YouTube + TikTok 18:00 (vidIQ, her gün kullanıcı onayıyla), Instagram 17:57. Eski "TikTok paylaşılmayacak" notları geçersiz.
+- Instagram görevi saati 17:57 yapıldı. Yayın öncesi rapor görevi 16:41 (kredisiz). Sabah görevine izleyici kaybı analizi eklendi.
