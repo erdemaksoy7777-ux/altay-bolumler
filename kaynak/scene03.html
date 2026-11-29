@@ -645,7 +645,7 @@ function s6(t,u){
     drawSky([[0,'#1b2a5c'],[.5,'#6d4f8e'],[1,'#f0a868']],760);mountains(780,300,'#6a62a0',2,0,'#f4f1ff',1100);
     ctx.fillStyle=lg(0,760,0,1920,[[0,'#9a9a4c'],[1,'#3f5028']]);ctx.fillRect(-80,760,W+160,1200);
     const road=(pts,col,w)=>{ctx.strokeStyle=col;ctx.lineWidth=w;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(...pts[0]);ctx.bezierCurveTo(...pts[1],...pts[2],...pts[3]);ctx.stroke();};
-    const onA=t>=14.34&&t<17.99,onB=t>=17.99&&t<21.92;
+    const onA=t>=15.85&&t<19.95,onB=t>=19.95&&t<24.15;
     road([[540,1250],[520,1080],[250,960],[260,790]],onA?'#ffd23f':'#d2b27a',70);
     road([[540,1250],[600,1080],[1060,1020],[880,780]],onB?'#ffd23f':'#d2b27a',70);
     poly([[60,800],[190,520],[250,800]],'#3a2f58');poly([[270,800],[330,540],[470,800]],'#3a2f58');
@@ -657,28 +657,28 @@ function s6(t,u){
   });snow(t,50,-40,.5);
 }
 function card3(t){
-  if(t<6.85)return;const p=easeBack(seg(t,6.85,7.25));
-  const big=t>=14.34;
+  if(t<7.5)return;const p=easeBack(seg(t,7.5,7.9));
+  const big=t>=15.85;
   ctx.save();ctx.globalAlpha=clamp(p);
   const y=big?1330:1170;
   rr(60,y,960,big?470:256,40);ctx.fillStyle='rgba(12,16,42,.94)';ctx.fill();ctx.lineWidth=5;ctx.strokeStyle='#e8c14a';ctx.stroke();ctx.textBaseline='middle';
   if(!big){[['A','GEÇİT: pusu riski','#1f5fc4',y+16],['B','UZUN YOL: açlık riski','#a63c2e',y+134]].forEach(o=>{
       rr(80,o[3],920,106,40);ctx.fillStyle=o[2];ctx.fill();circ(142,o[3]+53,38,'#fff');ctx.textAlign='center';ctx.font='900 52px '+FONT;ctx.fillStyle=o[2];ctx.fillText(o[0],142,o[3]+56);
       ctx.textAlign='left';ctx.font='900 58px '+FONT;ctx.fillStyle='#fff';ctx.fillText(o[1],204,o[3]+55);});}
-  else{[['A','Geçide girelim','Yol kısa · pusu riski','#1f5fc4',y+30,t>=14.34&&t<17.99],['B','Uzun yoldan dolaş','Pusu yok · açlık riski','#a63c2e',y+185,t>=17.99&&t<21.92]].forEach(o=>{
+  else{[['A','Geçide girelim','Yol kısa · pusu riski','#1f5fc4',y+30,t>=15.85&&t<19.95],['B','Uzun yoldan dolaş','Pusu yok · açlık riski','#a63c2e',y+185,t>=19.95&&t<24.15]].forEach(o=>{
       rr(105,o[4],870,138,50);ctx.fillStyle=o[3];ctx.fill();if(o[5]){ctx.lineWidth=8;ctx.strokeStyle='#ffd23f';ctx.stroke();}
       circ(172,o[4]+69,42,'#fff');ctx.font='900 56px '+FONT;ctx.fillStyle=o[3];ctx.textAlign='center';ctx.fillText(o[0],172,o[4]+72);
       ctx.textAlign='left';ctx.font='900 52px '+FONT;ctx.fillStyle='#fff';ctx.fillText(o[1],236,o[4]+46);ctx.font='700 40px '+FONT;ctx.fillStyle='#ffe9a8';ctx.fillText(o[2],236,o[4]+101);});
     ctx.textAlign='center';ctx.font='900 46px '+FONT;ctx.fillStyle='#ffd23f';ctx.fillText('A veya B yaz',540,y+372);
-    if(t>=21.92){ctx.font='700 34px '+FONT;ctx.fillStyle='#d9d0bd';ctx.fillText('Abone = can  ·  Beğeni = altın',540,y+432);}}
+    if(t>=24.15){ctx.font='700 34px '+FONT;ctx.fillStyle='#d9d0bd';ctx.fillText('Abone = can  ·  Beğeni = altın',540,y+432);}}
   ctx.restore();
 }
-const DUR_ALL=23.8;
-const WORDS=[["İkinci", 0.1, 0.4], ["günde,", 0.4, 0.8], ["A", 1.2, 1.4], ["şıkkı", 1.4, 1.8], ["seçildi:", 1.8, 2.2], ["Yavruyu", 2.2, 2.6], ["kurtardık.", 2.6, 3.4], ["Ama", 3.6, 3.8], ["biz", 3.8, 4.0], ["dönene", 4.0, 4.3], ["kadar,", 4.3, 4.7], ["kamptan", 5.0, 5.5], ["erzak", 5.5, 5.8], ["çalındı!", 5.8, 6.3], ["Elimizde", 6.8, 7.2], ["üç", 7.2, 7.4], ["günlük", 7.4, 7.7], ["yiyecek", 7.7, 8.0], ["kaldı.", 8.0, 8.4], ["Önümüzde,", 9.0, 9.6], ["yedi", 10.0, 10.3], ["günlük", 10.3, 10.6], ["geçit.", 10.6, 11.14], ["Ve", 11.44, 11.54], ["geçidin", 11.54, 11.94], ["ortasında,", 11.94, 12.64], ["biri", 13.04, 13.24], ["bizi", 13.24, 13.44], ["bekliyor.", 13.44, 13.94]];
+const DUR_ALL=26.0;
+const WORDS=[["İkinci", 0.1, 0.4], ["günde,", 0.4, 0.8], ["A", 1.3, 1.6], ["şıkkı", 1.6, 1.8], ["seçildi:", 1.8, 2.3], ["Yavruyu", 2.3, 2.7], ["kurtardık.", 2.7, 3.3], ["Ama", 4.15, 4.35], ["biz", 4.35, 4.55], ["dönene", 4.55, 4.85], ["kadar,", 4.85, 5.25], ["kamptan", 5.65, 5.95], ["erzak", 5.95, 6.25], ["çalındı!", 6.25, 6.75], ["Elimizde", 7.5, 7.9], ["üç", 7.9, 8.0], ["günlük", 8.0, 8.3], ["yiyecek", 8.3, 8.7], ["kaldı.", 8.7, 9.1], ["Önümüzde,", 9.85, 10.35], ["yedi", 10.85, 11.15], ["günlük", 11.15, 11.45], ["geçit.", 11.45, 11.95], ["Ve", 12.8, 12.9], ["geçidin", 12.9, 13.3], ["ortasında,", 13.3, 13.9], ["biri", 14.2, 14.4], ["bizi", 14.4, 14.6], ["bekliyor.", 14.6, 15.2]];
 const CH=(()=>{const ch=[];let cur=[],len=0;WORDS.forEach((w,i)=>{const prev=cur.length?WORDS[cur[cur.length-1]][0]:'';
   if(cur.length&&(len+1+w[0].length>20||cur.length>=3||/[.,:?!]$/.test(prev))){ch.push(cur);cur=[];len=0;}cur.push(i);len+=w[0].length+1;});ch.push(cur);return ch;})();
 function cap(t){
-  if(t>=14.34-.1)return;let idx=-1;WORDS.forEach((w,i)=>{if(t>=w[1]-.1)idx=i;});if(idx<0)return;
+  if(t>=15.85-.1)return;let idx=-1;WORDS.forEach((w,i)=>{if(t>=w[1]-.1)idx=i;});if(idx<0)return;
   const ch=CH.find(c=>c.includes(idx));if(t>WORDS[ch[ch.length-1]][2]+.4)return;
   const y=1520;
   ctx.save();ctx.translate(540,y);ctx.font='900 74px '+FONT;ctx.textBaseline='middle';
@@ -687,7 +687,7 @@ function cap(t){
   let cx=-tot/2;ctx.textAlign='left';ctx.lineJoin='round';txt.forEach((w,j)=>{ctx.lineWidth=12;ctx.strokeStyle='#0a0818';ctx.strokeText(w,cx,4);ctx.fillStyle=ch[j]===idx?'#ffd23f':'#fff';ctx.fillText(w,cx,4);cx+=wd[j]+sp;});
   ctx.restore();
 }
-const SC=[[0, 3.50, "s2a"], [3.50, 6.65, "s2b"], [6.65, 11.34, "s1"], [11.34, 14.24, "s5"], [14.24, 23.8, "s6"]];
+const SC=[[0, 3.95, "s2a"], [3.95, 7.25, "s2b"], [7.25, 12.6, "s1"], [12.6, 15.75, "s5"], [15.75, 28.5, "s6"]];
 const FN={s1,s2a,s2b,s3,s4,s5,s6};
 function draw(T){
   ctx.clearRect(0,0,W,H);
@@ -697,8 +697,8 @@ function draw(T){
   ctx.save();ctx.translate(540+Math.sin(T*83)*sk,960+Math.cos(T*97)*sk);ctx.scale(punch,punch);ctx.translate(-540,-960);FN[sc[2]](T,seg(T,sc[0],sc[1]));ctx.restore();
   ctx.fillStyle=rg(540,960,380,1200,[[0,'rgba(0,0,0,0)'],[1,'rgba(0,0,0,.55)']]);ctx.fillRect(0,0,W,H);
   hud(T+1);
-  if(sc[2]==='s1'){bigText('ERZAK 3 GÜN',468,110,'#ffd23f',1);if(T>=10.00)bigText('GEÇİT 7 GÜN!',590,110,'#ff6a4a',1);}
-  if(sc[2]==='s2a'){bigText('2. GÜN: A ŞIKKI',420,108,'#ffd23f',1);if(T>=2.20)bigText('YAVRU KURTULDU',545,86,'#ffffff',1);}
+  if(sc[2]==='s1'){bigText('ERZAK 3 GÜN',468,110,'#ffd23f',1);if(T>=sc[0]+2.6)bigText('GEÇİT 7 GÜN!',590,110,'#ff6a4a',1);}
+  if(sc[2]==='s2a'){bigText('2. GÜN: A ŞIKKI',420,108,'#ffd23f',1);if(T>=2.4)bigText('YAVRU KURTULDU',545,86,'#ffffff',1);}
   if(sc[2]==='s2b')bigText('ERZAK ÇALINDI!',420,100,'#ff6a4a',1);
   cap(T);card3(T);
   ctx.fillStyle='#ffd23f';ctx.fillRect(0,0,W*T/DUR_ALL,10);
