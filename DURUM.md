@@ -50,3 +50,5 @@
 - Hikâye durumu: yavru kurtarıldı; kamptan erzak çalındı (3 günlük yiyecek kaldı); geçit 7 gün; geçidin ortasında kırmızı gözlü atlı bekliyor. Çalan kişinin kimliği bilinmiyor.
 - Bölüm 4 notu (plan: ulak/mektup): kanca "Bu ulak kimin adına geldi, kimse bilmiyor.", bitiş "Mektubu açtım, içindeki isim tanıdık." Açılış yine seçilen şıkla.
 - Instagram verisi (29.11): Bölüm 2 reels ort. izlenme 18,7 sn, ilk 3 sn atlama %35 (Bölüm 1: 12,4 sn, %56).
+- YouTube yüklenemedi (29.11, ~10:10-10:20 TSİ): Windsor upload_video 3 denemede "YouTube rate-limited the upload" verdi. Studio kontrol edilemedi; elle yüklemeden önce Studio'da kopya var mı bak. Elle yükleme: bolum03/bolum03.mp4, başlık "GÜN 3/60 – Kamptan Erzak Çalındı! | Altay #Shorts", açıklama bolum03/aciklama.txt, 29.11 19:00, çocuklara özel değil.
+- Öğrenilen ders (29.11): Windsor YouTube get_data tüm denemelerde 180 sn'de zaman aşımına uğradı; upload_video 28.11'de de hız sınırı vermişti. Yarın YouTube yorumlarını (A/B) tekrar kontrol et.
