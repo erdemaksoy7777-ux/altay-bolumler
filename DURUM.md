@@ -97,3 +97,10 @@
 ## Bölüm 3 Instagram (29.11 ~19:00)
 - bölüm 3 Instagram'da yayınlandı, medya id 18134679266486696 (ilk yorum id 18052536167820897). Tekrar yayınlama.
 - Yayınlanan dosya bolum03/bolum03.mp4 (30,65 sn). Oylama: A = geçide girelim, B = uzun yoldan dolaş.
+
+## TikTok yayını (29.11 akşam, kullanıcı isteği ve onayıyla)
+- Bölüm 1, 2, 3 TikTok'a (0danimparatorluk) vidIQ ile yayınlandı (herkese açık, yorum açık, yapay zekâ etiketi). Tekrar yayınlama.
+- 1: https://www.tiktok.com/@0danimparatorluk/video/7713625871998782741
+- 2: https://www.tiktok.com/@0danimparatorluk/video/7713626625094618375
+- 3: https://www.tiktok.com/@0danimparatorluk/video/7713627803211599156
+- Bölüm 4 ve sonrası için TikTok'a paylaşım kararı henüz sorulacak; onaysız ekleme. Bölüm 3 oyu sayılırken TikTok yorumlarına da bak.
