@@ -73,3 +73,9 @@
 - GÜNCEL (29.11, kullanıcı Studio'dan bildirdi): YouTube beğeni Bölüm 1 = 4, Bölüm 2 = 3 (toplam 7; "beğeni yok" notu geçersiz). Bölüm 3 HAZİNE = 12 (IG 5 + YT 7), NÜFUS 12. Windsor YouTube beğenisini döndürmüyor: okunamazsa son bilinen 7'yi kullan ve bildirimde kullanıcıdan Studio sayısını iste.
 - SON (29.11 17:35): Bölüm 3 HAZİNE = 13 (IG 5 + YT 8: Bölüm 1 = 4, Bölüm 2 = 4), NÜFUS 12.
 - YouTube beğenisi: Windsor döndürmüyor; vidIQ araçları varsa mcp__vidIQ__vidiq_get_videos_by_ids ile oku (video id'leri: 8PVLImXc_W0, 8KfHrLPFPYk + yeni bölümler; 5 kredi/çağrı, hepsini tek çağrıda). vidIQ yoksa son bilinen sayıyı kullan ve bildirimde söyle.
+
+## Bölüm 3 yayın (29.11 17:55)
+- YouTube: vidIQ ile 19:00'a zamanlandı, video id YeW1AaCkN-0 (beğeni okurken listeye ekle). Elle yükleme YAPMA.
+- TikTok (0danimparatorluk): vidIQ ile 19:00'a zamanlandı (herkese açık, yorum açık, yapay zekâ etiketi).
+- Instagram: bu satırlar Instagram yayını DEĞİL; Instagram görevi (artık 18:57) paylaşacak.
+- Kullanıcı isteği: bölümler YouTube, Instagram, TikTok'ta 19:00'da aynı anda. vidIQ paylaşımı için her bölümde kullanıcının taslağı görüp açık onay vermesi gerekir (TikTok Müzik Kullanım Onayı dahil).
