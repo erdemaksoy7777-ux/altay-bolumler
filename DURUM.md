@@ -52,3 +52,10 @@
 - Instagram verisi (29.11): Bölüm 2 reels ort. izlenme 18,7 sn, ilk 3 sn atlama %35 (Bölüm 1: 12,4 sn, %56).
 - YouTube yüklenemedi (29.11, ~10:10-10:20 TSİ): Windsor upload_video 3 denemede "YouTube rate-limited the upload" verdi. Studio kontrol edilemedi; elle yüklemeden önce Studio'da kopya var mı bak. Elle yükleme: bolum03/bolum03.mp4, başlık "GÜN 3/60 – Kamptan Erzak Çalındı! | Altay #Shorts", açıklama bolum03/aciklama.txt, 29.11 19:00, çocuklara özel değil.
 - Öğrenilen ders (29.11): Windsor YouTube get_data tüm denemelerde 180 sn'de zaman aşımına uğradı; upload_video 28.11'de de hız sınırı vermişti. Yarın YouTube yorumlarını (A/B) tekrar kontrol et.
+
+## KULLANICI GERİ BİLDİRİMİ (29.11) – GÜNCEL KALIP, önceki süre/kart/CTA kurallarının yerine geçer
+- Süre 22-25 sn, ~40-50 kelime, tempolu. Sığdırmak için esleri değil kelimeleri azalt.
+- Açılış yine önceki seçilen şıkla; videoda "oy çıkmadı" deme/yazma.
+- A/B en geç 8. sn'de BÜYÜK iki renkli kartla ekranda (kaynak/scene03.html card3); anlatımda ikilem en geç 15. sn'de başlar.
+- İlk 15 sn yalnız hikâye. "Abone = can · Beğeni = altın" yalnız son 2-3 sn'de, "A veya B yaz"ın yanında ekran yazısı.
+- Bölüm 3 bu geri bildirimle güncellendi (29.11 ~17:10): 26 sn, büyük erken kart, abone yazısı sonda. Güncel dosya bolum03/bolum03.mp4; önceki 28,5 sn'lik sürüm bolum03/v1/. YouTube'a elle eski sürüm yüklendiyse Instagram ile süre farkı olur.
