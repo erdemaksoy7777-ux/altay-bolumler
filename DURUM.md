@@ -71,3 +71,5 @@
 - Bölüm 2 oy son hali (29.11 17:22): A 2 (14.sezer, ademaksyy57) - B 1 (YT @rastbeef) → A.
 - DÜZELTME (29.11, kullanıcı): YouTube'da beğeni YOK (0). Bölüm 3 HAZİNE = 5 (yalnız IG); video yeniden render edildi. Önceki "YT beğeni 2" varsayımını kullanma. ademaksyy57 kullanıcının hesabı değil, oyu geçerli (A 2 - B 1).
 - GÜNCEL (29.11, kullanıcı Studio'dan bildirdi): YouTube beğeni Bölüm 1 = 4, Bölüm 2 = 3 (toplam 7; "beğeni yok" notu geçersiz). Bölüm 3 HAZİNE = 12 (IG 5 + YT 7), NÜFUS 12. Windsor YouTube beğenisini döndürmüyor: okunamazsa son bilinen 7'yi kullan ve bildirimde kullanıcıdan Studio sayısını iste.
+- SON (29.11 17:35): Bölüm 3 HAZİNE = 13 (IG 5 + YT 8: Bölüm 1 = 4, Bölüm 2 = 4), NÜFUS 12.
+- YouTube beğenisi: Windsor döndürmüyor; vidIQ araçları varsa mcp__vidIQ__vidiq_get_videos_by_ids ile oku (video id'leri: 8PVLImXc_W0, 8KfHrLPFPYk + yeni bölümler; 5 kredi/çağrı, hepsini tek çağrıda). vidIQ yoksa son bilinen sayıyı kullan ve bildirimde söyle.
