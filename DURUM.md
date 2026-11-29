@@ -93,3 +93,7 @@
 - YouTube 18:00 (vidIQ, onayla), Instagram görevi 17:57. Bölüm 3 bugün 19:00'da kalır.
 - TikTok'a video PAYLAŞILMAYACAK; kullanıcı yeniden istemeden ekleme. Sayaçlarda TikTok takipçi/beğeni kuralı geçerli.
 - Metricool bağlı (blogId 8440712): yalnız istatistik/saat için; oraya video ekleme.
+
+## Bölüm 3 Instagram (29.11 ~19:00)
+- bölüm 3 Instagram'da yayınlandı, medya id 18134679266486696 (ilk yorum id 18052536167820897). Tekrar yayınlama.
+- Yayınlanan dosya bolum03/bolum03.mp4 (30,65 sn). Oylama: A = geçide girelim, B = uzun yoldan dolaş.
