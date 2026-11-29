@@ -84,3 +84,7 @@
 - NÜFUS = Instagram + YouTube + TikTok takipçi/abone. Cümle: "Yurdumuza, Instagram'dan X, YouTube'dan Y, TikTok'tan Z can katıldı." Ekranda üç satır.
 - HAZİNE üç platformdaki toplam beğeni. TikTok sayıları: vidiq_tiktok_profile, handle 0danimparatorluk (29.11: 0 takipçi, 0 beğeni).
 - Önceki "Instagram'dan X, YouTube'dan Y" cümlesinin yerine geçer.
+
+## TikTok iptal (29.11 ~18:07)
+- Kullanıcı isteği: profil fotoğrafı düzelene kadar bugün TikTok'a video yüklenmeyecek. Bölüm 3 TikTok zamanlaması İPTAL edildi (taslak duruyor, kullanıcı istemeden yayınlama). YouTube ve Instagram aynen 19:00 civarı.
+- Yarından itibaren: TikTok'u eklemeden önce kullanıcıya profil fotoğrafı düzeldi mi / TikTok'a yüklensin mi diye bildirimde sor.
