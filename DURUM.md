@@ -88,3 +88,8 @@
 ## TikTok iptal (29.11 ~18:07)
 - Kullanıcı isteği: profil fotoğrafı düzelene kadar bugün TikTok'a video yüklenmeyecek. Bölüm 3 TikTok zamanlaması İPTAL edildi (taslak duruyor, kullanıcı istemeden yayınlama). YouTube ve Instagram aynen 19:00 civarı.
 - Yarından itibaren: TikTok'u eklemeden önce kullanıcıya profil fotoğrafı düzeldi mi / TikTok'a yüklensin mi diye bildirimde sor.
+
+## KULLANICI KARARI (29.11 ~18:18) – yayın saati 18:00, TikTok yok (Bölüm 4'ten itibaren)
+- YouTube 18:00 (vidIQ, onayla), Instagram görevi 17:57. Bölüm 3 bugün 19:00'da kalır.
+- TikTok'a video PAYLAŞILMAYACAK; kullanıcı yeniden istemeden ekleme. Sayaçlarda TikTok takipçi/beğeni kuralı geçerli.
+- Metricool bağlı (blogId 8440712): yalnız istatistik/saat için; oraya video ekleme.
