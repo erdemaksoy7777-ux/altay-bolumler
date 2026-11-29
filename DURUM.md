@@ -59,3 +59,7 @@
 - A/B en geç 8. sn'de BÜYÜK iki renkli kartla ekranda (kaynak/scene03.html card3); anlatımda ikilem en geç 15. sn'de başlar.
 - İlk 15 sn yalnız hikâye. "Abone = can · Beğeni = altın" yalnız son 2-3 sn'de, "A veya B yaz"ın yanında ekran yazısı.
 - Bölüm 3 bu geri bildirimle güncellendi (29.11 ~17:10): 26 sn, büyük erken kart, abone yazısı sonda. Güncel dosya bolum03/bolum03.mp4; önceki 28,5 sn'lik sürüm bolum03/v1/. YouTube'a elle eski sürüm yüklendiyse Instagram ile süre farkı olur.
+
+## SES (kullanıcı onayı 29.11) – duygulu okuma
+- Ses yine Cartesia Emre (39f753ef-...), sonic-3.5, speed 0.95-1.0; metne duygu komutu ekle: <emotion value="scared"/> (kriz), <emotion value="mysterious"/> (kanca), <emotion value="neutral"/> (seçenekler); dramatik yerde "...". Komutlar sesli okunmuyor (transkriptle doğrulandı). Her bölümde uygula.
+- Bölüm 3 bu sesle yenilendi: 23,8 sn, ikilem 14,3. sn. Güncel bolum03/bolum03.mp4, ses bolum03/ses_a.wav, betik kaynak/bolum03_duygulu.py. Önceki sürümler bolum03/v1 (28,5 sn) ve v2 (26 sn).
