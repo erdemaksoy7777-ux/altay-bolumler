@@ -406,7 +406,7 @@ function scene4(t){
 
 
 /* ---------- BOLUM 2 sahneleri ---------- */
-window.HUDV={day:3,pop:12,gold:7};
+window.HUDV={day:3,pop:12,gold:5};
 function nightBG(t,hz,warm){
   drawSky([[0,'#050818'],[.55,'#121a46'],[1,warm?'#4a3470':'#2b3a78']],hz);
   const rs=rng(4);for(let i=0;i<110;i++){const x=rs()*W,y=rs()*(hz-80),a=.35+.65*Math.abs(Math.sin(t*1.6+i));ctx.globalAlpha=a;circ(x,y,rs()*2.4+.6,'#f6f2da');}ctx.globalAlpha=1;

@@ -69,3 +69,4 @@
 - Windsor YouTube okuması zaman aşımına uğrarsa daha sonra tekrar dene (29.11'de öğleden sonra çalıştı); eski/varsayılan sayıyı gerçek diye yazma, okunamazsa bildirimde söyle. Trial planda force_refresh yok. YouTube video beğenisi alanı boş dönüyor.
 - Bölüm 3 güncel: bolum03/bolum03.mp4, 30,65 sn, ses bolum03/ses_v4.wav, NÜFUS 12 (IG 10 + YT 2), HAZİNE 7 (IG 5 + YT 2; YT beğenisi 28.11 Studio notundan, doğrulanamadı).
 - Bölüm 2 oy son hali (29.11 17:22): A 2 (14.sezer, ademaksyy57) - B 1 (YT @rastbeef) → A.
+- DÜZELTME (29.11, kullanıcı): YouTube'da beğeni YOK (0). Bölüm 3 HAZİNE = 5 (yalnız IG); video yeniden render edildi. Önceki "YT beğeni 2" varsayımını kullanma. ademaksyy57 kullanıcının hesabı değil, oyu geçerli (A 2 - B 1).
