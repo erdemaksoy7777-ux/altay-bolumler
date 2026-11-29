@@ -79,3 +79,8 @@
 - TikTok (0danimparatorluk): vidIQ ile 19:00'a zamanlandı (herkese açık, yorum açık, yapay zekâ etiketi).
 - Instagram: bu satırlar Instagram yayını DEĞİL; Instagram görevi (artık 18:57) paylaşacak.
 - Kullanıcı isteği: bölümler YouTube, Instagram, TikTok'ta 19:00'da aynı anda. vidIQ paylaşımı için her bölümde kullanıcının taslağı görüp açık onay vermesi gerekir (TikTok Müzik Kullanım Onayı dahil).
+
+## KULLANICI KURALI (29.11 ~18:00) – TikTok da sayılır (Bölüm 4'ten itibaren)
+- NÜFUS = Instagram + YouTube + TikTok takipçi/abone. Cümle: "Yurdumuza, Instagram'dan X, YouTube'dan Y, TikTok'tan Z can katıldı." Ekranda üç satır.
+- HAZİNE üç platformdaki toplam beğeni. TikTok sayıları: vidiq_tiktok_profile, handle 0danimparatorluk (29.11: 0 takipçi, 0 beğeni).
+- Önceki "Instagram'dan X, YouTube'dan Y" cümlesinin yerine geçer.
