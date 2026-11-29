@@ -63,3 +63,9 @@
 ## SES (29.11 17:20) – duygulu okuma DENENDİ ve REDDEDİLDİ
 - Kullanıcı duygu komutlu sesi dinledi: konuşmalar sıkıntılı. <emotion> / <break> komutları KULLANMA; önceki okuma (Cartesia Emre, speed 0.95, komutsuz, virgül/nokta esleri) devam.
 - Bölüm 3 güncel dosyası yine 26 sn'lik komutsuz sürüm: bolum03/bolum03.mp4 (ses bolum03/ses.wav, sahne kaynak/scene03.html). Duygulu sürüm bolum03/v3_duygulu/ (yayınlama).
+
+## KULLANICI KURALI (29.11) – sayaçlar doğru okunacak ve videoda söylenecek
+- Her bölümde, yayından önce güncel sayıları oku; anlatımda platformları AYRI söyle: "Yurdumuza, Instagram'dan X, YouTube'dan Y can katıldı." (seçeneklerden sonra, "A veya B yaz"dan önce) ve ekranda "INSTAGRAM X / YOUTUBE Y" göster. NÜFUS = X+Y. Bu cümle 22-25 sn hedefine ~4,5 sn ekler.
+- Windsor YouTube okuması zaman aşımına uğrarsa daha sonra tekrar dene (29.11'de öğleden sonra çalıştı); eski/varsayılan sayıyı gerçek diye yazma, okunamazsa bildirimde söyle. Trial planda force_refresh yok. YouTube video beğenisi alanı boş dönüyor.
+- Bölüm 3 güncel: bolum03/bolum03.mp4, 30,65 sn, ses bolum03/ses_v4.wav, NÜFUS 12 (IG 10 + YT 2), HAZİNE 7 (IG 5 + YT 2; YT beğenisi 28.11 Studio notundan, doğrulanamadı).
+- Bölüm 2 oy son hali (29.11 17:22): A 2 (14.sezer, ademaksyy57) - B 1 (YT @rastbeef) → A.

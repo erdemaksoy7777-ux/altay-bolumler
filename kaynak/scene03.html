@@ -406,7 +406,7 @@ function scene4(t){
 
 
 /* ---------- BOLUM 2 sahneleri ---------- */
-window.HUDV={day:3,pop:4,gold:5};
+window.HUDV={day:3,pop:12,gold:7};
 function nightBG(t,hz,warm){
   drawSky([[0,'#050818'],[.55,'#121a46'],[1,warm?'#4a3470':'#2b3a78']],hz);
   const rs=rng(4);for(let i=0;i<110;i++){const x=rs()*W,y=rs()*(hz-80),a=.35+.65*Math.abs(Math.sin(t*1.6+i));ctx.globalAlpha=a;circ(x,y,rs()*2.4+.6,'#f6f2da');}ctx.globalAlpha=1;
@@ -670,10 +670,10 @@ function card3(t){
       circ(172,o[4]+69,42,'#fff');ctx.font='900 56px '+FONT;ctx.fillStyle=o[3];ctx.textAlign='center';ctx.fillText(o[0],172,o[4]+72);
       ctx.textAlign='left';ctx.font='900 52px '+FONT;ctx.fillStyle='#fff';ctx.fillText(o[1],236,o[4]+46);ctx.font='700 40px '+FONT;ctx.fillStyle='#ffe9a8';ctx.fillText(o[2],236,o[4]+101);});
     ctx.textAlign='center';ctx.font='900 46px '+FONT;ctx.fillStyle='#ffd23f';ctx.fillText('A veya B yaz',540,y+372);
-    if(t>=24.15){ctx.font='700 34px '+FONT;ctx.fillStyle='#d9d0bd';ctx.fillText('Abone = can  ·  Beğeni = altın',540,y+432);}}
+    if(t>=28.8){ctx.font='700 34px '+FONT;ctx.fillStyle='#d9d0bd';ctx.fillText('Abone = can  ·  Beğeni = altın',540,y+432);}}
   ctx.restore();
 }
-const DUR_ALL=26.0;
+const DUR_ALL=30.65;
 const WORDS=[["İkinci", 0.1, 0.4], ["günde,", 0.4, 0.8], ["A", 1.3, 1.6], ["şıkkı", 1.6, 1.8], ["seçildi:", 1.8, 2.3], ["Yavruyu", 2.3, 2.7], ["kurtardık.", 2.7, 3.3], ["Ama", 4.15, 4.35], ["biz", 4.35, 4.55], ["dönene", 4.55, 4.85], ["kadar,", 4.85, 5.25], ["kamptan", 5.65, 5.95], ["erzak", 5.95, 6.25], ["çalındı!", 6.25, 6.75], ["Elimizde", 7.5, 7.9], ["üç", 7.9, 8.0], ["günlük", 8.0, 8.3], ["yiyecek", 8.3, 8.7], ["kaldı.", 8.7, 9.1], ["Önümüzde,", 9.85, 10.35], ["yedi", 10.85, 11.15], ["günlük", 11.15, 11.45], ["geçit.", 11.45, 11.95], ["Ve", 12.8, 12.9], ["geçidin", 12.9, 13.3], ["ortasında,", 13.3, 13.9], ["biri", 14.2, 14.4], ["bizi", 14.4, 14.6], ["bekliyor.", 14.6, 15.2]];
 const CH=(()=>{const ch=[];let cur=[],len=0;WORDS.forEach((w,i)=>{const prev=cur.length?WORDS[cur[cur.length-1]][0]:'';
   if(cur.length&&(len+1+w[0].length>20||cur.length>=3||/[.,:?!]$/.test(prev))){ch.push(cur);cur=[];len=0;}cur.push(i);len+=w[0].length+1;});ch.push(cur);return ch;})();
@@ -687,7 +687,7 @@ function cap(t){
   let cx=-tot/2;ctx.textAlign='left';ctx.lineJoin='round';txt.forEach((w,j)=>{ctx.lineWidth=12;ctx.strokeStyle='#0a0818';ctx.strokeText(w,cx,4);ctx.fillStyle=ch[j]===idx?'#ffd23f':'#fff';ctx.fillText(w,cx,4);cx+=wd[j]+sp;});
   ctx.restore();
 }
-const SC=[[0, 3.95, "s2a"], [3.95, 7.25, "s2b"], [7.25, 12.6, "s1"], [12.6, 15.75, "s5"], [15.75, 28.5, "s6"]];
+const SC=[[0, 3.95, "s2a"], [3.95, 7.25, "s2b"], [7.25, 12.6, "s1"], [12.6, 15.75, "s5"], [15.75, 30.65, "s6"]];
 const FN={s1,s2a,s2b,s3,s4,s5,s6};
 function draw(T){
   ctx.clearRect(0,0,W,H);
@@ -700,6 +700,7 @@ function draw(T){
   if(sc[2]==='s1'){bigText('ERZAK 3 GÜN',468,110,'#ffd23f',1);if(T>=sc[0]+2.6)bigText('GEÇİT 7 GÜN!',590,110,'#ff6a4a',1);}
   if(sc[2]==='s2a'){bigText('2. GÜN: A ŞIKKI',420,108,'#ffd23f',1);if(T>=2.4)bigText('YAVRU KURTULDU',545,86,'#ffffff',1);}
   if(sc[2]==='s2b')bigText('ERZAK ÇALINDI!',420,100,'#ff6a4a',1);
+  if(T>=23.9&&T<28.55){bigText('YURDA KATILANLAR',400,72,'#ffffff',1);bigText('INSTAGRAM 10',505,100,'#ffd23f',1);bigText('YOUTUBE 2',615,100,'#ff6a4a',1);}
   cap(T);card3(T);
   ctx.fillStyle='#ffd23f';ctx.fillRect(0,0,W*T/DUR_ALL,10);
   let a=0;SC.slice(1).forEach(s=>{if(T>=s[0])a=Math.max(a,.5*(1-seg(T,s[0],s[0]+.14)));});
