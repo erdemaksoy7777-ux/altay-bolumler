@@ -1,8 +1,9 @@
 # Altay – proje durumu (her gün güncellenir)
 
-- Son hazırlanan bölüm: 2 (28.11.2026; 19:00 yayını için). Bölüm 1: Instagram medya id 17998742472100586, YouTube video id 8PVLImXc_W0 (kullanıcı elle yükledi)
+- Son hazırlanan bölüm: 3 (29.11.2026; 19:00 yayını için). Önceki: Bölüm 2 (28.11). Bölüm 1: Instagram medya id 17998742472100586, YouTube video id 8PVLImXc_W0 (kullanıcı elle yükledi)
 - Bölüm 1 oyu: A = kafile yürüsün, B = yavruyu bekleyelim. Sonuç: A 0 - B 0 (yalnızca kanal sahibinin soru yorumları vardı, sayılmadı) → kural gereği A
-- BEKLEYEN OYLAMA (Bölüm 2): A = yavruyu kurtaralım (atlılarla geri dön), B = kampı koruyalım
+- Bölüm 2 oyu sonucu: A = yavruyu kurtaralım (Instagram A 1 - B 0, kullanıcı 14.sezer; YouTube yorumları okunamadı)
+- BEKLEYEN OYLAMA (Bölüm 3): A = geçide girelim (yol kısa, pusu riski), B = uzun yoldan dolaş (pusu yok, açlık riski)
 - Sayaçlar (28.11 sabah): NÜFUS 0 (YT 0 + IG 0), HAZİNE 1 (IG 1 beğeni; YouTube beğeni verisi Windsor'da henüz boş döndü, 0 sayıldı)
 - Hikâye durumu: kafile yürüdü; yavru at geride kaldı, peşinde kurt sürüsü; anası kampta; karanlıkta bilinmeyen bir atlı (kırmızı gözlü siluet) izliyor
 - Bölüm 3 notu (plan: Geçit): önce Bölüm 2 oyunu işle; plan kancası "Erzağımız üç güne yetiyor, geçit ise yedi gün.", bitiş "Geçidin ortasında biri bizi bekliyordu." 
@@ -42,3 +43,10 @@
 - Bölüm 3 taslak v3 (28.5 sn): kullanıcı kuralı: A ve B şıklarının SONUCU/BEDELİ hem anlatımda hem kartta açık olmalı (örn. 'A: Geçide girelim. Yol kısa, ama pusu olabilir. B: ... Pusu yok, ama halk aç kalır.').
 - KULLANICI ONAYI (28.11): Bölüm 3 taslak v3'ü beğendi. Sonraki bölümlerde bu yapıyı ve anlatımı örnek al; Bölüm 3'te A kazanırsa (ya da oy yoksa) bu taslağı güncel NÜFUS/HAZİNE ile yeniden render edip aynen kullan.
 - DÜZELTME (28.11 21:00, YouTube Studio): Bölüm 2 ortalama görüntüleme süresi 0:14 (önceki ~8 sn tahmini yanlıştı), aktif izlenme 45, beğeni 2, paylaşım 0, devam %35,4. Bölüm 1'de ort. 12-13 sn idi (46 sn video). Kitle tutma eğrisi ~2 gün sonra gelecek; gelince hangi saniyede düşüş olduğuna bak.
+
+## Bölüm 3 (29.11)
+- bolum03/bolum03.mp4 (28,5 sn, -14,4 LUFS): onaylı taslak v3, yeni sayaçlarla yeniden render (kaynak/scene03.html; ses taslaktan kopyalandı). Açıklama bolum03/aciklama.txt (Instagram için de kullanılabilir).
+- Sayaçlar (29.11 sabah): NÜFUS 4 (IG 4 + YT 0), HAZİNE 5 (IG 3 + YT 2). VARSAYIM: Windsor YouTube okuma istekleri zaman aşımına uğradı; YT abone son okunan 0, YT beğeni 28.11 Studio notundaki 2 alındı (Bölüm 1 YT beğenisi bilinmiyor, 0).
+- Hikâye durumu: yavru kurtarıldı; kamptan erzak çalındı (3 günlük yiyecek kaldı); geçit 7 gün; geçidin ortasında kırmızı gözlü atlı bekliyor. Çalan kişinin kimliği bilinmiyor.
+- Bölüm 4 notu (plan: ulak/mektup): kanca "Bu ulak kimin adına geldi, kimse bilmiyor.", bitiş "Mektubu açtım, içindeki isim tanıdık." Açılış yine seçilen şıkla.
+- Instagram verisi (29.11): Bölüm 2 reels ort. izlenme 18,7 sn, ilk 3 sn atlama %35 (Bölüm 1: 12,4 sn, %56).
