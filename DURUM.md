@@ -1,6 +1,6 @@
 # Altay – proje durumu (her gün güncellenir)
 
-- Son hazırlanan bölüm: 3 (29.11.2026; 19:00 yayını için). Önceki: Bölüm 2 (28.11). Bölüm 1: Instagram medya id 17998742472100586, YouTube video id 8PVLImXc_W0 (kullanıcı elle yükledi)
+- Son hazırlanan bölüm: 4 (30.11.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor). Önceki: Bölüm 3 (29.11). Önceki: Bölüm 2 (28.11). Bölüm 1: Instagram medya id 17998742472100586, YouTube video id 8PVLImXc_W0 (kullanıcı elle yükledi)
 - Bölüm 1 oyu: A = kafile yürüsün, B = yavruyu bekleyelim. Sonuç: A 0 - B 0 (yalnızca kanal sahibinin soru yorumları vardı, sayılmadı) → kural gereği A
 - Bölüm 2 oyu sonucu: A = yavruyu kurtaralım (Instagram A 1 - B 0, kullanıcı 14.sezer; YouTube yorumları okunamadı)
 - BEKLEYEN OYLAMA (Bölüm 3): A = geçide girelim (yol kısa, pusu riski), B = uzun yoldan dolaş (pusu yok, açlık riski)
@@ -108,3 +108,20 @@
 ## KULLANICI KARARI (29.11 ~19:25) – TikTok yeniden AÇIK
 - Kullanıcı "Tiktokuda ekle" dedi: Bölüm 4'ten itibaren YouTube + TikTok 18:00 (vidIQ, her gün kullanıcı onayıyla), Instagram 17:57. Eski "TikTok paylaşılmayacak" notları geçersiz.
 - Instagram görevi saati 17:57 yapıldı. Yayın öncesi rapor görevi 16:41 (kredisiz). Sabah görevine izleyici kaybı analizi eklendi.
+
+## Bölüm 4 (30.11)
+- Bölüm 3 oyu: A 1 - B 0 (Instagram iyiailedayisi; YouTube ve TikTok yorumu yok) → A = geçide girdik.
+- Sayaçlar: NÜFUS 16 (IG 13 + YT 2 + TikTok 1), HAZİNE 19 (IG 8 + YT 9 + TikTok 2). YT abone vidiq_user_channels (ücretsiz), YT beğeni 4+4+1 vidiq_get_videos_by_ids.
+- Dosya: bolum04/bolum04.mp4 (25,2 sn, -14,3 LUFS), ses bolum04/ses.wav, sahne kaynak/scene04.html, es kaynak/es04.py, müzik kaynak/ses_efekt04.py. Açıklama bolum04/aciklama.txt (Instagram için de).
+- BEKLEYEN OYLAMA (Bölüm 4): A = davete git (erzak var, tuzak riski), B = reddet (güvendesin, halk aç kalır).
+- Hikâye: geçitte ulak yolu kesti, mektup getirdi; içindeki isim tanıdık (kim olduğu açıklanmadı). Mühür kurt başı.
+- Bölüm 5 notu (plan: Fırtına): kanca "Gökyüzü karardı ve halkım korkuyor.", bitiş "Fırtınada kafile ikiye bölündü."
+- YouTube video id (güncel liste): 8PVLImXc_W0, 8KfHrLPFPYk, YeW1AaCkN-0 + bölüm 4 yayınlanınca.
+
+## Analiz (30.11)
+- Instagram (izlenme / erişim / ort. izlenme / ilk 3 sn atlama / beğeni / yorum): B1 49/42/11,5 sn/%49/4/1; B2 73/47/17,5 sn/%48/3/3; B3 22/15/13,1 sn/%33/1/2.
+- YouTube (vidIQ sayaçları): B1 264 izlenme (47 sn), B2 141 (34 sn), B3 81 (31 sn). Ort. izlenme süresi okunamadı (Metricool boş, Windsor zaman aşımı).
+- TikTok (Metricool): 0-1 izlenme, ort. süre/tamamlama boş.
+- Tahmini kayıp (B3): ort. 13 sn = "Ve geçidin ortasında biri..." cümlesi; ikilem 15,9. sn'de başlıyordu, ortalama izleyici seçenekleri duymadan çıkıyor. İzlenme çok az: ipucu.
+- Değişiklik (B4): (1) ikilem anlatımı 10,3. sn'de; (2) ilk 17 sn'de 2-3 sn'de bir sahne kesmesi. Süre 30,7 → 25,2 sn.
+- Önceki değişiklik (B3, büyük erken kart, abone sonda): ilk 3 sn atlama %48 → %33 (iyi işaret), ort. süre 17,5 → 13,1 sn (düşük); 22 izlenme, kesin değil.
