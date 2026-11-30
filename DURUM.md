@@ -125,3 +125,9 @@
 - Tahmini kayıp (B3): ort. 13 sn = "Ve geçidin ortasında biri..." cümlesi; ikilem 15,9. sn'de başlıyordu, ortalama izleyici seçenekleri duymadan çıkıyor. İzlenme çok az: ipucu.
 - Değişiklik (B4): (1) ikilem anlatımı 10,3. sn'de; (2) ilk 17 sn'de 2-3 sn'de bir sahne kesmesi. Süre 30,7 → 25,2 sn.
 - Önceki değişiklik (B3, büyük erken kart, abone sonda): ilk 3 sn atlama %48 → %33 (iyi işaret), ort. süre 17,5 → 13,1 sn (düşük); 22 izlenme, kesin değil.
+
+## Bölüm 4 taslak durumu (30.11 ~09:52)
+- vidIQ postId f65e0c19-bf67-4f89-ba7f-3ced9b513ff3 (rev 2a88eac0), uploadId a71e1988-975e-44a5-bb9e-ffabab264fea. HENÜZ YAYINLANMADI/ZAMANLANMADI.
+- YouTube taslağı hazır (18:00, public). TikTok "refused": yalnız Müzik Kullanım Onayı eksik. Kullanıcı "paylaş" yazınca: draft_update ile TikTok'a tüm ayarlar + musicUsageConfirmed true, iki hedefe publishAt 18:00 → scheduledFor kontrol → publish.
+- Videoyu yeniden yükleme / ikinci taslak açma.
+- vidIQ kredisi sabah 80 idi; bu çalıştırmada 25 kredi harcandı (TikTok profil, TikTok video listesi, YouTube yorumları, YouTube video sayıları, YouTube video listesi).
