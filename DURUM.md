@@ -138,3 +138,11 @@
 - TikTok: scheduled 15:00Z, publicationId 66f8f320-9d58-45f3-a807-9572626b2e80; video linki yayından sonra vidiq_social_post_status ile alınacak.
 - Instagram: ayrı görev 17:57'de paylaşacak.
 - vidIQ kredisi: onay sonrası kopya kontrolü ve doğrulama için 15 kredi daha (bugün toplam 40).
+
+## KULLANICI KARARI (30.11) – açılış: önce kriz, hemen ardından oy sonucu (Bölüm 5'ten itibaren)
+- "Her bölüm önce seçilen şıkla başlar" kuralının (28.11) ve özetle açılışın YERİNE geçer.
+- 0-2 sn: o bölümün kriz anı, ilk kelimeden; ilk kare güçlü ve hareketli. 2-5 sn: seçilen şık TEK kısa cümle (örn. "A şıkkı seçildi: davete gidiyorduk."; oy yoksa "siz seçtiniz" deme).
+- A/B kartı en geç 8. sn'de; ikilem anlatımı 8-10. sn'de (en geç 15.).
+- Bölüm 4 değişmedi (zamanlandığı gibi 18:00'da yayınlanacak).
+- YouTube Ask Studio (kullanıcı iletti, Bölüm 3): "izlemeye devam edenler" %2,83 (şüpheli, Studio'dan teyit edilmedi; B2 %37,68, B1 %14,73), %98,72 Shorts akışı, çoğu ~11. sn'de ayrılıyor; B2 aktif izlenme 52.
+- Günlük bölüm hazırlığı görevinin talimatı buna göre güncellendi.
