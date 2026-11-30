@@ -146,3 +146,7 @@
 - Bölüm 4 değişmedi (zamanlandığı gibi 18:00'da yayınlanacak).
 - YouTube Ask Studio (kullanıcı iletti, Bölüm 3): "izlemeye devam edenler" %2,83 (şüpheli, Studio'dan teyit edilmedi; B2 %37,68, B1 %14,73), %98,72 Shorts akışı, çoğu ~11. sn'de ayrılıyor; B2 aktif izlenme 52.
 - Günlük bölüm hazırlığı görevinin talimatı buna göre güncellendi.
+
+## Bölüm 4 Instagram (30.11 ~17:59)
+- bölüm 4 Instagram'da yayınlandı, medya id 18094765019679907 (ilk yorum id 18123099098520703). Tekrar yayınlama.
+- Oylama: A = davete git, B = reddet.
