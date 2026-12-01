@@ -1,6 +1,6 @@
 # Altay – proje durumu (her gün güncellenir)
 
-- Son hazırlanan bölüm: 4 (30.11.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor). Önceki: Bölüm 3 (29.11). Önceki: Bölüm 2 (28.11). Bölüm 1: Instagram medya id 17998742472100586, YouTube video id 8PVLImXc_W0 (kullanıcı elle yükledi)
+- Son hazırlanan bölüm: 5 (01.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor). Önceki: Bölüm 4 (30.11, yayınlandı). Önceki: Bölüm 3 (29.11). Önceki: Bölüm 2 (28.11). Bölüm 1: Instagram medya id 17998742472100586, YouTube video id 8PVLImXc_W0 (kullanıcı elle yükledi)
 - Bölüm 1 oyu: A = kafile yürüsün, B = yavruyu bekleyelim. Sonuç: A 0 - B 0 (yalnızca kanal sahibinin soru yorumları vardı, sayılmadı) → kural gereği A
 - Bölüm 2 oyu sonucu: A = yavruyu kurtaralım (Instagram A 1 - B 0, kullanıcı 14.sezer; YouTube yorumları okunamadı)
 - BEKLEYEN OYLAMA (Bölüm 3): A = geçide girelim (yol kısa, pusu riski), B = uzun yoldan dolaş (pusu yok, açlık riski)
@@ -150,3 +150,20 @@
 ## Bölüm 4 Instagram (30.11 ~17:59)
 - bölüm 4 Instagram'da yayınlandı, medya id 18094765019679907 (ilk yorum id 18123099098520703). Tekrar yayınlama.
 - Oylama: A = davete git, B = reddet.
+
+## Bölüm 5 (01.12)
+- Bölüm 4 oyu: A 1 - B 0 (TikTok'ta bir "a" yorumu, kullanıcı adı görünmüyor; Instagram'da yalnız kanal sahibinin yorumu; YouTube'da yorum 0) → A = davete git.
+- Sayaçlar: NÜFUS 18 (IG 14 + YT 2 + TikTok 2), HAZİNE 28 (IG 9 + YT 10: 4+4+1+1 + TikTok 9).
+- Dosya: bolum05/bolum05.mp4 (23,0 sn, -14,2 LUFS), ses bolum05/ses.wav (ham ses_ham.wav), sahne kaynak/scene05.html, es kaynak/es05.py, müzik kaynak/ses_efekt05.py.
+- BEKLEYEN OYLAMA (Bölüm 5): A = geri dön (herkesi ara, sen de kaybolabilirsin), B = yürü (davete yetiş, yarımız geride kalır).
+- Hikâye: davete giderken fırtına çıktı, kafile ikiye bölündü; yarısı kayıp.
+- Bölüm 6 notu (plan: Su): kanca "Çölde su bulduk ama kuyu bizim değildi.", bitiş "Kuyunun sahibi atının üstünde geliyordu." Açılış: önce kriz, sonra seçilen şık.
+- TikTok video id Bölüm 4: 7713980104417824052.
+
+## Analiz (01.12)
+- Instagram (izlenme / erişim / ort. izlenme / ilk 3 sn atlama / beğeni / yorum): B1 52/44/10,9 sn/%48/4/1; B2 79/50/16,9 sn/%46/3/3; B3 34/19/11,9 sn/%40/1/2; B4 9/6/7,3 sn/%67/1/1 (<24 saat).
+- YouTube izlenme (vidIQ sayaçları): B1 264, B2 143, B3 75, B4 36. Ort. izlenme süresi okunamadı (Metricool boş, Windsor yorum sorgusu zaman aşımı).
+- TikTok: B1 2, B2 2, B3 1, B4 95 izlenme, 6 beğeni, 1 yorum. Ort. süre/tamamlama B4 için henüz yok.
+- Tahmini kayıp (B4, Instagram): 7,3 sn = "Kimin adına geldi?" sonrası; %67'si ilk 3 sn'de, yani "3. günde A şıkkı seçildi" özetinde atlıyor. 9 izlenme: yalnız ipucu.
+- Değişiklik (B5): (1) ilk kelimeden fırtına krizi + hareketli ilk kare (kullanıcı kuralı); (2) büyük A/B kartı 10,2 → 7,4 sn, ikilem anlatımı 10,3 → 7,7 sn, her ~1,5-2,5 sn'de sahne kesmesi. Süre 25,2 → 23 sn.
+- Önceki değişiklik (B4: erken ikilem, sık kesme): Instagram ort. süre 11,9 → 7,3 sn, atlama %40 → %67; veri çok az, işe yaradı denemez. TikTok 95 izlenme ilk kez dağıtım aldı (sebebi bilinmiyor).
