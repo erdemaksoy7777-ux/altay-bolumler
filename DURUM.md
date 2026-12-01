@@ -167,3 +167,9 @@
 - Tahmini kayıp (B4, Instagram): 7,3 sn = "Kimin adına geldi?" sonrası; %67'si ilk 3 sn'de, yani "3. günde A şıkkı seçildi" özetinde atlıyor. 9 izlenme: yalnız ipucu.
 - Değişiklik (B5): (1) ilk kelimeden fırtına krizi + hareketli ilk kare (kullanıcı kuralı); (2) büyük A/B kartı 10,2 → 7,4 sn, ikilem anlatımı 10,3 → 7,7 sn, her ~1,5-2,5 sn'de sahne kesmesi. Süre 25,2 → 23 sn.
 - Önceki değişiklik (B4: erken ikilem, sık kesme): Instagram ort. süre 11,9 → 7,3 sn, atlama %40 → %67; veri çok az, işe yaradı denemez. TikTok 95 izlenme ilk kez dağıtım aldı (sebebi bilinmiyor).
+
+## Bölüm 5 taslak durumu (01.12 sabah)
+- vidIQ postId 22a533c6-37f0-4ff8-b478-63601d9445f9 (rev 8de80b6b), uploadId dbc746db-2ebe-40f0-85b9-189ce1180b58. HENÜZ YAYINLANMADI/ZAMANLANMADI.
+- YouTube taslağı hazır (18:00, public). TikTok "refused": yalnız Müzik Kullanım Onayı eksik. Kullanıcı "paylaş" yazınca: draft_update ile TikTok'a tüm ayarlar + musicUsageConfirmed true, iki hedefe publishAt 18:00 → scheduledFor kontrol → publish.
+- Videoyu yeniden yükleme / ikinci taslak açma.
+- Kredi: bu çalıştırmada 25 vidIQ kredisi (YouTube video sayıları, TikTok profil, TikTok video listesi, TikTok yorumu, YouTube video listesi).
