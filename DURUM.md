@@ -180,3 +180,7 @@
 - TikTok: scheduled 15:00Z, publicationId 428005f5-c748-4be9-ba4f-50a4a2a3ed89; video linki yayından sonra vidiq_social_post_status ile alınacak.
 - Instagram: ayrı görev 17:57'de paylaşacak.
 - vidIQ kredisi: 15 kaldı (29.12'de yenilenir). Sonraki günlerde kredili okumaları azalt.
+
+## Bölüm 5 Instagram (01.12 ~18:00)
+- bölüm 5 Instagram'da yayınlandı, medya id 18108107924018551 (ilk yorum id 18150590971595338). Tekrar yayınlama.
+- Oylama: A = geri dön, B = yürü.
