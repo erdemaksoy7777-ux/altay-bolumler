@@ -173,3 +173,10 @@
 - YouTube taslağı hazır (18:00, public). TikTok "refused": yalnız Müzik Kullanım Onayı eksik. Kullanıcı "paylaş" yazınca: draft_update ile TikTok'a tüm ayarlar + musicUsageConfirmed true, iki hedefe publishAt 18:00 → scheduledFor kontrol → publish.
 - Videoyu yeniden yükleme / ikinci taslak açma.
 - Kredi: bu çalıştırmada 25 vidIQ kredisi (YouTube video sayıları, TikTok profil, TikTok video listesi, TikTok yorumu, YouTube video listesi).
+
+## Bölüm 5 yayın (01.12 ~10:12, kullanıcı "Paylaş" onayı)
+- İki platform 01.12 18:00'a zamanlandı (postId 22a533c6-37f0-4ff8-b478-63601d9445f9). Yeniden yükleme/yayınlama YOK.
+- YouTube: video id rgCPf5Q97RE (private, scheduledPublishAt 15:00Z = 18:00 TSİ doğrulandı).
+- TikTok: scheduled 15:00Z, publicationId 428005f5-c748-4be9-ba4f-50a4a2a3ed89; video linki yayından sonra vidiq_social_post_status ile alınacak.
+- Instagram: ayrı görev 17:57'de paylaşacak.
+- vidIQ kredisi: 15 kaldı (29.12'de yenilenir). Sonraki günlerde kredili okumaları azalt.
