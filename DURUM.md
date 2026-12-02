@@ -205,3 +205,10 @@
 - vidIQ postId c1c250aa-295e-4fcc-a2d9-53b926f73854 (rev f38ea6d1), uploadId 22db86db-6696-4bc9-aaa7-4f497c6c9ac3, YouTube publicationId 7658c61a-39fa-4c58-a1da-770bef4e94dd. HENÜZ YAYINLANMADI/ZAMANLANMADI.
 - YouTube taslağı hazır (18:00, public). TikTok "refused": yalnız Müzik Kullanım Onayı eksik. Kullanıcı "paylaş" yazınca: draft_update ile TikTok'a tüm ayarlar (PUBLIC_TO_EVERYONE, yorum açık, isAiGenerated) + musicUsageConfirmed true, iki hedefe publishAt 2026-12-02T18:00:00+03:00 → scheduledFor kontrol → publish.
 - Videoyu yeniden yükleme / ikinci taslak açma.
+
+## Bölüm 6 yayın (02.12, kullanıcı "Paylaş" onayı)
+- Kopya kontrolü (vidiq_social_post_list) temiz. Taslak publishAt 2026-12-02T18:00:00+03:00 ile yeniden verildi, TikTok ayarları + Müzik Kullanım Onayı ile publish edildi (postId c1c250aa-295e-4fcc-a2d9-53b926f73854). Yeniden yükleme/yayınlama YOK.
+- YouTube: video id ZZoOuqy93d4 (https://www.youtube.com/watch?v=ZZoOuqy93d4). Taslakta scheduledFor 18:00 doğrulandı; yayın sonrası durum kaydı scheduledFor'u null gösteriyor (önceki bölümlerde de aynı). vidIQ kredisi 0 olduğu için gerçek gizlilik/zamanlama Studio'dan doğrulanamadı → kullanıcı Studio'da "Zamanlandı 18:00" olduğunu teyit etmeli.
+- TikTok: scheduled 15:00Z (=18:00 TSİ), publicationId bcbb7ad4-0563-4e9a-9ba8-606d1e11edac; video linki yayından sonra alınacak.
+- YouTube video id listesi: 8PVLImXc_W0, 8KfHrLPFPYk, YeW1AaCkN-0, HieFvL8lufQ, rgCPf5Q97RE, ZZoOuqy93d4.
+- Instagram: ayrı görev 17:57'de paylaşacak.
