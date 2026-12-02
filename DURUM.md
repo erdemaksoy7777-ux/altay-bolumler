@@ -254,3 +254,7 @@
 - Yorum: ortalama izleyici 4,9 sn'de çıkıyor; B5'te A/B kartı 7,4 sn'de geliyordu → TikTok izleyicisinin çoğu seçenekleri hiç görmüyor (YouTube B6'da ort. 13 sn). Asıl TikTok sorunu ilk 5 saniye.
 - Yapılanlar (Bölüm 7'den): krizi 0-3 sn'de açık anlatma + büyük kriz yazısı, TikTok açıklamasında 'Bölüm N/60 – önceki bölümler profilde 👆', son ekranda 'TAKİP ET · YARIN N+1. GÜN'.
 - İstenecek: TikTok 'Devamlılık oranı' (saniye saniye) grafiği – hangi saniyede düştüğünü kesinleştirir.
+
+## HATA (02.12) – Bölüm 6 TikTok açıklamasız yayınlandı
+- vidIQ taslağında (postId c1c250aa-...) TikTok hedefinin kendi metni yoktu, ortak metin de null; YouTube'un açıklaması vardı. TikTok videosu 7714722427950894356 açıklamasız yayınlandı. API ile yayından sonra açıklama değiştirilemiyor; kullanıcıya uygulamadan düzenleme / sabit yorum önerildi.
+- Önlem: günlük görev artık yayından önce vidiq_social_post_draft_get ile TikTok hedefinin metnini kontrol ediyor; boşsa yayınlamıyor.
