@@ -233,3 +233,12 @@
 - Ayrı görev 'Altay YouTube yorum yanıtları' her gün 12:20, 20:20, 23:20 (TSİ) yeni yorumlara Windsor reply_to_comment ile kanal adına yanıt yazar (tam otomatik, kullanıcı onayladı). Kayıt: yorum_yanitlari.md.
 - Günlük hazırlık görevi YouTube yorumlarına yanıt YAZMAZ; yt-comment taslakları yalnız Instagram ve TikTok için.
 - Not: Bölüm 6'nın 3 yorumu (Ugxchf..., Ugxtk9..., Ugwss7...) 02.12'de zaten 1 yanıt almıştı (muhtemelen kullanıcı); yanıtı olan yorumlar atlanır.
+
+## KULLANICI KARARI (02.12 akşam) – sayaç cümlesi kalkar, toplam sayı + erken çağrı + sabit yorum (Bölüm 7'den itibaren)
+- Gerekçe (YouTube Ask Studio, B6): ort. izlenme ~13 sn = sayaç cümlesinin başladığı an (12,9 sn); 'A veya B yaz' çağrısı sayaçların arkasında kaldığı için ayrılanlar duymuyor. 206 aktif izlenme / 3 yorum.
+- 29.11 'Instagram'dan X, YouTube'dan Y, TikTok'tan Z can katıldı' kuralı ve ekrandaki üç satır KALDIRILDI. Platformlar ayrı ayrı söylenmez/gösterilmez.
+- Yerine: yalnız TOPLAM sayı, yalnız ekran yazısı (seslendirme yok), kısa: örn. 'YURDA 18 CAN KATILDI' (= NÜFUS; HUD'daki NÜFUS ile aynı sayı). A/B kartının altında ya da son 2-3 sn'de 'abone = can · beğeni = altın' yazısıyla birlikte.
+- Anlatımda 'A veya B yaz' çağrısı B seçeneğinin HEMEN ardından (~12-14. sn).
+- Kazanılan süre ana hikâyeye: çağrıdan sonra bölümün bitiş/merak cümlesi ve kısa bir hikâye anı (kart ekranda kalır). Toplam süre 20-25 sn.
+- Sabit yorum: günlük bildirime YouTube için hazır yorum metni eklenir; kullanıcı 18:00'de yazıp elle sabitler (API yorum yazamıyor/sabitleyemiyor). Oylar normal üst düzey yorum olarak sayılmaya devam eder.
+- aciklama.txt'de de platform platform sayı yerine tek toplam.
