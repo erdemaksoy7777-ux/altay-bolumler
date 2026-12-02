@@ -184,3 +184,19 @@
 ## Bölüm 5 Instagram (01.12 ~18:00)
 - bölüm 5 Instagram'da yayınlandı, medya id 18108107924018551 (ilk yorum id 18150590971595338). Tekrar yayınlama.
 - Oylama: A = geri dön, B = yürü.
+
+## Bölüm 6 (02.12)
+- Bölüm 5 oyu: oy yok (IG yalnız kanal sahibi yorumu; YouTube yorum yok; TikTok B5 0 yorum) → kural gereği A = geri dön. Videoda "oy çıkmadı" denmedi; açıklamada belirtildi.
+- Sayaçlar: NÜFUS 18 (IG 14 + YT 2 + TikTok 2), HAZİNE 33 (IG 9 + TikTok 14 + YT 10). VARSAYIM: YT beğenisi son bilinen 10 (vidIQ kredisi 0 olduğu için okunamadı, Windsor zaman aşımı); B5'in YT beğenisi dahil değil, gerçek sayı daha yüksek olabilir.
+- Dosya: bolum06/bolum06.mp4 (22,0 sn, -14,6 LUFS), ses bolum06/ses.wav (ham ses_ham.wav, eşli ses_es.wav), sahne kaynak/scene06.html, es kaynak/es06.py, müzik kaynak/ses_efekt06.py.
+- BEKLEYEN OYLAMA (Bölüm 6): A = suyu al (halk kanar, savaş çıkar), B = izin iste (savaş yok, bedel öderiz).
+- Hikâye: çölde kuyu bulundu, kuyu başka kabilenin; kayıplar bulundu; kuyunun sahibi atıyla geliyor.
+- Bölüm 7 notu: planı oku (Claude Docs). Açılış: önce kriz, sonra seçilen şık.
+- TikTok video id B5: 7714351301764648213 (169 izlenme, 5 beğeni). B4: 97 izlenme 6 beğeni.
+- vidIQ kredisi 0'a düştü (15 → 0; TikTok profil, TikTok video listesi, TikTok yorumu). 29.12'de yenilenir. Taslak/yayın araçları kredi isterse çalışmayabilir.
+
+## Analiz (02.12)
+- Instagram (izlenme / erişim / ort. izlenme / ilk 3 sn atlama / beğeni / yorum): B1 52/44/10,7 sn/%48/4/1; B2 79/50/16,7/%46/3/3; B3 34/19/11,4/%40/1/2; B4 9/6/6,6/%67/1/1; B5 5/3/9,5/%67/0/1 (<24 saat).
+- TikTok (vidIQ): B4 97 izlenme 6 beğeni 1 yorum; B5 169 izlenme 5 beğeni 0 yorum (ilk gün). Ort. süre/tamamlama okunamadı. YouTube: kanal toplam 518 izlenme (5 video); video bazı süre okunamadı (Windsor zaman aşımı, vidIQ kredisiz).
+- Tahmini kayıp: IG B5 ort. 9,5 sn ≈ seçeneklerin başladığı an (A kartı 7,4 sn, B 10 sn); %67 ilk 3 sn'de atlıyor. 5 izlenme: yalnız ipucu. Önceki değişiklik (B5: ilk kelimeden kriz, erken kart) IG'de ort. süreyi 6,6 → 9,5 sn çıkardı ama atlama %67 aynı; veri çok az.
+- Değişiklik (B6): (1) ilk kelime krizi + "kuyu bizim değil" ikinci metin 1. sn'de (3. sn atlamaya karşı); (2) seçilen şık cümlesi tek kısa cümle ve sahne kesmesi her ~1,5-2,5 sn.
