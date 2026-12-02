@@ -216,3 +216,8 @@
 ## Bölüm 6 Instagram (02.12 ~18:00)
 - bölüm 6 Instagram'da yayınlandı, medya id 17929692468434795 (ilk yorum id 18132081976886513). Tekrar yayınlama.
 - Oylama: A = suyu al, B = izin iste.
+
+## YouTube Studio – Bölüm 6 (02.12 ~19:39, kullanıcı ekran görüntüsü)
+- İlk ~100 dk: 503 görüntüleme (467 Shorts akışı, 29 diğer YouTube, 7 diğer), izlemeye devam %39,4 / geçen %60,6, izlenme 0,9 saat (ort. ~6,4 sn, 22 sn videoda ~%29; yuvarlama nedeniyle yaklaşık), +1 abone, 3 beğeni. Kitle tutma: henüz yeterli veri yok.
+- Kanalın en iyi başlangıcı (B1 toplam 264, B2 devam %35,5). Shorts akışı dağıtım verdi. B6 açılışı (ilk kelimeden kriz + 1. sn ikinci metin) YouTube'da işe yarıyor gibi: büyük değişiklik yapma, yalnız küçük denemeler.
+- Aynı gün Instagram B6: 7 izlenme, %75 ilk 3 sn atlama (yayından ~1 saat sonra). Platformlar arası fark büyük; IG dağıtımı düşük.
