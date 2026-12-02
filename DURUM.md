@@ -200,3 +200,8 @@
 - TikTok (vidIQ): B4 97 izlenme 6 beğeni 1 yorum; B5 169 izlenme 5 beğeni 0 yorum (ilk gün). Ort. süre/tamamlama okunamadı. YouTube: kanal toplam 518 izlenme (5 video); video bazı süre okunamadı (Windsor zaman aşımı, vidIQ kredisiz).
 - Tahmini kayıp: IG B5 ort. 9,5 sn ≈ seçeneklerin başladığı an (A kartı 7,4 sn, B 10 sn); %67 ilk 3 sn'de atlıyor. 5 izlenme: yalnız ipucu. Önceki değişiklik (B5: ilk kelimeden kriz, erken kart) IG'de ort. süreyi 6,6 → 9,5 sn çıkardı ama atlama %67 aynı; veri çok az.
 - Değişiklik (B6): (1) ilk kelime krizi + "kuyu bizim değil" ikinci metin 1. sn'de (3. sn atlamaya karşı); (2) seçilen şık cümlesi tek kısa cümle ve sahne kesmesi her ~1,5-2,5 sn.
+
+## Bölüm 6 taslak durumu (02.12 sabah)
+- vidIQ postId c1c250aa-295e-4fcc-a2d9-53b926f73854 (rev f38ea6d1), uploadId 22db86db-6696-4bc9-aaa7-4f497c6c9ac3, YouTube publicationId 7658c61a-39fa-4c58-a1da-770bef4e94dd. HENÜZ YAYINLANMADI/ZAMANLANMADI.
+- YouTube taslağı hazır (18:00, public). TikTok "refused": yalnız Müzik Kullanım Onayı eksik. Kullanıcı "paylaş" yazınca: draft_update ile TikTok'a tüm ayarlar (PUBLIC_TO_EVERYONE, yorum açık, isAiGenerated) + musicUsageConfirmed true, iki hedefe publishAt 2026-12-02T18:00:00+03:00 → scheduledFor kontrol → publish.
+- Videoyu yeniden yükleme / ikinci taslak açma.
