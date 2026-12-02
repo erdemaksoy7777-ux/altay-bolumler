@@ -228,3 +228,8 @@
 - 0-3 sn ekranda BÜYÜK kriz yazısı (en fazla 5-6 kelime, örn. 'SU VAR. AMA BİZİM DEĞİL.'); ilk kare yakın plan, hareketli (yüz, at, silah, doğa olayı).
 - 3-5 sn: seçilen şık tek kısa cümle (önceki kural aynen). A/B kartı en geç 8. sn, ikilem anlatımı 8-10. sn; süre 22-25 sn ve diğer kurallar değişmez.
 - 30.11 'önce kriz, hemen ardından oy sonucu' kuralını sürdürür, yalnız kriz cümlesini netleştirir.
+
+## KULLANICI KARARI (02.12 akşam) – YouTube yorumlarına OTOMATİK yanıt
+- Ayrı görev 'Altay YouTube yorum yanıtları' her gün 12:20, 20:20, 23:20 (TSİ) yeni yorumlara Windsor reply_to_comment ile kanal adına yanıt yazar (tam otomatik, kullanıcı onayladı). Kayıt: yorum_yanitlari.md.
+- Günlük hazırlık görevi YouTube yorumlarına yanıt YAZMAZ; yt-comment taslakları yalnız Instagram ve TikTok için.
+- Not: Bölüm 6'nın 3 yorumu (Ugxchf..., Ugxtk9..., Ugwss7...) 02.12'de zaten 1 yanıt almıştı (muhtemelen kullanıcı); yanıtı olan yorumlar atlanır.
