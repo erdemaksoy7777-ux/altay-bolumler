@@ -221,3 +221,10 @@
 - İlk ~100 dk: 503 görüntüleme (467 Shorts akışı, 29 diğer YouTube, 7 diğer), izlemeye devam %39,4 / geçen %60,6, izlenme 0,9 saat (ort. ~6,4 sn, 22 sn videoda ~%29; yuvarlama nedeniyle yaklaşık), +1 abone, 3 beğeni. Kitle tutma: henüz yeterli veri yok.
 - Kanalın en iyi başlangıcı (B1 toplam 264, B2 devam %35,5). Shorts akışı dağıtım verdi. B6 açılışı (ilk kelimeden kriz + 1. sn ikinci metin) YouTube'da işe yarıyor gibi: büyük değişiklik yapma, yalnız küçük denemeler.
 - Aynı gün Instagram B6: 7 izlenme, %75 ilk 3 sn atlama (yayından ~1 saat sonra). Platformlar arası fark büyük; IG dağıtımı düşük.
+
+## KULLANICI KARARI (02.12 akşam) – açılışta kriz AÇIKLANIR (Bölüm 7'den itibaren)
+- Gerekçe: Bölüm 6 YouTube'da en iyi başlangıç (503 görüntüleme, devam %39,4); ilk saniyelerdeki kayıp hâlâ yüksek. Seriyi ilk kez gören izleyici krizi ilk 3 sn'de anlamalı.
+- 0-3 sn: tek cümleyle kriz AÇIKÇA söylenir: kim, ne oldu, ne tehlikede (örn. 'Susuz kaldık, bulduğumuz tek kuyu düşman kabilenin.'). Önceki bölümü bilmeyen biri de anlamalı; belirsiz/gizemli imâ değil, somut sorun.
+- 0-3 sn ekranda BÜYÜK kriz yazısı (en fazla 5-6 kelime, örn. 'SU VAR. AMA BİZİM DEĞİL.'); ilk kare yakın plan, hareketli (yüz, at, silah, doğa olayı).
+- 3-5 sn: seçilen şık tek kısa cümle (önceki kural aynen). A/B kartı en geç 8. sn, ikilem anlatımı 8-10. sn; süre 22-25 sn ve diğer kurallar değişmez.
+- 30.11 'önce kriz, hemen ardından oy sonucu' kuralını sürdürür, yalnız kriz cümlesini netleştirir.
