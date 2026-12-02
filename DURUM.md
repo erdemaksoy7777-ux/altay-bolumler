@@ -247,3 +247,10 @@
 - Profil: 18 beğeni, 3 takipçi (önceki kayıt 2). Son 7 gün: 153 video görüntüleme, 3 profil görüntüleme, 10 beğeni, 1 yorum, 0 paylaşım.
 - B5 (01.12, Metricool 169) ve B6 henüz bu grafikte yok. Ortalama izlenme / tamamlanma oranı ekranda yok; video bazında bakılması gerekiyor.
 - Gözlem: 153 görüntülemeye 3 profil ziyareti (~%2) – izleyiciler profile/seriye geçmiyor; seri olduğu ekranda/açıklamada daha net belirtilebilir.
+
+## TikTok Studio – Bölüm 5 (02.12 akşam, kullanıcı ekran görüntüsü)
+- 171 izlenme, 6 beğeni, 0 yorum, 0 paylaşım, 0 yeni takipçi. Toplam oynatma 19 dk 03 sn; ORTALAMA İZLENME 4,91 sn (23 sn videonun ~%21'i); tamamı izlenme %2,6.
+- Dağıtım: izlenmeler yayından sonraki ~15 saate yayıldı (zirve 6-7. saat ~30/saat), 16. saatten sonra durdu → TikTok küçük bir deneme kitlesine gösterip düşük izlenme süresi yüzünden genişletmedi.
+- Yorum: ortalama izleyici 4,9 sn'de çıkıyor; B5'te A/B kartı 7,4 sn'de geliyordu → TikTok izleyicisinin çoğu seçenekleri hiç görmüyor (YouTube B6'da ort. 13 sn). Asıl TikTok sorunu ilk 5 saniye.
+- Yapılanlar (Bölüm 7'den): krizi 0-3 sn'de açık anlatma + büyük kriz yazısı, TikTok açıklamasında 'Bölüm N/60 – önceki bölümler profilde 👆', son ekranda 'TAKİP ET · YARIN N+1. GÜN'.
+- İstenecek: TikTok 'Devamlılık oranı' (saniye saniye) grafiği – hangi saniyede düştüğünü kesinleştirir.
