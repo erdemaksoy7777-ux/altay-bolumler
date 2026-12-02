@@ -212,3 +212,7 @@
 - TikTok: scheduled 15:00Z (=18:00 TSİ), publicationId bcbb7ad4-0563-4e9a-9ba8-606d1e11edac; video linki yayından sonra alınacak.
 - YouTube video id listesi: 8PVLImXc_W0, 8KfHrLPFPYk, YeW1AaCkN-0, HieFvL8lufQ, rgCPf5Q97RE, ZZoOuqy93d4.
 - Instagram: ayrı görev 17:57'de paylaşacak.
+
+## Bölüm 6 Instagram (02.12 ~18:00)
+- bölüm 6 Instagram'da yayınlandı, medya id 17929692468434795 (ilk yorum id 18132081976886513). Tekrar yayınlama.
+- Oylama: A = suyu al, B = izin iste.
