@@ -5,5 +5,18 @@ Görev bu listedeki yorum id'lerine bir daha yanıt vermez.
 
 ## Atlananlar
 Yanıt verilmeyen (spam, hakaret, siyaset/din, kanal sahibi) yorumlar: tarih | yorum id | sebep
+02.12.2026 | Ugy0_0jmIwHx1AndvNl4AaABAg | kanal sahibi
+02.12.2026 | UgyKSXVP0ESa70Bwg8l4AaABAg | kanal sahibi
+02.12.2026 | UgxchfwMa5mw1khfFXt4AaABAg | zaten yanıtı var (reply_count 1)
+02.12.2026 | Ugxtk9cgBtEWVNlA6vx4AaABAg | zaten yanıtı var (reply_count 1)
+02.12.2026 | Ugwss7cmokUawcn4SQl4AaABAg | zaten yanıtı var (reply_count 1)
 
 ## Yanıtlar
+02.12.2026 | 8KfHrLPFPYk | UgxjTg0DjYayfhLPnAd4AaABAg | @rastbeef | b | Kampı korumayı seçtin; halkını önde tutan bir beyin seçimi. Oyun sayıldı, sağ ol. Kafile yolda, takipte kal. | UgxjTg0DjYayfhLPnAd4AaABAg.AdmptyhYqtpAdv_taAHYtn
+
+## Kalp listesi
+tarih | video id | yorum id | yazan | bağlantı
+02.12.2026 | 8KfHrLPFPYk | UgxjTg0DjYayfhLPnAd4AaABAg | @rastbeef | https://www.youtube.com/watch?v=8KfHrLPFPYk&lc=UgxjTg0DjYayfhLPnAd4AaABAg
+02.12.2026 | ZZoOuqy93d4 | UgxchfwMa5mw1khfFXt4AaABAg | @ƏbülfəzXankisiyev | https://www.youtube.com/watch?v=ZZoOuqy93d4&lc=UgxchfwMa5mw1khfFXt4AaABAg
+02.12.2026 | ZZoOuqy93d4 | Ugxtk9cgBtEWVNlA6vx4AaABAg | @EneshOdayeva-y1d | https://www.youtube.com/watch?v=ZZoOuqy93d4&lc=Ugxtk9cgBtEWVNlA6vx4AaABAg
+02.12.2026 | ZZoOuqy93d4 | Ugwss7cmokUawcn4SQl4AaABAg | @Wod5152 | https://www.youtube.com/watch?v=ZZoOuqy93d4&lc=Ugwss7cmokUawcn4SQl4AaABAg
