@@ -242,3 +242,8 @@
 - Kazanılan süre ana hikâyeye: çağrıdan sonra bölümün bitiş/merak cümlesi ve kısa bir hikâye anı (kart ekranda kalır). Toplam süre 20-25 sn.
 - Sabit yorum: günlük bildirime YouTube için hazır yorum metni eklenir; kullanıcı 18:00'de yazıp elle sabitler (API yorum yazamıyor/sabitleyemiyor). Oylar normal üst düzey yorum olarak sayılmaya devam eder.
 - aciklama.txt'de de platform platform sayı yerine tek toplam.
+
+## TikTok Studio (02.12 akşam, kullanıcı ekran görüntüsü; son 7 gün, grafik 30.11'e kadar – TikTok verisi ~1-2 gün gecikmeli)
+- Profil: 18 beğeni, 3 takipçi (önceki kayıt 2). Son 7 gün: 153 video görüntüleme, 3 profil görüntüleme, 10 beğeni, 1 yorum, 0 paylaşım.
+- B5 (01.12, Metricool 169) ve B6 henüz bu grafikte yok. Ortalama izlenme / tamamlanma oranı ekranda yok; video bazında bakılması gerekiyor.
+- Gözlem: 153 görüntülemeye 3 profil ziyareti (~%2) – izleyiciler profile/seriye geçmiyor; seri olduğu ekranda/açıklamada daha net belirtilebilir.
