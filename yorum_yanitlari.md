@@ -14,6 +14,7 @@ Yanıt verilmeyen (spam, hakaret, siyaset/din, kanal sahibi) yorumlar: tarih | y
 ## Yanıtlar
 02.12.2026 | 8KfHrLPFPYk | UgxjTg0DjYayfhLPnAd4AaABAg | @rastbeef | b | Kampı korumayı seçtin; halkını önde tutan bir beyin seçimi. Oyun sayıldı, sağ ol. Kafile yolda, takipte kal. | UgxjTg0DjYayfhLPnAd4AaABAg.AdmptyhYqtpAdv_taAHYtn
 02.12.2026 | ZZoOuqy93d4 | UgyTtOMn3y39zBZZhzJ4AaABAg | @UmutBozan-j8o | Beni de koy Ali. A | Obada sana da yer var, hoş geldin. A oyun sayıldı; suyun kaderini yarın birlikte göreceğiz. | UgyTtOMn3y39zBZZhzJ4AaABAg.AdvjnHUEWD7AdvuYuB4yPn
+03.12.2026 | ZZoOuqy93d4 | UgwDvNjHwmi8P_Zlr554AaABAg | @UmutBozan-j8o | Teşekkür ederim | Asıl ben sağ ol derim; senin gibi yoldaşlar bu kafilenin yolunu çiziyor. Takipte kal, kafile bu akşam da yolda. | UgwDvNjHwmi8P_Zlr554AaABAg.Adwrxv8XWf_AdxIq_iExQq
 
 ## Kalp listesi
 tarih | video id | yorum id | yazan | bağlantı
@@ -22,3 +23,4 @@ tarih | video id | yorum id | yazan | bağlantı
 02.12.2026 | ZZoOuqy93d4 | Ugxtk9cgBtEWVNlA6vx4AaABAg | @EneshOdayeva-y1d | https://www.youtube.com/watch?v=ZZoOuqy93d4&lc=Ugxtk9cgBtEWVNlA6vx4AaABAg
 02.12.2026 | ZZoOuqy93d4 | Ugwss7cmokUawcn4SQl4AaABAg | @Wod5152 | https://www.youtube.com/watch?v=ZZoOuqy93d4&lc=Ugwss7cmokUawcn4SQl4AaABAg
 02.12.2026 | ZZoOuqy93d4 | UgyTtOMn3y39zBZZhzJ4AaABAg | @UmutBozan-j8o | https://www.youtube.com/watch?v=ZZoOuqy93d4&lc=UgyTtOMn3y39zBZZhzJ4AaABAg
+03.12.2026 | ZZoOuqy93d4 | UgwDvNjHwmi8P_Zlr554AaABAg | @UmutBozan-j8o | https://www.youtube.com/watch?v=ZZoOuqy93d4&lc=UgwDvNjHwmi8P_Zlr554AaABAg
