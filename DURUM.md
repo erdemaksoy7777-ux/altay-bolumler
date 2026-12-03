@@ -304,3 +304,8 @@
 - YouTube video id listesi: 8PVLImXc_W0, 8KfHrLPFPYk, YeW1AaCkN-0, HieFvL8lufQ, rgCPf5Q97RE, ZZoOuqy93d4, 9ifAy1FXNWk.
 - vidIQ ücretsiz plan: günde 3 YouTube yüklemesi (bugün 2 kaldı). Instagram: ayrı görev 17:57.
 - Yorum yanıt taslakları (Instagram) onaylanmadı → yayınlanmadı.
+
+## YouTube Ask Studio – Bölüm 6 önerileri (kullanıcı iletti, 03.12 ~15:30)
+- Veri: B6 (22-23 sn) ort. izlenme 13 sn, ort. görüntüleme %59,11. Kayıp noktası: 12. sn, A/B seçeneklerinden hemen sonra sayaç cümlesi başlayınca ("hikâye bitti" sanılıyor).
+- Öneri 1 (çağrıyı ikilemin hemen arkasına koy) ve Öneri 2 (sayıları seslendirme yerine ekranda göster): Bölüm 7'de UYGULANDI (sayaç cümlesi yok, 'YURDA 21 CAN KATILDI' yalnız kartta; çağrı 15,1 sn, ardından hikâye anı ve son ekran). B7 verisi gelince 13 sn'lik kaybın kalkıp kalkmadığına bak.
+- Öneri 3 (YENİ, henüz kural değil – kullanıcıya soruldu): yorumlardaki gerekçeleri (örn. B6'da @EneshOdayeva-y1d "savaşta çok insan ölür", @Wod5152 "nüfus A gelim") sonraki bölümün girişinde, seçilen şık cümlesiyle birlikte kısaca anmak. Kullanıcı onaylarsa günlük görev talimatına eklenecek.
