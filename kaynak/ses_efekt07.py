@@ -3,7 +3,7 @@ from scipy.io import wavfile
 from scipy.signal import butter, sosfilt, resample_poly
 NEW=lambda t:t
 import json
-CFG=json.loads(open(sys.argv[3]).read().split('=',1)[1].rstrip().rstrip(';'))
+CFG=json.loads(open(sys.argv[3]).read().split('=',1)[1])
 SR=48000; DUR=CFG['dur']; N=int(SR*DUR); rs=np.random.default_rng(7)
 def T(d): return np.arange(int(SR*d))/SR
 def filt(x,f,kind): return sosfilt(butter(2,f,kind,fs=SR,output='sos'),x)
@@ -55,18 +55,19 @@ add(filt(rs.standard_normal(N),[250,1100],'band')*gust*env(N,.01,1.0),0,.11)
 for at in np.arange(.05,C[1],.42): add(drum(),at,.26)
 add(twang(.8),.1,.12); add(drum(40,1.2),0,.5)
 # secilen sik
-for at in np.arange(C[1],C[2],.5): add(drum(58,.4),at,.2)
+for at in np.arange(C[1],C[3],.5): add(drum(58,.4),at,.2)
 # ceylan surusu: toynak
-for at in np.arange(C[2],C[3],.16): add(hoof(),at+rs.random()*.05,.12)
+for a0,a1 in ((C[4],C[5]),(C[9],C[10])):
+    for at in np.arange(a0,a1,.16): add(hoof(),at+rs.random()*.05,.12)
 # A/B
-for at in np.arange(C[3],C[5],.6): add(drum(52,.3),at,.24); add(drum(46,.3),at+.18,.15)
-for at in np.arange(C[4],C[5],.33):
+for at in np.arange(C[3],C[7],.6): add(drum(52,.3),at,.24); add(drum(46,.3),at+.18,.15)
+for at in np.arange(C[5],C[6],.33):
     for o,g in ((0,1),(.09,.7),(.2,.85)): add(hoof(),at+o,.09*g)
-add(neigh(1.0),C[4]+.4,.06); add(howl(320,1.8),C[4]+1.4,.035)
+add(neigh(1.0),C[5]+.4,.06); add(howl(320,1.8),C[6]+.2,.05)
 # cagri
-for at in np.arange(C[5],C[6],.42): add(drum(70,.35),at,.2)
+for at in np.arange(C[7],C[8],.42): add(drum(70,.35),at,.2)
 # atis
-add(twang(.6),C[6]+.2,.1); rel=C[6]+(C[7]-C[6])*.45; add(arrow(),rel,.35); add(drum(40,1.0),rel+.25,.45)
+add(twang(.6),C[8]+.2,.1); rel=C[8]+(C[9]-C[8])*.45; add(arrow(),rel,.35); add(drum(40,1.0),rel+.25,.45)
 for at in np.arange(rel+.6,DUR-.6,.7): add(drum(48,.3),at,.28); add(drum(44,.3),at+.2,.18)
 add(drum(40,1.0),DUR-1.0,.5)
 for x in C[1:]: add(whoosh(),x-.28,.16); add(drum(50,.6),x,.2)

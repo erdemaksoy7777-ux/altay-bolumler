@@ -960,10 +960,19 @@ function shotS(t,u){ // Borte yayi birakir, gulumser
   });leaves(t,60,.7);
   if(u>.45&&u<.52){ctx.fillStyle='rgba(255,240,210,.35)';ctx.fillRect(0,0,W,H);}
 }
-function endS(t,u){steppe(t,1000,true);herd(t,0,1060,10,300,.8,-1);ctx.fillStyle='rgba(10,8,30,.35)';ctx.fillRect(0,0,W,H);}
+function endS(t,u){steppe(t,1000,true);herd(t,0,1200,10,300,.8,-1);ctx.fillStyle='rgba(10,8,30,.35)';ctx.fillRect(0,0,W,H);}
 
+function chosen2(t,u){zoom(1.25+.1*u,1500,()=>chosenS(t,.7+.3*u));}
+function camp2(t,u){
+  zoom(1.05+.12*u,1150,()=>{steppe(t,980,true);ctx.fillStyle='rgba(10,10,40,.35)';ctx.fillRect(-80,-80,W+160,H+160);
+    [[170,1080,.8],[540,1040,.65],[900,1090,.85]].forEach(g=>ger(g[0],g[1],g[2],0));fire(540,1260,1.4,t,1);
+    person(380,1300,1.6,'#7a5b2e','#2a1c12',0,1,null);person(700,1310,1.5,'#6e3a7a','#3d2a1a',0,-1,null);
+    const a=seg(u,.1,.4);[[80,1000],[330,960],[760,955],[1010,1010],[560,930]].forEach((p,i)=>eyes(p[0],p[1],1.5,a*(.75+.25*Math.sin(t*6+i)),'#ffb21f'));
+    wolf(80+120*u,1200,1.1,1,t,0);wolf(1000-120*u,1220,1.2,-1,t,2);
+  });leaves(t,30,.4);
+}
 let WORDS=[],TIM={},CUT=[],FN=[],DUR_ALL=22;
-function setup(d){WORDS=d.words;TIM=d.tim;DUR_ALL=d.dur;CUT=d.cut;FN=d.fn.map(n=>({hookS,chosenS,herdS,lone,hunters,callS,shotS,endS})[n]);}
+function setup(d){WORDS=d.words;TIM=d.tim;DUR_ALL=d.dur;CUT=d.cut;FN=d.fn.map(n=>({hookS,chosenS,chosen2,herdS,lone,hunters,camp2,callS,shotS,endS})[n]);}
 const CHs=()=>{const ch=[];let cur=[],len=0;WORDS.forEach((w,i)=>{const prev=cur.length?WORDS[cur[cur.length-1]][0]:'';
   if(cur.length&&(len+1+w[0].length>20||cur.length>=3||/[.,:?!]$/.test(prev))){ch.push(cur);cur=[];len=0;}cur.push(i);len+=w[0].length+1;});ch.push(cur);return ch;};
 function cap7(t){
@@ -999,16 +1008,10 @@ function draw(T){
   ctx.fillStyle=rg(540,960,380,1200,[[0,'rgba(0,0,0,0)'],[1,'rgba(0,0,0,.55)']]);ctx.fillRect(0,0,W,H);
   hud(T+1);
   const Y1=low?420:430,Y2=low?545:555;
-  if(fn===hookS){bigText('ERZAK BİTTİ.',Y1,118,'#ffd23f',1);if(T>=TIM.hook2)bigText('HALK AÇ!',Y2+15,130,'#ff6a4a',1);}
-  if(fn===chosenS){bigText(VOTE+' ŞIKKI SEÇİLDİ',Y1,100,'#ffd23f',1);if(T>=TIM.ch2)bigText(VOTE==='A'?'SUYU ALDIK':'BEDELİ ÖDEDİK',Y2,96,'#ffffff',1);}
-  if(fn===herdS){bigText('CEYLAN',Y1,120,'#ffffff',1);bigText('SÜRÜSÜ!',Y2+5,120,'#ffd23f',1);}
-  if(fn===lone){bigText('A: BÖRTE TEK',Y1,104,'#ffffff',1);if(T>=TIM.a2)bigText('KAÇIRIRSA AÇIZ!',Y2,92,'#ff6a4a',1);}
-  if(fn===hunters){bigText('B: TÜM AVCILAR',Y1,96,'#ffffff',1);if(T>=TIM.b2)bigText('KAMP KORUMASIZ!',Y2,90,'#ff6a4a',1);}
-  if(fn===callS){bigText('A MI, B Mİ?',Y1,120,'#ffd23f',1);bigText('YORUMLARA YAZ',Y2,92,'#ffffff',1);}
-  if(fn===shotS){bigText('BÖRTE’NİN',Y1,104,'#ffffff',1);if(T>=TIM.s2)bigText('AV SIRRI…',Y2,118,'#ffd23f',1);}
+  const TX=window.B07.tx;TX.forEach(x=>{if(T>=x[0]&&T<x[1]){bigText(x[2],Y1,x[3],x[4],1);if(x[5]&&T>=x[6])bigText(x[5],Y2+(x[9]||0),x[7],x[8],1);}});
   if(fn===endS){const pl=1+.04*Math.sin(T*7);ctx.save();ctx.translate(540,640);ctx.scale(pl,pl);ctx.translate(-540,-640);
     bigText('TAKİP ET',560,124,'#ffd23f',1);bigText('YARIN '+(HUDV.day+1)+'. GÜN',700,112,'#ffffff',1);ctx.restore();
-    ctx.font='700 44px '+FONT;ctx.textAlign='center';ctx.fillStyle='#e9dfc6';ctx.fillText('Abone = can  ·  Beğeni = altın',540,830);}
+    ctx.font='800 54px '+FONT;ctx.textAlign='center';ctx.fillStyle='#e9dfc6';ctx.fillText('Abone = can  ·  Beğeni = altın',540,830);}
   cap7(T);card7(T);
   ctx.fillStyle='#ffd23f';ctx.fillRect(0,0,W*T/DUR_ALL,10);
   let a=0;CUT.slice(1).forEach(c=>{if(T>=c)a=Math.max(a,.45*(1-seg(T,c,c+.14)));});
