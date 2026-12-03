@@ -318,3 +318,6 @@
   3. Başlık sırası: "<kısa başlık> | Altay GÜN N/60 #Shorts".
 - SÜRE DENEMESİ (kullanıcı 03.12, 2. şık): YALNIZ Bölüm 8 tek seferlik 30-32 sn. Kanca, 3-6 sn seçilen şık + gerekçe, en geç 8. sn kart, ~12-14 sn çağrı aynı; eklenen ~8-9 sn tamamen çağrı sonrası ana hikâyeye. Bölüm 9 hazırlanırken B8 ile B6/B7 karşılaştırılır (görüntüleme, ort. sn, ort. %, devam oranı, beğeni, abone); kullanıcı karar verene kadar Bölüm 9 standart 20-25 sn.
   - Referans (uzunluk arttıkça ort. izlenme ~11-14 sn'de sabit kaldı): B1 46 sn → 13 sn %29 / 264; B2 34 sn → 14 sn %44 / 144; B3 31 sn → 11 sn %38 / 75; B6 23 sn → 13 sn %59 / 1,1 B.
+
+## Bölüm 7 Instagram (03.12 ~18:00)
+- bölüm 7 Instagram'da yayınlandı, medya id 18367399567223970 (ilk yorum id 18129105914475039). Tekrar yayınlama.
