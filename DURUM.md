@@ -1,6 +1,6 @@
 # Altay – proje durumu (her gün güncellenir)
 
-- Son hazırlanan bölüm: 5 (01.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor). Önceki: Bölüm 4 (30.11, yayınlandı). Önceki: Bölüm 3 (29.11). Önceki: Bölüm 2 (28.11). Bölüm 1: Instagram medya id 17998742472100586, YouTube video id 8PVLImXc_W0 (kullanıcı elle yükledi)
+- Son hazırlanan bölüm: 7 (03.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor). Son yayınlanan: 6 (02.12). Önceki: Bölüm 5 (01.12), Bölüm 4 (30.11, yayınlandı). Önceki: Bölüm 3 (29.11). Önceki: Bölüm 2 (28.11). Bölüm 1: Instagram medya id 17998742472100586, YouTube video id 8PVLImXc_W0 (kullanıcı elle yükledi)
 - Bölüm 1 oyu: A = kafile yürüsün, B = yavruyu bekleyelim. Sonuç: A 0 - B 0 (yalnızca kanal sahibinin soru yorumları vardı, sayılmadı) → kural gereği A
 - Bölüm 2 oyu sonucu: A = yavruyu kurtaralım (Instagram A 1 - B 0, kullanıcı 14.sezer; YouTube yorumları okunamadı)
 - BEKLEYEN OYLAMA (Bölüm 3): A = geçide girelim (yol kısa, pusu riski), B = uzun yoldan dolaş (pusu yok, açlık riski)
@@ -258,3 +258,41 @@
 ## HATA (02.12) – Bölüm 6 TikTok açıklamasız yayınlandı
 - vidIQ taslağında (postId c1c250aa-...) TikTok hedefinin kendi metni yoktu, ortak metin de null; YouTube'un açıklaması vardı. TikTok videosu 7714722427950894356 açıklamasız yayınlandı. API ile yayından sonra açıklama değiştirilemiyor; kullanıcıya uygulamadan düzenleme / sabit yorum önerildi.
 - Önlem: günlük görev artık yayından önce vidiq_social_post_draft_get ile TikTok hedefinin metnini kontrol ediyor; boşsa yayınlamıyor.
+
+## Bölüm 7 (03.12)
+- Bölüm 6 oyu: A 2 (YT @UmutBozan-j8o "Beni de koy Ali. A", YT @Wod5152 "…nüfus A gelim") – B 2 (YT @ƏbülfəzXankisiyev "B", YT @EneshOdayeva-y1d "B derim…") → BERABERLİK → kural gereği B = izin istedik, bedeli (erzak) ödedik. Instagram'da yalnız kanal sahibi yorumu. TikTok B6 yorumları okunamadı (vidIQ kredisi 0). Windsor YouTube kotası sabah doluydu, 11:00'de okundu.
+- Sayaçlar: NÜFUS 21 (IG 14 + YT 4 + TikTok 3). HAZİNE 46 (IG 11 + YT 17 + TikTok 18). YT abone vidiq_user_channels + Windsor subscriber_count (ikisi de 4); YT beğeni Windsor 'video_like_count' (YENİ: bu alan çalışıyor, vidIQ kredisi gerekmez): B1 4, B2 4, B3 1, B4 1, B5 1, B6 6 = 17. VARSAYIM: TikTok takipçi 3 ve beğeni 18 = 02.12 kullanıcı TikTok Studio verisi (vidIQ kredisi 0, okunamadı).
+- Plan (Claude Docs): Bölüm 7 "İlk av – genç avcı Börte tanıtılır"; kanca "Bu genç avcı ya kurtaracak ya yıkacak.", bitiş "Börte'nin av sırrı herkesi şaşırttı."
+- Kanca seçenekleri (yt-script, puan /10: açıklık 3 + tehlike 3 + somutluk 2 + ≤3 sn 2): (1) "Erzak bitti, halkım aç ve tek umudumuz genç bir avcı." 9 ← SEÇİLDİ (Stakes); (2) "Üç gündür kimse yemek yemedi ve av bir genç kıza kaldı." 8,5 (sayı uydurma riski); (3) "Açlıktan ölmemek için tek bir ok atma şansımız var." 8; (4) "Bu genç avcı ya halkımı kurtaracak ya yıkacak." 7 (plan kancası, kriz belirsiz). hookscore.py İngilizce olduğu için kullanılmadı.
+- Senaryo (50 kelime): "Erzak bitti, halkım aç ve tek umudumuz genç bir avcı. B şıkkı seçildi: suyun bedeli erzağımızdı. A: Börte tek gitsin. Sessiz av, ama kaçırırsa açız. B: Tüm avcılar gitsin. Av kesin, ama kamp korumasız. A mı, B mi? Yorumlara yaz. Börte yayını gerdi ve gülümsedi. Onun av sırrı, hepimizi şaşırttı."
+- Dosya: bolum07/bolum07.mp4 (23,6 sn, -13,3 LUFS, 1080x1920, 30 fps), ses bolum07/ses.wav (ham ses_ham.wav, eşli ses_es.wav, müzikli ses_mix.wav; ilk uzun ham sürüm v1/), sahne kaynak/scene07.html + kaynak/b07.js (kelime zamanları, CUT, ekran yazıları), render: SCENE=scene07.html Q="?pop=21&gold=46&v=B" DURV=23.6 python3 render.py video çıktı.mp4; es kaynak/es07.py; müzik kaynak/ses_efekt07.py (3. argüman kaynak/sfx07.json.js); küçük resim kaynak/thumb07.py.
+- Zaman çizelgesi (CUT): 0 kanca (Börte yakın plan, yay gerili; ERZAK BİTTİ. / HALK AÇ! 1,2 sn) · 3,55 seçilen şık (kuyu, bedel çuvalları; B ŞIKKI SEÇİLDİ / BEDELİ ÖDEDİK) · 5,0 yakın çekim · 6,75 A/B kartı + A (Börte tek) · 8,6 ceylan sürüsü · 10,7 B (tüm avcılar) · 12,55 korumasız kamp (kurtlar) · 14,85 çağrı "A mı, B mi? Yorumlara yaz" (anlatım 15,1-17,1; kartta 'YURDA 21 CAN KATILDI') · 17,35 Börte yayı bırakır, gülümser · 19,35 ceylanlar, BÖRTE'NİN AV SIRRI… · 21,3-23,6 son ekran TAKİP ET · YARIN 8. GÜN + Abone = can · Beğeni = altın.
+- BEKLEYEN OYLAMA (Bölüm 7): A = Börte tek gitsin (sessiz av, kaçırırsa açız), B = tüm avcılar gitsin (av kesin, kamp korumasız).
+- Hikâye: su için izin istendi, bedel olarak erzak verildi; halk aç; genç avcı Börte tanıtıldı, ceylan sürüsü bulundu; Börte'nin bir "av sırrı" var (henüz açıklanmadı).
+- Bölüm 8 notu (plan: Yurt yeri): kanca "Beylik için vadi seçmem gerekiyor, yanılırsak biter.", bitiş "Seçtik, ama vadide yabancı izler var." Önce Bölüm 7 oyunun sonucu + Börte'nin sırrı tek cümle.
+- Başlık (yt-package, 10 aday, title.py hepsi 98/100; sabit önek mobilde kesiliyor): "GÜN 7/60 – Aç Halk, Tek Ok | Altay #Shorts" (42 karakter, konu ilk 40 karakterde). Küçük resim yazısı: "BÖRTE / ATACAK MI?" (başlığı tekrarlamaz, 3 kelime).
+- YouTube etiketleri (yt-seo, taslağa eklendi): altay, türk tarihi, türk tarihi hikaye, bozkır, göçebe türkler, 1206, interaktif hikaye, oylamalı hikaye, strateji, türkler, avcılık, börte, kısa hikaye. Hedef sorgular: "türk tarihi hikaye", "bozkır göçebe türkler", "1206 türk boyu".
+
+## Analiz (03.12)
+- Kaynaklar: Windsor Instagram; Windsor YouTube (video bazında beğeni/izlenme/ort. süre; B6 için ort. süre ve kitle tutma eğrisi henüz boş – YouTube Analytics ~2 gün gecikmeli; 'audience_watch_ratio' + 'elapsed_video_time_ratio' alanları Windsor'da VAR, B6 verisi gelince saniye saniye eğri okunabilir); Metricool TikTok (B6 henüz yok; ort. süre alanları boş); vidIQ kredisi kullanılmadı.
+- YouTube (lifetime izlenme / ort. süre / ort. %): B1 264 / 13 sn / %29; B2 144 / 14 sn / %44; B3 75 / 11 sn / %38; B4 34 / 27 sn / %106 (az izlenme); B5 14 / – ; B6 1184 izlenme, 6 beğeni, 9 yorum (ilk gün; kanalın en iyisi). Ask Studio (kullanıcı, B6): ort. ~13 sn = sayaç cümlesi başlangıcı (12,9 sn).
+- Instagram (izlenme / erişim / ort. izlenme / ilk 3 sn atlama / beğeni): B1 52/44/10,7/%48/4; B2 79/50/16,7/%46/3; B3 34/19/11,4/%40/1; B4 9/6/6,6/%67/1; B5 7/6/9,7/%40/1; B6 9/6/7,6/%50/1.
+- TikTok (Metricool): B4 97 izl. 6 beğeni; B5 169 izl. 6 beğeni (Studio: ort. 4,9 sn, tam izlenme %2,6). B6 verisi yok.
+- Tahmini kayıp (B6): IG 7,6 sn ≈ "kuyunun sahibi geliyor" sonu / A seçeneğinin başı (7,5 sn); YouTube ~13 sn = sayaç cümlesi; TikTok (B5) 4,9 sn = seçilen şık özeti. En büyük sızıntı ilk 5 sn (hook leak) ve seçeneklerden önceki ara cümle.
+- Değişiklik (B7, kullanıcı kurallarına ek): (1) seçilen şık ile seçenekler arasındaki ara hikâye cümlesi kaldırıldı ("ceylan sürüsü buldu" yalnız görüntüde) → A seçeneği 7,7 → 6,9 sn, kart 6,75 sn; (2) sayaç cümlesi kaldırıldı (kullanıcı kuralı) → çağrı 18,2 → 15,1 sn (hedef 12-14; virgül esleri nedeniyle 1 sn geç). Kanca kriz cümlesi 0-3,3 sn, seçilen şık 3,8-6,4 sn.
+- Önceki değişiklik (B6: ilk kelime krizi + 1. sn ikinci yazı): YouTube'da açık işe yaradı (1184 izlenme, en iyi; devam %39,4). IG'de etkisiz (9 izlenme, %50 atlama). Veri az; IG/TikTok için ipucu.
+
+## Bölüm 7 taslak durumu (03.12 ~11:20)
+- vidIQ postId 16e65e61-3235-4f35-af79-eb47a9b7fa63 (rev 26bb6ec2), uploadId 555f2587-db1e-4c06-9134-823f3abb506d, YouTube publicationId 973f19a8-3b95-4974-a215-9ca39de0f558. HENÜZ YAYINLANMADI/ZAMANLANMADI.
+- YouTube taslağı: public, 18:00 (+03:00), metin = aciklama.txt, etiketler eklendi; draft_get ile metin dolu doğrulandı.
+- TikTok "refused": yalnız Müzik Kullanım Onayı eksik. DİKKAT: refused hedefin metni taslakta SAKLANMIYOR (draft_get TikTok'u hiç göstermiyor). Kullanıcı "paylaş" yazınca draft_update ile TikTok'a TAM ayarlar + text (tiktok_aciklama.txt) + musicUsageConfirmed true + publishAt 2026-12-03T18:00:00+03:00, YouTube'a publishAt + text yeniden; sonra draft_get ile iki metni doğrula; scheduledFor 18:00 kontrol → publish.
+- Videoyu yeniden yükleme / ikinci taslak açma.
+
+## Sabit yorum (Bölüm 7, kullanıcı 18:00'de YouTube'da yazıp sabitler)
+🐺 Kararı sen ver: A mı, B mi? A: Börte tek gitsin, sessiz av · B: Tüm avcılar gitsin, kamp korumasız. Yoruma tek harf yaz, yarınki bölümü en çok oyu alan şık belirleyecek.
+
+## Yorum yanıt taslakları (03.12) – YAYINLANMADI
+- Ayrım (yt-comment): soru 0, düzeltme 0, övgü/oy 3, yem 0. TikTok yorumları okunamadı (kredi 0). Instagram'da B5-B6'da kanal sahibi dışında yorum yok; daha eski, yanıtsız oy yorumları:
+1. Instagram | 14.sezer | "A" (B2) | id 17965069841999700 → "Senin oyunla yavruyu kurtardık, obada adın anılıyor. Bugün av günü: Börte tek mi gitsin, tüm avcılar mı? Oyunu bekliyorum."
+2. Instagram | ademaksyy57 | "A" (B2) | id 18155525317552147 → "Yavru kurtuldu, A'nın hakkını verdik. Şimdi halk aç ve umut genç bir avcıda. Börte'ye güvenir misin?"
+3. Instagram | iyiailedayisi | "A" (B3) | id 17958414159036467 → "Geçide senin oyunla girdik, kafile hâlâ yolda. 7. günde avın kaderi var; sesin yine lazım."
