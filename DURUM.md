@@ -309,3 +309,10 @@
 - Veri: B6 (22-23 sn) ort. izlenme 13 sn, ort. görüntüleme %59,11. Kayıp noktası: 12. sn, A/B seçeneklerinden hemen sonra sayaç cümlesi başlayınca ("hikâye bitti" sanılıyor).
 - Öneri 1 (çağrıyı ikilemin hemen arkasına koy) ve Öneri 2 (sayıları seslendirme yerine ekranda göster): Bölüm 7'de UYGULANDI (sayaç cümlesi yok, 'YURDA 21 CAN KATILDI' yalnız kartta; çağrı 15,1 sn, ardından hikâye anı ve son ekran). B7 verisi gelince 13 sn'lik kaybın kalkıp kalkmadığına bak.
 - Öneri 3 (YENİ, henüz kural değil – kullanıcıya soruldu): yorumlardaki gerekçeleri (örn. B6'da @EneshOdayeva-y1d "savaşta çok insan ölür", @Wod5152 "nüfus A gelim") sonraki bölümün girişinde, seçilen şık cümlesiyle birlikte kısaca anmak. Kullanıcı onaylarsa günlük görev talimatına eklenecek.
+
+## KULLANICI KARARI (03.12, Studio ekran görüntüsü sonrası)
+- Veri: GÜN 6 → 21 saatte 1,1 B görüntüleme, ort. %59, 6 beğeni; izleyicilerin %98'i yeni; toplam 4 abone.
+- Bölüm 8'den itibaren, ANA HİKÂYEDEN SÜRE ALMADAN:
+  1. Yeni izleyici şeridi (yalnız ekran, ilk ~3,5 sn): "OYLARINLA YÖNETİLEN BOZKIR HALKI · BÖLÜM N/60".
+  2. Abone çağrısı ayrı cümle değil, oy çağrısına eklenir: "A mı, B mi? Yorumlara yaz, takip et." + ekranda ~2 sn "ABONE OL" vurgusu.
+  3. Başlık sırası: "<kısa başlık> | Altay GÜN N/60 #Shorts".
