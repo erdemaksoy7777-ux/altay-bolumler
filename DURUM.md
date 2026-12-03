@@ -296,3 +296,11 @@
 1. Instagram | 14.sezer | "A" (B2) | id 17965069841999700 → "Senin oyunla yavruyu kurtardık, obada adın anılıyor. Bugün av günü: Börte tek mi gitsin, tüm avcılar mı? Oyunu bekliyorum."
 2. Instagram | ademaksyy57 | "A" (B2) | id 18155525317552147 → "Yavru kurtuldu, A'nın hakkını verdik. Şimdi halk aç ve umut genç bir avcıda. Börte'ye güvenir misin?"
 3. Instagram | iyiailedayisi | "A" (B3) | id 17958414159036467 → "Geçide senin oyunla girdik, kafile hâlâ yolda. 7. günde avın kaderi var; sesin yine lazım."
+
+## Bölüm 7 yayın (03.12 ~15:22, kullanıcı "Paylaş" onayı)
+- Kopya kontrolü temiz. draft_update ile iki hedefe publishAt 2026-12-03T18:00:00+03:00 + metinler yeniden verildi; TikTok tam ayarlar (PUBLIC_TO_EVERYONE, yorum açık, isAiGenerated, musicUsageConfirmed true). Publish öncesi draft_get: iki metin dolu. (draft_get YouTube scheduledFor'u null gösteriyor, update yanıtı 18:00 – bilinen görüntü farkı.) postId 16e65e61-3235-4f35-af79-eb47a9b7fa63. Yeniden yükleme/yayınlama YOK.
+- YouTube: video id 9ifAy1FXNWk (https://www.youtube.com/watch?v=9ifAy1FXNWk), Windsor'da privacy_status=private (18:00'de herkese açılacak; zamanlama tarihi API'de görünmüyor → kullanıcı Studio'da "Zamanlandı 18:00" teyit edebilir).
+- TikTok: scheduled 15:00Z (=18:00 TSİ), publicationId a18b0206-cf98-48d4-a1a2-80bde33e5d72, metin taslakta doğrulandı; video linki yayından sonra.
+- YouTube video id listesi: 8PVLImXc_W0, 8KfHrLPFPYk, YeW1AaCkN-0, HieFvL8lufQ, rgCPf5Q97RE, ZZoOuqy93d4, 9ifAy1FXNWk.
+- vidIQ ücretsiz plan: günde 3 YouTube yüklemesi (bugün 2 kaldı). Instagram: ayrı görev 17:57.
+- Yorum yanıt taslakları (Instagram) onaylanmadı → yayınlanmadı.
