@@ -392,3 +392,8 @@
 
 ## Bölüm 8 Instagram (04.12 ~18:00)
 - bölüm 8 Instagram'da yayınlandı, medya id 18150808249602416 (ilk yorum id 18080763686757020). Tekrar yayınlama.
+## YouTube Studio kitle tutma (kullanıcı ekran görüntüsü, 04.12 ~18:00; 22-23 sn'lik video, muhtemelen B7 9ifAy1FXNWk ya da B6 – ikisinin de 6 beğenisi var)
+- Ekran: analiz_kitle_tutma_0412.png. İzlemeye devam %46,1 / izlemeden geçti %53,9; beğeni 6.
+- Eğri: 0 sn ~%105 (tekrar izleme) → 3 sn ~%95 düz → 3-6 sn SERT DÜŞÜŞ ~%60'a → 11 sn ~%45 → 17 sn ~%30 → 22 sn ~%20.
+- Eşleme: B7'de 3,55-6,4 sn ve B6'da da 3-6 sn = "X şıkkı seçildi…" önceki bölüm özeti. Yeni izleyici (%98) için özet = çıkış anı. Kanca (0-3 sn) işliyor.
+- KULLANICI KARARI (04.12): B9'dan itibaren AYRI ÖZET CÜMLESİ YOK; önceki seçimin sonucu kriz cümlesine/hikâyeye olay olarak gömülür ('şıkkı seçildi' seslendirilmez). İzleyici gerekçesi ve merak cevabı yalnız ekran yazısı. Günlük görev talimatı güncellendi. Sabit yorum YouTube + TikTok ayrı hazırlanır.
