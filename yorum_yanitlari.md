@@ -10,6 +10,7 @@ Yanıt verilmeyen (spam, hakaret, siyaset/din, kanal sahibi) yorumlar: tarih | y
 02.12.2026 | UgxchfwMa5mw1khfFXt4AaABAg | zaten yanıtı var (reply_count 1)
 02.12.2026 | Ugxtk9cgBtEWVNlA6vx4AaABAg | zaten yanıtı var (reply_count 1)
 02.12.2026 | Ugwss7cmokUawcn4SQl4AaABAg | zaten yanıtı var (reply_count 1)
+04.12.2026 | UgwEjSrEp9dXk0sdmth4AaABAg | zaten yanıtı var (reply_count 1)
 
 ## Yanıtlar
 02.12.2026 | 8KfHrLPFPYk | UgxjTg0DjYayfhLPnAd4AaABAg | @rastbeef | b | Kampı korumayı seçtin; halkını önde tutan bir beyin seçimi. Oyun sayıldı, sağ ol. Kafile yolda, takipte kal. | UgxjTg0DjYayfhLPnAd4AaABAg.AdmptyhYqtpAdv_taAHYtn
@@ -24,3 +25,4 @@ tarih | video id | yorum id | yazan | bağlantı
 02.12.2026 | ZZoOuqy93d4 | Ugwss7cmokUawcn4SQl4AaABAg | @Wod5152 | https://www.youtube.com/watch?v=ZZoOuqy93d4&lc=Ugwss7cmokUawcn4SQl4AaABAg
 02.12.2026 | ZZoOuqy93d4 | UgyTtOMn3y39zBZZhzJ4AaABAg | @UmutBozan-j8o | https://www.youtube.com/watch?v=ZZoOuqy93d4&lc=UgyTtOMn3y39zBZZhzJ4AaABAg
 03.12.2026 | ZZoOuqy93d4 | UgwDvNjHwmi8P_Zlr554AaABAg | @UmutBozan-j8o | https://www.youtube.com/watch?v=ZZoOuqy93d4&lc=UgwDvNjHwmi8P_Zlr554AaABAg
+04.12.2026 | Jbi3N0002DA | UgwEjSrEp9dXk0sdmth4AaABAg | @DrakenoxMC | https://www.youtube.com/watch?v=Jbi3N0002DA&lc=UgwEjSrEp9dXk0sdmth4AaABAg
