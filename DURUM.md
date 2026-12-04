@@ -1,6 +1,6 @@
 # Altay – proje durumu (her gün güncellenir)
 
-- Son hazırlanan bölüm: 7 (03.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor). Son yayınlanan: 6 (02.12). Önceki: Bölüm 5 (01.12), Bölüm 4 (30.11, yayınlandı). Önceki: Bölüm 3 (29.11). Önceki: Bölüm 2 (28.11). Bölüm 1: Instagram medya id 17998742472100586, YouTube video id 8PVLImXc_W0 (kullanıcı elle yükledi)
+- Son hazırlanan bölüm: 8 (04.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor; 32 sn SÜRE DENEMESİ). Son yayınlanan: 7 (03.12). Önceki: Bölüm 5 (01.12), Bölüm 4 (30.11, yayınlandı). Önceki: Bölüm 3 (29.11). Önceki: Bölüm 2 (28.11). Bölüm 1: Instagram medya id 17998742472100586, YouTube video id 8PVLImXc_W0 (kullanıcı elle yükledi)
 - Bölüm 1 oyu: A = kafile yürüsün, B = yavruyu bekleyelim. Sonuç: A 0 - B 0 (yalnızca kanal sahibinin soru yorumları vardı, sayılmadı) → kural gereği A
 - Bölüm 2 oyu sonucu: A = yavruyu kurtaralım (Instagram A 1 - B 0, kullanıcı 14.sezer; YouTube yorumları okunamadı)
 - BEKLEYEN OYLAMA (Bölüm 3): A = geçide girelim (yol kısa, pusu riski), B = uzun yoldan dolaş (pusu yok, açlık riski)
@@ -321,3 +321,41 @@
 
 ## Bölüm 7 Instagram (03.12 ~18:00)
 - bölüm 7 Instagram'da yayınlandı, medya id 18367399567223970 (ilk yorum id 18129105914475039). Tekrar yayınlama.
+
+## Bölüm 8 (04.12) – SÜRE DENEMESİ (31,6 sn, tek seferlik)
+- Bölüm 7 oyu: OY YOK (YouTube 9ifAy1FXNWk'de yorum 0 – Windsor 11:00'de okundu; Instagram'da yalnız kanal sahibi yorumu; TikTok B7 7715093734957878536 yorumları okunamadı, vidIQ kredisi 0) → kural gereği A = Börte tek gitti. Videoda "oy çıkmadı" denmedi; açıklamada belirtildi. Gerekçeli yorum olmadığı için izleyici gerekçesi anılmadı (gerekçe: yok, yorum sahibi: yok).
+- Sayaçlar: NÜFUS 22 (IG 14 + YT 5 + TikTok 3). HAZİNE 52 (IG 11 + YT 23 + TikTok 18). YT abone Windsor subscriber_count + vidiq_user_channels (5 / 4 – Windsor güncel 5 alındı). YT beğeni Windsor video_like_count: B1 4, B2 4, B3 1, B4 1, B5 1, B6 6, B7 6 = 23. IG beğeni 4+3+1+1+1+1+0 = 11. VARSAYIM: TikTok takipçi 3 / beğeni 18 = 02.12 kullanıcı TikTok Studio verisi (vidIQ kredisi 0, Metricool TikTok verisi 01.12'de kalmış).
+- Plan (Claude Docs): Bölüm 8 "Yurt yeri – vadi seçimi: nehir mi, dağ eteği mi". Plan bitişi ("Seçtik, ama vadide yabancı izler var") oylamayı açık bırakacak şekilde "İki vadide de yabancı at izleri" olarak uyarlandı; B4'teki kurt başı mühürle bağlandı.
+- Kanca seçenekleri (yt-script, puan /10: açıklık 3 + tehlike 3 + somutluk 2 + ≤3 sn 2): (1) "Kış geliyor, yurt kuracak yer bulamazsak halkım donacak." 9 ← SEÇİLDİ (the-warning/stakes); (2) "İki vadi var: biri su dolu, biri kale gibi; yanlışı bizi bitirir." 8 (3 sn'ye sığmıyor); (3) "Kış üç gün sonra gelir ve halkım hâlâ yurtsuz." 8 (sayı uydurma riski); (4) "Beylik için vadi seçmem gerekiyor, yanılırsak biter." 7,5 (plan kancası; 'beylik' yeni izleyiciye belirsiz); (5) "Bozkırda bir halk kışa nerede yurt kurar?" 6 (soru, tehlike zayıf). hookscore.py İngilizce olduğu için kullanılmadı.
+- Senaryo (69 kelime): "Kış geliyor, yurt kuracak yer bulamazsak halkım donacak. A şıkkı seçildi: Börte tek gitti ve avla döndü. A: Nehir kıyısı. Su bol, ama sel ve düşman yolu. B: Dağ eteği. Korunaklı, ama su uzak. A mı, B mi? Yorumlara yaz, takip et. O gece Börte nefes nefese döndü. İki vadide de yabancı at izleri vardı, bizden çok. Ve izlerin ucunda, kurt başlı bir mühür. Biri bizi bu vadilere bilerek çekmişti."
+- Ekran: kriz yazısı KIŞ GELİYOR. / YURT YOK! (1,0 sn); yeni izleyici şeridi 0-3,6 sn "OYLARINLA YÖNETİLEN BOZKIR HALKI · BÖLÜM 8/60"; kart 6,95 sn; "ABONE OL" rozeti 16,4-18,6 sn ("takip et" ile); 'YURDA 22 CAN KATILDI' kartta; son ekran 29,0-31,6 TAKİP ET · YARIN 9. GÜN + Abone = can · Beğeni = altın.
+- Zaman çizelgesi (CUT): 0 valleyHook (Altay yakın plan, tipi) · 3,75 chosen8 (Börte avla döner; A ŞIKKI SEÇİLDİ / BÖRTE AVLA DÖNDÜ) · 5,3 chosen8b · 6,95 kart + riverA (A: NEHİR KIYISI) · 9,2 floodA (taşkın, uzak atlılar; SEL VE DÜŞMAN YOLU!) · 10,75 mountB (B: DAĞ ETEĞİ) · 12,3 coldB (tipi, su taşıyanlar; SU UZAK!) · 14,0 call8 (anlatım "A mı, B mi" 14,2; "takip et" 16,8-17,4) · 16,0 split8 (A|B ikiye bölünmüş) · 17,8 borteRun (O GECE… / BÖRTE KOŞTU) · 20,1 tracks8 (YABANCI İZLER) · 22,5 ridge8 (sırtta atlılar; BİZDEN ÇOK!) · 23,8 tracks8 · 25,2 seal8 (KURT BAŞLI / MÜHÜR) · 26,7 face8 (BİRİ BİZİ / BURAYA ÇEKTİ) · 29,0-31,6 end8. Son 10 sn'de 5 kesme.
+- Dosya: bolum08/bolum08.mp4 (31,6 sn, -14,3 LUFS, aac, 1080x1920, 30 fps); ses bolum08/ses.wav (parçalar p1/p2/p3_ham.wav, eşli ses_es.wav, müzikli ses_mix.wav); sahne kaynak/scene08.html + kaynak/b08.js; render: SCENE=scene08.html Q="?pop=22&gold=52&v=A" DURV=31.6 python3 render.py video çıktı.mp4; es kaynak/es08.py (parça birleştirme + es); müzik kaynak/ses_efekt08.py (3. argüman kaynak/sfx08.json.js); küçük resim kaynak/thumb08.py.
+- BEKLEYEN OYLAMA (Bölüm 8): A = nehir kıyısı (su bol, sel ve düşman yolu), B = dağ eteği (korunaklı, su uzak).
+- Hikâye: Börte tek gitti, avla döndü (av sırrı henüz açıklanmadı); kış geliyor, yurt yeri seçilecek; iki vadide de bizden kalabalık yabancı at izleri ve kurt başlı mühür (B4 mektubundaki mühürle aynı motif) – biri halkı bu vadilere bilerek çekmiş.
+- Başlık (yt-package, 10 aday, title.py; seçilen 100/100): "Kış Geliyor, Yurt Yok | Altay GÜN 8/60 #Shorts" (46 karakter, kanca kısmı ilk 40 karakterde). Küçük resim yazısı: "HANGİ / VADİ?" (başlığı tekrarlamaz, 2 kelime).
+- YouTube etiketleri (yt-seo, taslağa eklendi): altay, türk tarihi, türk tarihi hikaye, bozkır, göçebe türkler, 1206, interaktif hikaye, oylamalı hikaye, strateji, türkler, kış yurdu, yurt yeri, bozkır hikayesi, kısa hikaye. Hedef sorgular: "türk tarihi hikaye", "göçebe türkler kış", "bozkır hikayesi".
+
+## Analiz (04.12)
+- Kaynaklar: Windsor Instagram; Windsor YouTube (video bazında; B6/B7 izlenme/ort. süre henüz 0 – Analytics ~2 gün gecikmeli; kitle tutma eğrisi B6 için hâlâ boş); Metricool TikTok (01.12'de kalmış, B6/B7 yok); Metricool YouTube boş. vidIQ kredisi 0 (29.12'de yenilenir), kullanılmadı.
+- YouTube (lifetime izlenme / ort. süre / ort. %): B1 264 / 13 sn / %29; B2 143 / 14 / %44; B3 75 / 11 / %38; B4 34 / 27 / %106; B5 13 / 19 / %82; B6 ve B7 Windsor'da henüz yok (B6 Studio: 1,1 B, ort. 13 sn, %59). Beğeni B6 6, B7 6. Abone 5 (+1).
+- Instagram (izlenme / erişim / ort. izlenme / ilk 3 sn atlama / beğeni): B5 7/6/9,7/%40/1; B6 9/6/7,6/%50/1; B7 8/3/2,7 sn/%100/0 (erişim 3 – anlamsız derecede az).
+- TikTok: B7 yayınlandı (7715093734957878536); sayılar okunamadı.
+- Tahmini kayıp: saniye saniye eğri YOK, bu bir TAHMİNDİR. B6'da YouTube ort. 13 sn = sayaç cümlesi; B7'de sayaç kaldırıldı, çağrı 15,1 sn'deydi – B7 verisi gelmeden etkisi bilinmiyor. IG B7 ort. 2,7 sn (kanca cümlesinin ortası) ama 3 erişimle ipucu bile sayılmaz.
+- Değişiklik (B8): (1) çağrı + abone çağrısı tek cümlede ("A mı, B mi? Yorumlara yaz, takip et."), anlatımda 14,2 sn'de (B7 15,1); kart 6,95 sn (B7 6,75). (2) Süre denemesi: çağrı sonrası ~12 sn hikâye (B7'de ~6 sn), 6 sahne, her ~1,3-2,4 sn'de kesme, giderek tırmanan gizem (izler → kalabalık atlılar → mühür → "biri bizi çekti").
+- Önceki değişiklik (B7: ara cümle kaldırıldı, sayaç cümlesi yok): YouTube B7 verisi henüz yok; beğeni 6 (B6 ile aynı, ilk gün). Yarın Windsor'da B7 ort. süre gelince karşılaştır.
+
+## Bölüm 8 taslak durumu (04.12 ~11:20)
+- vidIQ postId 5176bf49-e756-4660-95f7-78d6823a3d8a (rev b0726467), uploadId 135635e8-ca3a-4ac7-99a9-e6a89d16a85d, YouTube publicationId 48112533-bd51-48a2-823b-dd07b0bed08f. HENÜZ YAYINLANMADI/ZAMANLANMADI.
+- YouTube taslağı: public, 18:00 (+03:00), başlık "Kış Geliyor, Yurt Yok | Altay GÜN 8/60 #Shorts", metin = aciklama.txt, etiketler eklendi; draft_get ile metin dolu doğrulandı.
+- TikTok "refused": yalnız Müzik Kullanım Onayı eksik; refused hedef taslakta SAKLANMIYOR. Kullanıcı "paylaş" yazınca draft_update ile TikTok'a TAM ayarlar (PUBLIC_TO_EVERYONE, allowComment true, isAiGenerated true, musicUsageConfirmed true) + text (tiktok_aciklama.txt) + publishAt 2026-12-04T18:00:00+03:00; YouTube'a publishAt + text yeniden; draft_get ile iki metni doğrula → publish.
+- Kopya kontrolü (social_post_list 03-05.12): B8 yok. Videoyu yeniden yükleme / ikinci taslak açma.
+
+## Sabit yorum (Bölüm 8, kullanıcı 18:00'de YouTube'da yazıp sabitler)
+🐺 Kararı sen ver: A mı, B mi? A: Nehir kıyısı, su bol ama sel riski · B: Dağ eteği, korunaklı ama su uzak. Yoruma tek harf yaz, yarınki bölümü en çok oyu alan şık belirleyecek.
+
+## Yorum yanıt taslakları (04.12) – YAYINLANMADI
+- Ayrım (yt-comment): soru 0, düzeltme 0, övgü/oy 3, yem 0. TikTok yorumları okunamadı (kredi 0). Instagram'da B5-B7'de kanal sahibi dışında yorum yok; eski, hâlâ yanıtsız oy yorumları (03.12 taslakları onaylanmadı, güncellendi):
+1. Instagram | 14.sezer | "A" (B2) | id 17965069841999700 → "Senin oyunla yavruyu kurtarmıştık. Şimdi kış kapıda: yurdu nehir kıyısına mı kuralım, dağ eteğine mi? Oyunu bekliyorum."
+2. Instagram | ademaksyy57 | "A" (B2) | id 18155525317552147 → "Yavru senin A'nla kurtuldu. 8. günde yurt yeri seçiliyor ve vadide yabancı izler var. Sen hangisini seçerdin?"
+3. Instagram | iyiailedayisi | "A" (B3) | id 17958414159036467 → "Geçide senin oyunla girmiştik, kafile sağ çıktı. Şimdi kış geliyor; yurdu nereye kuralım, A mı B mi?"
