@@ -375,3 +375,9 @@
 3. SON KARE: genel "TAKİP ET · YARIN N+1. GÜN" yerine bölümün açık merak sorusu + "CEVABI YARIN · GÜN <N+1>" büyük (örn. "MÜHÜR KİMİN? / CEVABI YARIN · GÜN 9"); altında küçük "Takip et · Abone = can · Beğeni = altın".
 4. MERAK SÖZÜ TUTULUR: bir bölümün sonunda/son karesinde sorulan soru ertesi bölümde tek kısa cümleyle cevaplanır (seçilen şık cümlesinin hemen ardından; ana hikâyeden süre almaz). Bölüm 9'da: Börte'nin av sırrı açıklanır (B7'de sözü verildi, B8'de açıklanmadı).
 - Bugün (B8) için önerilen sabit yorum: "🐺 Sence bu kış hangi vadi halkı yaşatır? A: Nehir kıyısı, su bol ama sel riski · B: Dağ eteği, korunaklı ama su uzak. Tek harf yaz, yarını oylar belirler."
+
+## Kullanıcı ses klonu (04.12)
+- Kayıt: ses_klon/kayit_ham.m4a → ses_klon/ornek.wav (15,3 sn, sadece 1. kısım okundu).
+- Cartesia klon: Speko vc_5cd0b467a3db4c2b, voice id 072a92f5-510e-44c5-ba6d-a8fcadcc1a1f (sonic-3.5, allowedProviders tts=[cartesia]). B8 deneme: ses_klon/b08_klon_ham.wav (28,2 sn), transkript birebir doğru.
+- ElevenLabs klon: vc_49866069142a4998, voice id 1zVtF9gjGjC9bojrXO6p — KULLANILAMIYOR: Speko ElevenLabs için ilk 5$ yükleme istiyor (402).
+- Karar bekliyor: kullanıcı sesi mi, mevcut ses (39f753ef-…) mi? Kullanıcı onaylamadan günlük görevde ses DEĞİŞMEZ.
