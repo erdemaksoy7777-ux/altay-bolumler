@@ -359,3 +359,11 @@
 1. Instagram | 14.sezer | "A" (B2) | id 17965069841999700 → "Senin oyunla yavruyu kurtarmıştık. Şimdi kış kapıda: yurdu nehir kıyısına mı kuralım, dağ eteğine mi? Oyunu bekliyorum."
 2. Instagram | ademaksyy57 | "A" (B2) | id 18155525317552147 → "Yavru senin A'nla kurtuldu. 8. günde yurt yeri seçiliyor ve vadide yabancı izler var. Sen hangisini seçerdin?"
 3. Instagram | iyiailedayisi | "A" (B3) | id 17958414159036467 → "Geçide senin oyunla girmiştik, kafile sağ çıktı. Şimdi kış geliyor; yurdu nereye kuralım, A mı B mi?"
+
+## Bölüm 8 yayın (04.12 ~11:10, kullanıcı "Paylaş" onayı)
+- Kopya kontrolü temiz. draft_update: iki hedefe publishAt 2026-12-04T18:00:00+03:00, metinler yeniden verildi; TikTok tam ayarlar (PUBLIC_TO_EVERYONE, yorum açık, isAiGenerated, musicUsageConfirmed true). TikTok metnindeki yazım hatası ("Takıp") ikinci update'te düzeltildi; bu update YouTube'un saatini boşalttı, YouTube'a publishAt yeniden verildi (update yanıtı 18:00). Publish öncesi draft_get: iki metin dolu. postId 5176bf49-e756-4660-95f7-78d6823a3d8a. Yeniden yükleme/yayınlama YOK.
+- DERS: draft_update'te yalnız bir hedefi güncellemek diğer hedefin publishAt'ini sıfırlayabiliyor → her update'te İKİ hedefe de publishAt ver.
+- YouTube: video id Jbi3N0002DA (https://www.youtube.com/watch?v=Jbi3N0002DA), 18:00'e kadar private; zamanlama tarihi API'de görünmüyor → kullanıcı Studio'da "Zamanlandı 18:00" teyit edebilir.
+- TikTok: scheduled 15:00Z (=18:00 TSİ), publicationId 02394133-2453-424d-917e-765dd5952d6e; video linki yayından sonra.
+- YouTube video id listesi: 8PVLImXc_W0, 8KfHrLPFPYk, YeW1AaCkN-0, HieFvL8lufQ, rgCPf5Q97RE, ZZoOuqy93d4, 9ifAy1FXNWk, Jbi3N0002DA.
+- vidIQ ücretsiz plan: bugün 2 YouTube yüklemesi kaldı. Instagram: ayrı görev 17:57. Instagram yorum yanıt taslakları onaylanmadı → yayınlanmadı.
