@@ -383,3 +383,9 @@
 - Karar bekliyor: kullanıcı sesi mi, mevcut ses (39f753ef-…) mi? Kullanıcı onaylamadan günlük görevde ses DEĞİŞMEZ.
 - Duygu + kalınlık denemesi (04.12): Cartesia metne <emotion value="scared|content|neutral|excited|angry"/> etiketleri (okunmuyor, çalışıyor), speed 0.9. Kalınlık: ffmpeg rubberband pitch=0.89 (kalın) / 0.82 (daha kalın), formant=preserved + bas EQ (110 Hz +4, 250 Hz +2, 3.5 kHz −1.5) + hafif kompresör + çok hafif yankı. Dosya: ses_klon/b08_klon_duygu.wav (ham), b08_klon_kalin.wav. Kullanıcı seçimi bekleniyor.
 - KULLANICI KARARI (ses, 04.12): Bölüm 9'dan itibaren KULLANICININ KENDİ SESİ, KALINLAŞTIRMADAN, DUYGULU. Cartesia klon 072a92f5-510e-44c5-ba6d-a8fcadcc1a1f, sonic-3.5, speed 0.9 (süre taşarsa 0.95), <emotion/> etiketleri. Pitch/yankı yok. Eski 02.12 "kendi sesi kullanılmayacak" kararı ve "duygu komutu kullanma" kuralı geçersiz. Eski ses Emre yalnız yedek. Günlük görev talimatı güncellendi.
+
+## TikTok Studio verisi (kullanıcı ekran görüntüsü, 04.12, son 7 gün)
+- Profil: 0danimparatorluk, beğeni 32, takipçi 4.
+- Son 7 gün: video görüntüleme 530, profil görüntüleme 4, beğeni 20, yorum 2, paylaşım 0. Günlük grafik 29.11'de ~0'dan 30.11 ~150, 1.12 ~180, 2.12 ~190.
+- B7 (açıklamalı, 'Bölüm 7/60 – önceki bölümler profilde 👆'): 125 görüntüleme, 11 beğeni, 1 yorum. B6 (açıklamasız gitti): 77 görüntüleme, 3 beğeni, 1 yorum. → Açıklama düzeltmesi sonrası B7 daha iyi (küçük örnek, ipucu).
+- Zayıf nokta: profil görüntüleme/takipçi dönüşümü çok düşük (530 izlenme → 4 profil ziyareti), paylaşım 0.
