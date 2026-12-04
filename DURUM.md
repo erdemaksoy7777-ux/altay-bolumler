@@ -381,3 +381,4 @@
 - Cartesia klon: Speko vc_5cd0b467a3db4c2b, voice id 072a92f5-510e-44c5-ba6d-a8fcadcc1a1f (sonic-3.5, allowedProviders tts=[cartesia]). B8 deneme: ses_klon/b08_klon_ham.wav (28,2 sn), transkript birebir doğru.
 - ElevenLabs klon: vc_49866069142a4998, voice id 1zVtF9gjGjC9bojrXO6p — KULLANILAMIYOR: Speko ElevenLabs için ilk 5$ yükleme istiyor (402).
 - Karar bekliyor: kullanıcı sesi mi, mevcut ses (39f753ef-…) mi? Kullanıcı onaylamadan günlük görevde ses DEĞİŞMEZ.
+- Duygu + kalınlık denemesi (04.12): Cartesia metne <emotion value="scared|content|neutral|excited|angry"/> etiketleri (okunmuyor, çalışıyor), speed 0.9. Kalınlık: ffmpeg rubberband pitch=0.89 (kalın) / 0.82 (daha kalın), formant=preserved + bas EQ (110 Hz +4, 250 Hz +2, 3.5 kHz −1.5) + hafif kompresör + çok hafif yankı. Dosya: ses_klon/b08_klon_duygu.wav (ham), b08_klon_kalin.wav. Kullanıcı seçimi bekleniyor.
