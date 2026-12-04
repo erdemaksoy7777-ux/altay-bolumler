@@ -389,3 +389,6 @@
 - Son 7 gün: video görüntüleme 530, profil görüntüleme 4, beğeni 20, yorum 2, paylaşım 0. Günlük grafik 29.11'de ~0'dan 30.11 ~150, 1.12 ~180, 2.12 ~190.
 - B7 (açıklamalı, 'Bölüm 7/60 – önceki bölümler profilde 👆'): 125 görüntüleme, 11 beğeni, 1 yorum. B6 (açıklamasız gitti): 77 görüntüleme, 3 beğeni, 1 yorum. → Açıklama düzeltmesi sonrası B7 daha iyi (küçük örnek, ipucu).
 - Zayıf nokta: profil görüntüleme/takipçi dönüşümü çok düşük (530 izlenme → 4 profil ziyareti), paylaşım 0.
+
+## Bölüm 8 Instagram (04.12 ~18:00)
+- bölüm 8 Instagram'da yayınlandı, medya id 18150808249602416 (ilk yorum id 18080763686757020). Tekrar yayınlama.
