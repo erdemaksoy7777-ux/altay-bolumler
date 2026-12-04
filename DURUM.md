@@ -367,3 +367,11 @@
 - TikTok: scheduled 15:00Z (=18:00 TSİ), publicationId 02394133-2453-424d-917e-765dd5952d6e; video linki yayından sonra.
 - YouTube video id listesi: 8PVLImXc_W0, 8KfHrLPFPYk, YeW1AaCkN-0, HieFvL8lufQ, rgCPf5Q97RE, ZZoOuqy93d4, 9ifAy1FXNWk, Jbi3N0002DA.
 - vidIQ ücretsiz plan: bugün 2 YouTube yüklemesi kaldı. Instagram: ayrı görev 17:57. Instagram yorum yanıt taslakları onaylanmadı → yayınlanmadı.
+
+## KULLANICI KARARI (04.12, YouTube Studio önerileri sonrası) – Bölüm 9'dan itibaren
+- Bölüm 8 olduğu gibi yayınlanır (18:00'e zamanlı).
+1. SEÇENEKLER: her şık TEK cümle, en fazla ~8 kelime, sonucu/bedeli içinde (örn. "A: Nehre kuralım, su bol ama sel var. B: Dağa kuralım, korunaklı ama su uzak."). Esler korunur; kısaltma kelimeden. Hedef: kart ~6,5 sn, çağrı ("A mı, B mi? Yorumlara yaz, takip et.") anlatımda ~11-12 sn, en geç 13 sn. (B8: iki cümlelik şıklar 7 sn sürdü, çağrı 14,2 sn.)
+2. SABİT YORUM tartışma sorusuyla başlar: "🐺 Sence <bölümün sorusu>? A: <kısa> · B: <kısa>. Tek harf yaz, yarını oylar belirler." (en fazla 30 kelime; kullanıcı 18:00'de elle yazıp sabitler).
+3. SON KARE: genel "TAKİP ET · YARIN N+1. GÜN" yerine bölümün açık merak sorusu + "CEVABI YARIN · GÜN <N+1>" büyük (örn. "MÜHÜR KİMİN? / CEVABI YARIN · GÜN 9"); altında küçük "Takip et · Abone = can · Beğeni = altın".
+4. MERAK SÖZÜ TUTULUR: bir bölümün sonunda/son karesinde sorulan soru ertesi bölümde tek kısa cümleyle cevaplanır (seçilen şık cümlesinin hemen ardından; ana hikâyeden süre almaz). Bölüm 9'da: Börte'nin av sırrı açıklanır (B7'de sözü verildi, B8'de açıklanmadı).
+- Bugün (B8) için önerilen sabit yorum: "🐺 Sence bu kış hangi vadi halkı yaşatır? A: Nehir kıyısı, su bol ama sel riski · B: Dağ eteği, korunaklı ama su uzak. Tek harf yaz, yarını oylar belirler."
