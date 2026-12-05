@@ -488,3 +488,10 @@ Kaynak ve tarih: Instagram = Windsor, 05.12 sabah (yorumlar ~16 saatlik önbelle
 1. Instagram | 14.sezer | "A" (B2) | id 17965069841999700 → "Senin oyunla yavruyu kurtarmıştık. Şimdi yurt kuruldu ama erzak azaldı: paylaşalım mı, kilitleyelim mi? Oyunu bekliyorum."
 2. Instagram | ademaksyy57 | "A" (B2) | id 18155525317552147 → "Yavru senin A'nla kurtuldu. 9. günde ambara biri girdi ve izler obanın içine gidiyor. Erzağı sen olsan ne yapardın?"
 3. Instagram | iyiailedayisi | "A" (B3) | id 17958414159036467 → "Geçide senin oyunla girmiştik. Şimdi ilk yurtlar dikildi, ama kış sert: erzak paylaşılsın mı, kilitlensin mi?"
+
+## KULLANICI KARARI (süre, 05.12 ~11:30) – 32 SN KALICI
+- Kullanıcı B8 deneme sonucunu gördü ve "32 saniye yapalım" dedi. Bölüm 9'dan itibaren standart süre ~30-32 sn (~60-65 kelime). Eski "20-25 sn" kuralı geçersiz.
+- Kanca 0-3 sn, kart ~5-6,5 sn, çağrı en geç 13 sn kuralları AYNEN kalır; eklenen süre tamamen çağrıdan sonraki ana hikâyeye gider (B8 kalıbı: çağrı sonrası ~15 sn, tırmanan gizem, karakter tepkisi, son 10 sn'de en az 4 kesme).
+- Bölüm 9 da 32 sn'ye uzatıldı: çağrı sonrası iki cümle eklendi ("Börte, karda izlere eğildi ve yüzü bembeyaz oldu." scared; "Yani hırsız, aramızdaydı." angry). Yeni sahneler borte9, borte9b, crowd9. Son kare "HIRSIZ / KİM?" + "CEVABI YARIN · GÜN 10". Açık merak sorusu (B9) güncel: "HIRSIZ KİM?" (hırsız obanın içinden).
+- Yeni dosya: bolum09/bolum09.mp4 32,1 sn, -14,2 LUFS (25,4 sn'lik önceki sürüm bolum09/v25/). DURV=32.13; CUT: 0 hook9 · 2,3 ambar9 · 4,67 shareA · 6,57 emptyA · 8,61 lockB · 10,7 angryB · 12,77 call9 · 14,37 split9 · 16,52 door9 · 18,72 hand9 · 20,87 borte9 · 23,37 borte9b · 24,85 tracks9 · 27,68 crowd9 · 28,98 face9 · 30,03-32,13 end9.
+- vidIQ taslağı (postId 801df40c-…, rev 01acdc57) yeni videoyla güncellendi (uploadId a2dfe2d6-2eeb-4b00-9689-93ee388d0d71); YouTube publishAt 18:00 yeniden verildi. Hâlâ YAYINLANMADI; "paylaş" bekleniyor.
