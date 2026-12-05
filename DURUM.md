@@ -540,3 +540,8 @@ Kaynak ve tarih: Instagram = Windsor, 05.12 sabah (yorumlar ~16 saatlik önbelle
 
 ## Bölüm 9 Instagram (05.12 ~18:00)
 - bölüm 9 Instagram'da yayınlandı, medya id 18123201656615303 (ilk yorum id 18377206015215507). Tekrar yayınlama.
+
+## Oy durumu (05.12 20:40, IG/TT yorum görevi)
+- B9 (bekleyen; A = paylaş, B = kilitle): TikTok A 0 – B 0 (video 7715836166829804820, henüz yorum yok), Instagram A 0 – B 1 (efyatin5). Toplam A 0 – B 1.
+- B8 (kapalı): TikTok A 4 – B 8, Instagram A 0 – B 1. Toplam A 4 – B 9 = kayıtlı sonuçla (B) aynı.
+- TikTok B9 video id: 7715836166829804820. Instagram B9 reel: https://www.instagram.com/reel/DgkjGdnPpy3/
