@@ -537,3 +537,6 @@ Kaynak ve tarih: Instagram = Windsor, 05.12 sabah (yorumlar ~16 saatlik önbelle
 - SABAH GÖREVİ İÇİN: TikTok oylarını ÖNCE Windsor tiktok_organic ile oku (ücretsiz); boşsa Apify. Instagram oyları Apify ile (Windsor IG önbellekli). TikTok takipçi/beğeni için de Windsor tiktok_organic total_followers_count / total_likes kullanılabilir (vidIQ kredisi gerekmez).
 - Windsor tiktok_organic reply_to_comment {video_id, comment_id, message} var.
 - KULLANICI KARARI (05.12): Instagram VE TikTok yorumlarına otomatik yanıt; görev "Altay Instagram ve TikTok yorumları" (trig_01B3MxdBTxntu8oEbv9SDkhh) her gün 12:35, 20:35, 23:35. Kayıt dosyası yorum_ig_tt.md. Sabah görevi artık Instagram/TikTok yanıt taslağı hazırlamak zorunda değil (8b) — bu görev yapıyor.
+
+## Bölüm 9 Instagram (05.12 ~18:00)
+- bölüm 9 Instagram'da yayınlandı, medya id 18123201656615303 (ilk yorum id 18377206015215507). Tekrar yayınlama.
