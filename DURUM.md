@@ -397,3 +397,38 @@
 - Eğri: 0 sn ~%105 (tekrar izleme) → 3 sn ~%95 düz → 3-6 sn SERT DÜŞÜŞ ~%60'a → 11 sn ~%45 → 17 sn ~%30 → 22 sn ~%20.
 - Eşleme: B7'de 3,55-6,4 sn ve B6'da da 3-6 sn = "X şıkkı seçildi…" önceki bölüm özeti. Yeni izleyici (%98) için özet = çıkış anı. Kanca (0-3 sn) işliyor.
 - KULLANICI KARARI (04.12): B9'dan itibaren AYRI ÖZET CÜMLESİ YOK; önceki seçimin sonucu kriz cümlesine/hikâyeye olay olarak gömülür ('şıkkı seçildi' seslendirilmez). İzleyici gerekçesi ve merak cevabı yalnız ekran yazısı. Günlük görev talimatı güncellendi. Sabit yorum YouTube + TikTok ayrı hazırlanır.
+
+## Toplantı raporu 5 Aralık
+Kaynak ve tarih: Instagram = Windsor, 05.12 sabah (yorumlar ~16 saatlik önbellekten). YouTube'da Windsor günlük kotası doluydu, 11:00 TSİ'de sıfırlanıyor. Bu yüzden YouTube video değerleri 03-04.12 Windsor okumasından ve Studio notlarından alındı. Kanal toplamı ve abone sayısı vidIQ'dan 05.12 itibarıyla okundu. TikTok değerleri kullanıcının Studio ekran görüntülerinden alındı.
+
+### Bölüm 1-7 tablosu
+| Bölüm (süre) | YT izlenme / ort. sn / ort. % / beğeni | IG izlenme / erişim / ort. sn / ilk 3 sn atlama / beğeni | TikTok izlenme | A/B oyu |
+|---|---|---|---|---|
+| 1 Kafile (46 sn) | 264 / 13 / %29 / 4 | 53 / 45 / 10,5 / %47 / 4 | 2 | 0-0 → A |
+| 2 Yavru ve kurtlar (34 sn) | 144 / 14 / %44 / 4 | 81 / 51 / 16,5 / %47 / 3 | 2 | A 2 - B 1 |
+| 3 Erzak çalındı (31 sn) | 75 / 11 / %38 / 1 | 34 / 20 / 11,4 / %40 / 1 | 1 | A 1 - B 0 |
+| 4 Ulak/mektup (25 sn) | 34 / 27 / %106 / 1 | 10 / 7 / 6,0 / %71 / 1 | 97 | A 1 (TikTok) - B 0 |
+| 5 Fırtına (23 sn) | 13 / 19 / %82 / 1 | 8 / 7 / 8,6 / %50 / 1 | 171 (ort. 4,9 sn) | oy yok → A |
+| 6 Kuyu (22 sn) | ~1.184 / 13 / %59 / 6, 9 yorum | 11 / 7 / 6,1 / %63 / 2 | 77 (açıklamasız) | A 2 - B 2 → B |
+| 7 Börte/av (23,6 sn) | Windsor'da henüz yok / 6 beğeni / 0 yorum | 10 / 5 / 2,4 / %100 / 1 | 125, 11 beğeni | oy yok → A |
+
+- Büyüme: YouTube abone 0 → 5, kanal toplam izlenme 518 (02.12) → 2.867 (05.12; büyük kısmı B6-B8). Instagram takipçi 0 → 15. TikTok takipçi 4, profil beğenisi 32. Toplam NÜFUS ≈ 24.
+- Beğeni (B1-7): YouTube 23, Instagram 13. Paylaşım ve kaydetme neredeyse sıfır (IG kaydetme toplam 2).
+- Yorum/oy: 7 bölümde kanal sahibi dışında toplam 9 oy yorumu geldi. 2 bölümde hiç oy çıkmadı. Oylama mekaniği henüz katılım üretmiyor.
+- Kitle tutma (Studio, 04.12; 22-23 sn'lik B6 ya da B7): izlemeye devam %46. 0-3 sn düz, 3-6 sn'de sert düşüş (~%60'a) oluyor. Bu aralık "X şıkkı seçildi" özetine denk geliyor.
+
+### Ne çalıştı, ne çalışmadı
+- EN İYİ KANCA (YouTube): B6, "Çölde su bulduk ama kuyu bizim değildi." İlk kelimeden somut kriz geliyor, 1. sn'de ikinci ekran yazısı var. Sonuç ~1,2 B izlenme ve kanalın en yüksek yorum sayısı. Shorts akışı ilk kez dağıtım verdi. Ders: belirsiz/gizemli imâ yerine kim, ne, ne tehlikede sorusu ilk 3 sn'de cevaplanmalı.
+- EN İYİ BÖLÜM (Instagram): B2, yavru/kurtlar. En yüksek izlenme (81) ve ort. süre (16,5 sn) bunda, ayrıca en fazla oy aldı. Duygusal ve somut bir tehlike var (hayvan + kurt). B3'ten sonra IG erişimi 5-7 kişiye düştü. IG dağıtımı fiilen durdu, yani sorun içerikten çok hesap düzeyinde.
+- TikTok: B5 (171) ve B7 (125) dağıtım aldı. Ort. izlenme 4,9 sn, tam izleme %2,6. Açıklamalı B7, açıklamasız B6'dan iyi gitti.
+- Çalışmayan: (1) 3-6 sn'deki önceki seçim özeti, bütün platformlarda çıkış noktası (B9'dan itibaren kaldırıldı). (2) Seçeneklerden sonra gelen sayaç cümlesi (B7'de kaldırıldı). (3) Uzun video: 46 → 22 sn arasında ortalama izleme hep 11-14 sn'de kaldı, yani kısalmak yüzdeyi artırdı. (4) "Kendi kendine yeten" bölüm olmaması: izleyicinin %98'i yeni, seriyi bilmiyor.
+- Kesin olmayanlar: B4-B5'in YouTube yüzdeleri (%106 / %82) 13-34 izlenmeden geliyor, anlamlı değil. B7 YouTube verisi henüz gelmedi. IG örnekleri 5-11 izlenme, yalnız ipucu sayılır.
+
+### KARAR SORUSU (toplantıda kullanıcıya)
+**Altay 60 bölümde mi kalsın, sezon mu eklensin, yoksa 60 Sol (Mars kolonisi) serisine mi geçilsin?**
+- (1) 60 bölümde kal: Hikâye ve sayaç mantığı hazır, B6'dan sonra YouTube'da ivme var. Ama 60 günlük günlük üretim yükü sürüyor ve katılım (oy) çok düşük.
+- (2) Sezon ekle (örn. 60 bölüm = Sezon 1, sonra Sezon 2): Kitle oluşursa aynı kanalda sürdürülür. Şu an 24 takipçiyle sezon kararı erken. Gün 30 civarında verilmesi daha sağlıklı.
+- (3) 60 Sol'a geç: Yeni kanal ve hesap gerekiyor, büyüme sıfırdan başlıyor. Altay yeni dağıtım almaya başlamışken bırakmak riskli. Paralel yürütmek günlük üretimi ikiye katlar.
+- Veriye göre öneri (karar kullanıcının): Altay'ı 60 bölüm hedefiyle sürdür, sezon ve 60 Sol kararını Gün 14 ve Gün 30 kontrollerine bağla. Örnek ölçüt: Gün 14'te YouTube ort. %50 üstü ve bölüm başına 5+ oy, Gün 30'da 100+ toplam takipçi. Ölçüt tutmazsa 60 Sol, Altay'ın öğrenilmiş kalıbıyla (açık kriz kancası, ≤22 sn, özetsiz giriş) başlatılabilir.
+- Kullanıcıya ayrıca sorulacaklar: Instagram dağıtımı düştü, IG için ayrı bir kanca/kapak denemesi yapılsın mı? Oy yerine (ya da yanında) yerleşik anket/çıkartma denensin mi?
+- Not: YouTube B7-B8 video verisi 11:00 TSİ'den sonra Windsor'da okunabilir. Toplantı sonrası tablo güncellenebilir.
