@@ -531,3 +531,9 @@ Kaynak ve tarih: Instagram = Windsor, 05.12 sabah (yorumlar ~16 saatlik önbelle
   - ademaksyy57 (B2, 18155525317552147) → 18120358817602831
   - iyiailedayisi (B3, 17958414159036467) → 18020179970976480
 - TikTok: yanıt aracı yok (Windsor tiktok_organic bağlı değil; Apify yalnız okur) → TikTok yorumlarına yanıt yazılmadı.
+
+## TikTok Windsor'a bağlandı (05.12 ~17:50)
+- Windsor tiktok_organic bağlı: yorumlar GÜNCEL ve ücretsiz okunuyor (comment_id, comment_video_id, comment_username, comment_text, comment_parent_id; tarih = video yayın tarihi). B8 testinde Apify ile birebir aynı 12 yorum + B7'de hafiz.exe.1 "b".
+- SABAH GÖREVİ İÇİN: TikTok oylarını ÖNCE Windsor tiktok_organic ile oku (ücretsiz); boşsa Apify. Instagram oyları Apify ile (Windsor IG önbellekli). TikTok takipçi/beğeni için de Windsor tiktok_organic total_followers_count / total_likes kullanılabilir (vidIQ kredisi gerekmez).
+- Windsor tiktok_organic reply_to_comment {video_id, comment_id, message} var.
+- KULLANICI KARARI (05.12): Instagram VE TikTok yorumlarına otomatik yanıt; görev "Altay Instagram ve TikTok yorumları" (trig_01B3MxdBTxntu8oEbv9SDkhh) her gün 12:35, 20:35, 23:35. Kayıt dosyası yorum_ig_tt.md. Sabah görevi artık Instagram/TikTok yanıt taslağı hazırlamak zorunda değil (8b) — bu görev yapıyor.
