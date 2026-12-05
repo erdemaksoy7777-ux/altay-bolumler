@@ -13,7 +13,14 @@ Biçim: tarih | platform | bölüm | yorum id | yazan | yorum | yanıt | yanıt 
 - 05.12 20:40 | TikTok | B8 | 7715567689159164679 | muhammed.emin.gs | "B" | "Dağ eteği dedin, dağ eteğine çıktık. Bozkırda her ses bir mızrak kadar değerli." | 7715860637254976277
 - 05.12 20:40 | TikTok | B8 | 7715562434064466706 | poyraz.mert.oyun | "A" | "Nehir kıyısı da akıllıca bir düşünceydi. Oylar dağı seçti; yeni ikilemde sözünü bekliyorum." | 7715856933231969032
 - 05.12 20:40 | TikTok | B8 | 7715538552998658837 | mustafa.gnlr | "A" | "Suyun yanında yurt isteyen bir yürek daha. Çoğunluk dağ dedi, ama senin oyun da obanın sesi 🐺" | 7715864676751393542
+- 05.12 23:35 | TikTok | B9 | 7715881837918290695 | muhammed.emin.gs | "A" | "Paylaşalım diyorsun; aç bir obada adalet, ekmek kadar değerli. Oyun deftere yazıldı." | 7715900908412568327
+- 05.12 23:35 | TikTok | B9 | 7715887156071924532 | yamant1965 | "yeni erzak bulana kadar kitle" | "Yeni erzak bulunana dek ambarı kapamak… Sabırla ayakta kalmayı seçen bir akıl bu 🐺" | 7715904333799785236
+- 05.12 23:35 | TikTok | B9 | 7715879480695735047 | poyraz.mert.oyun | "A" | "Sesin gür çıktı, yiğit. Kazan herkesin kazanı olsun diyorsun; oyun bir kez sayıldı." | 7715910389623472948
+- 05.12 23:35 | TikTok | B9 | 7715880564192035590 | userptwwqitqwm | "A" | "Halkın karnı birlikte doysun dedin. Bu kışta cömert yürekler gerek ⚔️" | 7715905945692472085
+- 05.12 23:35 | TikTok | B8 | 7715563321080120071 | macooffical | "B" | "Dağ eteği dedin, halk da öyle dedi. Yurtlarımız şimdi kayaların kalkanında." | 7715898702237877012
+- 05.12 23:35 | TikTok | B8 | 7715553433756156673 | hisarustu | "B" | "Adın gibi sağlam seçim: hisar gibi dağın dibine yerleştik. Oyun sayıldı ⚔️" | 7715906196150485781
 
 ## Atlananlar
 - 05.12 20:40 | Instagram | B8 | 18347801713287157 | efyatin5 | önceden yanıtlandı (05.12 ~17:45, yanıt id 18093131093516525)
 - 05.12 20:40 | TikTok | B8 | 7715570164737557256 | emirhaannn53 | "a" | hata (TikTok 40131 authentication failed; tekrar denenmedi)
+- 05.12 23:35 | TikTok | B9 | 7715879481244222216 | poyraz.mert.oyun | "AAA" | aynı kullanıcının ikinci oy yorumu; diğerine (…735047) yanıt verildi

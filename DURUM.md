@@ -545,3 +545,7 @@ Kaynak ve tarih: Instagram = Windsor, 05.12 sabah (yorumlar ~16 saatlik önbelle
 - B9 (bekleyen; A = paylaş, B = kilitle): TikTok A 0 – B 0 (video 7715836166829804820, henüz yorum yok), Instagram A 0 – B 1 (efyatin5). Toplam A 0 – B 1.
 - B8 (kapalı): TikTok A 4 – B 8, Instagram A 0 – B 1. Toplam A 4 – B 9 = kayıtlı sonuçla (B) aynı.
 - TikTok B9 video id: 7715836166829804820. Instagram B9 reel: https://www.instagram.com/reel/DgkjGdnPpy3/
+
+## Oy durumu (05.12 23:35, IG/TT yorum görevi)
+- B9 (bekleyen; A = paylaş, B = kilitle): TikTok A 3 – B 1 (A: muhammed.emin.gs, poyraz.mert.oyun, userptwwqitqwm; B: yamant1965 "yeni erzak bulana kadar kitle"), Instagram A 0 – B 1 (efyatin5). Toplam A 3 – B 2. (TikTok B9 Apify ile; Windsor önbelleği ~3 saat eski, B9 yorumu göstermedi.)
+- B8 (kapalı): TikTok A 4 – B 8, Instagram A 0 – B 1. Toplam A 4 – B 9 = kayıtlı sonuçla (B) aynı.
