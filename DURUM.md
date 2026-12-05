@@ -522,3 +522,4 @@ Kaynak ve tarih: Instagram = Windsor, 05.12 sabah (yorumlar ~16 saatlik önbelle
   - Maliyet: TikTok yorum başı 0,00125 $, Instagram 0,0026 $ (05.12 testi: 13+2 yorum ≈ 0,02 $). Ücretsiz Apify kotası içinde.
 - 05.12 testi: TikTok B8 Apify sonucu B 8 – A 4 (kullanıcının ekran görüntüleriyle birebir), Instagram B8 B 1 (efyatin5). Toplam B 9 – A 4.
 - Apify çalışmazsa: video üretmeden önce bildirimle kullanıcıdan TikTok/Instagram yorum ekran görüntüsü iste; oy kesinleşmeden render etme (ya da her iki şıkkın sesini hazırla, karar gelince render et).
+- 05.12 ~17:40: Kullanıcı eski A videosunu (YouTube 52RReR-Wlwk) Studio'dan kendisi sildi. B9'un geçerli YouTube videosu: hAg6O8R8GNY. (Silme kullanıcının işlemi; görevler hiçbir şey silmez.)
