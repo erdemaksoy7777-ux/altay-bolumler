@@ -11,6 +11,7 @@ Yanıt verilmeyen (spam, hakaret, siyaset/din, kanal sahibi) yorumlar: tarih | y
 02.12.2026 | Ugxtk9cgBtEWVNlA6vx4AaABAg | zaten yanıtı var (reply_count 1)
 02.12.2026 | Ugwss7cmokUawcn4SQl4AaABAg | zaten yanıtı var (reply_count 1)
 04.12.2026 | UgwEjSrEp9dXk0sdmth4AaABAg | zaten yanıtı var (reply_count 1)
+05.12.2026 | UgyKHH2yt_f0ziWBnil4AaABAg | kanal sahibi (B8 sabit yorum)
 
 ## Yanıtlar
 02.12.2026 | 8KfHrLPFPYk | UgxjTg0DjYayfhLPnAd4AaABAg | @rastbeef | b | Kampı korumayı seçtin; halkını önde tutan bir beyin seçimi. Oyun sayıldı, sağ ol. Kafile yolda, takipte kal. | UgxjTg0DjYayfhLPnAd4AaABAg.AdmptyhYqtpAdv_taAHYtn
