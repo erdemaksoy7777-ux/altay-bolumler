@@ -512,3 +512,13 @@ Kaynak ve tarih: Instagram = Windsor, 05.12 sabah (yorumlar ~16 saatlik önbelle
 - vidIQ (postId 801df40c-…): TikTok eski zamanlama iptal (fa2f18c4 cancelled), yeni B (23f0c60a) 18:00 zamanlandı. YouTube yeni B videosu hAg6O8R8GNY (https://www.youtube.com/watch?v=hAg6O8R8GNY) publishAt 18:00. İlk replaceScheduled denemesi "YouTube kept its video's publish time" dedi, ikinci deneme geçti; eski A videosu 52RReR-Wlwk'nin gizliye alınıp alınmadığı DOĞRULANAMADI → kullanıcı Studio'da 52RReR-Wlwk'yi Gizli + zamansız yapmalı (silme yok).
 - vidIQ bugün 1 YouTube yüklemesi kaldı.
 - DERS: Oy sayımı araçlara güvenemez (önbellek/kredi). Sabah görevinde oy kesinleşmeden render etme; kullanıcıdan ekran görüntüsü iste ya da veri tazeliğini (data_fetched_at, Metricool yorum sayısı) kontrol et.
+
+## KULLANICI KARARI (oy okuma, 05.12 ~17:35) – APIFY İLE YORUM OKUMA
+- Kullanıcı Apify'ı bağladı (bağlayıcı adı Apify_MCP; araç mcp__Apify_MCP__call-actor + get-dataset-items). Windsor (deneme planı, önbellek) ve Metricool (TikTok yorum sayısı eski) oy sayımında güvenilmez çıktı; vidIQ kredisi 0.
+- SABAH GÖREVİ ADIM 3 BUNDAN SONRA: oyları ÖNCE Apify ile oku; Windsor yalnız yedek.
+  - TikTok: actor clockworks/tiktok-comments-scraper, input {"postURLs":["<önceki bölümün TikTok video URL'si>"],"commentsPerPost":100,"maxRepliesPerComment":0}, callOptions maxTotalChargeUsd 0.3, waitSecs 45. Alanlar: uniqueId, text, createTimeISO. Kanal sahibi uniqueId 0danimparatorluk sayılmaz. TikTok video URL'si Metricool TKPO03 (brandId 8440712) ya da vidiq_social_post_status postUrl'den.
+  - Instagram: actor apify/instagram-comment-scraper, input {"directUrls":["<reel permalink>"],"resultsLimit":50,"includeNestedComments":false}, maxTotalChargeUsd 0.3. Alanlar ownerUsername, text, timestamp. Kanal sahibi 0danimptorluk sayılmaz. Permalink Windsor media_permalink'ten.
+  - YouTube: Windsor (yorum azsa yeterli).
+  - Maliyet: TikTok yorum başı 0,00125 $, Instagram 0,0026 $ (05.12 testi: 13+2 yorum ≈ 0,02 $). Ücretsiz Apify kotası içinde.
+- 05.12 testi: TikTok B8 Apify sonucu B 8 – A 4 (kullanıcının ekran görüntüleriyle birebir), Instagram B8 B 1 (efyatin5). Toplam B 9 – A 4.
+- Apify çalışmazsa: video üretmeden önce bildirimle kullanıcıdan TikTok/Instagram yorum ekran görüntüsü iste; oy kesinleşmeden render etme (ya da her iki şıkkın sesini hazırla, karar gelince render et).
