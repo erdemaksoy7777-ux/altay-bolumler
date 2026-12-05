@@ -555,3 +555,13 @@ Kaynak ve tarih: Instagram = Windsor, 05.12 sabah (yorumlar ~16 saatlik önbelle
 - YouTube: actor streamers/youtube-scraper, input {"startUrls":[{"url":"https://www.youtube.com/watch?v=<id>"},...],"maxResults":N}, maxTotalChargeUsd 0.05 → likes, viewCount, commentsCount, numberOfSubscribers. Test: B8 Jbi3N0002DA 4 beğeni / 867 izlenme; B9 hAg6O8R8GNY 3 beğeni / 927 izlenme (yayından ~5 saat sonra); abone 5.
 - TikTok: Windsor tiktok_organic (video_likes, total_likes, total_followers_count) güncel ve ücretsiz.
 - SABAH GÖREVİ: HAZİNE/NÜFUS için Windsor önbellekli/eksik gelirse bu Apify okumalarını kullan (tek çağrıda tüm bölümlerin URL'leri; ücret birkaç sent).
+
+## B9 ilk 8 saat (06.12 ~02:15) ve veri kaynak haritası
+- YouTube hAg6O8R8GNY: 927 izlenme, 3 beğeni, 0 yorum, abone 5 (Apify streamers/youtube-scraper). Ort. izlenme: YouTube Analytics 2-3 gün gecikmeli (Windsor youtube average_view_duration B8/B9 için henüz boş) → sabah görevi 2-3 gün sonra okur.
+- TikTok 7715836166829804820: 69 izlenme, 4 beğeni, 9 yorum, ort. 6,24 sn / 32 sn, tam izleme %4,3, yeni takipçi 0 (Windsor tiktok_organic, güncel). Hesap: 10 takipçi, 63 toplam beğeni.
+- Instagram DgkjGdnPpy3 (18123201656615303): 16 görüntülenme, ERİŞİM 6, ort. 11,9 sn, ilk 3 sn atlama %57, 1 beğeni (Windsor, 23:15 taze). Karşılaştırma B8: 219 görüntülenme, erişim 145, ort. 18,1 sn, atlama %39; B7: 132 / 106 / 6,2 sn / %68. Instagram takipçi 18.
+- B9 oyları (02:15): TikTok A 3 – B 1, Instagram B 1 → A 3 – B 2.
+- VERİ KAYNAK HARİTASI (kredisiz, tüm görevler):
+  - TikTok video/hesap metrikleri + yorumlar: Windsor tiktok_organic (güncel). Alanlar video_views_count, video_likes, video_comments, video_average_time_watched, video_full_watched_rate, video_new_followers, video_view_retention_second/percentage (saniye saniye tutma!), total_followers_count, total_likes.
+  - Instagram reel metrikleri + takipçi: Windsor instagram (media_views, media_reach, media_reel_avg_watch_time ms, media_reel_skip_rate, followers_count). Yorumlar Apify.
+  - YouTube anlık izlenme/beğeni/abone: Apify streamers/youtube-scraper. Ort. izlenme/kitle tutma: Windsor youtube (2-3 gün gecikme).
