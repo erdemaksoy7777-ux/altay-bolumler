@@ -502,3 +502,13 @@ Kaynak ve tarih: Instagram = Windsor, 05.12 sabah (yorumlar ~16 saatlik önbelle
 - TikTok: vidIQ'da zamanlandı, 2026-12-05T15:00Z (18:00 TSİ).
 - Instagram: ayrı görev 17:57.
 - Yeniden yükleme/yayınlama YOK.
+
+## Bölüm 9 – OY DÜZELTMESİ (05.12 ~17:15)
+- Kullanıcı ekran görüntüsüyle B8 oylarını gönderdi (araçların hiçbiri göstermiyordu: Windsor önbellek 17:10, deneme planı yenilemiyor; Metricool TikTok B8 yorum=1 gösteriyordu; vidIQ kredisi 0).
+  - TikTok B8: B 8 (ALİ, TY, scootermedia, wxw, zeppeli, £MIÑ €DIT, Maco, hisarustu) – A 4 (Zafer, Mustafa, 99+, LFLN POYRAZMERT).
+  - Instagram B8: B 1 (efyatin5: "susuzluk ölümden iyidir, karı kaynatıp su buluruz").
+  - SONUÇ B8 = B (dağ eteği) 9–4. Hikâye artık DAĞ ETEĞİ'nde devam ediyor (B10 ve sonrası buna göre).
+- Kullanıcı "B'ye çevir" seçti. bolum09.mp4 B sürümüyle değiştirildi (32,07 sn; gen09.py B '"KARDAN SU OLUR"'; render Q="?pop=24&gold=83&v=B" DURV=32.09). A sürümü bolum09/vA/ (silinmedi). Açıklamalar B'ye göre güncellendi.
+- vidIQ (postId 801df40c-…): TikTok eski zamanlama iptal (fa2f18c4 cancelled), yeni B (23f0c60a) 18:00 zamanlandı. YouTube yeni B videosu hAg6O8R8GNY (https://www.youtube.com/watch?v=hAg6O8R8GNY) publishAt 18:00. İlk replaceScheduled denemesi "YouTube kept its video's publish time" dedi, ikinci deneme geçti; eski A videosu 52RReR-Wlwk'nin gizliye alınıp alınmadığı DOĞRULANAMADI → kullanıcı Studio'da 52RReR-Wlwk'yi Gizli + zamansız yapmalı (silme yok).
+- vidIQ bugün 1 YouTube yüklemesi kaldı.
+- DERS: Oy sayımı araçlara güvenemez (önbellek/kredi). Sabah görevinde oy kesinleşmeden render etme; kullanıcıdan ekran görüntüsü iste ya da veri tazeliğini (data_fetched_at, Metricool yorum sayısı) kontrol et.
