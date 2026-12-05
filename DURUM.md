@@ -565,3 +565,7 @@ Kaynak ve tarih: Instagram = Windsor, 05.12 sabah (yorumlar ~16 saatlik önbelle
   - TikTok video/hesap metrikleri + yorumlar: Windsor tiktok_organic (güncel). Alanlar video_views_count, video_likes, video_comments, video_average_time_watched, video_full_watched_rate, video_new_followers, video_view_retention_second/percentage (saniye saniye tutma!), total_followers_count, total_likes.
   - Instagram reel metrikleri + takipçi: Windsor instagram (media_views, media_reach, media_reel_avg_watch_time ms, media_reel_skip_rate, followers_count). Yorumlar Apify.
   - YouTube anlık izlenme/beğeni/abone: Apify streamers/youtube-scraper. Ort. izlenme/kitle tutma: Windsor youtube (2-3 gün gecikme).
+- TikTok SANİYE SANİYE TUTMA (Windsor video_view_retention_second/percentage):
+  - B9: 0s %100 · 1s %73 · 2s %55 · 3s %46 · 4s %36 · 5s %30 · 6s %29 · 8s %23 · 10s %17 · 15s %11 · 20s %8 · 25s %5 · 30s %1.
+  - B8: 1s %51 · 2s %30 · 3s %22 · 5s %13 · 10s %6 · 20s %2.
+  - Yorum: B9 ilk 3 sn'de B8'den belirgin iyi (%46 vs %22) — kendi ses + "YURT VAR. ERZAK YOK!" kancası işe yarıyor. En büyük kayıp hâlâ 0-4 sn (%100→%36); 4-8 sn arası yatay (kart/sır yazısı tutuyor). Sabah görevi bu eğriyi her bölüm için okusun.
