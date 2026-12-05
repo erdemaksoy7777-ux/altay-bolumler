@@ -523,3 +523,11 @@ Kaynak ve tarih: Instagram = Windsor, 05.12 sabah (yorumlar ~16 saatlik önbelle
 - 05.12 testi: TikTok B8 Apify sonucu B 8 – A 4 (kullanıcının ekran görüntüleriyle birebir), Instagram B8 B 1 (efyatin5). Toplam B 9 – A 4.
 - Apify çalışmazsa: video üretmeden önce bildirimle kullanıcıdan TikTok/Instagram yorum ekran görüntüsü iste; oy kesinleşmeden render etme (ya da her iki şıkkın sesini hazırla, karar gelince render et).
 - 05.12 ~17:40: Kullanıcı eski A videosunu (YouTube 52RReR-Wlwk) Studio'dan kendisi sildi. B9'un geçerli YouTube videosu: hAg6O8R8GNY. (Silme kullanıcının işlemi; görevler hiçbir şey silmez.)
+
+## Yorum yanıtları yayınlandı (05.12 ~17:45, kullanıcı "yorumları yaz")
+- Instagram (Windsor reply_to_comment, hesap 17841450896670598):
+  - efyatin5 (B8, id 18347801713287157) → yanıt id 18093131093516525: "Karı kaynatıp su bulmak, işte gerçek bozkır aklı 🐺 Oyun sayıldı ve kazandı: yurtlar dağ eteğine kuruldu, senin sözün bugünkü bölümün ekranında! Takipte kal."
+  - 14.sezer (B2, 17965069841999700) → 17929529964443753
+  - ademaksyy57 (B2, 18155525317552147) → 18120358817602831
+  - iyiailedayisi (B3, 17958414159036467) → 18020179970976480
+- TikTok: yanıt aracı yok (Windsor tiktok_organic bağlı değil; Apify yalnız okur) → TikTok yorumlarına yanıt yazılmadı.
