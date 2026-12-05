@@ -1,6 +1,6 @@
 # Altay – proje durumu (her gün güncellenir)
 
-- Son hazırlanan bölüm: 8 (04.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor; 32 sn SÜRE DENEMESİ). Son yayınlanan: 7 (03.12). Önceki: Bölüm 5 (01.12), Bölüm 4 (30.11, yayınlandı). Önceki: Bölüm 3 (29.11). Önceki: Bölüm 2 (28.11). Bölüm 1: Instagram medya id 17998742472100586, YouTube video id 8PVLImXc_W0 (kullanıcı elle yükledi)
+- Son hazırlanan bölüm: 9 (05.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor; ilk kez kullanıcının sesi). Son yayınlanan: 8 (04.12). Önceki: 7 (03.12). Önceki: Bölüm 5 (01.12), Bölüm 4 (30.11, yayınlandı). Önceki: Bölüm 3 (29.11). Önceki: Bölüm 2 (28.11). Bölüm 1: Instagram medya id 17998742472100586, YouTube video id 8PVLImXc_W0 (kullanıcı elle yükledi)
 - Bölüm 1 oyu: A = kafile yürüsün, B = yavruyu bekleyelim. Sonuç: A 0 - B 0 (yalnızca kanal sahibinin soru yorumları vardı, sayılmadı) → kural gereği A
 - Bölüm 2 oyu sonucu: A = yavruyu kurtaralım (Instagram A 1 - B 0, kullanıcı 14.sezer; YouTube yorumları okunamadı)
 - BEKLEYEN OYLAMA (Bölüm 3): A = geçide girelim (yol kısa, pusu riski), B = uzun yoldan dolaş (pusu yok, açlık riski)
@@ -432,3 +432,59 @@ Kaynak ve tarih: Instagram = Windsor, 05.12 sabah (yorumlar ~16 saatlik önbelle
 - Veriye göre öneri (karar kullanıcının): Altay'ı 60 bölüm hedefiyle sürdür, sezon ve 60 Sol kararını Gün 14 ve Gün 30 kontrollerine bağla. Örnek ölçüt: Gün 14'te YouTube ort. %50 üstü ve bölüm başına 5+ oy, Gün 30'da 100+ toplam takipçi. Ölçüt tutmazsa 60 Sol, Altay'ın öğrenilmiş kalıbıyla (açık kriz kancası, ≤22 sn, özetsiz giriş) başlatılabilir.
 - Kullanıcıya ayrıca sorulacaklar: Instagram dağıtımı düştü, IG için ayrı bir kanca/kapak denemesi yapılsın mı? Oy yerine (ya da yanında) yerleşik anket/çıkartma denensin mi?
 - Not: YouTube B7-B8 video verisi 11:00 TSİ'den sonra Windsor'da okunabilir. Toplantı sonrası tablo güncellenebilir.
+
+## Süre denemesi (B8, 32 sn) – 05.12 ~11:00 değerlendirmesi
+| Ölçü | B6 (22 sn) | B7 (23,6 sn) | B8 (31,6 sn, deneme) |
+|---|---|---|---|
+| YouTube görüntüleme (ömür boyu, Windsor) | 1.251 (~3 gün) | 1.220 (~41 saat) | 868 (~17 saat) |
+| YouTube ilk ~16 saat | ~1,1 B (21 saat, Studio) | veri yok | 868 |
+| YouTube ort. izlenme sn / % | 13 sn / %59 (Studio) | Analytics'te henüz yok | Analytics'te henüz yok |
+| YouTube izlemeye devam | %39,4 (ilk saat) – engaged 518/1185 ≈ %44 | yok | yok |
+| YouTube beğeni / abone | 6 / +3 | 7 / ? | 4 / ? (kanal toplam 5, değişmedi) |
+| Instagram izlenme / ort. sn / ilk 3 sn atlama | 13 / 8,1 sn / %50 | 14 / 3,3 sn / %75 | 15 / 13,3 sn (%42) / %55 |
+| TikTok izlenme / beğeni / yorum (Metricool) | 77 / 3 / 1 | 126 / 11 / 1 | **17.336** / 8 / 1 |
+- TikTok ort. izlenme/tamamlama: Metricool alanları boş, vidIQ kredisi 0 → okunamadı.
+- Yorum: B8 TikTok'ta ilk kez geniş dağıtım aldı (17 bin; önceki en iyi 175). TikTok yalnız yüksek izlenme süresi/tamamlama gören videoyu genişletir → 32 sn'lik, çağrıdan sonra ~12 sn tırmanan gizemli hikâye TikTok'ta güçlü sinyal. Instagram ort. izlenme de en yüksek seviyeye çıktı (13,3 sn). YouTube'da ilk 17 saat 868 izlenme (B6'nın 21 saatlik 1,1 B'sinin altında, B7 ile yakın); ort. süre verisi 1-2 gün sonra gelecek. Beğeni dönüşümü düşük (17 bin TikTok izlenmeye 8 beğeni).
+- Tek seferlik veri, tek bölüm: kesin değil. B9 kural gereği standart 20-25 sn (25,4 sn) hazırlandı. Not: B9'da ses (kullanıcının kendi sesi) ve açılış (ayrı özet cümlesi yok) da değiştiği için B9 ile B8 karşılaştırması tek değişkenli değil.
+- ÖNERİ (kullanıcı kararı bekleniyor): "32 sn kalıcı olsun" – özellikle TikTok/IG sinyali güçlü; YouTube B8 ort. süresi gelince teyit edilsin.
+
+## Analiz (05.12)
+- Kaynaklar: Windsor Instagram (05.12), Windsor YouTube (11:00 sonrası; video bazında görüntüleme/beğeni; Analytics B7/B8 için henüz boş), Windsor YouTube kitle tutma eğrisi (B6 için İLK KEZ geldi), Metricool TikTok (B8 dahil). vidIQ kredisi 0, kullanılmadı.
+- B6 saniye saniye kitle tutma (Windsor audience_watch_ratio, 22 sn): 0-3,8 sn ~1,18→1,12 (tekrar izleme, düz) → 4,0-5,9 sn SERT DÜŞÜŞ 1,12→0,76 → 8,8 sn 0,61 → 11 sn 0,55 → 15 sn 0,42 → 22 sn 0,16. Kayıp B6'da 4-6 sn = "A/B şıkkı seçildi" özet cümlesi; kullanıcının 04.12 Studio bulgusunu doğruluyor.
+- Tahmini kayıp (B7/B8): eğri yok, TAHMİN. B8'de özet 3,9-6,6 sn'deydi; aynı düşüş beklenir. IG B8 ort. 13,3 sn = çağrı/"takip et" sonrası hikâyenin başı.
+- Değişiklik (B9): (1) ayrı özet cümlesi kaldırıldı (kullanıcı kuralı): önceki seçim kriz cümlesine gömüldü ("İlk yurtları nehir kıyısına diktik, ama…"); A/B kartı 4,67 sn'ye geldi (B8 6,95). (2) Çağrı 12,8 sn (B8 14,2); kancadan sonra boşluk yok, ikinci hikâye cümlesi ("Karda Börte bile av bulamıyor") süreye sığmadığı için çıkarıldı.
+- Önceki değişiklik (B8: tek cümlelik çağrı+abone, uzun gizemli kapanış): TikTok'ta çok güçlü (17 bin), IG ort. süre 3,3 → 13,3 sn; YouTube nötr/biraz düşük (veri eksik).
+
+## Bölüm 9 (05.12)
+- Bölüm 8 oyu: OY YOK (YouTube Jbi3N0002DA: yalnız @DrakenoxMC "İlk" – oy değil – ve kanal sahibinin sabit yorumu; Instagram'da yalnız kanal sahibi; TikTok B8 7715464642918763796'da 1 yorum var ama kredisiz okunamadı) → kural gereği A = nehir kıyısı. Videoda "oy çıkmadı" denmedi; açıklamada belirtildi. Gerekçeli yorum yok → izleyici gerekçesi gösterilmedi (gerekçe: yok, sahibi: yok).
+- Sayaçlar: NÜFUS 24 (IG 15 + YT 5 + TikTok 4). HAZİNE 83 (IG 15 + YT 28 + TikTok 40). YT abone Windsor subscriber_count + vidiq_user_channels (5). YT beğeni Windsor video_like_count: B1 4, B2 4, B3 1, B4 1, B5 1, B6 6, B7 7, B8 4 = 28. IG beğeni 4+3+1+1+1+2+1+2 = 15. TikTok beğeni Metricool video bazında 2+1+2+7+6+3+11+8 = 40. VARSAYIM: TikTok takipçi 4 = 04.12 kullanıcı TikTok Studio verisi (vidIQ kredisi 0; B8'in 17 bin izlenmesiyle artmış olabilir).
+- Plan (Claude Docs): B9 "İlk yurtlar – kuruluş başlar, kışlık hazırlık"; kanca "İlk yurt dikildi, kış ise kapıda.", bitiş "Gece biri erzağa el uzattı."
+- Kanca seçenekleri (yt-script, puan /10: açıklık 3 + tehlike 3 + somutluk 2 + ≤3 sn 2): (1) "İlk yurtları nehir kıyısına diktik, ama kış bastırdı ve erzak tükeniyor." 9 ← SEÇİLDİ (stakes; önceki seçim olay olarak içinde); (2) "Yurt kurduk, ama ilk kış gecesi halkımı aç bırakabilir." 8 (the-warning); (3) "Karlar yolları kapadı, ambarda birkaç çuval kaldı." 8 (önceki seçimi içermiyor); (4) "Kış bastırdı, erzak on gün yeter." 7,5 (sayı uydurma); (5) "İlk yurt dikildi, kış ise kapıda." 6,5 (plan; somut tehlike zayıf). hookscore.py İngilizce olduğu için kullanılmadı.
+- Senaryo (46 kelime): "İlk yurtları nehir kıyısına diktik, ama kış bastırdı ve erzak tükeniyor. A: Erzağı paylaşalım, herkes doyar ama çabuk biter. B: Erzağı kilitleyelim, uzun yeter ama halk kızar. A mı, B mi? Yorumlara yaz, takip et. O gece ambarın kapısı aralıktı. Biri erzağımıza el uzatmıştı. Ayak izleri, obanın içine gidiyordu."
+- Ses: KULLANICININ SESİ (Cartesia klon 072a92f5-…, sonic-3.5, speed 0.9, duygu etiketleri scared/neutral/excited/scared). "B." harfi sonraki kelimeye yapıştığı için ayrı sentezlendi (pB_harf.wav) ve 0,25 sn es eklendi; "Ve izler" transkriptte "Meizler" çıktığı için son cümle "Ayak izleri, obanın içine gidiyordu." olarak ayrı sentezlendi. Parçalar: p1A/p1B_ham (oya göre), p2_ham (A şıkkı), pB_harf + pB_ham, p3_ham (çağrı + gece), p4_ham. Pitch/yankı yok.
+- MERAK SÖZÜ: B7'deki "Börte'nin av sırrı" ekranda cevaplandı: "BÖRTE'NİN SIRRI: RÜZGÂRA KARŞI YAKLAŞIR" (4,6-7,6 sn). Cevaplanmamış başka soru: B8 "Kurt başlı mühür kimin? / Biri bizi bu vadilere çekti" (B4 mektubundaki isim de açıklanmadı) – sonraki bölümlerde cevaplanmalı.
+- Açık merak sorusu (B9): "ERZAĞI KİM ÇALDI?" (son karede; izler obanın içine gidiyor → hırsız içimizden). B10'da cevaplanacak (plan B10: mavi tuğ, beylik adı).
+- Ekran: kriz yazısı "YURT VAR." / "ERZAK YOK!" (1,0 sn); yeni izleyici şeridi 0-3,6 sn "OYLARINLA YÖNETİLEN BOZKIR HALKI · BÖLÜM 9/60"; "A ŞIKKI SEÇİLDİ" küçük etiket 3,0-4,6 sn; kart 4,67 sn; "ABONE OL" rozeti 15,3-17,5 sn; "YURDA 24 CAN KATILDI" kartta; son kare 23,2-25,4 "ERZAĞI / KİM ÇALDI?" + "CEVABI YARIN · GÜN 10" + küçük "Takip et · Abone = can · Beğeni = altın".
+- Zaman çizelgesi (CUT): 0 hook9 (Altay yakın plan, tipi, nehir kıyısında yurtlar) · 2,3 ambar9 (son çuvallar) · 4,67 kart + shareA (ateş başında paylaşım) · 6,57 emptyA (boş çuvallar) · 8,61 lockB (kilitli ambar, nöbetçi) · 10,7 angryB (kızgın halk) · 12,77 call9 (anlatım "A mı, B mi" 12,82) · 14,37 split9 (A|B) · 16,52 door9 (gece, ambar kapısı aralık; O GECE… / AMBAR AÇIK!) · 18,72 hand9 (çuvala uzanan el; BİRİ / ERZAĞI ÇALDI!) · 20,82 tracks9 (ayak izleri obaya; İZLER İÇERİ / GİDİYOR!) · 21,97 face9 · 23,22-25,42 end9. Son 10 sn'de 5 kesme.
+- Dosya: bolum09/bolum09.mp4 (25,4 sn, -14,2 LUFS, aac, 1080x1920, 30 fps); ses bolum09/ses.wav (= ses_mix.wav; eşli ses_es.wav); sahne kaynak/scene09.html + kaynak/b09.js (kaynak/gen09.py A '' ile üretilir; 2. argüman izleyici gerekçesi); render: SCENE=scene09.html Q="?pop=24&gold=83&v=A" DURV=25.42 python3 render.py video çıktı.mp4; es kaynak/es09.py A; müzik kaynak/ses_efekt09.py (3. argüman kaynak/sfx09.json.js); küçük resim kaynak/thumb09.py.
+- BEKLEYEN OYLAMA (Bölüm 9): A = erzağı paylaşalım (herkes doyar, çabuk biter), B = erzağı kilitleyelim (uzun yeter, halk kızar).
+- Hikâye: yurt nehir kıyısına kuruldu; kış bastırdı, erzak tükeniyor; Börte'nin sırrı: rüzgâra karşı yaklaşır; gece ambarın kapısı aralık kaldı, biri erzağı çaldı, ayak izleri obanın içine gidiyor (hırsız içeriden).
+- Bölüm 10 notu (plan, SABİT bölüm): "Mavi tuğ dikilir, beylik adı ilan edilir"; kanca "Bugün mavi tuğ dikiliyor, beyliğimizin adını söylüyorum.", bitiş "Ve bu ad, bir düşmanı uyandırdı." Merak cevabı: erzağı kimin çaldığı (ekran yazısı ya da hikâye cümlesine gömülü).
+- Başlık (yt-package, 10 aday, title.py; seçilen 100/100 küçük resimle): "İlk Yurt, İlk Hırsız | Altay GÜN 9/60 #Shorts" (45 karakter). Küçük resim yazısı: "KİM / ÇALDI?" (başlığı tekrarlamaz, 2 kelime; çuvala uzanan el).
+- YouTube etiketleri (yt-seo, taslağa eklendi): altay, türk tarihi, türk tarihi hikaye, bozkır, göçebe türkler, 1206, interaktif hikaye, oylamalı hikaye, strateji, türkler, kış yurdu, erzak, bozkır hikayesi, kısa hikaye. Hedef sorgular: "türk tarihi hikaye", "göçebe türkler kış", "bozkır hikayesi".
+
+## Bölüm 9 taslak durumu (05.12 ~11:10)
+- vidIQ postId 801df40c-feef-4a47-b51d-7121f575d05b (rev e9b2cd28), uploadId edd75f43-5e8a-46de-9efc-5bf48bd61a16, YouTube publicationId 3a8e26d1-93b9-4159-aaca-bc0ee2f29b4b. HENÜZ YAYINLANMADI/ZAMANLANMADI.
+- YouTube: public, 18:00 (+03:00), başlık "İlk Yurt, İlk Hırsız | Altay GÜN 9/60 #Shorts", metin = aciklama.txt, etiketler eklendi; draft_get ile metin dolu doğrulandı.
+- TikTok "refused": yalnız Müzik Kullanım Onayı eksik; refused hedef taslakta saklanmıyor. "Paylaş" gelince draft_update ile TikTok'a TAM ayarlar (PUBLIC_TO_EVERYONE, allowComment true, isAiGenerated true, musicUsageConfirmed true) + text (tiktok_aciklama.txt) + publishAt 2026-12-05T18:00:00+03:00, YouTube'a publishAt + text yeniden (İKİ hedefe publishAt); draft_get ile iki metni doğrula → publish.
+- Kopya kontrolü (social_post_list 03-07.12): B9 yok. Videoyu yeniden yükleme / ikinci taslak açma.
+
+## Sabit yorum (Bölüm 9, kullanıcı 18:00'de elle yazıp sabitler)
+- YouTube: 🐺 Sence aç bir kışta erzak paylaşılır mı, kilitlenir mi? A: Paylaşalım, herkes doyar ama çabuk biter · B: Kilitleyelim, uzun yeter ama halk kızar. Tek harf yaz, yarını oylar belirler.
+- TikTok: 🐺 A mı B mi? Erzak paylaşılsın mı, kilitlensin mi? Tek harf yaz, yarın kazanan şık oynanacak! Önceki 8 bölüm profilde 👆
+
+## Yorum yanıt taslakları (05.12) – YAYINLANMADI
+- Ayrım (yt-comment): soru 0, düzeltme 0, övgü/oy 3, yem 0. TikTok yorumları okunamadı (vidIQ kredisi 0; B8'de 1 yorum var). Instagram'da son 7 günde kanal sahibi dışında yorum yok; eski, hâlâ yanıtsız oy yorumları (önceki taslaklar onaylanmadı, güncellendi):
+1. Instagram | 14.sezer | "A" (B2) | id 17965069841999700 → "Senin oyunla yavruyu kurtarmıştık. Şimdi yurt kuruldu ama erzak azaldı: paylaşalım mı, kilitleyelim mi? Oyunu bekliyorum."
+2. Instagram | ademaksyy57 | "A" (B2) | id 18155525317552147 → "Yavru senin A'nla kurtuldu. 9. günde ambara biri girdi ve izler obanın içine gidiyor. Erzağı sen olsan ne yapardın?"
+3. Instagram | iyiailedayisi | "A" (B3) | id 17958414159036467 → "Geçide senin oyunla girmiştik. Şimdi ilk yurtlar dikildi, ama kış sert: erzak paylaşılsın mı, kilitlensin mi?"
