@@ -549,3 +549,9 @@ Kaynak ve tarih: Instagram = Windsor, 05.12 sabah (yorumlar ~16 saatlik önbelle
 ## Oy durumu (05.12 23:35, IG/TT yorum görevi)
 - B9 (bekleyen; A = paylaş, B = kilitle): TikTok A 3 – B 1 (A: muhammed.emin.gs, poyraz.mert.oyun, userptwwqitqwm; B: yamant1965 "yeni erzak bulana kadar kitle"), Instagram A 0 – B 1 (efyatin5). Toplam A 3 – B 2. (TikTok B9 Apify ile; Windsor önbelleği ~3 saat eski, B9 yorumu göstermedi.)
 - B8 (kapalı): TikTok A 4 – B 8, Instagram A 0 – B 1. Toplam A 4 – B 9 = kayıtlı sonuçla (B) aynı.
+
+## Beğeni/izlenme okuma Apify ile (06.12 ~02:10 test)
+- Instagram: actor apify/instagram-scraper, input {"directUrls":["<reel url>",...],"resultsType":"posts","resultsLimit":1}, maxTotalChargeUsd 0.05 → likesCount, commentsCount, videoPlayCount. Test B8 (Dgh-N_CgZ3Q): 5 beğeni, 1 yorum, 318 oynatma.
+- YouTube: actor streamers/youtube-scraper, input {"startUrls":[{"url":"https://www.youtube.com/watch?v=<id>"},...],"maxResults":N}, maxTotalChargeUsd 0.05 → likes, viewCount, commentsCount, numberOfSubscribers. Test: B8 Jbi3N0002DA 4 beğeni / 867 izlenme; B9 hAg6O8R8GNY 3 beğeni / 927 izlenme (yayından ~5 saat sonra); abone 5.
+- TikTok: Windsor tiktok_organic (video_likes, total_likes, total_followers_count) güncel ve ücretsiz.
+- SABAH GÖREVİ: HAZİNE/NÜFUS için Windsor önbellekli/eksik gelirse bu Apify okumalarını kullan (tek çağrıda tüm bölümlerin URL'leri; ücret birkaç sent).
