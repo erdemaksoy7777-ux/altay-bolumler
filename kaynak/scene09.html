@@ -1144,8 +1144,21 @@ function face9(t,u){
   ctx.fillStyle='rgba(10,20,60,.25)';ctx.fillRect(0,0,W,H);snow(t,200,-260,.9);
 }
 function end9(t,u){zoom(1.05,1100,()=>{campBG(t,true);for(const g of [[200,1250,.8],[540,1220,.9],[880,1250,.8]])ger(g[0],g[1],g[2],0);fire(540,1350,.9,t,1);});ctx.fillStyle='rgba(10,8,30,.45)';ctx.fillRect(0,0,W,H);snow(t,90,-50,.6);}
+function borte9(t,u){
+  zoom(1.1+.12*easeOut(u),1200,()=>{winterSky(t,1250,true);snowG(t,1250,true);fire(880,1450,1.4,t,1);
+    ctx.save();ctx.translate(540,1300);ctx.rotate(.12*easeOut(u));ctx.translate(-540,-1300);borte(540,1250,1.15,t,false,0);ctx.restore();
+    for(let i=0;i<6;i++)foot(200+i*130,1800-(i%2)*30,1.6,1);});
+  ctx.fillStyle='rgba(10,20,70,.28)';ctx.fillRect(0,0,W,H);snow(t,160,-140,.8);
+}
+function borte9b(t,u){zoom(1.45+.15*u,1000,()=>borte9(t,.8+.2*u));ctx.fillStyle='rgba(230,240,255,'+(.08*(1-u))+')';ctx.fillRect(0,0,W,H);}
+function crowd9(t,u){
+  zoom(1.05+.12*easeOut(u),1300,()=>{campBG(t,true);ger(220,1180,.8,0);ger(860,1170,.85,0);fire(540,1420,1.8,t,1);
+    for(let i=0;i<9;i++){const a=i/9*Math.PI*2+.4,x=540+Math.cos(a)*360,y=1430+Math.sin(a)*110,s=2.0+(Math.sin(a)+1)*.35;
+      person(x,y+40,s,'#141626','#0a0b14',t*2+i,x<540?1:-1,null);eyes(x,y+40-76*s,s*.35,.7+.3*Math.sin(t*5+i),'#ffcf6a');}
+  });ctx.fillStyle='rgba(140,20,10,.22)';ctx.fillRect(0,0,W,H);snow(t,100,-60,.6);
+}
 let WORDS=[],TIM={},CUT=[],FN=[],DUR_ALL=22;
-const FNS={hook9,ambar9,shareA,emptyA,lockB,angryB,call9,split9,door9,hand9,tracks9,face9,end9};
+const FNS={borte9,borte9b,crowd9,hook9,ambar9,shareA,emptyA,lockB,angryB,call9,split9,door9,hand9,tracks9,face9,end9};
 function setup(d){WORDS=d.words;TIM=d.tim;DUR_ALL=d.dur;CUT=d.cut;FN=d.fn.map(n=>FNS[n]);}
 const CHs=()=>{const ch=[];let cur=[],len=0;WORDS.forEach((w,i)=>{const prev=cur.length?WORDS[cur[cur.length-1]][0]:'';
   if(cur.length&&(len+1+w[0].length>20||cur.length>=3||/[.,:;?!]$/.test(prev))){ch.push(cur);cur=[];len=0;}cur.push(i);len+=w[0].length+1;});ch.push(cur);return ch;};
@@ -1187,7 +1200,7 @@ function draw(T){
   let i=CUT.length-1;while(T<CUT[i])i--;
   const a0=CUT[i],a1=i+1<CUT.length?CUT[i+1]:DUR_ALL,fn=FN[i],u=seg(T,a0,a1);
   const punch=1.025+.07*(1-easeOut(seg(T,a0,a0+.3)));
-  const sk=fn===hook9?14*(1-.5*seg(T,0,2)):(fn===angryB?6:(fn===hand9?7*(1-u):(fn===door9?4:0)));
+  const sk=fn===hook9?14*(1-.5*seg(T,0,2)):(fn===angryB||fn===crowd9?6:(fn===hand9?7*(1-u):(fn===door9||fn===borte9b?4:0)));
   ctx.save();ctx.translate(540+Math.sin(T*83)*sk,960+Math.cos(T*97)*sk);ctx.scale(punch,punch);ctx.translate(-540,-960);
   const low=T>=TIM.card&&fn!==end9;if(low){ctx.fillStyle='#17161f';ctx.fillRect(-80,1500,W+160,500);ctx.translate(0,-270);}
   fn(T,u);ctx.restore();
