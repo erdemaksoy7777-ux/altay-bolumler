@@ -495,3 +495,10 @@ Kaynak ve tarih: Instagram = Windsor, 05.12 sabah (yorumlar ~16 saatlik önbelle
 - Bölüm 9 da 32 sn'ye uzatıldı: çağrı sonrası iki cümle eklendi ("Börte, karda izlere eğildi ve yüzü bembeyaz oldu." scared; "Yani hırsız, aramızdaydı." angry). Yeni sahneler borte9, borte9b, crowd9. Son kare "HIRSIZ / KİM?" + "CEVABI YARIN · GÜN 10". Açık merak sorusu (B9) güncel: "HIRSIZ KİM?" (hırsız obanın içinden).
 - Yeni dosya: bolum09/bolum09.mp4 32,1 sn, -14,2 LUFS (25,4 sn'lik önceki sürüm bolum09/v25/). DURV=32.13; CUT: 0 hook9 · 2,3 ambar9 · 4,67 shareA · 6,57 emptyA · 8,61 lockB · 10,7 angryB · 12,77 call9 · 14,37 split9 · 16,52 door9 · 18,72 hand9 · 20,87 borte9 · 23,37 borte9b · 24,85 tracks9 · 27,68 crowd9 · 28,98 face9 · 30,03-32,13 end9.
 - vidIQ taslağı (postId 801df40c-…, rev 01acdc57) yeni videoyla güncellendi (uploadId a2dfe2d6-2eeb-4b00-9689-93ee388d0d71); YouTube publishAt 18:00 yeniden verildi. Hâlâ YAYINLANMADI; "paylaş" bekleniyor.
+
+## Bölüm 9 yayın (05.12)
+- Kullanıcı "Paylaş" dedi. Kopya kontrolü temiz. draft_update: iki hedefe publishAt 2026-12-05T18:00:00+03:00, metinler dosyalardan yeniden; TikTok tam ayarlar (PUBLIC_TO_EVERYONE, yorum açık, isAiGenerated, musicUsageConfirmed true). Publish öncesi draft_get: iki metin dolu. postId 801df40c-feef-4a47-b51d-7121f575d05b, rev 840f8c8a-91af9038. Video 32 sn (uploadId a2dfe2d6-…).
+- YouTube: yüklendi, video id 52RReR-Wlwk (https://www.youtube.com/watch?v=52RReR-Wlwk), publishAt 18:00 ile (update yanıtı 18:00; durum kaydı scheduledFor null – bilinen görüntü farkı). Studio'da "Zamanlandı 18:00" teyidi kullanıcıda.
+- TikTok: vidIQ'da zamanlandı, 2026-12-05T15:00Z (18:00 TSİ).
+- Instagram: ayrı görev 17:57.
+- Yeniden yükleme/yayınlama YOK.
