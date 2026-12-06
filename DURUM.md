@@ -608,3 +608,8 @@ Kaynak ve tarih: Instagram = Windsor, 05.12 sabah (yorumlar ~16 saatlik önbelle
 
 ## Bölüm 10 Instagram (06.12)
 - bölüm 10 Instagram'da yayınlandı, medya id 18122775049967815 (ilk yorum id 18121052087272315). Tekrar yayınlama.
+
+## Oy durumu (06.12 20:40 TSİ, IG/TT yorum görevi)
+- B10 (bekleyen; A = affet, B = cezalandır): TikTok A 1 – B 0, Instagram A 0 – B 0. Toplam A 1 – B 0.
+- B9 (kapalı): TikTok A 3 – B 1, Instagram A 0 – B 1. Toplam A 3 – B 2 = kayıtlı sonuçla (A) aynı.
+- 1 TikTok yanıtı gönderildi (hafiz.exe.1). Windsor TikTok önbellekten (force_refresh planda yok), Apify Instagram taze (~0,01 USD).

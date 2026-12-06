@@ -19,9 +19,11 @@ Biçim: tarih | platform | bölüm | yorum id | yazan | yorum | yanıt | yanıt 
 - 05.12 23:35 | TikTok | B9 | 7715880564192035590 | userptwwqitqwm | "A" | "Halkın karnı birlikte doysun dedin. Bu kışta cömert yürekler gerek ⚔️" | 7715905945692472085
 - 05.12 23:35 | TikTok | B8 | 7715563321080120071 | macooffical | "B" | "Dağ eteği dedin, halk da öyle dedi. Yurtlarımız şimdi kayaların kalkanında." | 7715898702237877012
 - 05.12 23:35 | TikTok | B8 | 7715553433756156673 | hisarustu | "B" | "Adın gibi sağlam seçim: hisar gibi dağın dibine yerleştik. Oyun sayıldı ⚔️" | 7715906196150485781
+- 06.12 20:40 | TikTok | B10 | 7716231024527229702 | hafiz.exe.1 | "a" | "Affetmeyi seçtin, hafız. Aç bir babanın yükünü tartmak kolay değil; sesin obanın defterine yazıldı 🐺" | 7716230539783045909
 
 ## Atlananlar
 - 05.12 20:40 | Instagram | B8 | 18347801713287157 | efyatin5 | önceden yanıtlandı (05.12 ~17:45, yanıt id 18093131093516525)
 - 05.12 20:40 | TikTok | B8 | 7715570164737557256 | emirhaannn53 | "a" | hata (TikTok 40131 authentication failed; tekrar denenmedi)
 - 05.12 23:35 | TikTok | B9 | 7715879481244222216 | poyraz.mert.oyun | "AAA" | aynı kullanıcının ikinci oy yorumu; diğerine (…735047) yanıt verildi
 - 06.12 12:40 | çalıştırma notu | B8-B9 | yeni üst düzey yorum yok; Windsor TikTok (09:35 UTC) ve Apify Instagram okundu, tümü daha önce yanıtlı/kanal sahibi; yanıt gönderilmedi
+- 06.12 20:40 | çalıştırma notu | B9-B10 | Instagram: yeni üst düzey yorum yok (B10 yalnız kanal sahibi, B9 efyatin5 önceden yanıtlı); TikTok: 1 yeni oy yanıtlandı
