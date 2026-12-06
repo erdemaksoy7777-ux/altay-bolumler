@@ -613,3 +613,8 @@ Kaynak ve tarih: Instagram = Windsor, 05.12 sabah (yorumlar ~16 saatlik önbelle
 - B10 (bekleyen; A = affet, B = cezalandır): TikTok A 1 – B 0, Instagram A 0 – B 0. Toplam A 1 – B 0.
 - B9 (kapalı): TikTok A 3 – B 1, Instagram A 0 – B 1. Toplam A 3 – B 2 = kayıtlı sonuçla (A) aynı.
 - 1 TikTok yanıtı gönderildi (hafiz.exe.1). Windsor TikTok önbellekten (force_refresh planda yok), Apify Instagram taze (~0,01 USD).
+
+## Oy durumu (06.12 23:40 TSİ, IG/TT yorum görevi)
+- B10 (bekleyen; A = affet, B = cezalandır): TikTok A 1 – B 0, Instagram A 0 – B 0. Toplam A 1 – B 0 (yeni yorum yok).
+- B9 (kapalı): TikTok A 3 – B 1, Instagram A 0 – B 1. Toplam A 3 – B 2 = kayıtlı sonuçla (A) aynı.
+- Yanıt gönderilmedi. Apify TikTok + Instagram taze (~0,03 USD).

@@ -27,3 +27,4 @@ Biçim: tarih | platform | bölüm | yorum id | yazan | yorum | yanıt | yanıt 
 - 05.12 23:35 | TikTok | B9 | 7715879481244222216 | poyraz.mert.oyun | "AAA" | aynı kullanıcının ikinci oy yorumu; diğerine (…735047) yanıt verildi
 - 06.12 12:40 | çalıştırma notu | B8-B9 | yeni üst düzey yorum yok; Windsor TikTok (09:35 UTC) ve Apify Instagram okundu, tümü daha önce yanıtlı/kanal sahibi; yanıt gönderilmedi
 - 06.12 20:40 | çalıştırma notu | B9-B10 | Instagram: yeni üst düzey yorum yok (B10 yalnız kanal sahibi, B9 efyatin5 önceden yanıtlı); TikTok: 1 yeni oy yanıtlandı
+- 06.12 23:40 | çalıştırma notu | B9-B10 | yeni yorum yok; TikTok Apify taze (6 yorum, tümü önceden bilinen/yanıtlı), Instagram Apify taze (yalnız kanal sahibi + efyatin5 yanıtlı); yanıt gönderilmedi
