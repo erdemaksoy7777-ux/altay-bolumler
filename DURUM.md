@@ -600,3 +600,8 @@ Kaynak ve tarih: Instagram = Windsor, 05.12 sabah (yorumlar ~16 saatlik önbelle
 
 ## Yorum yanıt taslakları (06.12)
 - Instagram/TikTok yanıtlarını "Altay Instagram ve TikTok yorumları" görevi otomatik yazıyor; bu görev taslak hazırlamadı. Yeni oy yorumları: yorum_ig_tt.md'de.
+
+## Oy durumu (06.12 12:40 TSİ, IG/TT yorum görevi)
+- B9 (bekleyen; A = paylaş, B = kilitle): TikTok A 3 – B 1, Instagram A 0 – B 1. Toplam A 3 – B 2 (yeni yorum yok; Windsor TikTok taze 09:35 UTC + Apify Instagram, ~0,01 USD).
+- B8 (kapalı): TikTok A 4 – B 8, Instagram A 0 – B 1. Toplam A 4 – B 9 = kayıtlı sonuçla (B) aynı.
+- Bu çalıştırmada yanıt gönderilmedi (yanıtsız yeni üst düzey yorum yok).

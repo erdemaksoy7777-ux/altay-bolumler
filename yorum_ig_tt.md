@@ -24,3 +24,4 @@ Biçim: tarih | platform | bölüm | yorum id | yazan | yorum | yanıt | yanıt 
 - 05.12 20:40 | Instagram | B8 | 18347801713287157 | efyatin5 | önceden yanıtlandı (05.12 ~17:45, yanıt id 18093131093516525)
 - 05.12 20:40 | TikTok | B8 | 7715570164737557256 | emirhaannn53 | "a" | hata (TikTok 40131 authentication failed; tekrar denenmedi)
 - 05.12 23:35 | TikTok | B9 | 7715879481244222216 | poyraz.mert.oyun | "AAA" | aynı kullanıcının ikinci oy yorumu; diğerine (…735047) yanıt verildi
+- 06.12 12:40 | çalıştırma notu | B8-B9 | yeni üst düzey yorum yok; Windsor TikTok (09:35 UTC) ve Apify Instagram okundu, tümü daha önce yanıtlı/kanal sahibi; yanıt gönderilmedi
