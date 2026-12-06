@@ -605,3 +605,6 @@ Kaynak ve tarih: Instagram = Windsor, 05.12 sabah (yorumlar ~16 saatlik önbelle
 - B9 (bekleyen; A = paylaş, B = kilitle): TikTok A 3 – B 1, Instagram A 0 – B 1. Toplam A 3 – B 2 (yeni yorum yok; Windsor TikTok taze 09:35 UTC + Apify Instagram, ~0,01 USD).
 - B8 (kapalı): TikTok A 4 – B 8, Instagram A 0 – B 1. Toplam A 4 – B 9 = kayıtlı sonuçla (B) aynı.
 - Bu çalıştırmada yanıt gönderilmedi (yanıtsız yeni üst düzey yorum yok).
+
+## Bölüm 10 Instagram (06.12)
+- bölüm 10 Instagram'da yayınlandı, medya id 18122775049967815 (ilk yorum id 18121052087272315). Tekrar yayınlama.
