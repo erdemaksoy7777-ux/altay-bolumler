@@ -689,3 +689,7 @@ Maliyet: günlük hazırlık görevi aynı üretim hattını kullanır, ek saat 
 
 ## Bölüm 11 Instagram (07.12)
 - bölüm 11 Instagram'da yayınlandı, medya id 18175041493464844 (ilk yorum id 17922769839521560). Tekrar yayınlama.
+
+## Bölüm 11 YouTube + TikTok yayını (07.12)
+- Kullanıcı "Paylaş" dedi (18:00 geçtiği için hemen yayınlandı). postId e3b06dbe-8609-4bb0-ad5c-4eeea57e588f.
+- YouTube: https://www.youtube.com/watch?v=JQ2WH48bRy0 · TikTok: https://www.tiktok.com/@0danimparatorluk/video/7716578569081638164 (vidIQ: teslim edildi; herkese açık görünürlüğü ayrıca doğrulanmadı). Tekrar yayınlama.
