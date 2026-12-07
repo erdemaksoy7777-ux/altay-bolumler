@@ -698,3 +698,8 @@ Maliyet: günlük hazırlık görevi aynı üretim hattını kullanır, ek saat 
 - B11 (bekleyen; A = avlan, B = komşudan iste): TikTok A 0 – B 1 (hafiz.exe.1), Instagram A 0 – B 0. Toplam A 0 – B 1.
 - B10 (kapalı): TikTok A 1 – B 0, Instagram A 0 – B 0. Toplam A 1 – B 0 = kayıtlı sonuçla (A) aynı.
 - 1 TikTok yanıtı gönderildi. Windsor TikTok + Apify Instagram (~0,01 USD). YouTube bu görevde okunmaz.
+
+## Oy durumu (07.12 23:40 TSİ, IG/TT yorum görevi)
+- B11 (bekleyen; A = avlan, B = komşudan iste): TikTok A 0 – B 1 (hafiz.exe.1), Instagram A 0 – B 0. Toplam A 0 – B 1 (yeni yorum yok).
+- B10 (kapalı): TikTok A 1 – B 0, Instagram A 0 – B 0. Toplam A 1 – B 0 = kayıtlı sonuçla (A) aynı.
+- Yanıt gönderilmedi. Apify TikTok + Instagram taze (~0,01 USD). YouTube bu görevde okunmaz.
