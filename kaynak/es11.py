@@ -9,7 +9,7 @@ def rd(f):
     a=a[max(0,idx[0]-int(.03*sr)):idx[-1]+int(.12*sr)] if len(idx) else a
     n=min(int(.01*sr),len(a)//4); a[:n]*=np.linspace(0,1,n); a[-n:]*=np.linspace(1,0,n); return a
 Z=lambda d:np.zeros(int(d*sr))
-order=[('p1',.35),('p2',.25),('pA_harf',.2),('pA',.3),('pB_harf',.25),('pB',.25),('p3',.4),('p4',.3),('p5',.3),('p6',0)]
+order=[('p1',.2),('p2',.1),('pA_harf',.12),('pA',.18),('pB_harf',.12),('pB',.15),('p3',.3),('p4',.25),('p5',.25),('p6',0)]
 out=[];t=0;marks={}
 for k,g in order:
     a=rd(k+'_ham.wav'); marks[k]=[round(t,2),round(t+len(a)/sr,2)]
