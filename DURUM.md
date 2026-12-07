@@ -686,3 +686,6 @@ Maliyet: günlük hazırlık görevi aynı üretim hattını kullanır, ek saat 
 1. [KULLANICI ONAYI GEREKİR – 05.12 "32 sn kalıcı" kararıyla çelişir] B12-B14'te süreyi ~24-25 sn'ye çekmeyi 3 bölüm dene; çağrıdan sonra hikâye 8-10 sn'e insin. Ölçüt: YouTube etkin izlenme %40 üstü, TikTok tamamlama %5 üstü. B8 istisnası (tek örnek) nedeniyle karar kullanıcıda.
 2. Kural ihlali yok: 4-7. sn'de ikinci vuruş ekle (kart ile ilk hikâye cümlesi arasında yeni görsel/ses olayı, kamera kesmesi). B9/B10/B11 YouTube tutma eğrileri (Windsor audience_watch_ratio, 1-2 gün gecikmeli) gelince 4-8 sn düşüşünü kontrol et ve Analiz bölümüne yaz.
 3. Kural ihlali yok: B8 öğelerini (somut mevsim/yok olma tehdidi + iki somut mekân/kaynak şıkkı) kancada kullan; Instagram B9-B10 görüntülenme çöküşünü bir sonraki görevde yeniden oku (gecikme mi, dağıtım kaybı mı) ve DURUM'a yaz.
+
+## Bölüm 11 Instagram (07.12)
+- bölüm 11 Instagram'da yayınlandı, medya id 18175041493464844 (ilk yorum id 17922769839521560). Tekrar yayınlama.
