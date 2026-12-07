@@ -638,3 +638,8 @@ Kaynak ve tarih: Instagram = Windsor, 05.12 sabah (yorumlar ~16 saatlik önbelle
 ## Sabit yorum (Bölüm 11, kullanıcı 18:00'de elle yazıp sabitler)
 - YouTube: 🐺 Erzak yetmiyor: avlanalım mı, komşudan yardım mı isteyelim? A: Avlanalım, av bulunur ama tipi öldürür · B: Komşudan isteyelim, yardım gelir ama borçlanırız. Tek harf yaz, yarını oylar belirler. Sayıda kim eksik sence?
 - TikTok: 🐺 A mı B mi? Avlanalım mı, komşudan mı isteyelim? Tek harf yaz, yarın kazanan şık oynanacak! Kim eksik, tahmin et 👇
+
+## Oy durumu (07.12 12:40 TSİ, IG/TT yorum görevi)
+- B10 (bekleyen; A = affet, B = cezalandır): TikTok A 1 – B 0, Instagram A 0 – B 0. Toplam A 1 – B 0.
+- B9 (kapalı): TikTok A 3 – B 1, Instagram A 1 (ademaksyy57, geç oy 06.12 21:49) – B 1. Toplam A 4 – B 2 → sonuç A, kayıtlı sonuçla aynı.
+- 1 Instagram yanıtı gönderildi (ademaksyy57). Apify ~0,02 USD.

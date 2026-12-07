@@ -20,6 +20,7 @@ Biçim: tarih | platform | bölüm | yorum id | yazan | yorum | yanıt | yanıt 
 - 05.12 23:35 | TikTok | B8 | 7715563321080120071 | macooffical | "B" | "Dağ eteği dedin, halk da öyle dedi. Yurtlarımız şimdi kayaların kalkanında." | 7715898702237877012
 - 05.12 23:35 | TikTok | B8 | 7715553433756156673 | hisarustu | "B" | "Adın gibi sağlam seçim: hisar gibi dağın dibine yerleştik. Oyun sayıldı ⚔️" | 7715906196150485781
 - 06.12 20:40 | TikTok | B10 | 7716231024527229702 | hafiz.exe.1 | "a" | "Affetmeyi seçtin, hafız. Aç bir babanın yükünü tartmak kolay değil; sesin obanın defterine yazıldı 🐺" | 7716230539783045909
+- 07.12 12:40 | Instagram | B9 | 18120717965110097 | ademaksyy57 | "A" | "Geç gelen ama yerinde bir ses: paylaşmak kazandı, erzak herkesin kazanına döküldü. Bu kışta cömertlik obayı ayakta tutar 🐺" | 18134387038770580
 
 ## Atlananlar
 - 05.12 20:40 | Instagram | B8 | 18347801713287157 | efyatin5 | önceden yanıtlandı (05.12 ~17:45, yanıt id 18093131093516525)
@@ -28,3 +29,4 @@ Biçim: tarih | platform | bölüm | yorum id | yazan | yorum | yanıt | yanıt 
 - 06.12 12:40 | çalıştırma notu | B8-B9 | yeni üst düzey yorum yok; Windsor TikTok (09:35 UTC) ve Apify Instagram okundu, tümü daha önce yanıtlı/kanal sahibi; yanıt gönderilmedi
 - 06.12 20:40 | çalıştırma notu | B9-B10 | Instagram: yeni üst düzey yorum yok (B10 yalnız kanal sahibi, B9 efyatin5 önceden yanıtlı); TikTok: 1 yeni oy yanıtlandı
 - 06.12 23:40 | çalıştırma notu | B9-B10 | yeni yorum yok; TikTok Apify taze (6 yorum, tümü önceden bilinen/yanıtlı), Instagram Apify taze (yalnız kanal sahibi + efyatin5 yanıtlı); yanıt gönderilmedi
+- 07.12 12:40 | çalıştırma notu | B9-B10 | B10 TikTok: yalnız hafiz.exe.1 (önceden yanıtlı); B10 Instagram: yalnız kanal sahibi; B9 Instagram: ademaksyy57 geç oy yanıtlandı, efyatin5 önceden yanıtlı; TikTok B9 yorumları önceden yanıtlı. Windsor TikTok + Apify IG/TikTok (~0,02 USD)
