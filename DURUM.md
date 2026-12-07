@@ -618,3 +618,23 @@ Kaynak ve tarih: Instagram = Windsor, 05.12 sabah (yorumlar ~16 saatlik önbelle
 - B10 (bekleyen; A = affet, B = cezalandır): TikTok A 1 – B 0, Instagram A 0 – B 0. Toplam A 1 – B 0 (yeni yorum yok).
 - B9 (kapalı): TikTok A 3 – B 1, Instagram A 0 – B 1. Toplam A 3 – B 2 = kayıtlı sonuçla (A) aynı.
 - Yanıt gönderilmedi. Apify TikTok + Instagram taze (~0,03 USD).
+
+## Analiz (07.12)
+- Kaynaklar (kredisiz): Windsor tiktok_organic (güncel), Windsor instagram, Apify (IG/YT/TikTok yorum+sayaç). Windsor YouTube kotası dolu → YouTube ort. izlenme/tutma verisi yok.
+- B10 oyu: A (affet) 1 – B 0 (TikTok 1, IG 0, YT 0) → A = Tuğrul affedildi.
+- Sayaçlar: NÜFUS 35 · HAZİNE 129 (IG B1-B3 beğenileri eski notlardan varsayıldı).
+- Değişiklik (B11, tek): A/B kartı ~6,1 sn'ye çekildi, öncesine cevap atımı eklendi (TikTok 3→5 sn düşüşü); kanca 3,4 sn içinde kriz+cevap.
+
+## Bölüm 11 (07.12)
+- Kanca: "Tuğrul'u affettik, ama halkı sayınca erzak yetmiyor!" (kriz + önceki seçim). Seçenekler: A Avlanalım (av bulunur ama tipi öldürür) / B Komşudan isteyelim (yardım gelir ama borçlanırız).
+- Açık merak: "KİM EKSİK?" (sayıda biri eksik, kimse kayıp demedi; B12'de cevaplanacak). Eski açık merak: kurt başlı atlılar/mühür.
+- Ses: kullanıcının Cartesia klonu (Speko), parçalı sentez, kaynak/es11.py; çağrı 13,4 sn (13 sn kuralının 0,4 sn üstü, sapma). Ses elle dinlenmedi.
+- Dosya: bolum11/bolum11.mp4 (28,83 sn, -14,1 LUFS), küçük resim "GÜN 11/60 / KİM EKSİK?" (kaynak/thumb11.py), sahne kaynak/scene11.html + gen11.py + ses_efekt11.py. Render: SCENE=scene11.html Q="?pop=35&gold=129&v=B" DURV=28.85.
+- Başlık: "Tuğrul'u Affettik, Erzak Yetmiyor | Altay GÜN 11/60 #Shorts" (59 karakter). Açıklamalar bolum11/aciklama.txt, tiktok_aciklama.txt.
+
+## Bölüm 11 taslak durumu (07.12)
+- vidIQ postId e3b06dbe-8609-4bb0-ad5c-4eeea57e588f (rev 2b5da585), uploadId 064eb2ae-28df-4f27-9323-6e106a658307 (raw commit b5b7d64). YouTube publicationId 718a1e59-3005-4897-bd68-9a32e2865820: public, 18:00 +03:00, metin/etiket dolu. TikTok "refused": yalnız Müzik Kullanım Onayı eksik. "Paylaş" gelince draft_update ile TikTok'a TAM ayarlar (PUBLIC_TO_EVERYONE, allowComment true, isAiGenerated true, musicUsageConfirmed true) + text (tiktok_aciklama.txt) + İKİ hedefe publishAt 2026-12-07T18:00:00+03:00 + YouTube metni yeniden; draft_get ile doğrula → publish.
+
+## Sabit yorum (Bölüm 11, kullanıcı 18:00'de elle yazıp sabitler)
+- YouTube: 🐺 Erzak yetmiyor: avlanalım mı, komşudan yardım mı isteyelim? A: Avlanalım, av bulunur ama tipi öldürür · B: Komşudan isteyelim, yardım gelir ama borçlanırız. Tek harf yaz, yarını oylar belirler. Sayıda kim eksik sence?
+- TikTok: 🐺 A mı B mi? Avlanalım mı, komşudan mı isteyelim? Tek harf yaz, yarın kazanan şık oynanacak! Kim eksik, tahmin et 👇
