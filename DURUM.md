@@ -693,3 +693,8 @@ Maliyet: günlük hazırlık görevi aynı üretim hattını kullanır, ek saat 
 ## Bölüm 11 YouTube + TikTok yayını (07.12)
 - Kullanıcı "Paylaş" dedi (18:00 geçtiği için hemen yayınlandı). postId e3b06dbe-8609-4bb0-ad5c-4eeea57e588f.
 - YouTube: https://www.youtube.com/watch?v=JQ2WH48bRy0 · TikTok: https://www.tiktok.com/@0danimparatorluk/video/7716578569081638164 (vidIQ: teslim edildi; herkese açık görünürlüğü ayrıca doğrulanmadı). Tekrar yayınlama.
+
+## Oy durumu (07.12 20:35 TSİ, IG/TT yorum görevi)
+- B11 (bekleyen; A = avlan, B = komşudan iste): TikTok A 0 – B 1 (hafiz.exe.1), Instagram A 0 – B 0. Toplam A 0 – B 1.
+- B10 (kapalı): TikTok A 1 – B 0, Instagram A 0 – B 0. Toplam A 1 – B 0 = kayıtlı sonuçla (A) aynı.
+- 1 TikTok yanıtı gönderildi. Windsor TikTok + Apify Instagram (~0,01 USD). YouTube bu görevde okunmaz.
