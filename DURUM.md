@@ -643,3 +643,46 @@ Kaynak ve tarih: Instagram = Windsor, 05.12 sabah (yorumlar ~16 saatlik önbelle
 - B10 (bekleyen; A = affet, B = cezalandır): TikTok A 1 – B 0, Instagram A 0 – B 0. Toplam A 1 – B 0.
 - B9 (kapalı): TikTok A 3 – B 1, Instagram A 1 (ademaksyy57, geç oy 06.12 21:49) – B 1. Toplam A 4 – B 2 → sonuç A, kayıtlı sonuçla aynı.
 - 1 Instagram yanıtı gönderildi (ademaksyy57). Apify ~0,02 USD.
+
+## Haftalık rapor (07.12.2026)
+- Yöntem: kredisiz. Kaynaklar: Windsor YouTube/Instagram/TikTok (son 30 gün), vidIQ yalnız `vidiq_user_channels` (0 kredi). YouTube Agent becerileri (yt-audit, yt-viral, yt-plan) yüklendi. Kredi gerektiren vidIQ araçları (outliers, trending, kanal denetimi, dönüştürme/CTR) ÇAĞRILMADI. Metricool "all videos" (YouTube) boş döndü → YouTube için Windsor kullanıldı; Metricool TikTok yalnız B1-B8'i verdi, B9-B10 Windsor'dan alındı. Apify kullanılmadı.
+- Okunamadı: YouTube küçük resim gösterimi/TO (vidIQ ücretli), B9-B10 YouTube ort. izlenme/tutma (Windsor Analytics'te henüz yok), B11 (bugün 18:00 yayın; henüz veri yok), Shorts "izlemeye devam" oranı, nişte rakip aykırı değer listesi (kredi), hikâye planı belgesinin gövdesi (Claude Docs okuması yalnız düğüm referansı döndü; belgeye DOKUNULMADI).
+
+### Rakamlar (platform platform)
+- YouTube: 10 Short, kanal toplam 5.203 izlenme, 6 abone. Bölüm bazında izlenme: B1 266 (47 sn) · B2 149 · B3 78 · B4 35 · B5 16 · B6 1.252 (23 sn) · B7 1.230 (24 sn) · B8 869 (32 sn) · B9 980 (33 sn, 2 gün) · B10 325 (30 sn, 1 gün). Etkin izlenme/izlenme: B6 %44, B7 %41, B8 %32, B1 %18. Ort. izlenme: B6 16,9 sn (%58,6), B7 14,1 sn (%46), B8 14,4 sn (%33,5), B1 18,8 sn (%29). Beğeni 1-8/bölüm, yorum 0-5, toplam abone +6 (en çok B6'dan +4).
+- YouTube B8 tutma eğrisi (32 sn, Windsor): 0-4 sn ~1,0 (düz) → 4,4 sn 0,98 → 5,1 sn 0,86 → 6,3 sn 0,65 → 7,3 sn 0,48 → 9,5 sn 0,37 → 16 sn 0,20 → son 0,07. Kayıp 4-7 sn aralığında yoğunlaşıyor (B6'da da 4-6 sn idi, 05.12 notu).
+- Instagram: 10 reel, toplam 1.001 görüntülenme, 19 takipçi. B1 114 · B2 156 · B3 107 · B4 83 · B5 77 · B6 83 · B7 133 · B8 219 (en iyi: ort. 18,1 sn, ilk 3 sn atlama %39) · B9 17 (erişim 7) · B10 12 (erişim 6). Atlama: B7 %67 (ort. 6,2 sn) en kötü. Paylaşım 0, kaydetme toplam 2. B9-B10 çöküşü gerçek mi gecikme mi belli değil.
+- TikTok: 10 video, hesap toplam 37.795 izlenme, 67 beğeni, 10 takipçi. B8 35.476 izlenme (toplamın %94'ü; kalan bölümlerin medyanı ~104 → ×~340), ama ort. izlenme 3,0 sn, tamamlama %0,9, beğeni 27, yorum 24, +5 takipçi. B4-B7, B9, B10: izlenme 84-179, ort. izlenme 4,2-7,9 sn. Tamamlama oranı: ≤24 sn videolar B5 %2,9 · B6 %8,2 · B7 %8,3; ≥25 sn videolar B4 %1,9 · B8 %0,9 · B9 %2,8 · B10 %0,8.
+- NÜFUS 35 (YT 6 + IG 19 + TT 10). HAZİNE: TikTok toplam beğeni 67 + YT/IG beğenileri (kesin toplam hesaplanmadı).
+
+### Denetim (yt-audit) – ilk 3 düzeltme
+1. EN ÖNCE: hikâyenin 4-7. saniyedeki kaybı. YouTube B8 eğrisi (0,98 → 0,48, 4,4-7,3 sn) ve B6 eğrisi aynı bölgede düşüyor: kanca bittikten sonra A/B kartı + ilk hikâye cümlesinin devri izleyiciyi kaybettiriyor. B9/B10/B11 eğrileri gelince (1-2 gün) aynı yerde düşüş var mı bak; kart/kanca B10'da 2,9 sn'ye çekilmişti, etkisi henüz görülemiyor.
+2. Süre-tutma uyumsuzluğu: ≤24 sn videolar (B6/B7) YouTube'da %41-44 etkin izlenme, TikTok'ta %8 tamamlama aldı; ≥25 sn videolarda YouTube %32, TikTok %1-3. TEK İSTİSNA B8: 31,6 sn ama TikTok'ta 35 bin izlenme (3 sn ort. izlenmeyle; dağıtımın neden açıldığı bilinmiyor). Mevcut karar (05.12, 32 sn kalıcı) ile çelişir → öneri olarak "kullanıcı onayı gerekir".
+3. Dağıtım tek bölüme bağlı: TikTok'un %94'ü B8; Instagram'da B9-B10 neredeyse sıfır (17 / 12). B8'i neyin tetiklediği kesin değil; kopyalanabilir öğeler: somut mevsim tehdidi ("Kış geliyor, yurt kuracak yer bulamazsak halkım donacak"), iki somut mekân seçimi (nehir/dağ), çağrıdan sonra tırmanan gizem. Bunları B12+ kancalarında bilinçli test et.
+- İşe yarayanlar (bozma): (a) her gün 18:00, 10 videoyu 11 günde aksatmadan çıkarma; (b) B8'den itibaren kanca-önce başlıklar ("Kış Geliyor, Yurt Yok | Altay GÜN 8/60 #Shorts"; ilk 5 başlık "GÜN N/60 –" ile açılıp kancayı gömüyordu); (c) TikTok'ta oy yorumu davranışı (B8: 24 yorum, ~12 oy).
+- Şimdi YAPMA: yeni format/uzun video ekleme; küçük resim (API ile ayarlanamıyor); kullanıcı onayı olmadan süre kuralını değiştirme.
+
+### Nişte işe yarayan formüller (yt-viral)
+Kredi gerektiren aykırı değer araması (vidiq_outliers) atlandı; WebSearch ile nişe özgü Türkçe Shorts listesi çıkmadı (yalnız genel sonuçlar). Bulgular kanıt değil, genel kaynak ve KENDİ verimiz:
+1. Kendi verimiz: somut mevsim/yok olma tehdidi + iki somut mekân/kaynak şıkkı (B8; TikTok ×~340 medyanın üstü, IG en iyi ortalama izlenme ve en düşük atlama %39). Neden çalıştığı kesin değil; formül yargısı başlıktan çıkarım.
+2. Dış kaynak (revid.ai interaktif hikâye rehberi, satıcı sayfası, ölçülmüş sonuç değil): ilk 3 sn'de tehlikenin ortasında, izleyiciye "sen" diyerek açılış + tek net sayı; seçimden hemen önce şıkları bölen bir "dönüş"; A/B kartı + ekranda sayaç; bir sonraki bölümü oy sonucuyla açmak ("OYLARIN %X'İ ... DEDİ").
+3. Ortak yapı: açılışta kriz + seçim bedelinin ekranda görünmesi. Bu hâlihazırda bölümlerde var (kural); eksik olan: kancadan sonra (4-7 sn) ikinci bir görsel/olay vuruşu.
+- Bu hafta yapılabilir olan: #3 ve oy sonucunu rakam olarak ekran yazısına koymak (sayaç cümlesi kuralını bozmaz; sesli değil).
+
+### Önümüzdeki 7 bölüm (yt-plan; günde 1 bölüm, 18:00 TSİ) – YALNIZ kanca/başlık/tempo önerisi
+Hikâye olayları ve bekleyen A/B oylamasına DOKUNULMADI. Bölüm 11 oyu (A Avlanalım / B Komşudan isteyelim) yarınki görevde sayılır; sonuca göre B12 açılışı belirlenir. Plan belgesi içeriği okunamadığı için B13-B18 olayları belgeden alınacak; aşağıdakiler yalnız başlık/kanca kalıbı önerisidir.
+| Tarih | Bölüm | Başlık kalıbı (öneri) | Vaat / kanca tempo önerisi | Hazır olan |
+|---|---|---|---|---|
+| 08.12 | B12 | "<Oyun sonucu> | Altay GÜN 12/60 #Shorts" | "Kim eksik?" cevabı + B11 oy sonucu rakam olarak ekranda | açık merak: KİM EKSİK? |
+| 09.12 | B13 | kurt başlı atlılar/mühür başlığı | ilk 3 sn somut tehdit + tek sayı; 4-7 sn'de ikinci görsel vuruş | açık merak: kurt başlı atlılar |
+| 10.12 | B14 | kaynak/mevsim tehdidi başlığı | B8 kalıbı: somut tehdit + iki somut mekân/kaynak şıkkı | plan belgesinde |
+| 11.12 | B15 | önceki seçimin bedeli başlığı | oy sonucunu "%X" ekran yazısı | plan belgesinde |
+| 12.12 | B16 | karakter tepkisi başlığı | çağrı en geç 11-12 sn; çağrıdan sonra tırmanan gizem | plan belgesinde |
+| 13.12 | B17 | yeni tehdit başlığı | süre: onay çıkarsa 24-25 sn denemesi | plan belgesinde |
+| 14.12 | B18 | hafta sonu özeti: "7 günde X" başlığı | 18:00 sabit; kanca 2,5 sn içinde | plan belgesinde |
+Maliyet: günlük hazırlık görevi aynı üretim hattını kullanır, ek saat gerekmiyor; hafta aksarsa önce başlık/kanca denemeleri, sonra süre denemesi bırakılır.
+
+### Günlük hazırlık görevine ÖNERİLER (en fazla 3)
+1. [KULLANICI ONAYI GEREKİR – 05.12 "32 sn kalıcı" kararıyla çelişir] B12-B14'te süreyi ~24-25 sn'ye çekmeyi 3 bölüm dene; çağrıdan sonra hikâye 8-10 sn'e insin. Ölçüt: YouTube etkin izlenme %40 üstü, TikTok tamamlama %5 üstü. B8 istisnası (tek örnek) nedeniyle karar kullanıcıda.
+2. Kural ihlali yok: 4-7. sn'de ikinci vuruş ekle (kart ile ilk hikâye cümlesi arasında yeni görsel/ses olayı, kamera kesmesi). B9/B10/B11 YouTube tutma eğrileri (Windsor audience_watch_ratio, 1-2 gün gecikmeli) gelince 4-8 sn düşüşünü kontrol et ve Analiz bölümüne yaz.
+3. Kural ihlali yok: B8 öğelerini (somut mevsim/yok olma tehdidi + iki somut mekân/kaynak şıkkı) kancada kullan; Instagram B9-B10 görüntülenme çöküşünü bir sonraki görevde yeniden oku (gecikme mi, dağıtım kaybı mı) ve DURUM'a yaz.
