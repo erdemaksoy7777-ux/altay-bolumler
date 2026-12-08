@@ -741,3 +741,8 @@ Maliyet: günlük hazırlık görevi aynı üretim hattını kullanır, ek saat 
 - YouTube: video id fkHLbL8-gBg (https://www.youtube.com/watch?v=fkHLbL8-gBg); Windsor'da privacy_status=private (18:00'de açılacak; zamanlama saati API'de görünmüyor, update yanıtında 18:00).
 - TikTok: vidIQ'da zamanlandı, 2026-12-08T15:00Z (18:00 TSİ); publicationId e110c3db-ae86-450e-b8ac-d279d20da697. Video id yayından sonra kaydedilecek.
 - Yeniden yükleme/yayınlama YOK.
+
+## Oy durumu (08.12 12:36 TSİ, IG/TT yorum görevi)
+- B11 (son yayınlanan; A = avlan, B = komşudan iste): TikTok A 0 – B 1 (hafiz.exe.1), Instagram A 0 – B 0. Toplam A 0 – B 1 (yeni yorum yok; B12'deki B sonucuyla uyumlu). B12 18:00'e zamanlı, bu saatte yayında değil.
+- B10 (kapalı): TikTok A 1 – B 0, Instagram A 0 – B 0. Toplam A 1 – B 0 = kayıtlı sonuçla (A) aynı.
+- Yanıt gönderilmedi. Windsor TikTok (önbellek ~3 saat) + Apify TikTok/Instagram taze (~0,01 USD, tahmini). YouTube bu görevde okunmaz.

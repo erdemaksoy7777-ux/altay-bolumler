@@ -33,3 +33,4 @@ Biçim: tarih | platform | bölüm | yorum id | yazan | yorum | yanıt | yanıt 
 - 07.12 12:40 | çalıştırma notu | B9-B10 | B10 TikTok: yalnız hafiz.exe.1 (önceden yanıtlı); B10 Instagram: yalnız kanal sahibi; B9 Instagram: ademaksyy57 geç oy yanıtlandı, efyatin5 önceden yanıtlı; TikTok B9 yorumları önceden yanıtlı. Windsor TikTok + Apify IG/TikTok (~0,02 USD)
 - 07.12 20:35 | çalıştırma notu | B10-B11 | B11 TikTok: 1 yeni oy yanıtlandı; B10 TikTok: yalnız hafiz.exe.1 (önceden yanıtlı); Instagram B10-B11: yalnız kanal sahibi (Apify). Windsor TikTok + Apify IG
 - 07.12 23:40 | çalıştırma notu | B10-B11 | yeni yorum yok; TikTok Apify taze (B10 ve B11'de yalnız hafiz.exe.1, önceden yanıtlı), Instagram Apify taze (yalnız kanal sahibi); yanıt gönderilmedi
+- 08.12 12:36 | çalıştırma notu | B10-B11 | yeni yorum yok; TikTok Apify taze (B10 ve B11'de yalnız hafiz.exe.1, önceden yanıtlı), Instagram Apify taze (yalnız kanal sahibi); yanıt gönderilmedi
