@@ -749,3 +749,8 @@ Maliyet: günlük hazırlık görevi aynı üretim hattını kullanır, ek saat 
 
 ## Bölüm 12 Instagram (08.12)
 - bölüm 12 Instagram'da yayınlandı, medya id 17954818008342797 (ilk yorum id 18396509161229347). Tekrar yayınlama.
+
+## Oy durumu (08.12 20:38 TSİ, IG/TT yorum görevi)
+- B12 (bekleyen; A = söz verelim, B = reddedelim): TikTok A 0 – B 0, Instagram A 1 (ademaksyy57) – B 0. Toplam A 1 – B 0. TikTok video id 7716949333681245460.
+- B11 (kapalı): TikTok A 0 – B 1, Instagram A 0 – B 0. Toplam A 0 – B 1 → sonuç B, kayıtlı sonuçla aynı.
+- 1 Instagram yanıtı gönderildi. Windsor TikTok + Apify TikTok/Instagram (~0,01 USD, tahmini). YouTube bu görevde okunmaz.

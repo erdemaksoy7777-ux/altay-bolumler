@@ -22,6 +22,7 @@ Biçim: tarih | platform | bölüm | yorum id | yazan | yorum | yanıt | yanıt 
 - 06.12 20:40 | TikTok | B10 | 7716231024527229702 | hafiz.exe.1 | "a" | "Affetmeyi seçtin, hafız. Aç bir babanın yükünü tartmak kolay değil; sesin obanın defterine yazıldı 🐺" | 7716230539783045909
 - 07.12 12:40 | Instagram | B9 | 18120717965110097 | ademaksyy57 | "A" | "Geç gelen ama yerinde bir ses: paylaşmak kazandı, erzak herkesin kazanına döküldü. Bu kışta cömertlik obayı ayakta tutar 🐺" | 18134387038770580
 - 07.12 20:35 | TikTok | B11 | 7716591066392838932 | hafiz.exe.1 | "b" | "Komşunun kapısı diyorsun, hafız. Borcun yükü de yabana atılmaz; sesin ateş başında duyuldu 🐺" | 7716612376442962694
+- 08.12 20:38 | Instagram | B12 | 18125302904050193 | ademaksyy57 | "A" | "Söz vermekten yanasın. Aç karın beklemez, fakat bey ağzından çıkan söz ağır yüktür. Sesini ateş başında duydum ⚔️" | 17920747191556327
 
 ## Atlananlar
 - 05.12 20:40 | Instagram | B8 | 18347801713287157 | efyatin5 | önceden yanıtlandı (05.12 ~17:45, yanıt id 18093131093516525)
@@ -34,3 +35,4 @@ Biçim: tarih | platform | bölüm | yorum id | yazan | yorum | yanıt | yanıt 
 - 07.12 20:35 | çalıştırma notu | B10-B11 | B11 TikTok: 1 yeni oy yanıtlandı; B10 TikTok: yalnız hafiz.exe.1 (önceden yanıtlı); Instagram B10-B11: yalnız kanal sahibi (Apify). Windsor TikTok + Apify IG
 - 07.12 23:40 | çalıştırma notu | B10-B11 | yeni yorum yok; TikTok Apify taze (B10 ve B11'de yalnız hafiz.exe.1, önceden yanıtlı), Instagram Apify taze (yalnız kanal sahibi); yanıt gönderilmedi
 - 08.12 12:36 | çalıştırma notu | B10-B11 | yeni yorum yok; TikTok Apify taze (B10 ve B11'de yalnız hafiz.exe.1, önceden yanıtlı), Instagram Apify taze (yalnız kanal sahibi); yanıt gönderilmedi
+- 08.12 20:38 | çalıştırma notu | B11-B12 | Instagram: B12'de 1 yeni oy yanıtlandı, B11'de yalnız kanal sahibi; TikTok: B12'de yorum yok, B11'de yalnız hafiz.exe.1 (önceden yanıtlı). Windsor TikTok + Apify TikTok/Instagram taze
