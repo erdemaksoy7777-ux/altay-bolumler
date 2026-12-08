@@ -746,3 +746,6 @@ Maliyet: günlük hazırlık görevi aynı üretim hattını kullanır, ek saat 
 - B11 (son yayınlanan; A = avlan, B = komşudan iste): TikTok A 0 – B 1 (hafiz.exe.1), Instagram A 0 – B 0. Toplam A 0 – B 1 (yeni yorum yok; B12'deki B sonucuyla uyumlu). B12 18:00'e zamanlı, bu saatte yayında değil.
 - B10 (kapalı): TikTok A 1 – B 0, Instagram A 0 – B 0. Toplam A 1 – B 0 = kayıtlı sonuçla (A) aynı.
 - Yanıt gönderilmedi. Windsor TikTok (önbellek ~3 saat) + Apify TikTok/Instagram taze (~0,01 USD, tahmini). YouTube bu görevde okunmaz.
+
+## Bölüm 12 Instagram (08.12)
+- bölüm 12 Instagram'da yayınlandı, medya id 17954818008342797 (ilk yorum id 18396509161229347). Tekrar yayınlama.
