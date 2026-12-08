@@ -735,3 +735,9 @@ Maliyet: günlük hazırlık görevi aynı üretim hattını kullanır, ek saat 
 
 - Kontrol: karışım dökümü B şıkkını "Reddelim" duydu; tek başına parça (pB_ham) "Reddedelim" okunuyor. Yayından önce kullanıcı dinlesin.
 - Taslak (08.12): postId 37382b5d-4869-4d7b-b014-78ded5f7ff84 (revision 31e4034c), uploadId d87ecae9-d51a-4cc6-8fee-22c2cacb70a1; hedef 18:00. YouTube taslakta, metin dolu (draft_get'te scheduledFor boş). TikTok hedefi Music Usage Confirmation olmadığı için reddedildi ve taslakta saklanmadı; onaydan sonra draft_update ile iki hedef birlikte (publishAt, iki metin, tüm TikTok ayarları, musicUsageConfirmed) yeniden gönderilecek. Yayınlanmadı. Yayından önce aynı videonun yayında olmadığı kontrol edildi (yok).
+
+## Bölüm 12 yayın kaydı (08.12, ~11:00)
+- Kullanıcı "Paylaş" dedi. Kopya kontrolü temiz. draft_update: iki hedefe publishAt 2026-12-08T18:00:00+03:00 + metinler; TikTok tam ayarlar (PUBLIC_TO_EVERYONE, yorum açık, isAiGenerated, musicUsageConfirmed true). Publish öncesi draft_get: iki metin dolu. postId 37382b5d-4869-4d7b-b014-78ded5f7ff84, rev 6f2dfe61-74350e80.
+- YouTube: video id fkHLbL8-gBg (https://www.youtube.com/watch?v=fkHLbL8-gBg); Windsor'da privacy_status=private (18:00'de açılacak; zamanlama saati API'de görünmüyor, update yanıtında 18:00).
+- TikTok: vidIQ'da zamanlandı, 2026-12-08T15:00Z (18:00 TSİ); publicationId e110c3db-ae86-450e-b8ac-d279d20da697. Video id yayından sonra kaydedilecek.
+- Yeniden yükleme/yayınlama YOK.
