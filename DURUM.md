@@ -1,6 +1,7 @@
 # Altay – proje durumu (her gün güncellenir)
 
-- Son hazırlanan bölüm: 10 (06.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor). Önceki: 9 (05.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor; ilk kez kullanıcının sesi). Son yayınlanan: 8 (04.12). Önceki: 7 (03.12). Önceki: Bölüm 5 (01.12), Bölüm 4 (30.11, yayınlandı). Önceki: Bölüm 3 (29.11). Önceki: Bölüm 2 (28.11). Bölüm 1: Instagram medya id 17998742472100586, YouTube video id 8PVLImXc_W0 (kullanıcı elle yükledi)
+- Son hazırlanan bölüm: 12 (08.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor).
+- Daha eski kayıt: 10 (06.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor). Önceki: 9 (05.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor; ilk kez kullanıcının sesi). Son yayınlanan: 8 (04.12). Önceki: 7 (03.12). Önceki: Bölüm 5 (01.12), Bölüm 4 (30.11, yayınlandı). Önceki: Bölüm 3 (29.11). Önceki: Bölüm 2 (28.11). Bölüm 1: Instagram medya id 17998742472100586, YouTube video id 8PVLImXc_W0 (kullanıcı elle yükledi)
 - Bölüm 1 oyu: A = kafile yürüsün, B = yavruyu bekleyelim. Sonuç: A 0 - B 0 (yalnızca kanal sahibinin soru yorumları vardı, sayılmadı) → kural gereği A
 - Bölüm 2 oyu sonucu: A = yavruyu kurtaralım (Instagram A 1 - B 0, kullanıcı 14.sezer; YouTube yorumları okunamadı)
 - BEKLEYEN OYLAMA (Bölüm 3): A = geçide girelim (yol kısa, pusu riski), B = uzun yoldan dolaş (pusu yok, açlık riski)
@@ -703,3 +704,32 @@ Maliyet: günlük hazırlık görevi aynı üretim hattını kullanır, ek saat 
 - B11 (bekleyen; A = avlan, B = komşudan iste): TikTok A 0 – B 1 (hafiz.exe.1), Instagram A 0 – B 0. Toplam A 0 – B 1 (yeni yorum yok).
 - B10 (kapalı): TikTok A 1 – B 0, Instagram A 0 – B 0. Toplam A 1 – B 0 = kayıtlı sonuçla (A) aynı.
 - Yanıt gönderilmedi. Apify TikTok + Instagram taze (~0,01 USD). YouTube bu görevde okunmaz.
+
+## Analiz (08.12) — vidIQ kredisi kullanılmadı, Metricool sorgulanmadı
+- YouTube (izlenme / etkileşimli / ort. sn / ort. %): B6 1252/555/16,9/%58,6; B7 1232/501/14,1/%46,1; B8 1010/341/14,8/%35,3; B9 931/167/24,8/%54,2; B10 ~442 ve B11 ~745 izlenme (analitik henüz yok).
+- YouTube B9 gerçek tutma eğrisi (32,1 sn): ~4,2 sn'ye kadar düz; 4,2–8,7 sn'de sert düşüş (A şıkkı okunurken); 15–18 sn'de ("takip et" sonrası) ikinci düşüş.
+- TikTok (izlenme/beğeni/yorum/ort. sn/tamamlama %): B9 105/4/9/5,66/3,5; B10 98/4/2/4,28/0,8; B11 82/6/2/4,8/1,7. B11 tutma: 1 sn %75, 3 sn %36, 5 sn %20, 10 sn %12, 15 sn %12, 25 sn %5.
+- Instagram (izlenme/erişim/ort. ms/atlama/beğeni): B8 220/146/18010/,39/4; B9 17/7/14585/,50/2; B10 13/7/5677/,43/1; B11 151/133/4911/,58/2 (dağıtım B11'de toparladı).
+- Önceki değişiklik (kart ~6,1 sn): TikTok 15 sn tutma B11 %12, B10 %6; örnek küçük, yalnız ipucu.
+- Tahmini ayrılma: ilk 3–5 sn ve "takip et" sonrası.
+- Bu bölümde değişen: (1) kart ekrandayken 4–8 sn'ye iki ek görsel/ses vuruşu (4,7 ve 6,15); (2) çağrıdan sonra boşluk yok, "KİM EKSİK?" cevabı hemen geliyor.
+
+## Bölüm 12 (08.12.2026) — "Komşu oba"
+- Oy (B11): B = komşudan isteyelim, 2–0 (TikTok 1, YouTube 1; Instagram'da yalnız kanal sahibinin yorumu). Gerekçeli yorum yok → izleyici sebebi gösterilmedi.
+- Sayaçlar: NÜFUS 37 (IG 19 + YT 8 + TikTok 10); HAZİNE 141 (IG 23 + YT 42 + TikTok 76).
+- Başlık: Ekmek Var Ama Bedeli Savaş | Altay GÜN 12/60 #Shorts (52 karakter)
+- Kanca (9,5/10, kendi ölçütümle): "Komşunun kapısını çaldık: ekmek var, ama bedeli savaş!" Ekran: EKMEK VAR. / BEDELİ SAVAŞ!
+- Metin: Komşunun kapısını çaldık: ekmek var, ama bedeli savaş! A: Söz verelim, karnımız doyar ama kan dökülür. B: Reddedelim, savaş olmaz ama halk aç yatar. A mı, B mi? Yorumlara yaz, takip et. Ve ateşin başında, bizim kayıp yiğit oturuyordu: Tuğrul! Bizden gizli buraya gelmişti. Komşunun beyi gülümsedi ve önüme bir mühür koydu. Mührün üstünde kurt başı vardı. Bu uzanan el, dost eli mi, yoksa tuzak mı?
+- Ses: kullanıcının klonu (Speko, sonic-3.5). Döküm kontrol edildi ("eksik adamımız" yanlış okunuyordu, cümle değiştirildi). İnsan kulağıyla dinlenmedi.
+- Zaman: kart 3,28; A 3,3; B 7,32; çağrı 10,75; ABONE OL 13,2; Tuğrul 14,1–17,8; mühür 19,9–25,6; bitiş 28,75; süre 31,45 sn. "B ŞIKKI SEÇİLDİ" etiketi yeni A/B kartıyla karışmasın diye konmadı.
+- CUT: [0,1.15,2.15,3.28,4.7,6.15,7.32,9.35,10.75,12.35,14.1,15.75,17.82,19.9,21.5,23.28,25.65,27.2,28.75]
+- Dosya: bolum12/bolum12.mp4 (31,43 sn, -14,0 LUFS, aac, 1080x1920, 30 fps); sahne kaynak/scene12.html + b12.js (gen12.py); ses es12.py + ses_efekt12.py; küçük resim kaynak/thumb12.py ("GÜN 12/60 / DOST MU, TUZAK?"). Render: SCENE=scene12.html Q="?pop=37&gold=141&v=B" DURV=31.45.
+- YouTube etiketleri: altay, türk tarihi, türk tarihi hikaye, bozkır, göçebe türkler, 1206, interaktif hikaye, oylamalı hikaye, strateji, türkler, kış yurdu, komşu oba, bozkır hikayesi, kısa hikaye
+- Cevaplanan merak: "KİM EKSİK?" → Tuğrul.
+- Açık merak sorusu (B 12): "DOST MU, TUZAK?" (hâlâ açık: kurt başlı mühür kimin?)
+- Oylanacak (B13): A = söz verelim (karnımız doyar, kan dökülür); B = reddedelim (savaş olmaz, halk aç yatar).
+- SABİT YORUM YouTube: 🐺 Sence komşunun teklifine ne diyelim? A: Söz verelim, karın doyar · B: Reddedelim, kan dökülmez. Tek harf yaz, yarını oylar belirler.
+- SABİT YORUM TikTok: 🐺 A mı B mi? Ekmek için savaş sözü verilir mi? Tek harf yaz, yarın kazanan şık oynanacak! Önceki 11 bölüm profilde 👆
+- IG/TikTok yorum yanıtları ayrı görevde (yorum_ig_tt.md); bu görev yanıt yazmadı.
+- Beceriler: yt-retention, yt-script, yt-seo, yt-package.
+
