@@ -21,6 +21,7 @@ Yanıt verilmeyen (spam, hakaret, siyaset/din, kanal sahibi) yorumlar: tarih | y
 02.12.2026 | ZZoOuqy93d4 | UgyTtOMn3y39zBZZhzJ4AaABAg | @UmutBozan-j8o | Beni de koy Ali. A | Obada sana da yer var, hoş geldin. A oyun sayıldı; suyun kaderini yarın birlikte göreceğiz. | UgyTtOMn3y39zBZZhzJ4AaABAg.AdvjnHUEWD7AdvuYuB4yPn
 03.12.2026 | ZZoOuqy93d4 | UgwDvNjHwmi8P_Zlr554AaABAg | @UmutBozan-j8o | Teşekkür ederim | Asıl ben sağ ol derim; senin gibi yoldaşlar bu kafilenin yolunu çiziyor. Takipte kal, kafile bu akşam da yolda. | UgwDvNjHwmi8P_Zlr554AaABAg.Adwrxv8XWf_AdxIq_iExQq
 07.12.2026 | JQ2WH48bRy0 | UgwWT1zpCEJvHtGUIAF4AaABAg | @EneshOdayeva-y1d | B | Komşunun kapısını çalmak dedin; borcu göze alan bir yoldaşın sesi bu. Oyun sayıldı, kararı yarın birlikte göreceğiz. 🐺 | UgwWT1zpCEJvHtGUIAF4AaABAg.Ae7SckpkijGAe7St4n0lw7
+08.12.2026 | fkHLbL8-gBg | UgzOIJ23_fGH3IgLuc14AaABAg | @EneshOdayeva-y1d | B | Kan dökülmesin diyorsun, aç yatmanın yükünü de göze alarak. Ağır bir tartı bu, yoldaş. Oyun sayıldı; yarın ocağın başında yine buluşalım. | UgzOIJ23_fGH3IgLuc14AaABAg.Ae9yqh6GTMhAeA1dKSQdq7
 
 ## Kalp listesi
 tarih | video id | yorum id | yazan | bağlantı
@@ -35,3 +36,4 @@ tarih | video id | yorum id | yazan | bağlantı
 07.12.2026 | JQ2WH48bRy0 | Ugy9L4H6yBXh6mBu1QF4AaABAg | @EneshOdayeva-y1d | https://www.youtube.com/watch?v=JQ2WH48bRy0&lc=Ugy9L4H6yBXh6mBu1QF4AaABAg
 07.12.2026 | JQ2WH48bRy0 | Ugwy6GzBnYOXQTdfGmV4AaABAg | @EneshOdayeva-y1d | https://www.youtube.com/watch?v=JQ2WH48bRy0&lc=Ugwy6GzBnYOXQTdfGmV4AaABAg
 07.12.2026 | JQ2WH48bRy0 | UgykTg_D3mgf24nS_TJ4AaABAg | @EneshOdayeva-y1d | https://www.youtube.com/watch?v=JQ2WH48bRy0&lc=UgykTg_D3mgf24nS_TJ4AaABAg
+08.12.2026 | fkHLbL8-gBg | UgzOIJ23_fGH3IgLuc14AaABAg | @EneshOdayeva-y1d | https://www.youtube.com/watch?v=fkHLbL8-gBg&lc=UgzOIJ23_fGH3IgLuc14AaABAg
