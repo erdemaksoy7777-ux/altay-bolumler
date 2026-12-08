@@ -733,3 +733,5 @@ Maliyet: günlük hazırlık görevi aynı üretim hattını kullanır, ek saat 
 - IG/TikTok yorum yanıtları ayrı görevde (yorum_ig_tt.md); bu görev yanıt yazmadı.
 - Beceriler: yt-retention, yt-script, yt-seo, yt-package.
 
+- Kontrol: karışım dökümü B şıkkını "Reddelim" duydu; tek başına parça (pB_ham) "Reddedelim" okunuyor. Yayından önce kullanıcı dinlesin.
+- Taslak (08.12): postId 37382b5d-4869-4d7b-b014-78ded5f7ff84 (revision 31e4034c), uploadId d87ecae9-d51a-4cc6-8fee-22c2cacb70a1; hedef 18:00. YouTube taslakta, metin dolu (draft_get'te scheduledFor boş). TikTok hedefi Music Usage Confirmation olmadığı için reddedildi ve taslakta saklanmadı; onaydan sonra draft_update ile iki hedef birlikte (publishAt, iki metin, tüm TikTok ayarları, musicUsageConfirmed) yeniden gönderilecek. Yayınlanmadı. Yayından önce aynı videonun yayında olmadığı kontrol edildi (yok).
