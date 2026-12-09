@@ -793,3 +793,8 @@ Maliyet: günlük hazırlık görevi aynı üretim hattını kullanır, ek saat 
 - Yayınlanmadı. "paylaş" gelirse: tekrar kopya kontrolü, draft_update (iki hedefe publishAt + metinler), draft_get, publish.
 - 09.12 onay ("paylaş") geldi; publish çağrıldı (postId 57e2f19c…, revision 1e114f07-d54c49b2). TikTok 18:00'e kuyrukta (scheduled); YouTube yükleniyor, private + 18:00'de public olacak. Video ID'leri yayından sonra eklenecek.
 - YouTube yüklendi: https://www.youtube.com/watch?v=H9M4EW-sNbA (18:00'e kadar private, sonra public). TikTok 18:00 kuyrukta, video ID yayından sonra.
+
+## Oy durumu (09.12 12:36 TSİ, IG/TT yorum görevi)
+- B12 (son yayınlanan; A = söz verelim, B = reddedelim): TikTok A 0 – B 0, Instagram A 1 (ademaksyy57) – B 0. Toplam A 1 – B 0 (yeni yorum yok).
+- B11 (kapalı): TikTok A 0 – B 1, Instagram A 0 – B 0. Toplam A 0 – B 1 → sonuç B, kayıtlı sonuçla aynı.
+- Yanıt gönderilmedi. Windsor TikTok + Apify TikTok/Instagram taze (~0,01 USD, tahmini). YouTube bu görevde okunmaz. B13 18:00'e zamanlı, yayında değil.
