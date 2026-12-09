@@ -23,6 +23,7 @@ Biçim: tarih | platform | bölüm | yorum id | yazan | yorum | yanıt | yanıt 
 - 07.12 12:40 | Instagram | B9 | 18120717965110097 | ademaksyy57 | "A" | "Geç gelen ama yerinde bir ses: paylaşmak kazandı, erzak herkesin kazanına döküldü. Bu kışta cömertlik obayı ayakta tutar 🐺" | 18134387038770580
 - 07.12 20:35 | TikTok | B11 | 7716591066392838932 | hafiz.exe.1 | "b" | "Komşunun kapısı diyorsun, hafız. Borcun yükü de yabana atılmaz; sesin ateş başında duyuldu 🐺" | 7716612376442962694
 - 08.12 20:38 | Instagram | B12 | 18125302904050193 | ademaksyy57 | "A" | "Söz vermekten yanasın. Aç karın beklemez, fakat bey ağzından çıkan söz ağır yüktür. Sesini ateş başında duydum ⚔️" | 17920747191556327
+- 09.12 20:37 | Instagram | B13 | 18456522451125735 | akbab.us | "B" | "İkna yolunu seçtin: ucuz ama sabır ister, demirci de kolay açılmaz. Sesin ateş başında duyuldu ⚔️" | 18141478747735336
 
 ## Atlananlar
 - 05.12 20:40 | Instagram | B8 | 18347801713287157 | efyatin5 | önceden yanıtlandı (05.12 ~17:45, yanıt id 18093131093516525)
@@ -38,3 +39,4 @@ Biçim: tarih | platform | bölüm | yorum id | yazan | yorum | yanıt | yanıt 
 - 08.12 20:38 | çalıştırma notu | B11-B12 | Instagram: B12'de 1 yeni oy yanıtlandı, B11'de yalnız kanal sahibi; TikTok: B12'de yorum yok, B11'de yalnız hafiz.exe.1 (önceden yanıtlı). Windsor TikTok + Apify TikTok/Instagram taze
 - 08.12 23:38 | çalıştırma notu | B11-B12 | yeni yorum yok; Instagram Apify taze (B12: ademaksyy57 önceden yanıtlı + kanal sahibi; B11: yalnız kanal sahibi), TikTok Apify taze (B12 yorum yok; B11 yalnız hafiz.exe.1, önceden yanıtlı); yanıt gönderilmedi
 - 09.12 12:36 | çalıştırma notu | B11-B12 | yeni yorum yok; TikTok Apify taze (B12 yorum yok; B11 yalnız hafiz.exe.1, önceden yanıtlı), Instagram Apify taze (B12: ademaksyy57 önceden yanıtlı + kanal sahibi; B11: yalnız kanal sahibi); yanıt gönderilmedi. B13 bu saatte yayında değil.
+- 09.12 20:37 | çalıştırma notu | B12-B13 | Instagram: B13'te 1 yeni oy (akbab.us B) yanıtlandı, B12'de ademaksyy57 önceden yanıtlı + kanal sahibi; TikTok: B12 ve B13'te yorum yok (Windsor + Apify taze; B13 video id 7717320383086710017). Apify ~0,02 USD

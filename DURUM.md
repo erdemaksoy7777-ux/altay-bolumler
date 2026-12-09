@@ -836,3 +836,8 @@ Amaç: ilk 3-5 sn kaydırmayı azaltmak ve A/B çağrısını izleyici gitmeden 
 - vidIQ postId 810e25d4-3277-440f-a608-3e579acc2484 (rev 3279daf6), YouTube pubId 5ca6ae2a-f15b-4b74-91d4-6906c4703fb8, public, hemen yayın, YouTube'a yalnız. Başlık: Altay'ın İlk 13 Günü: Tüm Hikâye | 1206 Bozkır. TEKRAR YÜKLEME. Instagram/TikTok'a paylaşılmadı (uzun format).
 - Sonraki özet adımı: haftalık güncelle (kullanıcı onayı gerek); ölçüt: ort. izlenme %, arama/öneri trafiği, abone dönüşümü.
 - YAYINLANDI: https://www.youtube.com/watch?v=JyF0LeWkWO0 (video id JyF0LeWkWO0; yükleme ~10 dk sürdü, tekrar yayınlama çağrısı YAPILMADI/yapılmamalı).
+
+## Oy durumu (09.12 20:37 TSİ, IG/TT yorum görevi)
+- B13 (bekleyen; A = altınla tutalım, B = ikna edelim): TikTok A 0 – B 0, Instagram A 0 – B 1 (akbab.us). Toplam A 0 – B 1. TikTok video id 7717320383086710017; Instagram reel https://www.instagram.com/reel/Dgu2MS4y90u/
+- B12 (kapalı; A = söz verelim, B = reddedelim): TikTok A 0 – B 0, Instagram A 1 (ademaksyy57) – B 0. Toplam A 1 – B 0 (YouTube dahil kayıtlı sonuç A 2–1 ile uyumlu).
+- 1 Instagram yanıtı gönderildi (akbab.us). Windsor TikTok + Apify TikTok/Instagram (~0,02 USD).
