@@ -1,6 +1,7 @@
 # Altay – proje durumu (her gün güncellenir)
 
-- Son hazırlanan bölüm: 12 (08.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor).
+- Son hazırlanan bölüm: 13 (09.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor). Son yayınlanan: 12 (08.12).
+- Önceki hazırlanan: 12 (08.12.2026; yayınlandı).
 - Daha eski kayıt: 10 (06.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor). Önceki: 9 (05.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor; ilk kez kullanıcının sesi). Son yayınlanan: 8 (04.12). Önceki: 7 (03.12). Önceki: Bölüm 5 (01.12), Bölüm 4 (30.11, yayınlandı). Önceki: Bölüm 3 (29.11). Önceki: Bölüm 2 (28.11). Bölüm 1: Instagram medya id 17998742472100586, YouTube video id 8PVLImXc_W0 (kullanıcı elle yükledi)
 - Bölüm 1 oyu: A = kafile yürüsün, B = yavruyu bekleyelim. Sonuç: A 0 - B 0 (yalnızca kanal sahibinin soru yorumları vardı, sayılmadı) → kural gereği A
 - Bölüm 2 oyu sonucu: A = yavruyu kurtaralım (Instagram A 1 - B 0, kullanıcı 14.sezer; YouTube yorumları okunamadı)
@@ -759,3 +760,29 @@ Maliyet: günlük hazırlık görevi aynı üretim hattını kullanır, ek saat 
 - B12 (bekleyen; A = söz verelim, B = reddedelim): TikTok A 0 – B 0, Instagram A 1 – B 0. Toplam A 1 – B 0 (yeni yorum yok).
 - B11 (kapalı): TikTok A 0 – B 1, Instagram A 0 – B 0. Toplam A 0 – B 1 → sonuç B, kayıtlı sonuçla aynı.
 - Yanıt gönderilmedi. Windsor TikTok + Apify TikTok/Instagram taze (~0,01 USD, tahmini). YouTube bu görevde okunmaz.
+
+## Analiz (09.12) — vidIQ kredisi kullanılmadı, Metricool sorgulanmadı
+- Kaynaklar: Windsor tiktok_organic (retention eğrisi), Windsor instagram, Windsor youtube (yalnız beğeni/yorum), Apify (youtube-scraper, instagram-scraper). yt-retention becerisi yüklendi; YouTube saniye saniye eğrisi yok (Studio CSV verilmedi).
+- TikTok B12 (31,4 sn): 90 izlenme, 3 beğeni, 0 yorum, ort. 4,63 sn, tamamlama %1,8. Tutma: 1s %65 · 2s %46 · 3s %41 · 4s %34 · 5s %27 · 6s %19 · 7s %16 · 8s %13 · 10s %9 · 15s %6 · 20s %3 · 30s %2. B11: 3s %36, 5s %20 → B12 ilk 3-5 sn B11'den biraz iyi (küçük örnek, ipucu). En sert düşüş 3→6 sn (%41→%19): A kartı + A şıkkı okunurken (A 3,3–7,0; ~3,7 sn'lik tek şık).
+- TikTok B10 99 izlenme/ort. 4,26 sn/tam. %0,8; B11 84/4,76/%1,7. Instagram: B12 4 görüntülenme/5 erişim/ort. 16,8 sn/atlama %0,50 (dağıtım çok düşük; B11 151/134). Instagram takipçi 19. YouTube (Apify): B12 385 izlenme/3 beğeni (yayından ~16 sa), B11 1.065/3, B9 999/4; abone 8.
+- Tahmini ayrılma: ilk 3 sn (TikTok %41 kalıyor) ve 3-6 sn (kart/A şıkkı). Tahmindir, YouTube eğrisi yok.
+- Değişiklik (B13, tek): A ve B şıkları kısaltıldı (A ~3 sn'de bitiyor: 'Altınla tutalım, hızlı olur ama kasa boşalır') ve A kartı 3,2 sn'de; kartın arkasında 3,2–7,07 arası dört ayrı sahne (altın yığını, kese, boş kasa) = ~1,2 sn'de bir kesme/görsel olay (B12'de 3,3–7,3 arası 3 kesme). Önceki değişikliğin (B12: kart 3,28) etkisi: ilk 3 sn tutma %41 (B11 %36) — hafif iyi, kesin değil.
+
+## Bölüm 13 (09.12.2026) — "Demirci"
+- Oy (B12): A = söz verelim, 2–1 (YouTube: ibrahimEymen A, EneshOdayeva B; Instagram: ademaksyy57 A; TikTok: yorum yok). Gerekçeli yorum yok → izleyici gerekçesi gösterilmedi.
+- Sayaçlar: NÜFUS 37 (IG 19 + YT 8 + TikTok 10); HAZİNE 189 (IG 61 [12 gönderi beğeni toplamı, Apify] + YT 49 [Windsor video_like_count 12 video] + TikTok 79 [Windsor total_likes]).
+- Plan (Docs): B13 "Demirci – silah ustası kazanılır"; kanca "Bu demirci bize ordu kurduracak.", bitiş "Ama demirci bir sır saklıyor." Plan belgesi gövdesi bu kez okundu (tablo satırları).
+- Başlık: Savaş Sözü Verdik, Kılıç Yok | Altay GÜN 13/60 #Shorts (53 karakter; mobil 40'ta 'Kılıç Yok' kısmı kesilebilir). Küçük resim yazısı: "DEMİRCİ / LAZIM!" (başlığı tekrarlamıyor, 2 kelime).
+- Kanca seçenekleri (yt-script, /10: açıklık 3 + tehlike 3 + somutluk 2 + ≤3 sn 2; hookscore.py kullanılmadı): (1) "Savaş sözü verdik, ama kılıç yapacak demircimiz yok!" 9,5 ← SEÇİLDİ (3,0 sn; önceki seçim+kriz); (2) "Ekmeği aldık, ama bedeli savaş: silahımız yok!" 8,5; (3) "Bu demirci bize ordu kurduracak." 6,5 (plan kancası, kriz yok).
+- Metin (~58 kelime): Savaş sözü verdik, ama kılıç yapacak demircimiz yok! A: Altınla tutalım, hızlı olur ama kasa boşalır. B: Demirciyi ikna edelim, ucuza gelir ama geç kalırız. A mı, B mi? Yorumlara yaz, takip et. Kervanla bir demirci geldi, kılıçları kor gibi parlıyordu. Bu adam bize ordu kurduracaktı! Komşu beyin mührünü gösterdim, ama demircinin yüzü bembeyaz oldu. Demirci bir sır saklıyordu!
+- Ses: kullanıcının Cartesia klonu (Speko, sonic-3.5, speed 0.9, duygu etiketleri scared/neutral/excited/content/angry), parçalı (A:/B: harfleri ayrı). Transkript: "A:" → "Ah", "B:" → "Ben" duyuldu (harf ayrı parça, B12'deki gibi; kulakla kontrol edilmeli), "boşalır" → "boşaltır" duyuldu (transkriptör hatası olabilir). Ses elle dinlenmedi. Ses süresi 27,03 sn; es: kaynak/es13.py.
+- Zaman: kart 3,2; A 3,22; B 7,07; çağrı 11,35 ('A mı, B mi?'; kural ≤13 sn ✓); ABONE OL rozeti 12,7–14,9; kervan 14,55; kılıç 16,8; ordu 18,95; mühür cevabı 21,0 ('KURT BAŞLI MÜHÜR / BEYİN'İN!'); demirci solgun 23,1; saklıyor 26,2; bitiş 27,3; süre 30,3 sn (kullanıcı kararı ~30-32 sn ✓). Çağrı sonrası ana hikâye ~16 sn.
+- CUT (DURV=30.3): [0,1.4,3.2,4.7,6.15,7.07,9.4,11.35,12.8,14.55,16.8,18.95,21.0,23.1,24.6,26.2,27.3]; fn: hook13, war13, goldA13, pouch13, vault13, persuade13, late13, call9, split13, caravan13, forge13, army13, sealhand12, pale13, hide13, eyes13, end9. Son 10 sn'de 5 kesme.
+- Dosya: bolum13/bolum13.mp4 (30,3 sn, -14,1 LUFS, aac, 1080x1920, 30 fps); sahne kaynak/scene13.html + b13.js (gen13.py) + new13.js (yeni demirci/örs/ocak çizimleri); ses kaynak/es13.py + ses_efekt13.py; küçük resim kaynak/thumb13.py. Render: SCENE=scene13.html Q="?pop=37&gold=189&v=A" DURV=30.3 python3 render.py video çıktı.mp4.
+- YouTube etiketleri (yt-seo, 14): altay, türk tarihi, türk tarihi hikaye, bozkır, göçebe türkler, 1206, interaktif hikaye, oylamalı hikaye, strateji, türkler, demirci, kılıç, bozkır hikayesi, kısa hikaye (bolum13/etiketler.txt). Sorgular: "türk tarihi hikaye", "göçebe türkler", "bozkır hikayesi".
+- Cevaplanan merak: B8/B12 "kurt başlı mühür kimin?" → komşu beyin (ekran yazısı + sesli 'Komşu beyin mührünü gösterdim'). Eski B12 "DOST MU, TUZAK?" bu bölümde kapanmadı, açık kalır.
+- Açık merak sorusu (B 13): "DEMİRCİ NE SAKLIYOR?" (demirci mührü görünce bembeyaz oldu; B14'te cevaplanacak).
+- Oylanacak (B14): A = altınla demirci tutalım (hızlı, kasa boşalır); B = demirciyi ikna edelim (ucuza gelir, geç kalırız).
+- SABİT YORUM YouTube: 🐺 Sence demirciyi altınla mı tutalım, ikna mı edelim? A: Altınla tutalım, hızlı olur ama kasa boşalır · B: İkna edelim, ucuza gelir ama geç kalırız. Tek harf yaz, yarını oylar belirler.
+- SABİT YORUM TikTok: 🐺 A mı B mi? Demirci altınla mı tutulsun, ikna mı edilsin? Tek harf yaz, yarın kazanan şık oynanacak! Önceki 12 bölüm profilde 👆
+- Beceriler: yt-retention, yt-script, yt-seo, yt-package. yt-comment: IG/TikTok yanıtlarını ayrı görev yazdığı için bu görevde taslak hazırlanmadı.
