@@ -792,3 +792,4 @@ Maliyet: günlük hazırlık görevi aynı üretim hattını kullanır, ek saat 
 - YouTube pubId 91b485d9-68ac-4222-b892-8929e54ccd2a, TikTok pubId 82f31684-cdfb-4b91-8de5-dd48ae2e1cf4; ikisi de DRAFT, 18:00 +03:00 planlı, public, TikTok yorum açık + AI etiketi + musicUsageConfirmed (kullanıcı onayına bağlı).
 - Yayınlanmadı. "paylaş" gelirse: tekrar kopya kontrolü, draft_update (iki hedefe publishAt + metinler), draft_get, publish.
 - 09.12 onay ("paylaş") geldi; publish çağrıldı (postId 57e2f19c…, revision 1e114f07-d54c49b2). TikTok 18:00'e kuyrukta (scheduled); YouTube yükleniyor, private + 18:00'de public olacak. Video ID'leri yayından sonra eklenecek.
+- YouTube yüklendi: https://www.youtube.com/watch?v=H9M4EW-sNbA (18:00'e kadar private, sonra public). TikTok 18:00 kuyrukta, video ID yayından sonra.
