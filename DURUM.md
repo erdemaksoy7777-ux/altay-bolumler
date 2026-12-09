@@ -791,3 +791,4 @@ Maliyet: günlük hazırlık görevi aynı üretim hattını kullanır, ek saat 
 - vidIQ postId: 57e2f19c-e91b-47a9-93a4-036407973ff4 (revision 169d4e8b-bae53974); uploadId fae6ed12-8986-48fb-bcb9-4547dc0e739e
 - YouTube pubId 91b485d9-68ac-4222-b892-8929e54ccd2a, TikTok pubId 82f31684-cdfb-4b91-8de5-dd48ae2e1cf4; ikisi de DRAFT, 18:00 +03:00 planlı, public, TikTok yorum açık + AI etiketi + musicUsageConfirmed (kullanıcı onayına bağlı).
 - Yayınlanmadı. "paylaş" gelirse: tekrar kopya kontrolü, draft_update (iki hedefe publishAt + metinler), draft_get, publish.
+- 09.12 onay ("paylaş") geldi; publish çağrıldı (postId 57e2f19c…, revision 1e114f07-d54c49b2). TikTok 18:00'e kuyrukta (scheduled); YouTube yükleniyor, private + 18:00'de public olacak. Video ID'leri yayından sonra eklenecek.
