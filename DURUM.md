@@ -841,3 +841,8 @@ Amaç: ilk 3-5 sn kaydırmayı azaltmak ve A/B çağrısını izleyici gitmeden 
 - B13 (bekleyen; A = altınla tutalım, B = ikna edelim): TikTok A 0 – B 0, Instagram A 0 – B 1 (akbab.us). Toplam A 0 – B 1. TikTok video id 7717320383086710017; Instagram reel https://www.instagram.com/reel/Dgu2MS4y90u/
 - B12 (kapalı; A = söz verelim, B = reddedelim): TikTok A 0 – B 0, Instagram A 1 (ademaksyy57) – B 0. Toplam A 1 – B 0 (YouTube dahil kayıtlı sonuç A 2–1 ile uyumlu).
 - 1 Instagram yanıtı gönderildi (akbab.us). Windsor TikTok + Apify TikTok/Instagram (~0,02 USD).
+
+## Oy durumu (09.12 23:36 TSİ, IG/TT yorum görevi)
+- B13 (bekleyen; A = altınla tutalım, B = ikna edelim): TikTok A 0 – B 0, Instagram A 0 – B 1 (akbab.us). Toplam A 0 – B 1 (yeni yorum yok).
+- B12 (kapalı; A = söz verelim, B = reddedelim): TikTok A 0 – B 0, Instagram A 1 (ademaksyy57) – B 0. Toplam A 1 – B 0 (YouTube dahil kayıtlı sonuç A 2–1 ile uyumlu).
+- Yanıt gönderilmedi. Windsor TikTok + Apify TikTok/Instagram taze (~0,02 USD). YouTube bu görevde okunmaz.
