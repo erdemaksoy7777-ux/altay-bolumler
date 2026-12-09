@@ -830,3 +830,8 @@ Amaç: ilk 3-5 sn kaydırmayı azaltmak ve A/B çağrısını izleyici gitmeden 
 - TikTok: ana sinyaller tamamlama/izleme süresi; 60-180 sn öneren kaynak var ama bizim verimizde 30 sn'de tamamlama %1-3 → uzatma önerilmez. Başlık/açıklamaya arama kelimesi (türk tarihi hikaye).
 - Dış tohumlama (kullanıcı kararı): Türk tarihi/strateji oyunu topluluklarında (Discord, Reddit, Facebook grupları, forumlar) kuralları ihlal etmeden bölümü paylaşmak.
 - Gün 14 kontrolü (yukarıdaki ölçüt): YouTube ort. %50 üstü ve bölüm başına 5+ oy.
+
+## İlk 13 Gün özet videosu (09.12 akşam, kullanıcı onaylı: "oluşturduğun gibi paylaşabilirsin")
+- Dosya: ozet13/altay_ilk13gun_ozet.mp4 (7:16, 1920x1080, 1-13. bölümler + karar kartları), kaynak ozet13/yap.py, açıklama/başlık/etiket/küçük resim ozet13/ klasöründe.
+- vidIQ postId 810e25d4-3277-440f-a608-3e579acc2484 (rev 3279daf6), YouTube pubId 5ca6ae2a-f15b-4b74-91d4-6906c4703fb8, public, hemen yayın, YouTube'a yalnız. Başlık: Altay'ın İlk 13 Günü: Tüm Hikâye | 1206 Bozkır. TEKRAR YÜKLEME. Instagram/TikTok'a paylaşılmadı (uzun format).
+- Sonraki özet adımı: haftalık güncelle (kullanıcı onayı gerek); ölçüt: ort. izlenme %, arama/öneri trafiği, abone dönüşümü.
