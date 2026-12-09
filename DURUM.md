@@ -786,3 +786,8 @@ Maliyet: günlük hazırlık görevi aynı üretim hattını kullanır, ek saat 
 - SABİT YORUM YouTube: 🐺 Sence demirciyi altınla mı tutalım, ikna mı edelim? A: Altınla tutalım, hızlı olur ama kasa boşalır · B: İkna edelim, ucuza gelir ama geç kalırız. Tek harf yaz, yarını oylar belirler.
 - SABİT YORUM TikTok: 🐺 A mı B mi? Demirci altınla mı tutulsun, ikna mı edilsin? Tek harf yaz, yarın kazanan şık oynanacak! Önceki 12 bölüm profilde 👆
 - Beceriler: yt-retention, yt-script, yt-seo, yt-package. yt-comment: IG/TikTok yanıtlarını ayrı görev yazdığı için bu görevde taslak hazırlanmadı.
+
+### Bölüm 13 taslak durumu (09.12.2026)
+- vidIQ postId: 57e2f19c-e91b-47a9-93a4-036407973ff4 (revision 169d4e8b-bae53974); uploadId fae6ed12-8986-48fb-bcb9-4547dc0e739e
+- YouTube pubId 91b485d9-68ac-4222-b892-8929e54ccd2a, TikTok pubId 82f31684-cdfb-4b91-8de5-dd48ae2e1cf4; ikisi de DRAFT, 18:00 +03:00 planlı, public, TikTok yorum açık + AI etiketi + musicUsageConfirmed (kullanıcı onayına bağlı).
+- Yayınlanmadı. "paylaş" gelirse: tekrar kopya kontrolü, draft_update (iki hedefe publishAt + metinler), draft_get, publish.
