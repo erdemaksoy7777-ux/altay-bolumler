@@ -801,3 +801,10 @@ Maliyet: günlük hazırlık görevi aynı üretim hattını kullanır, ek saat 
 
 ## Bölüm 13 Instagram (09.12)
 - bölüm 13 Instagram'da yayınlandı, medya id 18194483779412694 (ilk yorum id 18136102912795471; yorumda "demiciyi" yazım hatası var, düzeltilmedi). Tekrar yayınlama.
+## Analiz (09.12 akşam, kullanıcı isteği: son 5 video / her platform / neden az izleniyor)
+- Kaynak: Windsor youtube/tiktok_organic/instagram (kredisiz). B8–B12; B13 yeni yayında, veri yok.
+- YouTube (izlenme / ort. izlenme / ort. %): B8 1005 / 14,6 sn / %35; B9 974 / 23,9 sn / %53; B10 325* / 15,8 sn / %38; B11 1154 (ort. süre henüz yok); B12 390 (henüz yok). *Analytics gecikmeli, lifetime 463. İzlenmelerin %99,7'si Shorts akışı. "Engaged views" oranı: B8 %34, B9 %19, B10 %28 → izleyicilerin %66-81'i hemen kaydırıyor. Abone kazanımı 0, paylaşım 0, beğeni ~%0,3-0,5.
+- YouTube B9 kitle tutma: ilk saniyelerde ~%117 (tekrar izleme), %14'te (≈4,6 sn, A kartı) düşmeye başlıyor, %20'de (≈6,6 sn) %78, %50'de %42, sonda %21. Asıl kayıp 4-7. sn.
+- TikTok (izlenme / ort. sn / tam izleme / 3. sn tutma): B8 35.478 / 3,03 / %0,9 / %22; B9 109 / 5,68 / %3,4 / %41; B10 99 / 4,26 / %0,8 / %37; B11 85 / 4,82 / %1,7 / %36; B12 91 / 4,63 / %1,8 / %40. %91-100 For You. 11. sn tutma: B9 %15, B10 %10, B11 %12, B12 %8 → A/B çağrısını (≈11-12 sn) izleyicinin %8-15'i duyuyor.
+- Instagram (görüntülenme / erişim / ort. sn / ilk 3 sn atlama): B8 220/146/18,0/%39; B9 17/7/14,6/%50; B10 13/7/5,7/%43; B11 155/135/4,9/%58; B12 4/5/17,4/%50. Takipçi ~18; erişim 4-7 kişi.
+- Sonuç: hesap yeni (YT 5 abone, TikTok ~10, IG ~18) → platformlar küçük deneme kitlesi (~100-1000) gösteriyor; bu kitlenin çoğu ilk 3-5 sn'de kaydırıyor; etkileşim çağrısı çoğu izleyici gittikten sonra geliyor; deneme geçilemediği için genişleme yok. B8 TikTok patlaması istisna (en kötü tutmaya rağmen; 24 yorum vardı, nedeni belirsiz).
