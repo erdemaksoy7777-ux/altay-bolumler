@@ -1,5 +1,6 @@
 # Altay – proje durumu (her gün güncellenir)
 
+- ÖNCELİKLİ (kullanıcı 09.12 isteği): Bölüm 14 ve sonrası için 'B14+ ZORUNLU DEĞİŞİKLİKLER' bölümünü (dosya sonu) uygula; bölüm hazırlamadan önce oku.
 - Son hazırlanan bölüm: 13 (09.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor). Son yayınlanan: 12 (08.12).
 - Önceki hazırlanan: 12 (08.12.2026; yayınlandı).
 - Daha eski kayıt: 10 (06.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor). Önceki: 9 (05.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor; ilk kez kullanıcının sesi). Son yayınlanan: 8 (04.12). Önceki: 7 (03.12). Önceki: Bölüm 5 (01.12), Bölüm 4 (30.11, yayınlandı). Önceki: Bölüm 3 (29.11). Önceki: Bölüm 2 (28.11). Bölüm 1: Instagram medya id 17998742472100586, YouTube video id 8PVLImXc_W0 (kullanıcı elle yükledi)
@@ -808,3 +809,24 @@ Maliyet: günlük hazırlık görevi aynı üretim hattını kullanır, ek saat 
 - TikTok (izlenme / ort. sn / tam izleme / 3. sn tutma): B8 35.478 / 3,03 / %0,9 / %22; B9 109 / 5,68 / %3,4 / %41; B10 99 / 4,26 / %0,8 / %37; B11 85 / 4,82 / %1,7 / %36; B12 91 / 4,63 / %1,8 / %40. %91-100 For You. 11. sn tutma: B9 %15, B10 %10, B11 %12, B12 %8 → A/B çağrısını (≈11-12 sn) izleyicinin %8-15'i duyuyor.
 - Instagram (görüntülenme / erişim / ort. sn / ilk 3 sn atlama): B8 220/146/18,0/%39; B9 17/7/14,6/%50; B10 13/7/5,7/%43; B11 155/135/4,9/%58; B12 4/5/17,4/%50. Takipçi ~18; erişim 4-7 kişi.
 - Sonuç: hesap yeni (YT 5 abone, TikTok ~10, IG ~18) → platformlar küçük deneme kitlesi (~100-1000) gösteriyor; bu kitlenin çoğu ilk 3-5 sn'de kaydırıyor; etkileşim çağrısı çoğu izleyici gittikten sonra geliyor; deneme geçilemediği için genişleme yok. B8 TikTok patlaması istisna (en kötü tutmaya rağmen; 24 yorum vardı, nedeni belirsiz).
+
+## B14+ ZORUNLU DEĞİŞİKLİKLER (kullanıcı isteği 09.12; Analiz 09.12 verisine dayanır)
+Amaç: ilk 3-5 sn kaydırmayı azaltmak ve A/B çağrısını izleyici gitmeden duyurmak. Süre ~30 sn kalır (05.12 kararı); 24-25 sn denemesi hâlâ kullanıcı onayı bekliyor.
+1. ÇAĞRI ÖNE: gen*.py'deki A,B,CALL sabitleri B13'te 3.22 / 7.07 / 11.35 idi. B14'te hedef A≈2.9, B≈4.7, CALL≤6.3 sn. Her şık ≤7 kelime, bedeli içinde. Çağrı "A mı, B mi? Yorumlara yaz, takip et." 6.3 sn'de bitsin. (TikTok'ta 11. sn'de izleyicinin yalnız %8-15'i kalıyor.)
+2. ÇAĞRIDAN SONRA hikâye BİTMİŞ gibi durma (B6 dersi: 'sayaç cümlesi = hikâye bitti' kaybı): çağrıdan hemen sonra yeni olay/cümle, sayaç yalnız ekranda yazı. Hikâyenin asıl ödülü (önceki merakın cevabı) 8-24. sn arasına yayılsın; son 10 sn'de ≥4 kesme.
+3. 4-7. SANİYE DÜŞÜŞÜ: A kartı ekranda statik durmasın; B kartı ~4.7 sn'de ses vurgusu + zoom/flaş ile gelsin (örüntü kesici). Bu aralıkta tek bir yeni görsel olay şart.
+4. DÖNGÜ (YouTube'da tekrar izleme izlenme sayar): son karenin ilk 6-8 kare kancanın ilk karesiyle görsel olarak aynı/akıcı olsun (kriz yazısı + sahne), ses bitişi kancanın ilk kelimesine akabilsin. Merak sorusu ve "CEVABI YARIN" yazısı kalır.
+5. PAYLAŞIM SİNYALİ: son kartta küçük "ARKADAŞINA GÖNDER" yazısı (Instagram DM paylaşımı Reels'te yüksek ağırlıklı sinyal, kaynak üçüncü taraf). Sayfada diğer yazıları ezmesin.
+6. ETKİLEŞİM ÖRTÜŞMESİ: Tek harf yorum ("A"/"B") isteği ilk 6 sn'de; sabit yorum ve TikTok açıklaması mevcut formatta.
+7. ÖLÇÜ (her bölümde karşılaştır): TikTok 3. sn tutma (B9-B12: %36-41), 11. sn tutma (%8-15; hedef çağrı artık 6 sn'de olduğu için 6. sn tutma), YouTube engaged views oranı (B8-B10: %19-34) ve ort. izlenme süresi, yorum sayısı. TEK değişiklik kuralı bu paket için geçerli sayılmaz; paket B14'te birlikte uygulanır, etkisi ayrıştırılamaz (not düş).
+8. KULLANICIYA ÖNERİ (otomatik yapılamayan): bkz. 'Büyüme yolları' maddeleri aşağıda.
+
+### Büyüme yolları (araştırma 09.12; kaynaklar üçüncü taraf blog, doğrulanmadı)
+- YouTube Studio > Analytics > İçerik > Shorts: 'Görüntülendi vs Kaydırıldı' oranına bak; yüksek kaydırma = zayıf açılış (vidIQ blogu). Shorts'ta yeni küçük kanal önce küçük 'tohum kitlesine' gösterilir, etkileşim iyiyse genişler.
+- İlk saatte yapay olmayan erken etkileşim: bölüm yayınlanınca tanıdık gerçek kişilere doğrudan link at (izleme + yorum). Sahte etkileşim/satın alma YOK.
+- Konu tutarlılığı: 'Türk tarihi + oylamalı hikâye' çizgisinden çıkma (YouTube hedef kitleyi öğrenir).
+- YouTube'da 'Altay 60 Gün' oynatma listesi + her Shorts açıklamasına önceki bölüm bağlantısı (ilgili video yönlendirmesi; kullanıcı Studio'dan yapar).
+- Instagram: Reels için DM paylaşımı + izlenme süresi öne çıkan sinyal; 'Deneme Reels' (Trial Reels) yalnız takipçi olmayanlara önce gösterir (vidiq_instagram_publish_reel ile, bu görevin kapsamı dışı; kullanıcı kararı).
+- TikTok: ana sinyaller tamamlama/izleme süresi; 60-180 sn öneren kaynak var ama bizim verimizde 30 sn'de tamamlama %1-3 → uzatma önerilmez. Başlık/açıklamaya arama kelimesi (türk tarihi hikaye).
+- Dış tohumlama (kullanıcı kararı): Türk tarihi/strateji oyunu topluluklarında (Discord, Reddit, Facebook grupları, forumlar) kuralları ihlal etmeden bölümü paylaşmak.
+- Gün 14 kontrolü (yukarıdaki ölçüt): YouTube ort. %50 üstü ve bölüm başına 5+ oy.
