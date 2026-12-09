@@ -61,18 +61,18 @@ function draw(t){
  const v=ctx.createRadialGradient(W/2,H/2,H*0.35,W/2,H/2,W*0.62);v.addColorStop(0,'rgba(0,0,0,0)');v.addColorStop(1,'rgba(0,0,0,.5)');ctx.fillStyle=v;ctx.fillRect(0,0,W,H);
  // safe-area text (1546x423 centered: x507-2053, y508-931)
  const cx=W/2;const pulse=1+0.012*Math.sin(w(t)*2);
- ctx.save();ctx.translate(cx,640);ctx.scale(pulse,pulse);ctx.textAlign='center';ctx.textBaseline='middle';
- ctx.font='400 330px Anton, Impact, sans-serif';ctx.shadowColor='rgba(0,0,0,.65)';ctx.shadowBlur=30;ctx.shadowOffsetY=10;
+ ctx.save();ctx.translate(cx,700);ctx.scale(pulse,pulse);ctx.textAlign='center';ctx.textBaseline='middle';
+ ctx.font='400 250px Anton, Impact, sans-serif';ctx.shadowColor='rgba(0,0,0,.65)';ctx.shadowBlur=30;ctx.shadowOffsetY=10;
  const tg=ctx.createLinearGradient(0,-170,0,170);tg.addColorStop(0,'#fff3bf');tg.addColorStop(0.55,'#ffd23f');tg.addColorStop(1,'#f08a24');
  ctx.fillStyle=tg;ctx.fillText('ALTAY',0,0);ctx.shadowColor='transparent';ctx.lineWidth=4;ctx.strokeStyle='rgba(120,60,10,.55)';ctx.strokeText('ALTAY',0,0);ctx.restore();
  ctx.textAlign='center';ctx.textBaseline='middle';
- ctx.font='700 62px "Fira Sans", sans-serif';ctx.fillStyle='#f3ead0';ctx.shadowColor='rgba(0,0,0,.7)';ctx.shadowBlur=14;
- ctx.fillText('Oylarınla yönetilen bozkır halkı',cx,812);
+ ctx.font='700 56px "Fira Sans", sans-serif';ctx.fillStyle='#f3ead0';ctx.shadowColor='rgba(0,0,0,.7)';ctx.shadowBlur=14;
+ ctx.fillText('Oylarınla yönetilen bozkır halkı',cx,838);
  const k=Math.floor(t/2)%4; // rotating line
  const lines=['A mı, B mi?  Yorumlara yaz.','60 gün · 60 karar · her gün 18:00','1206 kışı: bir göçebe boyun hikâyesi','Abone ol: yurda bir can katıl'];
  const ph=(t%2)/2,al=Math.min(1,ph*5,(1-ph)*5);
- ctx.font='800 50px "Fira Sans", sans-serif';ctx.fillStyle='rgba(255,210,63,'+al+')';ctx.fillText(lines[k],cx,885);
+ ctx.font='800 46px "Fira Sans", sans-serif';ctx.fillStyle='rgba(255,210,63,'+al+')';ctx.fillText(lines[k],cx,894);
  ctx.shadowColor='transparent'}
 window.draw=draw;window.cv=cv;
-document.fonts.load('330px Anton').then(()=>document.fonts.load('700 62px "Fira Sans"')).then(()=>document.fonts.load('800 50px "Fira Sans"')).then(()=>{draw(0);window.READY=true});
+document.fonts.load('250px Anton').then(()=>document.fonts.load('700 62px "Fira Sans"')).then(()=>document.fonts.load('800 50px "Fira Sans"')).then(()=>{draw(0);window.READY=true});
 </script>
