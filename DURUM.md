@@ -798,3 +798,6 @@ Maliyet: günlük hazırlık görevi aynı üretim hattını kullanır, ek saat 
 - B12 (son yayınlanan; A = söz verelim, B = reddedelim): TikTok A 0 – B 0, Instagram A 1 (ademaksyy57) – B 0. Toplam A 1 – B 0 (yeni yorum yok).
 - B11 (kapalı): TikTok A 0 – B 1, Instagram A 0 – B 0. Toplam A 0 – B 1 → sonuç B, kayıtlı sonuçla aynı.
 - Yanıt gönderilmedi. Windsor TikTok + Apify TikTok/Instagram taze (~0,01 USD, tahmini). YouTube bu görevde okunmaz. B13 18:00'e zamanlı, yayında değil.
+
+## Bölüm 13 Instagram (09.12)
+- bölüm 13 Instagram'da yayınlandı, medya id 18194483779412694 (ilk yorum id 18136102912795471; yorumda "demiciyi" yazım hatası var, düzeltilmedi). Tekrar yayınlama.
