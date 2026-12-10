@@ -880,3 +880,7 @@ Amaç: ilk 3-5 sn kaydırmayı azaltmak ve A/B çağrısını izleyici gitmeden 
 - B13 (son yayınlanan; A = altınla tutalım, B = ikna edelim): TikTok A 0 – B 0, Instagram A 0 – B 1 (akbab.us). Toplam A 0 – B 1 (yeni yorum yok; B14'te kullanılan sonuç B ile aynı).
 - B12 (kapalı; A = söz verelim, B = reddedelim): TikTok A 0 – B 0, Instagram A 1 (ademaksyy57) – B 0. Toplam A 1 – B 0 (kayıtlı sonuç A ile uyumlu).
 - Yanıt gönderilmedi. Windsor TikTok + Apify TikTok/Instagram taze (~0,01 USD, tahmini). YouTube bu görevde okunmaz.
+
+## Bölüm 14 Instagram (10.12)
+- bölüm 14 Instagram'da yayınlandı, medya id 18123577142047376 (~17:58 TSİ; ilk yorum id 18082476959752496). Tekrar yayınlama.
+- A = gece kovalayalım (pusu olabilir), B = sabahı bekleyelim (sürü gider).
