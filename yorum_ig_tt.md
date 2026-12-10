@@ -25,6 +25,7 @@ Biçim: tarih | platform | bölüm | yorum id | yazan | yorum | yanıt | yanıt 
 - 08.12 20:38 | Instagram | B12 | 18125302904050193 | ademaksyy57 | "A" | "Söz vermekten yanasın. Aç karın beklemez, fakat bey ağzından çıkan söz ağır yüktür. Sesini ateş başında duydum ⚔️" | 17920747191556327
 - 09.12 20:37 | Instagram | B13 | 18456522451125735 | akbab.us | "B" | "İkna yolunu seçtin: ucuz ama sabır ister, demirci de kolay açılmaz. Sesin ateş başında duyuldu ⚔️" | 18141478747735336
 - 10.12 20:37 | Instagram | B14 | 18163242535516195 | akbab.us | "A" | "Gece yola düşmek diyorsun. Karanlık hem izciye hem pusuya yol verir; yürekli bir söz bu, ateş başında duydum 🐺" | 18147089329723352
+- 10.12 23:37 | Instagram | B14 | 18076322186497409 | ademaksyy57 | "A" | "İz tazeyken eyere atlayalım diyorsun. Yürekli söz; ama karanlıkta kulağımız kirişte olmalı. Sesini obada duydum ⚔️" | 17902731783395429
 
 ## Atlananlar
 - 05.12 20:40 | Instagram | B8 | 18347801713287157 | efyatin5 | önceden yanıtlandı (05.12 ~17:45, yanıt id 18093131093516525)
@@ -44,3 +45,4 @@ Biçim: tarih | platform | bölüm | yorum id | yazan | yorum | yanıt | yanıt 
 - 09.12 23:36 | çalıştırma notu | B12-B13 | yeni yorum yok; Instagram Apify taze (B13: akbab.us önceden yanıtlı + kanal sahibi; B12: ademaksyy57 önceden yanıtlı + kanal sahibi), TikTok Windsor + Apify taze (B12 ve B13'te yorum yok); yanıt gönderilmedi. Apify ~0,02 USD
 - 10.12 12:37 | çalıştırma notu | B12-B13 | yeni yorum yok; Instagram Apify taze (B13: akbab.us önceden yanıtlı + kanal sahibi; B12: ademaksyy57 önceden yanıtlı + kanal sahibi), TikTok Windsor + Apify taze (B12 ve B13'te yorum yok); yanıt gönderilmedi. B14 bu saatte yayında değil. Apify ~0,01 USD (tahmini)
 - 10.12 20:37 | çalıştırma notu | B13-B14 | Instagram: B14'te 1 yeni oy (akbab.us A) yanıtlandı, B13'te akbab.us önceden yanıtlı + kanal sahibi; TikTok: B13 ve B14'te yorum yok (Windsor boş, Apify taze 0 yorum; B14 video id 7717691596312972564). Apify ~0,02 USD (tahmini)
+- 10.12 23:37 | çalıştırma notu | B13-B14 | Instagram: B14'te 1 yeni oy (ademaksyy57 A) yanıtlandı; akbab.us (B13, B14) önceden yanıtlı + kanal sahibi. TikTok: B13 ve B14'te yorum yok (Windsor boş, Apify taze 0 yorum). Apify ~0,02 USD (tahmini)
