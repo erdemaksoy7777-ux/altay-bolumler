@@ -875,3 +875,8 @@ Amaç: ilk 3-5 sn kaydırmayı azaltmak ve A/B çağrısını izleyici gitmeden 
 - vidIQ postId 2c52317d-d023-4fea-bc11-22f1f134b8f8 (rev cb5989ea), uploadId bac5f94d-604a-4281-bff5-a34ff6b6c5dc (raw commit d718a48). YouTube publicationId f30884e4-1ef9-4856-9592-b2d15726dd40: public, 18:00 +03:00 planlı, metin/etiket dolu. TikTok "refused": yalnız Müzik Kullanım Onayı eksik (metin saklanmadı).
 - "paylaş" gelince: kopya kontrolü; draft_update ile İKİ hedefe publishAt 2026-12-10T18:00:00+03:00 + metinler dosyadan; TikTok PUBLIC_TO_EVERYONE, allowComment true, isAiGenerated true, musicUsageConfirmed true; draft_get doğrula → publish. Yayınlanmadı.
 - Kopya kontrolü (social_post_list 08-12.12): B14 yok.
+
+## Oy durumu (10.12 12:37 TSİ, IG/TT yorum görevi)
+- B13 (son yayınlanan; A = altınla tutalım, B = ikna edelim): TikTok A 0 – B 0, Instagram A 0 – B 1 (akbab.us). Toplam A 0 – B 1 (yeni yorum yok; B14'te kullanılan sonuç B ile aynı).
+- B12 (kapalı; A = söz verelim, B = reddedelim): TikTok A 0 – B 0, Instagram A 1 (ademaksyy57) – B 0. Toplam A 1 – B 0 (kayıtlı sonuç A ile uyumlu).
+- Yanıt gönderilmedi. Windsor TikTok + Apify TikTok/Instagram taze (~0,01 USD, tahmini). YouTube bu görevde okunmaz.
