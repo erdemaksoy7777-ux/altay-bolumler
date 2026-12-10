@@ -870,3 +870,8 @@ Amaç: ilk 3-5 sn kaydırmayı azaltmak ve A/B çağrısını izleyici gitmeden 
 - SABİT YORUM TikTok: 🐺 A mı B mi? Sürü için gece yola çıkılır mı? Tek harf yaz, yarın kazanan şık oynanacak! Önceki 13 bölüm profilde 👆
 - Yorum yanıt taslakları (10.12): IG/TikTok yanıtlarını ayrı görev yazıyor (05.12 kararı); taslak hazırlanmadı (yt-comment bu yüzden yüklenmedi). B13'ün tek oy yorumu 09.12'de yanıtlanmıştı.
 - Beceriler: yt-retention, yt-script, yt-seo, yt-package.
+
+### Bölüm 14 taslak durumu (10.12.2026 ~09:50)
+- vidIQ postId 2c52317d-d023-4fea-bc11-22f1f134b8f8 (rev cb5989ea), uploadId bac5f94d-604a-4281-bff5-a34ff6b6c5dc (raw commit d718a48). YouTube publicationId f30884e4-1ef9-4856-9592-b2d15726dd40: public, 18:00 +03:00 planlı, metin/etiket dolu. TikTok "refused": yalnız Müzik Kullanım Onayı eksik (metin saklanmadı).
+- "paylaş" gelince: kopya kontrolü; draft_update ile İKİ hedefe publishAt 2026-12-10T18:00:00+03:00 + metinler dosyadan; TikTok PUBLIC_TO_EVERYONE, allowComment true, isAiGenerated true, musicUsageConfirmed true; draft_get doğrula → publish. Yayınlanmadı.
+- Kopya kontrolü (social_post_list 08-12.12): B14 yok.
