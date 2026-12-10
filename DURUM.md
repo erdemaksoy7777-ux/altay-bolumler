@@ -884,3 +884,8 @@ Amaç: ilk 3-5 sn kaydırmayı azaltmak ve A/B çağrısını izleyici gitmeden 
 ## Bölüm 14 Instagram (10.12)
 - bölüm 14 Instagram'da yayınlandı, medya id 18123577142047376 (~17:58 TSİ; ilk yorum id 18082476959752496). Tekrar yayınlama.
 - A = gece kovalayalım (pusu olabilir), B = sabahı bekleyelim (sürü gider).
+
+## Oy durumu (10.12 20:37 TSİ, IG/TT yorum görevi)
+- B14 (bekleyen; A = gece kovalayalım, B = sabahı bekleyelim): TikTok A 0 – B 0, Instagram A 1 (akbab.us) – B 0. Toplam A 1 – B 0. TikTok video id 7717691596312972564; Instagram reel https://www.instagram.com/reel/DgxbBCvMFqC/
+- B13 (kapalı; A = altınla tutalım, B = ikna edelim): TikTok A 0 – B 0, Instagram A 0 – B 1 (akbab.us). Toplam A 0 – B 1 → kayıtlı sonuç B ile aynı.
+- 1 Instagram yanıtı gönderildi. Windsor TikTok + Apify TikTok/Instagram taze (~0,02 USD, tahmini). YouTube bu görevde okunmaz.
