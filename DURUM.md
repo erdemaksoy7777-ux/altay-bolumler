@@ -1,7 +1,7 @@
 # Altay – proje durumu (her gün güncellenir)
 
 - ÖNCELİKLİ (kullanıcı 09.12 isteği): Bölüm 14 ve sonrası için 'B14+ ZORUNLU DEĞİŞİKLİKLER' bölümünü (dosya sonu) uygula; bölüm hazırlamadan önce oku.
-- Son hazırlanan bölüm: 13 (09.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor). Son yayınlanan: 12 (08.12).
+- Son hazırlanan bölüm: 14 (10.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor). Son yayınlanan: 13 (09.12).
 - Önceki hazırlanan: 12 (08.12.2026; yayınlandı).
 - Daha eski kayıt: 10 (06.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor). Önceki: 9 (05.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor; ilk kez kullanıcının sesi). Son yayınlanan: 8 (04.12). Önceki: 7 (03.12). Önceki: Bölüm 5 (01.12), Bölüm 4 (30.11, yayınlandı). Önceki: Bölüm 3 (29.11). Önceki: Bölüm 2 (28.11). Bölüm 1: Instagram medya id 17998742472100586, YouTube video id 8PVLImXc_W0 (kullanıcı elle yükledi)
 - Bölüm 1 oyu: A = kafile yürüsün, B = yavruyu bekleyelim. Sonuç: A 0 - B 0 (yalnızca kanal sahibinin soru yorumları vardı, sayılmadı) → kural gereği A
@@ -846,3 +846,27 @@ Amaç: ilk 3-5 sn kaydırmayı azaltmak ve A/B çağrısını izleyici gitmeden 
 - B13 (bekleyen; A = altınla tutalım, B = ikna edelim): TikTok A 0 – B 0, Instagram A 0 – B 1 (akbab.us). Toplam A 0 – B 1 (yeni yorum yok).
 - B12 (kapalı; A = söz verelim, B = reddedelim): TikTok A 0 – B 0, Instagram A 1 (ademaksyy57) – B 0. Toplam A 1 – B 0 (YouTube dahil kayıtlı sonuç A 2–1 ile uyumlu).
 - Yanıt gönderilmedi. Windsor TikTok + Apify TikTok/Instagram taze (~0,02 USD). YouTube bu görevde okunmaz.
+
+## Analiz (10.12) — vidIQ kredisi kullanılmadı, Metricool sorgulanmadı
+- Kaynaklar: Windsor tiktok_organic (eğri), youtube, instagram; Apify (IG yorum/beğeni, TikTok yorum, YouTube sayaç). yt-retention yüklendi.
+- TikTok B13 (30,3 sn): 95 izlenme, 6 beğeni, 0 yorum, ort. 5,45 sn, tam izleme %3,2, +1 takipçi. Tutma 1s %71 · 3s %48 · 5s %30 · 6s %25 · 7s %23 · 11s %17 · 15s %8. B12: 3s %40, 6s %19, 11s %8. → B13 değişikliği (kısa şık + sık kesme) işe yaramış görünüyor (küçük örnek, ipucu).
+- YouTube B11 gerçek eğri (28,8 sn): ~4,3 sn'ye kadar düz, 4,3–8,6 sn'de 1,02→0,48 (A/B kartı bölgesi), ~17 sn'de 0,17. YouTube ort.: B9 23,7 sn/%52 · B10 15/%36 · B11 17/%40 (772 analitik izlenme). B12 ~402 izlenme/4 beğeni; B13 7-22 izlenme (yeni, veri oturmadı; belirgin düşük, yarın tekrar bak).
+- Instagram B13: 13 görüntülenme, erişim 4, ort. 21,4 sn, atlama %67 (örnek çok küçük). Dağıtım hâlâ çok düşük.
+- Tahmini kayıp (tahmin): ilk 3 sn (TikTok %48 kalıyor) ve 4-9 sn kart bölgesi.
+- Bu bölümde uygulanan: 'B14+ ZORUNLU DEĞİŞİKLİKLER' paketi (süre 24,2 sn; A 2,45 / B 4,27 / çağrı 6,44 sn'de başlıyor, 9,7'de bitiyor — hedef 6,3'ün 0,14 sn üstü, 'çağrı 6,3'te bitsin' maddesi tutturulamadı; B kartında zoom+ses vurgusu; döngü karesi; 'ARKADAŞINA GÖNDER'). Paket birlikte uygulandı, etkisi ayrıştırılamaz. Ölçüt (B16 sonrası): YouTube etkin izlenme >%40, TikTok tam izleme >%5.
+
+## Bölüm 14 (10.12.2026) — "Çalıntı sürü"
+- Oy (B13): B = demirciyi ikna edelim, 1–0 (Instagram akbab.us "B"; TikTok ve YouTube'da yorum yok). Gerekçeli yorum yok → izleyici gerekçesi gösterilmedi.
+- Sayaçlar: NÜFUS 38 (IG 19 + YT 8 + TikTok 11); HAZİNE 198 (IG 63 [13 gönderi, Apify] + YT 50 [Windsor video_like_count] + TikTok 85).
+- Kanca (yt-script ölçütleri, kendi puanım /10): (1) "Demirci ikna oldu, ama sürümüz çalındı!" 9,5 ← SEÇİLDİ; (2) "Sürümüz yok! Bu kış etsiz kaldık." 8; (3) "Sürümüzü çalan bizden biri." (plan kancası) 7.
+- Metin: Demirci ikna oldu, ama sürümüz çalındı! A: Kovalayalım, pusu var. B: Bekleyelim, sürü gider. A mı, B mi? Yorumlara yaz, takip et. Demirci sırrını açtı: kurt başlı mührü kendisi dökmüş. Karda tanıdık bir çizme izi var. Börte ize baktı ve sustu. Hırsız bizden biri, cezasını ben vereceğim! Peki bu çizme kimin?
+- Cevaplanan merak: "DEMİRCİ NE SAKLIYOR?" → mührü o dökmüş. Hâlâ açık: "DOST MU, TUZAK?" (B12). Açık merak sorusu (B 14): "KİMİN ÇİZMESİ?" (Börte tanıyor gibi; B15'te cevaplanacak). Plan B15: Yaşlıların meclisi.
+- Oylanacak (B15): A = gece kovalayalım (pusu olabilir); B = sabahı bekleyelim (sürü gider).
+- Ses: kullanıcının Cartesia klonu (Speko, sonic-3.5, speed 0.9–0.95, duygu etiketleri), parçalı; es14.py (p1 atempo 1.07, A/B 1.12; perde değişmez). Dökümde "A" bazen "Ah", "Börte" "Börti" duyuldu; kulakla dinlenmedi.
+- Dosya: bolum14/bolum14.mp4 (24,2 sn, -14,0 LUFS, aac, 1080x1920, 30 fps); sahne kaynak/scene14.html + b14.js (gen14.py) + new14.js; ses_efekt14.py; thumb14.py ("KİMİN / İZİ?"). Render: SCENE=scene14.html Q="?pop=38&gold=198&v=B" DURV=24.2.
+- CUT: [0,1.2,2.45,3.4,4.27,5.4,6.44,8.2,10.05,11.2,12.2,13.44,14.4,15.54,16.6,17.73,19.2,20.75]; fn: hook14,theft14,chase14,ambush14,wait14,gone14,call9,split14,pale13,cast14,sealhand12,boot14,tracks9,borte9,borte9b,crowd9,face9,end9. Son 10 sn'de 6 kesme. Son 0,27 sn kancanın ilk karesi (döngü).
+- Başlık (yt-package, title.py 98/100, 54 karakter; mobilde seri adı kesilebilir): "Sürümüz Çalındı, Hırsız Kim? | Altay GÜN 14/60 #Shorts". Etiketler bolum14/etiketler.txt. Sorgular: "türk tarihi hikaye", "göçebe türkler", "bozkır hikayesi".
+- SABİT YORUM YouTube: 🐺 Sence sürünün peşine ne zaman düşelim? A: Gece kovalayalım, pusu olabilir · B: Sabahı bekleyelim, sürü gider. Tek harf yaz, yarını oylar belirler.
+- SABİT YORUM TikTok: 🐺 A mı B mi? Sürü için gece yola çıkılır mı? Tek harf yaz, yarın kazanan şık oynanacak! Önceki 13 bölüm profilde 👆
+- Yorum yanıt taslakları (10.12): IG/TikTok yanıtlarını ayrı görev yazıyor (05.12 kararı); taslak hazırlanmadı (yt-comment bu yüzden yüklenmedi). B13'ün tek oy yorumu 09.12'de yanıtlanmıştı.
+- Beceriler: yt-retention, yt-script, yt-seo, yt-package.
