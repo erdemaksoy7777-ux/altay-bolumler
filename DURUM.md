@@ -947,3 +947,4 @@ Amaç: ilk 3-5 sn kaydırmayı azaltmak ve A/B çağrısını izleyici gitmeden 
 - 20,9 sn; seçenekler 11,5 / 14,14; yorum çağrısı 16,95. -14,0 LUFS. Döküm kontrol edildi (kulakla dinlenmedi).
 - CUT: [0,1.15,2.3,3.05,3.88,4.9,6.05,7.0,8.0,9.0,10.0,11.5,12.9,14.14,15.5,17.0,18.55]
 - Başlık: "Börte Okunu Kardeşine Çevirdi | Altay GÜN 15/60 #Shorts". Küçük resim "OK KİME?". Açıklama/TikTok metni güncellendi. Sabit yorumlar aynı.
+- Taslak güncellendi (11.12 ~15:15): postId aynı (9c716bcc…), rev e4258367, uploadId 680be086-f278-426e-b0fd-a64c1303a1b4 (raw commit 24d9bfc). Eski upload f4da0c33 KULLANILMAYACAK. YouTube başlık/açıklama v2. TikTok hâlâ onay bekliyor; yayınlanmadı.
