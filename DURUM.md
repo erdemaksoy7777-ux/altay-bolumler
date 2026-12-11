@@ -954,3 +954,7 @@ Amaç: ilk 3-5 sn kaydırmayı azaltmak ve A/B çağrısını izleyici gitmeden 
 - Metin aynı, noktalama durakları eklendi. 23,7 sn; seçenekler 13,55 / 16,57; yorum çağrısı 19,82.
 - CUT: [0,1.15,2.3,3.2,4.1,5.45,7.12,8.55,9.72,10.7,11.78,13.5,15.2,16.55,18.0,19.82,21.4]
 - Taslak güncellendi (11.12 ~15:25): rev e296ed09, uploadId 92f0e20d-8104-4c2e-b7ab-b09948707a72 (raw commit 711edd7). Önceki uploadlar (f4da0c33, 680be086) KULLANILMAYACAK. Yayınlanmadı.
+
+## Bölüm 15 Instagram (11.12)
+- bölüm 15 Instagram'da yayınlandı, medya id 18124676894054800 (~17:59 TSİ, v3 videosu; ilk yorum id 18141600757644922). Tekrar yayınlama.
+- A = Altay yargılasın (avcı küser), B = meclis yargılasın (beyin sözü düşer).
