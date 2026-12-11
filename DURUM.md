@@ -1,5 +1,6 @@
 # Altay – proje durumu (her gün güncellenir)
 
+- EN ÖNCELİKLİ (kullanıcı 11.12 isteği): 'YENİ VİDEO YAPISI (11.12)' bölümünü (dosya sonu) uygula; görev metni ve eski B14+ kurallarıyla çelişirse bu geçerlidir.
 - ÖNCELİKLİ (kullanıcı 09.12 isteği): Bölüm 14 ve sonrası için 'B14+ ZORUNLU DEĞİŞİKLİKLER' bölümünü (dosya sonu) uygula; bölüm hazırlamadan önce oku.
 - Son hazırlanan bölüm: 15 (11.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor). Son yayınlanan: 14 (10.12).
 - Önceki hazırlanan: 12 (08.12.2026; yayınlandı).
@@ -932,3 +933,17 @@ Amaç: ilk 3-5 sn kaydırmayı azaltmak ve A/B çağrısını izleyici gitmeden 
 - B14 (son yayınlanan; A = gece kovalayalım, B = sabahı bekleyelim): TikTok A 0 – B 0, Instagram A 2 (akbab.us, ademaksyy57) – B 0. Toplam A 2 – B 0 → B15'te kullanılan sonuç A ile aynı.
 - B13 (kapalı; A = altınla tutalım, B = ikna edelim): TikTok A 0 – B 0, Instagram A 0 – B 1 (akbab.us). Toplam A 0 – B 1 → kayıtlı sonuç B ile aynı.
 - Yeni yorum yok, yanıt gönderilmedi. B15 18:00'de; bu saatte yayında değil.
+
+## YENİ VİDEO YAPISI (11.12 kullanıcı isteği; B15 ve sonrası, görev metnindeki sırayı geçersiz kılar)
+- İlk 3 sn: doğrudan aksiyon/olay (tek görsel, tek kısa kriz yazısı). Seçenek, "yorumlara yaz", "takip et", ABONE OL ve seri şeridi YOK.
+- Sıra: aksiyon kancası → hikâye/ipuçları → videonun sonunda güçlü soru → A/B seçenekleri → yorum çağrısı o soruya bağlı ("Peki ...? A... B... Cevabını yorumlara yaz.").
+- "Takip et" seslendirilmez; yalnız bitiş kartında yazı. ABONE OL rozeti yalnız bitiş kartında.
+- Seri şeridi (BÖLÜM N/60) soru anında gösterilir. Ekranda aynı anda tek odak (soru ya da ipucu).
+- A/B şıkları yine ≤7 kelime ve bedelli; döngü karesi ve son 10 sn'de ≥4 kesme korunur. Süre ~20-22 sn.
+- Ölçüt: "izlemeye devam edenler" oranı (kullanıcının bildirdiği: %11,14; kanalın tipik aralığı %16,14–%28,52).
+
+## Bölüm 15 v2 (11.12 öğleden sonra; yukarıdaki eski B15 metni/CUT'ı geçersiz)
+- Metin: Börte, okunu kardeşine çevirdi! Sürümüzü çalan oymuş! Yaşlılar sordu: sürü kime gidiyordu? Delikanlı titredi: komşu beye! Demek o dostluk bir tuzakmış! Peki onu kim yargılasın? A: Ben yargılayayım, avcım küser. B: Meclis yargılasın, sözüm düşer. Cevabını yorumlara yaz.
+- 20,9 sn; seçenekler 11,5 / 14,14; yorum çağrısı 16,95. -14,0 LUFS. Döküm kontrol edildi (kulakla dinlenmedi).
+- CUT: [0,1.15,2.3,3.05,3.88,4.9,6.05,7.0,8.0,9.0,10.0,11.5,12.9,14.14,15.5,17.0,18.55]
+- Başlık: "Börte Okunu Kardeşine Çevirdi | Altay GÜN 15/60 #Shorts". Küçük resim "OK KİME?". Açıklama/TikTok metni güncellendi. Sabit yorumlar aynı.

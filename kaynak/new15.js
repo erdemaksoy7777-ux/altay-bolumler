@@ -55,6 +55,14 @@ function tremble15(t,u){
   zoom(1.0+.22*easeOut(u),1000,()=>{campBG(t,true);youth(540,1090,2.45,-1,t,true);});
   ctx.fillStyle='rgba(30,50,130,.3)';ctx.fillRect(0,0,W,H);snow(t,150,-160,.8);
 }
+function aim15(t,u){
+  const k=easeOut(seg(u,0,.7));
+  zoom(1.06+.14*easeOut(u),1100,()=>{campBG(t,true);fire(80,1560,1.4,t,1);
+    youth(285,1230,1.2,1,t,true);
+    borte(860,1160,1.2,t,true,0);bowShot(630,1060,1.12,t,.35+.65*k,0);});
+  ctx.fillStyle='rgba(150,20,10,.18)';ctx.fillRect(0,0,W,H);snow(t,170,-220,.85);
+}
+function aimclose15(t,u){zoom(1.04+.07*u,1100,()=>aim15(t,.75+.25*u));}
 function face15(t,u){face9(t,u);}
 function draw15(t,u){
   const k=easeOut(seg(u,0,.7));

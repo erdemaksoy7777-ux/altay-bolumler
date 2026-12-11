@@ -1678,6 +1678,14 @@ function tremble15(t,u){
   zoom(1.0+.22*easeOut(u),1000,()=>{campBG(t,true);youth(540,1090,2.45,-1,t,true);});
   ctx.fillStyle='rgba(30,50,130,.3)';ctx.fillRect(0,0,W,H);snow(t,150,-160,.8);
 }
+function aim15(t,u){
+  const k=easeOut(seg(u,0,.7));
+  zoom(1.06+.14*easeOut(u),1100,()=>{campBG(t,true);fire(80,1560,1.4,t,1);
+    youth(285,1230,1.2,1,t,true);
+    borte(860,1160,1.2,t,true,0);bowShot(630,1060,1.12,t,.35+.65*k,0);});
+  ctx.fillStyle='rgba(150,20,10,.18)';ctx.fillRect(0,0,W,H);snow(t,170,-220,.85);
+}
+function aimclose15(t,u){zoom(1.04+.07*u,1100,()=>aim15(t,.75+.25*u));}
 function face15(t,u){face9(t,u);}
 function draw15(t,u){
   const k=easeOut(seg(u,0,.7));
@@ -1693,7 +1701,7 @@ function bowclose15(t,u){
 }
 
 let WORDS=[],TIM={},CUT=[],FN=[],DUR_ALL=22;
-const FNS={hook15,judgeA15,leave15,elders15,weak15,split15,ask15,herd15,tremble15,face15,draw15,bowclose15,hook14,theft14,chase14,ambush14,wait14,gone14,split14,cast14,boot14,hook13,war13,goldA13,pouch13,vault13,persuade13,late13,split13,caravan13,forge13,army13,pale13,hide13,eyes13,hook12,bread12,war12,pledge12,feast12,blood12,refuse12,starve12,split12,fire12,tugrul12,secret12,bey12,sealhand12,seal8,trap12,eyes12,hook11,sacks11,atlilar11,hungry11,hunt11,hunt11b,envoy11,neighbor11,split11,count11,count11b,elder11,missing11,thief10b,forgive10,warrior10,punish10,lose10,split10,child10,tug10,banner10,wolfSky10,horizon10,borte9,borte9b,crowd9,hook9,ambar9,shareA,emptyA,lockB,angryB,call9,split9,door9,hand9,tracks9,face9,end9};
+const FNS={aim15,aimclose15,theft14,hook15,judgeA15,leave15,elders15,weak15,split15,ask15,herd15,tremble15,face15,draw15,bowclose15,hook14,theft14,chase14,ambush14,wait14,gone14,split14,cast14,boot14,hook13,war13,goldA13,pouch13,vault13,persuade13,late13,split13,caravan13,forge13,army13,pale13,hide13,eyes13,hook12,bread12,war12,pledge12,feast12,blood12,refuse12,starve12,split12,fire12,tugrul12,secret12,bey12,sealhand12,seal8,trap12,eyes12,hook11,sacks11,atlilar11,hungry11,hunt11,hunt11b,envoy11,neighbor11,split11,count11,count11b,elder11,missing11,thief10b,forgive10,warrior10,punish10,lose10,split10,child10,tug10,banner10,wolfSky10,horizon10,borte9,borte9b,crowd9,hook9,ambar9,shareA,emptyA,lockB,angryB,call9,split9,door9,hand9,tracks9,face9,end9};
 function setup(d){WORDS=d.words;TIM=d.tim;DUR_ALL=d.dur;CUT=d.cut;FN=d.fn.map(n=>FNS[n]);}
 const CHs=()=>{const ch=[];let cur=[],len=0;WORDS.forEach((w,i)=>{const prev=cur.length?WORDS[cur[cur.length-1]][0]:'';
   if(cur.length&&(len+1+w[0].length>20||cur.length>=3||/[.,:;?!]$/.test(prev))){ch.push(cur);cur=[];len=0;}cur.push(i);len+=w[0].length+1;});ch.push(cur);return ch;};
@@ -1726,7 +1734,7 @@ function subBadge(t){ // ~2 sn ABONE OL vurgusu (yalniz ekran)
   poly([[-196,-24],[-196,24],[-154,0]],'#fff');ctx.font='900 62px '+FONT;ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillStyle='#fff';ctx.fillText('ABONE OL',30,4);ctx.restore();
 }
 function strip(t){ // yeni izleyici seridi (seslendirilmez)
-  if(t>3.6)return;const a=1-seg(t,3.3,3.6);ctx.globalAlpha=a;
+  if(t<10.05||t>11.45)return;const a=1;ctx.globalAlpha=a;
   rr(70,290,940,66,33);ctx.fillStyle='rgba(16,12,34,.82)';ctx.fill();ctx.lineWidth=3;ctx.strokeStyle='#e8c14a';ctx.stroke();
   ctx.font='800 34px '+FONT;ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillStyle='#ffe9a8';ctx.fillText('OYLARINLA YÖNETİLEN BOZKIR HALKI · BÖLÜM '+HUDV.day+'/60',540,325);ctx.globalAlpha=1;
 }
@@ -1738,7 +1746,7 @@ function draw(T){
   let i=CUT.length-1;while(T<CUT[i])i--;
   const a0=CUT[i],a1=i+1<CUT.length?CUT[i+1]:DUR_ALL,fn=FN[i],u=seg(T,a0,a1);
   const punch=1.025+.07*(1-easeOut(seg(T,a0,a0+.3)));
-  const sk=fn===hook15?10*(1-.6*seg(T,0,2)):fn===bowclose15?7:fn===hook14?10*(1-.6*seg(T,0,2)):fn===hook12?14*(1-.5*seg(T,0,2)):(fn===war12?14*(1-seg(u,.3,.8)):(fn===blood12?8:(fn===sealhand12?16*(u>.55?1-seg(u,.55,.8):0):(fn===tugrul12?9*seg(T,16.7,16.75)*(1-seg(T,16.8,17.3)):0))));
+  const sk=fn===aim15?9*(1-.6*seg(T,0,1)):fn===hook15?10*(1-.6*seg(T,0,2)):fn===bowclose15?7:fn===hook14?10*(1-.6*seg(T,0,2)):fn===hook12?14*(1-.5*seg(T,0,2)):(fn===war12?14*(1-seg(u,.3,.8)):(fn===blood12?8:(fn===sealhand12?16*(u>.55?1-seg(u,.55,.8):0):(fn===tugrul12?9*seg(T,16.7,16.75)*(1-seg(T,16.8,17.3)):0))));
   ctx.save();ctx.translate(540+Math.sin(T*83)*sk,960+Math.cos(T*97)*sk);ctx.scale(punch,punch);ctx.translate(-540,-960);
   const low=T>=TIM.card&&fn!==end9;if(low){ctx.fillStyle='#17161f';ctx.fillRect(-80,1500,W+160,500);ctx.translate(0,-270);}
   fn(T,u);ctx.restore();

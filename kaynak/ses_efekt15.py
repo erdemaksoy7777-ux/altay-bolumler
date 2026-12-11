@@ -57,23 +57,21 @@ gust=(.6+.3*np.sin(2*np.pi*.31*t)+.2*np.sin(2*np.pi*.83*t))
 add(filt(rs.standard_normal(N),[300,1600],'band')*gust*env(N,.01,1.0),0,.15)
 def clang(d=.7):
     tt=T(d); return (np.sin(2*np.pi*1180*tt)+.6*np.sin(2*np.pi*2310*tt)+.3*np.sin(2*np.pi*3470*tt))*np.exp(-tt*9)+filt(rs.standard_normal(len(tt)),[2500,8000],'band')*np.exp(-tt*60)*.8
-# kanca: yakalanan hirsiz
-for at in np.arange(.05,C[2],.42): add(drum(),at,.24)
-add(drum(40,1.2),0,.55); add(stinger(1.3),0,.22); add(howl(360,2.0),.3,.06); add(stinger(1.0),C[1],.3)
-# A: yargi, avci gider
-add(twang(),C[2],.18); add(rush(1.0),C[3],.12)
-# B karti: vurgu
-add(drum(34,1.1),TM['b'],.65); add(stinger(1.0),TM['b'],.3); add(clang(.5),TM['b'],.12)
-for at in np.arange(C[2],C[6],.6): add(drum(52,.3),at,.22); add(drum(46,.3),at+.18,.14)
-# cagri
-for at in np.arange(C[6],C[8],.42): add(drum(70,.35),at,.2)
+# kanca: yay gerilir
+add(drum(40,1.2),0,.6); add(twang(),0,.3); add(stinger(1.3),0,.24); add(rush(1.0),.1,.1); add(twang(),C[1],.28); add(drum(38,1.0),C[1],.4)
+for at in np.arange(.4,C[2],.42): add(drum(),at,.22)
+for at in np.arange(C[2],C[3],.12): add(hoof(),at,.09)
+add(stinger(1.0),C[3],.22)
 # meclis, suru, komsu bey
-add(stinger(),C[8],.32); add(drum(38,1.2),C[8],.5)
-for at in np.arange(C[9],C[10],.14): add(hoof(),at,.07)
-add(stinger(),C[11],.28); add(thunder(1.2),C[12],.2); add(drum(34,1.2),C[12],.55)
-for at in np.arange(C[12],C[16],.45): add(drum(46,.3),at,.26); add(drum(42,.3),at+.18,.16)
-# yay
-add(stinger(),C[16],.35); add(rush(.8),C[16],.12); add(twang(),C[16]+.1,.3); add(twang(),C[17],.35); add(stinger(),C[18],.3); add(drum(40,1.0),C[18],.5); add(howl(330,1.6),C[18]+.2,.07)
+for at in np.arange(C[5],C[6],.14): add(hoof(),at,.07)
+add(stinger(),C[7],.28); add(thunder(1.2),C[8],.2); add(drum(34,1.2),C[8],.55)
+for at in np.arange(C[4],C[10],.55): add(drum(46,.3),at,.22); add(drum(42,.3),at+.2,.13)
+# secim
+add(stinger(),C[10],.32); add(drum(38,1.2),C[10],.5); add(drum(34,1.0),TM['a'],.4)
+add(drum(34,1.1),TM['b'],.65); add(stinger(1.0),TM['b'],.3); add(clang(.5),TM['b'],.12)
+for at in np.arange(C[11],C[15],.6): add(drum(52,.3),at,.2); add(drum(46,.3),at+.18,.12)
+for at in np.arange(C[15],C[16],.42): add(drum(70,.35),at,.2)
+add(stinger(),C[16],.3); add(drum(40,1.0),C[16],.5); add(howl(330,1.6),C[16]+.2,.07)
 for x in C[1:]: add(whoosh(),x-.28,.16); add(drum(50,.6),x,.2)
 # anlatim: sesle muzigi kisarak birlestir
 sr,v=wavfile.read(sys.argv[1]); v=v.astype(float)/32768
