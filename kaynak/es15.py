@@ -3,7 +3,7 @@ import numpy as np, json, sys
 from scipy.io import wavfile
 sr=24000
 import subprocess
-TEMPO={'p1':1.14,'pA':1.14,'pB':1.16,'pA_harf':1.0,'p3':1.1,'p4':1.04,'p6':1.04}
+TEMPO={'p1':1.14,'pA':1.13,'pB':1.16,'p3':1.07}
 def rd(f):
     k=f.replace('_ham.wav','')
     if k in TEMPO:
@@ -14,7 +14,7 @@ def rd(f):
     a=a[max(0,idx[0]-int(.03*sr)):idx[-1]+int(.12*sr)] if len(idx) else a
     n=min(int(.01*sr),len(a)//4); a[:n]*=np.linspace(0,1,n); a[-n:]*=np.linspace(1,0,n); return a
 Z=lambda d:np.zeros(int(d*sr))
-order=[('p1',.05),('pA_harf',.05),('pA',.06),('pB_harf',.05),('pB',.06),('p3',.08),('p4',.22),('p5',.3),('p5b',.32),('p6',.2),('p7',0)]
+order=[('p1',.06),('pA_harf',.05),('pA',.08),('pB_harf',.05),('pB',.08),('p3',.12),('p4',.4),('p5',.45),('p5b',.5),('p6',.35),('p7',0)]
 out=[];t=0;marks={}
 for k,g in order:
     a=rd(k+'_ham.wav'); marks[k]=[round(t,2),round(t+len(a)/sr,2)]
