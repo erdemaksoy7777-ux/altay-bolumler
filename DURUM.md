@@ -1,7 +1,7 @@
 # Altay – proje durumu (her gün güncellenir)
 
 - ÖNCELİKLİ (kullanıcı 09.12 isteği): Bölüm 14 ve sonrası için 'B14+ ZORUNLU DEĞİŞİKLİKLER' bölümünü (dosya sonu) uygula; bölüm hazırlamadan önce oku.
-- Son hazırlanan bölüm: 14 (10.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor). Son yayınlanan: 13 (09.12).
+- Son hazırlanan bölüm: 15 (11.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor). Son yayınlanan: 14 (10.12).
 - Önceki hazırlanan: 12 (08.12.2026; yayınlandı).
 - Daha eski kayıt: 10 (06.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor). Önceki: 9 (05.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor; ilk kez kullanıcının sesi). Son yayınlanan: 8 (04.12). Önceki: 7 (03.12). Önceki: Bölüm 5 (01.12), Bölüm 4 (30.11, yayınlandı). Önceki: Bölüm 3 (29.11). Önceki: Bölüm 2 (28.11). Bölüm 1: Instagram medya id 17998742472100586, YouTube video id 8PVLImXc_W0 (kullanıcı elle yükledi)
 - Bölüm 1 oyu: A = kafile yürüsün, B = yavruyu bekleyelim. Sonuç: A 0 - B 0 (yalnızca kanal sahibinin soru yorumları vardı, sayılmadı) → kural gereği A
@@ -894,3 +894,31 @@ Amaç: ilk 3-5 sn kaydırmayı azaltmak ve A/B çağrısını izleyici gitmeden 
 - B14 (bekleyen; A = gece kovalayalım, B = sabahı bekleyelim): TikTok A 0 – B 0, Instagram A 2 (akbab.us, ademaksyy57) – B 0. Toplam A 2 – B 0.
 - B13 (kapalı; A = altınla tutalım, B = ikna edelim): TikTok A 0 – B 0, Instagram A 0 – B 1 (akbab.us). Toplam A 0 – B 1 → kayıtlı sonuç B ile aynı.
 - 1 Instagram yanıtı gönderildi (ademaksyy57). Windsor TikTok + Apify TikTok/Instagram taze (~0,02 USD, tahmini). YouTube bu görevde okunmaz.
+
+## Bölüm 14 yayın kaydı (11.12'de eklendi)
+- Yayınlandı: YouTube LhJ59adIrkA, TikTok 7717691596312972564, Instagram medya 18123577142047376 (10.12). Tekrar yayınlama.
+
+## Analiz (11.12) — vidIQ kredisi kullanılmadı, Metricool sorgulanmadı
+- Kaynaklar: Windsor tiktok_organic, youtube, instagram; Apify (yorum/beğeni).
+- TikTok B14 (24,2 sn): 100 izlenme, 10 beğeni, 0 yorum, ort. 4,13 sn, tam izleme %0,78. Tutma 1s %79 · 2s %50 · 3s %32 · 4s %21 · 5s %14 · 6s %13 · 10s %3. B13: 3s %48, tam %3,06. → B14 paketi TikTok'ta 2. saniyeden sonra iyileştirmedi (küçük örnek).
+- YouTube B12 eğrisi (31,4 sn): ~4,1 sn'ye kadar düz, 6,3'te 0,76, 12,6'da 0,48, 14,1'de 0,28 → ikinci uçurum "takip et" sonrasında. B14 analitiği henüz yok (302 izlenme).
+- Instagram B14: 12 görüntülenme, erişim 4, ort. 13,2 sn (örnek çok küçük).
+- Tahmini kayıp (tahmin): TikTok ilk 1-3 sn ve kart bölgesi; YouTube çağrı sonrası.
+- Bu bölümde uygulanan: (1) kancada tek yakın plan yüz (1,3 sn'de de aynı kişiye yaklaşma), (2) çağrı biter bitmez yeni olay (10,5 sn kesme, boşluk yok).
+
+## Bölüm 15 (11.12.2026) — "Hırsız avcımın kardeşi" (plan: Yaşlıların meclisi)
+- Oy (B14): A = gece kovalayalım, 2–0 (Instagram akbab.us, ademaksyy57; TikTok ve YouTube'da yorum yok). Gerekçeli yorum yok → izleyici gerekçesi gösterilmedi.
+- Sayaçlar: NÜFUS 39 (IG 19 + YT 9 + TikTok 11); HAZİNE 211 (IG 65 [14 reel, Apify] + YT 51 [Windsor] + TikTok 95).
+- Kanca (kendi puanım /10): (1) "Pusuda tuttuğumuz hırsız, avcımın kardeşi!" 9,5 ← SEÇİLDİ; (2) "Pusuya düştük, ve hırsız en iyi avcımın kardeşi!" 9 (uzun); (3) "Yaşlılar bana tek bir soru sordu." (plan) 6,5.
+- Metin: Pusuda tuttuğumuz hırsız, avcımın kardeşi! A: Ben yargılayayım, avcım küser. B: Meclis yargılasın, sözüm düşer. A mı, B mi? Yorumlara yaz, takip et. Yaşlılar sordu: sürü kime gidiyordu? Delikanlı titredi: komşu beye! Demek o dostluk bir tuzakmış! Cevabım beyliğin kaderini belirleyecek, ama Börte yayını gerdi!
+- Cevaplanan merak: "KİMİN ÇİZMESİ?" → Börte'nin kardeşi; "DOST MU, TUZAK?" (B12) → tuzak. Açık merak sorusu (B15): "BÖRTE VURACAK MI?".
+- Oylanacak (B16): A = Altay yargılasın (avcı küser); B = meclis yargılasın (beyin sözü düşer). Plan B16: İlk ticaret (kervan).
+- Süre/zamanlama: 24,3 sn; A 2,47 / B 4,96 / çağrı 7,58–10,4. Hedef (B ≈4,7, çağrı ≤6,3) TUTTURULAMADI (B 0,26, çağrı 1,28 sn geç); ses daha fazla hızlandırılmadı.
+- Ses: kullanıcının Cartesia klonu (Speko, sonic-3.5), es15.py; döküm temiz, kulakla dinlenmedi.
+- Dosya: bolum15/bolum15.mp4 (-14,0 LUFS, aac, 1080x1920, 30 fps); sahne kaynak/scene15.html + b15.js (gen15.py) + new15.js; ses_efekt15.py; thumb15.py ("OK / KİME?"). Render: SCENE=scene15.html Q="?pop=39&gold=211&v=A" DURV=24.3.
+- CUT: [0,1.3,2.47,3.85,4.96,6.4,7.58,9.0,10.5,11.45,12.85,13.82,14.95,16.1,17.15,18.45,19.75,20.55,21.7]; fn: hook15,tremble15,judgeA15,leave15,elders15,weak15,call9,split15,ask15,herd15,tremble15,bey12,trap12,eyes12,face15,crowd9,draw15,bowclose15,end9.
+- Başlık: "Hırsız Avcımın Kardeşi Çıktı | Altay GÜN 15/60 #Shorts". Etiketler bolum15/etiketler.txt.
+- SABİT YORUM YouTube: 🐺 Sence hırsız kardeşi kim yargılasın? A: Altay yargılasın, avcı küser · B: Meclis yargılasın, beyin sözü düşer. Tek harf yaz, yarını oylar belirler.
+- SABİT YORUM TikTok: 🐺 A mı B mi? Hırsızı bey mi yargılasın, meclis mi? Tek harf yaz, yarın kazanan şık oynanacak! Önceki 14 bölüm profilde 👆
+- Yorum yanıt taslakları: IG/TikTok yanıtlarını ayrı görev yazıyor; bu görev hazırlamadı (yt-comment yüklenmedi).
+- Beceriler: yt-retention, yt-script, yt-seo, yt-package.
