@@ -23,6 +23,7 @@ Yanıt verilmeyen (spam, hakaret, siyaset/din, kanal sahibi) yorumlar: tarih | y
 07.12.2026 | JQ2WH48bRy0 | UgwWT1zpCEJvHtGUIAF4AaABAg | @EneshOdayeva-y1d | B | Komşunun kapısını çalmak dedin; borcu göze alan bir yoldaşın sesi bu. Oyun sayıldı, kararı yarın birlikte göreceğiz. 🐺 | UgwWT1zpCEJvHtGUIAF4AaABAg.Ae7SckpkijGAe7St4n0lw7
 08.12.2026 | fkHLbL8-gBg | UgzOIJ23_fGH3IgLuc14AaABAg | @EneshOdayeva-y1d | B | Kan dökülmesin diyorsun, aç yatmanın yükünü de göze alarak. Ağır bir tartı bu, yoldaş. Oyun sayıldı; yarın ocağın başında yine buluşalım. | UgzOIJ23_fGH3IgLuc14AaABAg.Ae9yqh6GTMhAeA1dKSQdq7
 08.12.2026 | fkHLbL8-gBg | Ugw5sO5I7S5w0lvgbKt4AaABAg | @ibrahimEymen-p8f | A | Söz verip sofrayı doyurmaktan yanasın; ağır bir yükü omuzlamak bu. Oyun sayıldı, yoldaş. Yarın ateşin başında yine buluşalım. ⚔️ | Ugw5sO5I7S5w0lvgbKt4AaABAg.AeA6ubsyULgAeAMEwiISTJ
+11.12.2026 | actVtEtRcHo | Ugz5tUT_n3RPUh-jFt14AaABAg | @nerahq1 | (B | Kararı meclise bırakmayı seçtin; yaşlıların sözüne kulak veren bir bey gibi. Oyun sayıldı, kararı yarın birlikte göreceğiz. 🐺 | Ugz5tUT_n3RPUh-jFt14AaABAg.AeHtg8hfhA4AeI4dWC11F6
 
 ## Kalp listesi
 tarih | video id | yorum id | yazan | bağlantı
@@ -39,3 +40,4 @@ tarih | video id | yorum id | yazan | bağlantı
 07.12.2026 | JQ2WH48bRy0 | UgykTg_D3mgf24nS_TJ4AaABAg | @EneshOdayeva-y1d | https://www.youtube.com/watch?v=JQ2WH48bRy0&lc=UgykTg_D3mgf24nS_TJ4AaABAg
 08.12.2026 | fkHLbL8-gBg | UgzOIJ23_fGH3IgLuc14AaABAg | @EneshOdayeva-y1d | https://www.youtube.com/watch?v=fkHLbL8-gBg&lc=UgzOIJ23_fGH3IgLuc14AaABAg
 08.12.2026 | fkHLbL8-gBg | Ugw5sO5I7S5w0lvgbKt4AaABAg | @ibrahimEymen-p8f | https://www.youtube.com/watch?v=fkHLbL8-gBg&lc=Ugw5sO5I7S5w0lvgbKt4AaABAg
+11.12.2026 | actVtEtRcHo | Ugz5tUT_n3RPUh-jFt14AaABAg | @nerahq1 | https://www.youtube.com/watch?v=actVtEtRcHo&lc=Ugz5tUT_n3RPUh-jFt14AaABAg
