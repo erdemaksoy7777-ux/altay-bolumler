@@ -927,3 +927,8 @@ Amaç: ilk 3-5 sn kaydırmayı azaltmak ve A/B çağrısını izleyici gitmeden 
 - vidIQ postId 9c716bcc-2ffb-4be7-9cb5-3e9d43f7bbb0 (rev a77c3a0f), uploadId f4da0c33-9002-4ead-ac81-4e71f6529281 (raw commit 383be4d). YouTube publicationId 99e0789b-0f65-47f4-8b40-b30d7861bf48: public, metin/etiket dolu, saat 18:00 +03:00 niyeti (draft_get'te scheduledFor boş; publish öncesi publishAt yeniden verilecek). TikTok "refused": yalnız Müzik Kullanım Onayı eksik (metin saklanmadı).
 - "paylaş" gelince: kopya kontrolü; draft_update ile İKİ hedefe publishAt 2026-12-11T18:00:00+03:00 + metinler dosyadan; TikTok PUBLIC_TO_EVERYONE, allowComment true, isAiGenerated true, musicUsageConfirmed true; draft_get doğrula → publish. Yayınlanmadı.
 - Kopya kontrolü (social_post_list 10-12.12): B15 yok.
+
+## Oy durumu (11.12 12:37 TSİ, IG/TT yorum görevi)
+- B14 (son yayınlanan; A = gece kovalayalım, B = sabahı bekleyelim): TikTok A 0 – B 0, Instagram A 2 (akbab.us, ademaksyy57) – B 0. Toplam A 2 – B 0 → B15'te kullanılan sonuç A ile aynı.
+- B13 (kapalı; A = altınla tutalım, B = ikna edelim): TikTok A 0 – B 0, Instagram A 0 – B 1 (akbab.us). Toplam A 0 – B 1 → kayıtlı sonuç B ile aynı.
+- Yeni yorum yok, yanıt gönderilmedi. B15 18:00'de; bu saatte yayında değil.
