@@ -940,6 +940,7 @@ Amaç: ilk 3-5 sn kaydırmayı azaltmak ve A/B çağrısını izleyici gitmeden 
 - "Takip et" seslendirilmez; yalnız bitiş kartında yazı. ABONE OL rozeti yalnız bitiş kartında.
 - Seri şeridi (BÖLÜM N/60) soru anında gösterilir. Ekranda aynı anda tek odak (soru ya da ipucu).
 - A/B şıkları yine ≤7 kelime ve bedelli; döngü karesi ve son 10 sn'de ≥4 kesme korunur. Süre ~20-22 sn.
+- SES DURAKLARI (kullanıcı 11.12): virgül ve iki noktada ~0,35 sn, cümle sonunda ~0,5 sn duraklama zorunlu. İki nokta içeren cümleleri parça parça seslendir (es15.py örneği); render öncesi dökümün kelime zamanlarından durakları kontrol et.
 - Ölçüt: "izlemeye devam edenler" oranı (kullanıcının bildirdiği: %11,14; kanalın tipik aralığı %16,14–%28,52).
 
 ## Bölüm 15 v2 (11.12 öğleden sonra; yukarıdaki eski B15 metni/CUT'ı geçersiz)
@@ -948,3 +949,7 @@ Amaç: ilk 3-5 sn kaydırmayı azaltmak ve A/B çağrısını izleyici gitmeden 
 - CUT: [0,1.15,2.3,3.05,3.88,4.9,6.05,7.0,8.0,9.0,10.0,11.5,12.9,14.14,15.5,17.0,18.55]
 - Başlık: "Börte Okunu Kardeşine Çevirdi | Altay GÜN 15/60 #Shorts". Küçük resim "OK KİME?". Açıklama/TikTok metni güncellendi. Sabit yorumlar aynı.
 - Taslak güncellendi (11.12 ~15:15): postId aynı (9c716bcc…), rev e4258367, uploadId 680be086-f278-426e-b0fd-a64c1303a1b4 (raw commit 24d9bfc). Eski upload f4da0c33 KULLANILMAYACAK. YouTube başlık/açıklama v2. TikTok hâlâ onay bekliyor; yayınlanmadı.
+
+## Bölüm 15 v3 (11.12; v2 zamanlamasını geçersiz kılar)
+- Metin aynı, noktalama durakları eklendi. 23,7 sn; seçenekler 13,55 / 16,57; yorum çağrısı 19,82.
+- CUT: [0,1.15,2.3,3.2,4.1,5.45,7.12,8.55,9.72,10.7,11.78,13.5,15.2,16.55,18.0,19.82,21.4]

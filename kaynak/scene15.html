@@ -1734,7 +1734,7 @@ function subBadge(t){ // ~2 sn ABONE OL vurgusu (yalniz ekran)
   poly([[-196,-24],[-196,24],[-154,0]],'#fff');ctx.font='900 62px '+FONT;ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillStyle='#fff';ctx.fillText('ABONE OL',30,4);ctx.restore();
 }
 function strip(t){ // yeni izleyici seridi (seslendirilmez)
-  if(t<10.05||t>11.45)return;const a=1;ctx.globalAlpha=a;
+  if(t<11.8||t>13.45)return;const a=1;ctx.globalAlpha=a;
   rr(70,290,940,66,33);ctx.fillStyle='rgba(16,12,34,.82)';ctx.fill();ctx.lineWidth=3;ctx.strokeStyle='#e8c14a';ctx.stroke();
   ctx.font='800 34px '+FONT;ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillStyle='#ffe9a8';ctx.fillText('OYLARINLA YÖNETİLEN BOZKIR HALKI · BÖLÜM '+HUDV.day+'/60',540,325);ctx.globalAlpha=1;
 }
