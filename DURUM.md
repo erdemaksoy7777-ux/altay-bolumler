@@ -2,7 +2,7 @@
 
 - EN ÖNCELİKLİ (kullanıcı 11.12 isteği): 'YENİ VİDEO YAPISI (11.12)' bölümünü (dosya sonu) uygula; görev metni ve eski B14+ kurallarıyla çelişirse bu geçerlidir.
 - ÖNCELİKLİ (kullanıcı 09.12 isteği): Bölüm 14 ve sonrası için 'B14+ ZORUNLU DEĞİŞİKLİKLER' bölümünü (dosya sonu) uygula; bölüm hazırlamadan önce oku.
-- Son hazırlanan bölüm: 15 (11.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor). Son yayınlanan: 14 (10.12).
+- Son hazırlanan bölüm: 15. Son yayınlanan: 15 (11.12; YouTube, TikTok, Instagram).
 - Önceki hazırlanan: 12 (08.12.2026; yayınlandı).
 - Daha eski kayıt: 10 (06.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor). Önceki: 9 (05.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor; ilk kez kullanıcının sesi). Son yayınlanan: 8 (04.12). Önceki: 7 (03.12). Önceki: Bölüm 5 (01.12), Bölüm 4 (30.11, yayınlandı). Önceki: Bölüm 3 (29.11). Önceki: Bölüm 2 (28.11). Bölüm 1: Instagram medya id 17998742472100586, YouTube video id 8PVLImXc_W0 (kullanıcı elle yükledi)
 - Bölüm 1 oyu: A = kafile yürüsün, B = yavruyu bekleyelim. Sonuç: A 0 - B 0 (yalnızca kanal sahibinin soru yorumları vardı, sayılmadı) → kural gereği A
@@ -958,3 +958,6 @@ Amaç: ilk 3-5 sn kaydırmayı azaltmak ve A/B çağrısını izleyici gitmeden 
 ## Bölüm 15 Instagram (11.12)
 - bölüm 15 Instagram'da yayınlandı, medya id 18124676894054800 (~17:59 TSİ, v3 videosu; ilk yorum id 18141600757644922). Tekrar yayınlama.
 - A = Altay yargılasın (avcı küser), B = meclis yargılasın (beyin sözü düşer).
+
+## Bölüm 15 YouTube/TikTok yayın kaydı (11.12 ~20:30 TSİ, kullanıcı "paylaş" dedi)
+- YouTube video id actVtEtRcHo, TikTok video id 7718098445180964117 (v3 videosu). Tekrar yayınlama.
