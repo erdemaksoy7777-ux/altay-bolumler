@@ -1,9 +1,9 @@
-"""Bolum 15: parcalari kirp + es ekle. bolum15 klasorunde: python3 ../kaynak/es15.py"""
+"""Bolum 15 (v2, secim sonda): parcalari kirp + es ekle. bolum15 klasorunde: python3 ../kaynak/es15.py"""
 import numpy as np, json, sys
 from scipy.io import wavfile
 sr=24000
 import subprocess
-TEMPO={'p1':1.14,'pA':1.13,'pB':1.16,'p3':1.07}
+TEMPO={'n1':1.06,'n2':1.05,'pA':1.1,'pB':1.12}
 def rd(f):
     k=f.replace('_ham.wav','')
     if k in TEMPO:
@@ -14,7 +14,7 @@ def rd(f):
     a=a[max(0,idx[0]-int(.03*sr)):idx[-1]+int(.12*sr)] if len(idx) else a
     n=min(int(.01*sr),len(a)//4); a[:n]*=np.linspace(0,1,n); a[-n:]*=np.linspace(1,0,n); return a
 Z=lambda d:np.zeros(int(d*sr))
-order=[('p1',.06),('pA_harf',.05),('pA',.08),('pB_harf',.05),('pB',.08),('p3',.12),('p4',.4),('p5',.45),('p5b',.5),('p6',.35),('p7',0)]
+order=[('n1',.12),('n2',.2),('p4',.25),('p5',.28),('p5b',.35),('q',.15),('pA_harf',.05),('pA',.15),('pB_harf',.05),('pB',.25),('call',0)]
 out=[];t=0;marks={}
 for k,g in order:
     a=rd(k+'_ham.wav'); marks[k]=[round(t,2),round(t+len(a)/sr,2)]
