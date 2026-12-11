@@ -922,3 +922,8 @@ Amaç: ilk 3-5 sn kaydırmayı azaltmak ve A/B çağrısını izleyici gitmeden 
 - SABİT YORUM TikTok: 🐺 A mı B mi? Hırsızı bey mi yargılasın, meclis mi? Tek harf yaz, yarın kazanan şık oynanacak! Önceki 14 bölüm profilde 👆
 - Yorum yanıt taslakları: IG/TikTok yanıtlarını ayrı görev yazıyor; bu görev hazırlamadı (yt-comment yüklenmedi).
 - Beceriler: yt-retention, yt-script, yt-seo, yt-package.
+
+### Bölüm 15 taslak durumu (11.12.2026)
+- vidIQ postId 9c716bcc-2ffb-4be7-9cb5-3e9d43f7bbb0 (rev a77c3a0f), uploadId f4da0c33-9002-4ead-ac81-4e71f6529281 (raw commit 383be4d). YouTube publicationId 99e0789b-0f65-47f4-8b40-b30d7861bf48: public, metin/etiket dolu, saat 18:00 +03:00 niyeti (draft_get'te scheduledFor boş; publish öncesi publishAt yeniden verilecek). TikTok "refused": yalnız Müzik Kullanım Onayı eksik (metin saklanmadı).
+- "paylaş" gelince: kopya kontrolü; draft_update ile İKİ hedefe publishAt 2026-12-11T18:00:00+03:00 + metinler dosyadan; TikTok PUBLIC_TO_EVERYONE, allowComment true, isAiGenerated true, musicUsageConfirmed true; draft_get doğrula → publish. Yayınlanmadı.
+- Kopya kontrolü (social_post_list 10-12.12): B15 yok.
