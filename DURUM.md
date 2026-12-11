@@ -961,3 +961,8 @@ Amaç: ilk 3-5 sn kaydırmayı azaltmak ve A/B çağrısını izleyici gitmeden 
 
 ## Bölüm 15 YouTube/TikTok yayın kaydı (11.12 ~20:30 TSİ, kullanıcı "paylaş" dedi)
 - YouTube video id actVtEtRcHo, TikTok video id 7718098445180964117 (v3 videosu). Tekrar yayınlama.
+
+## Oy durumu (11.12 20:37 TSİ, IG/TT yorum görevi)
+- B15 (bekleyen; A = Altay yargılasın, B = meclis yargılasın): TikTok A 0 – B 0, Instagram A 0 – B 0. Toplam A 0 – B 0 (henüz oy yok; TikTok B15 ~20:30'da yayınlandı). TikTok video id 7718098445180964117; Instagram reel https://www.instagram.com/reel/Dgz_z-uB0Lj/
+- B14 (kapalı; A = gece kovalayalım, B = sabahı bekleyelim): TikTok A 0 – B 0, Instagram A 2 (akbab.us, ademaksyy57) – B 0. Toplam A 2 – B 0 → kayıtlı sonuç A ile aynı.
+- Yeni yorum yok, yanıt gönderilmedi. Apify ~0,01 USD (tahmini). YouTube bu görevde okunmaz.
