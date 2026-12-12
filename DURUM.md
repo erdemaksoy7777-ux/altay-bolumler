@@ -2,7 +2,7 @@
 
 - EN ÖNCELİKLİ (kullanıcı 11.12 isteği): 'YENİ VİDEO YAPISI (11.12)' bölümünü (dosya sonu) uygula; görev metni ve eski B14+ kurallarıyla çelişirse bu geçerlidir.
 - ÖNCELİKLİ (kullanıcı 09.12 isteği): Bölüm 14 ve sonrası için 'B14+ ZORUNLU DEĞİŞİKLİKLER' bölümünü (dosya sonu) uygula; bölüm hazırlamadan önce oku.
-- Son hazırlanan bölüm: 15. Son yayınlanan: 15 (11.12; YouTube, TikTok, Instagram).
+- Son hazırlanan bölüm: 16 (12.12; YouTube+TikTok taslağı onay bekliyor). Son yayınlanan: 15 (11.12; YouTube, TikTok, Instagram).
 - Önceki hazırlanan: 12 (08.12.2026; yayınlandı).
 - Daha eski kayıt: 10 (06.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor). Önceki: 9 (05.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor; ilk kez kullanıcının sesi). Son yayınlanan: 8 (04.12). Önceki: 7 (03.12). Önceki: Bölüm 5 (01.12), Bölüm 4 (30.11, yayınlandı). Önceki: Bölüm 3 (29.11). Önceki: Bölüm 2 (28.11). Bölüm 1: Instagram medya id 17998742472100586, YouTube video id 8PVLImXc_W0 (kullanıcı elle yükledi)
 - Bölüm 1 oyu: A = kafile yürüsün, B = yavruyu bekleyelim. Sonuç: A 0 - B 0 (yalnızca kanal sahibinin soru yorumları vardı, sayılmadı) → kural gereği A
@@ -971,3 +971,17 @@ Amaç: ilk 3-5 sn kaydırmayı azaltmak ve A/B çağrısını izleyici gitmeden 
 - B15 (bekleyen; A = Altay yargılasın, B = meclis yargılasın): TikTok A 0 – B 0, Instagram A 0 – B 0. Toplam A 0 – B 0 (henüz oy yok).
 - B14 (kapalı; A = gece kovalayalım, B = sabahı bekleyelim): TikTok A 0 – B 0, Instagram A 2 – B 0. Toplam A 2 – B 0 → kayıtlı sonuç A ile aynı.
 - Yeni yorum yok, yanıt gönderilmedi. Apify ~0,01 USD (tahmini).
+
+## Bölüm 16 (12.12.2026) — "İlk kervan" (plan: İlk ticaret)
+- DİKKAT (12.12 sabah): Instagram hesabı doğrulama istiyor (Windsor: "account needs to complete a checkpoint"; Apify profil sorgusu "bulunamadı"). Kullanıcı Instagram'a girip doğrulamayı tamamlamalı; 17:57 Instagram görevi büyük olasılıkla başarısız olur.
+- Oy (B15): B 1 – A 0 → B (meclis yargıladı). YouTube @nerahq1 "(B"; TikTok 0 yorum; Instagram okunamadı (son görev kaydı 11.12 23:35: 0-0). İzleyici gerekçesi yok.
+- Sayaç: NÜFUS 39 (YT 9 + TikTok 11 + IG 19 son bilinen), HAZİNE 217 (YT 56 + TikTok 96 + IG 65 son bilinen).
+- Analiz (12.12) — vidIQ kredisi kullanılmadı: B15 TikTok 85 görüntüleme, ort. 6,79 sn (son 6 bölümün en iyisi; B14 4,04), tutma 1sn %83, 2sn %63, 3sn %55, 5sn %30, 10sn %21. YouTube B15 949 görüntüleme, 4 beğeni. Aksiyonla açılan yeni yapı işe yaradı (küçük örneklem). En büyük kayıp 2-5. saniye. Tek değişiklik: ilk 6 sn'de ~1 sn'de bir yeni görüntü, soru daha erken (12,5 sn).
+- Kancalar (10 üzerinden: açıklık 3, tehlike 3, somutluk 2, ≤3 sn 2): SEÇİLEN "Kervan geldi! Bir çuval tahıla tam on at istiyor!" 9,5; "Kervan obaya daldı, ilk istedikleri atlarımız!" 8,5; "Kervanbaşı kılıcımı gördü ve adımı söyledi!" 8; "Meclis hırsızı sürdü, ama obada erzak bitti!" 8; plan kancası "İlk kervan geldi, mallar altın değerinde." 6,5.
+- Metin: "Kervan geldi! Bir çuval tahıla tam on at istiyor! Meclis hırsızı sürdü, ama ambarımız hâlâ boş. Kervanbaşı yüzüme baktı. Seni tanıyorum, dedi. Heybesinde komşu beyin mührü vardı! Peki onunla takas yapalım mı? A: Atları verelim, doyarız ama yaya kalırız. B: Kervanı kovalım, ama kış aç geçer. Cevabını yorumlara yaz."
+- Cevaplanan merak: "BÖRTE VURACAK MI?" → ekranda "BÖRTE OKU İNDİRDİ". Yeni açık soru: "KİM BU ADAM?" (kervanbaşı).
+- Video: bolum16/bolum16.mp4, 24,3 sn, 1080x1920/30fps, -14,3 LUFS. Ses: Speko Cartesia klonu. CUT: 0, 1.04, 2.2, 3.65, 4.5, 5.38, 6.25, 7.19, 8.0, 8.79, 9.6, 10.44, 11.3, 12.55, 13.35, 14.15, 15.75, 17.4, 18.9, 20.45, 22.0. Kaynak: kaynak/scene16.html, gen16.py, new16.js, ses_efekt16.py, es16.py, thumb16.py.
+- Başlık: Kervan atlarımızı istiyor! | Altay GÜN 16/60 #Shorts
+- SABİT YORUM – YouTube: "🐺 Sence kervanla takas yapalım mı? A: atlar gitsin, karnımız doysun · B: kervanı kovalım, kışa aç girelim. Tek harf yaz, yarını oylar belirler."
+- SABİT YORUM – TikTok: "🐺 A mı B mi? On at bir çuvala değer mi? Tek harf yaz, yarın kazanan şık oynanacak! Önceki 15 bölüm profilde 👆"
+- IG/TikTok yorum yanıtları: ayrı görev (05.12 kararı); taslak yok.
