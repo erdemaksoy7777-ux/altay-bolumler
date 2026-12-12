@@ -1001,3 +1001,8 @@ Amaç: ilk 3-5 sn kaydırmayı azaltmak ve A/B çağrısını izleyici gitmeden 
 - B16 (bekleyen; A = atları verelim, B = kervanı kovalım): TikTok A 0 – B 0 (video id 7718434102705163528, ~18:06 TSİ'de yayında), Instagram yayınlanmadı. Toplam A 0 – B 0 (henüz oy yok).
 - B15 (kapalı): TikTok A 1 – B 0, Instagram okunamadı (son okuma 0-0). 12:38 notundaki durum değişmedi: YouTube dahil A 1 – B 1 (eşit); B6'daki beraberlik kuralı B olduğundan B16'da kullanılan B sonucu bu kuralla uyumlu.
 - Instagram: Apify reellerde HTTP 404; Windsor'da Instagram hesabı yok. Yanıt gönderilmedi.
+
+## Oy durumu (12.12 23:35 TSİ, IG/TT yorum görevi)
+- B16 (bekleyen; A = atları verelim, B = kervanı kovalım): TikTok A 0 – B 0, Instagram yayınlanmadı. Toplam (TikTok+IG) A 0 – B 0.
+- B15 (kapalı): TikTok A 1 – B 0, Instagram okunamadı (son okuma 0-0). Değişiklik yok.
+- Instagram: Apify B15 reelinde HTTP 404; Windsor hesabı pasif (sign_in_again). Yeni yorum yok, yanıt gönderilmedi.
