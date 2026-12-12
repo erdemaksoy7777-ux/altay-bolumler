@@ -2,7 +2,7 @@
 import numpy as np, json, subprocess
 from scipy.io import wavfile
 sr=24000
-TEMPO={'h1':1.04,'h2':1.1,'s1':1.08,'s2':1.1,'k1':1.1,'k2':1.08,'m':1.1,'q':1.08,'pA':1.1,'pB':1.1,'call':1.05}
+TEMPO={'h1':1.08,'h2':1.2,'s1':1.25,'s2':1.16,'k1':1.16,'k2':1.14,'m':1.17,'q':1.14,'pA':1.2,'pB':1.16,'call':1.1}
 def rd(k):
     f=k+'_ham.wav'
     if k in TEMPO:
