@@ -26,6 +26,7 @@ Biçim: tarih | platform | bölüm | yorum id | yazan | yorum | yanıt | yanıt 
 - 09.12 20:37 | Instagram | B13 | 18456522451125735 | akbab.us | "B" | "İkna yolunu seçtin: ucuz ama sabır ister, demirci de kolay açılmaz. Sesin ateş başında duyuldu ⚔️" | 18141478747735336
 - 10.12 20:37 | Instagram | B14 | 18163242535516195 | akbab.us | "A" | "Gece yola düşmek diyorsun. Karanlık hem izciye hem pusuya yol verir; yürekli bir söz bu, ateş başında duydum 🐺" | 18147089329723352
 - 10.12 23:37 | Instagram | B14 | 18076322186497409 | ademaksyy57 | "A" | "İz tazeyken eyere atlayalım diyorsun. Yürekli söz; ama karanlıkta kulağımız kirişte olmalı. Sesini obada duydum ⚔️" | 17902731783395429
+- 12.12 12:38 | TikTok | B15 | 7718327597234684693 | hafiz.exe.1 | "a" | "Hükmü ben vereyim diyorsun, hafız. Avcımın küsmesi ağır bedel; bunu göze alan yürek az bulunur ⚔️" | 7718337957748343553
 
 ## Atlananlar
 - 05.12 20:40 | Instagram | B8 | 18347801713287157 | efyatin5 | önceden yanıtlandı (05.12 ~17:45, yanıt id 18093131093516525)
@@ -49,3 +50,4 @@ Biçim: tarih | platform | bölüm | yorum id | yazan | yorum | yanıt | yanıt 
 - 11.12 12:37 | çalıştırma notu | B13-B14 | yeni yorum yok; Instagram Apify taze (B14: akbab.us, ademaksyy57 önceden yanıtlı + kanal sahibi; B13: akbab.us önceden yanıtlı + kanal sahibi), TikTok Windsor boş (önbellek ~3 saat) + Apify taze 0 yorum; yanıt gönderilmedi. B15 bu saatte yayında değil. Apify ~0,02 USD (tahmini)
 - 11.12 20:37 | çalıştırma notu | B14-B15 | yeni yorum yok; Instagram Apify taze (B15: yalnız kanal sahibi; B14: akbab.us, ademaksyy57 önceden yanıtlı + kanal sahibi), TikTok Windsor boş (önbellek) + Apify taze 0 yorum (B15 TikTok ~20:30'da yayınlandı); yanıt gönderilmedi. Apify ~0,01 USD (tahmini)
 - 11.12 23:35 | çalıştırma notu | B14-B15 | yeni yorum yok; Instagram Apify taze (B15: yalnız kanal sahibi; B14: akbab.us, ademaksyy57 önceden yanıtlı + kanal sahibi), TikTok Windsor boş + Apify taze 0 yorum (B14, B15); yanıt gönderilmedi. Apify ~0,01 USD (tahmini)
+- 12.12 12:38 | çalıştırma notu | B14-B15 | TikTok: B15'te 1 yeni oy yanıtlandı, B14'te yorum yok (Apify). Instagram OKUNAMADI: Apify iki reelde de HTTP 404, Windsor Instagram oturumu düşmüş (sign_in_again). Apify ~0,01 USD (tahmini)

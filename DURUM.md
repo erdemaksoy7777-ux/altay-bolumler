@@ -986,3 +986,9 @@ Amaç: ilk 3-5 sn kaydırmayı azaltmak ve A/B çağrısını izleyici gitmeden 
 - SABİT YORUM – TikTok: "🐺 A mı B mi? On at bir çuvala değer mi? Tek harf yaz, yarın kazanan şık oynanacak! Önceki 15 bölüm profilde 👆"
 - IG/TikTok yorum yanıtları: ayrı görev (05.12 kararı); taslak yok.
 - Taslak (12.12 ~10:00): vidIQ postId 842acafc-7859-42fd-8535-629cace238a1, rev d59c8db2, uploadId 1c38334d-56cc-4239-be2c-1d3ac7cf61a2. YouTube taslakta; TikTok "Music Usage Confirmation" onayı olmadığı için reddedildi ve metni saklanmadı: onayda draft_update ile iki hedefe de publishAt 18:00 + metinler (bolum16/aciklama.txt, tiktok_aciklama.txt) yeniden verilecek (TikTok: PUBLIC_TO_EVERYONE, allowComment, isAiGenerated, musicUsageConfirmed). Yayınlanmadı.
+
+## Oy durumu (12.12 12:38 TSİ, IG/TT yorum görevi)
+- B15 (A = Altay yargılasın, B = meclis yargılasın): TikTok A 1 (hafiz.exe.1, 11:13 TSİ) – B 0, Instagram okunamadı (son okuma 11.12 23:35: 0-0). Toplam (TikTok+IG) A 1 – B 0.
+- DİKKAT: B16 sabah B 1 – A 0 (YouTube @nerahq1) ile üretildi; bu geç TikTok oyuyla YouTube dahil A 1 – B 1 (eşit). B16 henüz yayınlanmadı; video değiştirilmedi, karar kullanıcıda.
+- B14 (kapalı): TikTok A 0 – B 0, Instagram okunamadı (kayıtlı A 2 – B 0, sonuç A).
+- Instagram: Apify B14 ve B15 reellerinde HTTP 404; Windsor bağlantısı "sign_in_again". Hesap doğrulaması (checkpoint) tamamlanıp Windsor yeniden bağlanmalı.
