@@ -985,3 +985,4 @@ Amaç: ilk 3-5 sn kaydırmayı azaltmak ve A/B çağrısını izleyici gitmeden 
 - SABİT YORUM – YouTube: "🐺 Sence kervanla takas yapalım mı? A: atlar gitsin, karnımız doysun · B: kervanı kovalım, kışa aç girelim. Tek harf yaz, yarını oylar belirler."
 - SABİT YORUM – TikTok: "🐺 A mı B mi? On at bir çuvala değer mi? Tek harf yaz, yarın kazanan şık oynanacak! Önceki 15 bölüm profilde 👆"
 - IG/TikTok yorum yanıtları: ayrı görev (05.12 kararı); taslak yok.
+- Taslak (12.12 ~10:00): vidIQ postId 842acafc-7859-42fd-8535-629cace238a1, rev d59c8db2, uploadId 1c38334d-56cc-4239-be2c-1d3ac7cf61a2. YouTube taslakta; TikTok "Music Usage Confirmation" onayı olmadığı için reddedildi ve metni saklanmadı: onayda draft_update ile iki hedefe de publishAt 18:00 + metinler (bolum16/aciklama.txt, tiktok_aciklama.txt) yeniden verilecek (TikTok: PUBLIC_TO_EVERYONE, allowComment, isAiGenerated, musicUsageConfirmed). Yayınlanmadı.
