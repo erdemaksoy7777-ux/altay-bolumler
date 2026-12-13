@@ -1037,3 +1037,8 @@ Amaç: ilk 3-5 sn kaydırmayı azaltmak ve A/B çağrısını izleyici gitmeden 
 - TikTok: Müzik Kullanım Onayı verilmediği için reddedildi, hedef ve metni taslakta saklanmadı; onayda bolum17/tiktok_aciklama.txt metni ve tüm ayarlar yeniden verilmeli.
 - Hiçbir şey yayınlanmadı veya zamanlanmadı. Kullanıcı 'paylaş' demeden yayınlanmaz.
 - Video: https://raw.githubusercontent.com/erdemaksoy7777-ux/altay-bolumler/20661d9d5c96c977effebd226d8d055b8e97cc0c/bolum17/bolum17.mp4
+
+## Oy durumu (13.12 12:36 TSİ, IG/TT yorum görevi)
+- B16 (A = atları verelim, B = kervanı kovalım): TikTok A 0 – B 0, Instagram yayınlanmadı. Toplam (TikTok+IG) A 0 – B 0.
+- B15 (kapalı): TikTok A 1 – B 0, Instagram okunamadı (son okuma 0-0). Değişiklik yok.
+- Instagram: Apify B15 reelinde HTTP 404; Windsor'da Instagram hesabı yok. Yeni yorum yok, yanıt gönderilmedi.
