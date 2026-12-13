@@ -1030,3 +1030,10 @@ Amaç: ilk 3-5 sn kaydırmayı azaltmak ve A/B çağrısını izleyici gitmeden 
 - SABİT YORUM – TikTok: "🐺 A mı B mi? İlaç çocuklara mı, savaşçılara mı? Tek harf yaz, yarın kazanan şık oynanacak! Önceki 16 bölüm profilde 👆"
 - IG/TikTok yorum yanıtları: ayrı görev (05.12 kararı); taslak hazırlanmadı (yt-comment yüklenmedi).
 - Beceriler: yt-retention, yt-script, yt-seo, yt-package.
+
+## Bölüm 17 taslak durumu (13.12)
+- vidIQ postId 8ef5c352-f217-4fac-87e1-448a1f3231c4 (revision 9b669f94), uploadId c1f9f305-87c3-403c-9b51-5ef37114fc99.
+- YouTube: taslak hazır (publicationId 94aa77cd-7ab0-48e9-8b51-9e64994f0f80), metin dolu; kayıtta saat yok, onayda publishAt 18:00 yeniden verilmeli.
+- TikTok: Müzik Kullanım Onayı verilmediği için reddedildi, hedef ve metni taslakta saklanmadı; onayda bolum17/tiktok_aciklama.txt metni ve tüm ayarlar yeniden verilmeli.
+- Hiçbir şey yayınlanmadı veya zamanlanmadı. Kullanıcı 'paylaş' demeden yayınlanmaz.
+- Video: https://raw.githubusercontent.com/erdemaksoy7777-ux/altay-bolumler/20661d9d5c96c977effebd226d8d055b8e97cc0c/bolum17/bolum17.mp4
