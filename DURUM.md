@@ -1051,3 +1051,7 @@ Amaç: ilk 3-5 sn kaydırmayı azaltmak ve A/B çağrısını izleyici gitmeden 
 - B17 (bekleyen; A = çocukları kurtaralım, B = savaşçıları kurtaralım): TikTok A 0 – B 0 (video id 7718804906588638482, 13.12 ~18:05 TSİ'de yayında), Instagram yayınlanmadı. Toplam (TikTok+IG) A 0 – B 0.
 - B16 (kapalı): TikTok A 0 – B 0, Instagram yayınlanmadı. Kayıtlı sonuç (B, YouTube 1–0) değişmedi.
 - Instagram: Windsor hesabı hâlâ pasif (sign_in_again). Yeni yorum yok, yanıt gönderilmedi.
+
+## Oy durumu (13.12 23:35 TSİ, IG/TT yorum görevi)
+- B17 (bekleyen; A = çocukları kurtaralım, B = savaşçıları kurtaralım): TikTok A 0 – B 0, Instagram yayınlanmadı. Toplam (TikTok+IG) A 0 – B 0.
+- B16 (kapalı): TikTok A 0 – B 0, Instagram yayınlanmadı. Kayıtlı sonuç (B, YouTube 1–0) değişmedi.
