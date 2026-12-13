@@ -2,7 +2,7 @@
 
 - EN ÖNCELİKLİ (kullanıcı 11.12 isteği): 'YENİ VİDEO YAPISI (11.12)' bölümünü (dosya sonu) uygula; görev metni ve eski B14+ kurallarıyla çelişirse bu geçerlidir.
 - ÖNCELİKLİ (kullanıcı 09.12 isteği): Bölüm 14 ve sonrası için 'B14+ ZORUNLU DEĞİŞİKLİKLER' bölümünü (dosya sonu) uygula; bölüm hazırlamadan önce oku.
-- Son hazırlanan bölüm: 16 (12.12; YouTube+TikTok taslağı onay bekliyor). Son yayınlanan: 15 (11.12; YouTube, TikTok, Instagram).
+- Son hazırlanan bölüm: 17 (13.12; YouTube+TikTok taslağı onay bekliyor). Son yayınlanan: 16 (12.12; YouTube qJvPFCGxLWQ, TikTok 7718434102705163528; Instagram YAYINLANAMADI).
 - Önceki hazırlanan: 12 (08.12.2026; yayınlandı).
 - Daha eski kayıt: 10 (06.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor). Önceki: 9 (05.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor; ilk kez kullanıcının sesi). Son yayınlanan: 8 (04.12). Önceki: 7 (03.12). Önceki: Bölüm 5 (01.12), Bölüm 4 (30.11, yayınlandı). Önceki: Bölüm 3 (29.11). Önceki: Bölüm 2 (28.11). Bölüm 1: Instagram medya id 17998742472100586, YouTube video id 8PVLImXc_W0 (kullanıcı elle yükledi)
 - Bölüm 1 oyu: A = kafile yürüsün, B = yavruyu bekleyelim. Sonuç: A 0 - B 0 (yalnızca kanal sahibinin soru yorumları vardı, sayılmadı) → kural gereği A
@@ -1006,3 +1006,27 @@ Amaç: ilk 3-5 sn kaydırmayı azaltmak ve A/B çağrısını izleyici gitmeden 
 - B16 (bekleyen; A = atları verelim, B = kervanı kovalım): TikTok A 0 – B 0, Instagram yayınlanmadı. Toplam (TikTok+IG) A 0 – B 0.
 - B15 (kapalı): TikTok A 1 – B 0, Instagram okunamadı (son okuma 0-0). Değişiklik yok.
 - Instagram: Apify B15 reelinde HTTP 404; Windsor hesabı pasif (sign_in_again). Yeni yorum yok, yanıt gönderilmedi.
+
+## Analiz (13.12) — vidIQ kredisi kullanılmadı, Metricool sorgulanmadı
+- Kaynaklar: Windsor tiktok_organic (saniye saniye), youtube; Apify (TikTok B16 yorum). yt-retention yüklendi.
+- TikTok B16 (24,3 sn): 73 izlenme, 2 beğeni, 0 yorum, ort. 5,5 sn, tam izleme %5,4 · tutma 1s %70, 2s %45, 3s %31, 5s %19, 6s %14, 10s %8. B15 (23,7 sn): 87 izlenme, ort. 7,13 sn, 1s %83, 2s %64, 3s %57, 5s %31, 10s %21. B14: ort. 4,14 sn.
+- YouTube: B16 1020 izlenme / 2 beğeni (Data API), B15 961 / 4; B15-B16 ort. süre henüz yok. B13 eğrisi (30 sn): ~4 sn'ye kadar düz, 9 sn'de 0,59, 15 sn'de 0,34.
+- Instagram: okunamadı (Windsor sign_in_again).
+- Tahmin (küçük örnek): en büyük kayıp ilk 1-3 sn. B16'nın mal/pazarlık kancası, B15'in kişi+tehlike kancasından zayıf. Önceki değişiklik (B16: ~1 sn'de bir görüntü, soru 12,5 sn) B16'da işe yaramış görünmüyor; kanca farkıyla karışık.
+- Bu bölümde değişiklik: (1) ilk karede ölüm tehlikesindeki insan yüzü yakın plan (ateşli çocuk), tek yazı "SALGIN!"; (2) soru 12,1 sn, şıklar 14,0 sn.
+- B14+ ölçütü (B16 sonrası): TikTok tam izleme %5,4 (>%5, tek bölüm; B14 %0,7, B15 %1,0); YouTube etkin izlenme oranı okunamadı.
+
+## Bölüm 17 (13.12.2026) — "Salgın" (plan: Hastalık)
+- Oy (B16): B = kervanı kovalım, 1–0 (YouTube @EmirKılıç-d6q "B"; TikTok 0 yorum, Windsor+Apify; Instagram yayınlanmadı). Gerekçeli yorum yok → izleyici gerekçesi gösterilmedi.
+- Sayaçlar: NÜFUS 39 (YT 9 + TikTok 11 + IG 19 son bilinen), HAZİNE 222 (YT 58 + TikTok 99 + IG 65 son bilinen).
+- Kancalar (açıklık 3, tehlike 3, somutluk 2, ≤3 sn 2): SEÇİLEN "Salgın! İlk düşen çocuk benim çadırımda!" 9,5; "Bir çocuk ateşten titriyor, ve ilaç tek!" 9; "Salgın obaya girdi, hepsini kurtaramam!" (plan) 8,5; "Kervan gitti, ama bize ölüm bıraktı!" 8.
+- Metin: Salgın! İlk düşen çocuk benim çadırımda! Kervanı kovduk, ama hastalığı bize bıraktı. Otacı fısıldadı: ilaç yalnız yarımıza yeter. Ve ufukta beyin atlıları göründü! Peki ilacı kime verelim? A: Çocukları kurtaralım, ama savaşçılar yatar. B: Savaşçıları kurtaralım, ama anneler affetmez. Cevabını yorumlara yaz.
+- Cevaplanan merak: "KİM BU ADAM?" → ekranda "O ADAM: BEYİN CASUSUYDU". Açık merak sorusu (B 17): "BEY NE İSTİYOR?" (atlılar; B18'de cevaplanacak). Plan B18: Gizli mektup.
+- Oylanacak (B18): A = çocukları kurtaralım (savaşçılar yatar); B = savaşçıları kurtaralım (anneler affetmez).
+- Ses: kullanıcının Cartesia klonu (Speko, sonic-3.5), es17.py; döküm metinle birebir, kulakla dinlenmedi.
+- Video: bolum17/bolum17.mp4, 24,4 sn, 1080x1920/30fps, -14,2 LUFS. CUT: 0, 1.0, 2.15, 3.45, 4.6, 5.45, 6.15, 7.3, 8.3, 9.65, 10.75, 12.1, 13.0, 13.9, 15.6, 17.25, 19.0, 20.86, 22.3. Kaynak: kaynak/scene17.html, gen17.py, new17.js, ses_efekt17.py, es17.py, thumb17.py. Render: SCENE=scene17.html Q="?pop=39&gold=222&v=B" DURV=24.4.
+- Başlık (yt-package, title.py 100/100): "Çocuklar mı, Savaşçılar mı? | Altay GÜN 17/60 #Shorts". Küçük resim "İLAÇ / KİME?". Etiketler bolum17/etiketler.txt. Sorgular: "türk tarihi hikaye", "bozkırda salgın hikayesi", "göçebe türkler".
+- SABİT YORUM – YouTube: "🐺 Sence ilacı kime verelim? A: Çocuklara, savaşçılar yatar · B: Savaşçılara, anneler affetmez. Tek harf yaz, yarını oylar belirler."
+- SABİT YORUM – TikTok: "🐺 A mı B mi? İlaç çocuklara mı, savaşçılara mı? Tek harf yaz, yarın kazanan şık oynanacak! Önceki 16 bölüm profilde 👆"
+- IG/TikTok yorum yanıtları: ayrı görev (05.12 kararı); taslak hazırlanmadı (yt-comment yüklenmedi).
+- Beceriler: yt-retention, yt-script, yt-seo, yt-package.
