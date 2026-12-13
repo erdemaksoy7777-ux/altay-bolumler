@@ -1042,3 +1042,7 @@ Amaç: ilk 3-5 sn kaydırmayı azaltmak ve A/B çağrısını izleyici gitmeden 
 - B16 (A = atları verelim, B = kervanı kovalım): TikTok A 0 – B 0, Instagram yayınlanmadı. Toplam (TikTok+IG) A 0 – B 0.
 - B15 (kapalı): TikTok A 1 – B 0, Instagram okunamadı (son okuma 0-0). Değişiklik yok.
 - Instagram: Apify B15 reelinde HTTP 404; Windsor'da Instagram hesabı yok. Yeni yorum yok, yanıt gönderilmedi.
+
+## Bölüm 17 Instagram (13.12 ~17:58 TSİ) — YAYINLANAMADI
+- Windsor Instagram hesabı pasif (sign_in_again); create_video_post tek kez denendi, "No instagram accounts are configured" hatası döndü. Medya yok, ilk yorum yok, tekrar denenmedi. Bölüm 16 ve 17 Instagram'da yayınlanmadı.
+- Gerekli: Instagram'da doğrulamayı (checkpoint) tamamla, sonra https://onboard.windsor.ai?datasource=instagram adresinden hesabı yeniden bağlayıp seç.
