@@ -25,6 +25,7 @@ Yanıt verilmeyen (spam, hakaret, siyaset/din, kanal sahibi) yorumlar: tarih | y
 08.12.2026 | fkHLbL8-gBg | Ugw5sO5I7S5w0lvgbKt4AaABAg | @ibrahimEymen-p8f | A | Söz verip sofrayı doyurmaktan yanasın; ağır bir yükü omuzlamak bu. Oyun sayıldı, yoldaş. Yarın ateşin başında yine buluşalım. ⚔️ | Ugw5sO5I7S5w0lvgbKt4AaABAg.AeA6ubsyULgAeAMEwiISTJ
 11.12.2026 | actVtEtRcHo | Ugz5tUT_n3RPUh-jFt14AaABAg | @nerahq1 | (B | Kararı meclise bırakmayı seçtin; yaşlıların sözüne kulak veren bir bey gibi. Oyun sayıldı, kararı yarın birlikte göreceğiz. 🐺 | Ugz5tUT_n3RPUh-jFt14AaABAg.AeHtg8hfhA4AeI4dWC11F6
 12.12.2026 | qJvPFCGxLWQ | Ugze6xN7AG_9jOVRVGN4AaABAg | @EmirKılıç-d6q | B | Atlar obada kalsın diyorsun; aç kışı göze alıp yaya kalmıyorsun. Oyun ocağa yazıldı, yoldaş. Kararı yarın birlikte göreceğiz. 🐺 | Ugze6xN7AG_9jOVRVGN4AaABAg.AeKYzgVfK1FAeKeUBcxMlm
+13.12.2026 | QhBFbrTBcH8 | UgxPW5aVJdLOz8FmBq54AaABAg | @EmirKılıç-d6q | B | Obayı kılıç tutan kollar korusun diyorsun; anaların sitemini de omuzlaman gerekecek. Oyun sayıldı, yoldaş. Yarın ateş başında yine buluşalım. ⚔️ | UgxPW5aVJdLOz8FmBq54AaABAg.AeN3UWqyNGAAeNEE1aGWSY
 
 ## Kalp listesi
 tarih | video id | yorum id | yazan | bağlantı
@@ -43,3 +44,4 @@ tarih | video id | yorum id | yazan | bağlantı
 08.12.2026 | fkHLbL8-gBg | Ugw5sO5I7S5w0lvgbKt4AaABAg | @ibrahimEymen-p8f | https://www.youtube.com/watch?v=fkHLbL8-gBg&lc=Ugw5sO5I7S5w0lvgbKt4AaABAg
 11.12.2026 | actVtEtRcHo | Ugz5tUT_n3RPUh-jFt14AaABAg | @nerahq1 | https://www.youtube.com/watch?v=actVtEtRcHo&lc=Ugz5tUT_n3RPUh-jFt14AaABAg
 12.12.2026 | qJvPFCGxLWQ | Ugze6xN7AG_9jOVRVGN4AaABAg | @EmirKılıç-d6q | https://www.youtube.com/watch?v=qJvPFCGxLWQ&lc=Ugze6xN7AG_9jOVRVGN4AaABAg
+13.12.2026 | QhBFbrTBcH8 | UgxPW5aVJdLOz8FmBq54AaABAg | @EmirKılıç-d6q | https://www.youtube.com/watch?v=QhBFbrTBcH8&lc=UgxPW5aVJdLOz8FmBq54AaABAg
