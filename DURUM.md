@@ -1046,3 +1046,8 @@ Amaç: ilk 3-5 sn kaydırmayı azaltmak ve A/B çağrısını izleyici gitmeden 
 ## Bölüm 17 Instagram (13.12 ~17:58 TSİ) — YAYINLANAMADI
 - Windsor Instagram hesabı pasif (sign_in_again); create_video_post tek kez denendi, "No instagram accounts are configured" hatası döndü. Medya yok, ilk yorum yok, tekrar denenmedi. Bölüm 16 ve 17 Instagram'da yayınlanmadı.
 - Gerekli: Instagram'da doğrulamayı (checkpoint) tamamla, sonra https://onboard.windsor.ai?datasource=instagram adresinden hesabı yeniden bağlayıp seç.
+
+## Oy durumu (13.12 20:36 TSİ, IG/TT yorum görevi)
+- B17 (bekleyen; A = çocukları kurtaralım, B = savaşçıları kurtaralım): TikTok A 0 – B 0 (video id 7718804906588638482, 13.12 ~18:05 TSİ'de yayında), Instagram yayınlanmadı. Toplam (TikTok+IG) A 0 – B 0.
+- B16 (kapalı): TikTok A 0 – B 0, Instagram yayınlanmadı. Kayıtlı sonuç (B, YouTube 1–0) değişmedi.
+- Instagram: Windsor hesabı hâlâ pasif (sign_in_again). Yeni yorum yok, yanıt gönderilmedi.
