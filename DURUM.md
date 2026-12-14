@@ -1079,3 +1079,10 @@ Amaç: ilk 3-5 sn kaydırmayı azaltmak ve A/B çağrısını izleyici gitmeden 
 - SABİT YORUM – TikTok: "🐺 A mı B mi? Pusu mu kuralım, obayı mı kaçıralım? Tek harf yaz, yarın kazanan şık oynanacak! Önceki 17 bölüm profilde 👆"
 - IG/TikTok yorum yanıtları: ayrı görev (05.12 kararı); taslak hazırlanmadı (yt-comment yüklenmedi).
 - Beceriler: yt-retention, yt-script, yt-seo, yt-package.
+
+## Bölüm 18 taslak durumu (14.12)
+- vidIQ postId e1c68018-3961-4468-82d0-d5ae748b4e54 (revision f2af0c50), uploadId 7778288f-1325-47ba-b29a-38b7493fc059.
+- YouTube: taslak hazır (publicationId 7e91c34b-8931-46b0-b99d-5c0cd50ffb7e), metin dolu (draft_get ile doğrulandı), herkese açık; kayıtta saat yok, onayda publishAt 18:00 yeniden verilmeli.
+- TikTok: Müzik Kullanım Onayı verilmediği için reddedildi, hedef ve metni taslakta saklanmadı; onayda bolum18/tiktok_aciklama.txt metni ve tüm ayarlar (PUBLIC_TO_EVERYONE, yorum açık, yapay zekâ etiketi açık, musicUsageConfirmed) yeniden verilmeli.
+- Hiçbir şey yayınlanmadı veya zamanlanmadı. Kullanıcı 'paylaş' demeden yayınlanmaz.
+- Video: https://raw.githubusercontent.com/erdemaksoy7777-ux/altay-bolumler/bd94ee0f508dd3bdffbe66e40e3c655702b97e59/bolum18/bolum18.mp4
