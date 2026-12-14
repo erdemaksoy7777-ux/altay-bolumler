@@ -1091,3 +1091,48 @@ Amaç: ilk 3-5 sn kaydırmayı azaltmak ve A/B çağrısını izleyici gitmeden 
 - B17 (A = çocukları kurtaralım, B = savaşçıları kurtaralım): TikTok A 0 – B 0, Instagram yayınlanmadı. Toplam (TikTok+IG) A 0 – B 0. B18'de kullanılan sonuç (B, YouTube 1–0) ile çelişen oy yok.
 - B16 (kapalı): TikTok A 0 – B 0, Instagram yayınlanmadı. Kayıtlı sonuç (B, YouTube 1–0) değişmedi.
 - Instagram: Windsor hesabı hâlâ pasif (sign_in_again). Yeni yorum yok, yanıt gönderilmedi.
+
+## Haftalık rapor (14.12.2026)
+Kredisiz (vidIQ'da yalnız 0 kredilik kanal listesi). Apify çalıştırılmadı. Yayın/zamanlama/yorum yapılmadı. Beceriler: yt-audit, yt-viral, yt-plan yüklendi.
+
+### Acil (14.12)
+- B18 YouTube+TikTok taslağı bu dosyaya göre hâlâ onay bekliyor (hedef 18:00; 'paylaş' gerekir).
+- Instagram Windsor hesabı pasif (sign_in_again). B16 ve B17 Instagram'da yayınlanamadı; yeniden bağlanmazsa 17:57 görevi B18'i de yayınlayamaz. Yol: Instagram'daki doğrulamayı tamamla → https://onboard.windsor.ai?datasource=instagram → hesabı seç.
+
+### Rakamlar (14.11–14.12)
+- YouTube (Windsor, analitik ~11.12'ye kadar; B1–B15 + özet): 8.554 izlenme, etkin izlenme 2.798 (%33), 56 beğeni, 17 yorum, +8 abone. Abone 10; kanal toplam 10.446 izlenme / 18 video (vidIQ). Bölüm medyanı (B1–B15) 457. En iyi: B6 1.260 (%44 etkin, +4 abone), B7 1.241, B11 1.156. B15 953 (ort. 15,7 sn, %45, etkin %29). B16–B18 analitiği: okunamadı (14.12 sabah sayaç kaydı: B16 1.102, B17 801).
+- TikTok (Windsor; B1–B17): 36.865 izlenme, bunun 35.480'i B8; B8 hariç bölüm başı ort. ~87. 101 beğeni, 42 yorum, 10 takipçi (hesap sayısı ~3,6 saatlik önbellek). B13–B17: 3. sn tutma %48 / 31 / 57 / 31 / 34; ort. izlenme 5,6 / 4,1 / 7,1 / 5,4 / 4,3 sn; tam izleme %3,1 / 0,7 / 1,0 / 5,0 / 1,9. B17 erişimi henüz boş.
+- Instagram: izlenme, erişim, ort. izlenme, 3 sn atlama, beğeni, yorum, takipçi güncel olarak OKUNAMADI (Metricool markasında da Instagram bağlı değil). Son bilinen takipçi 19.
+
+### Denetim: ilk 3 düzeltme
+1. **Instagram'ı yeniden bağla.** Üç platformdan biri iki bölümdür boş ve ölçülemiyor.
+2. **Açılış 0–8 sn (en büyük içerik sorunu).** YouTube'da B15 eğrisi 4. sn'ye kadar düz, 7,8 sn'de 1,05→0,56; TikTok'ta çoğu bölümde 3. sn'de izleyicinin ~üçte ikisi gitmiş. İlk karede kişi + eylem + tehlike; 4–7. sn'de ikinci olay; açıklamaya geçme.
+3. **Oy azlığı.** B16 ve B17 sonucu tek bir YouTube yorumuyla belirlendi; TikTok'ta B16–B17 yorum 0. Soru tek kelimeyle cevaplanabilir kalsın, oyun işe yaradığı ekranda görünsün (aşağıda öneri 3).
+- Çalışanlar (bozma): günlük düzen (B1–B17 YouTube/TikTok'ta); Börte'li eylem kancası; küçük resimler (B17, B18 küçültülünce okunuyor). Başlıklar title.py 98/100; mobilde yalnız seri eki kesiliyor, sorun değil. hookscore.py İngilizce kelime listesiyle çalıştığı için Türkçe puanı kullanılmadı.
+- Şimdilik yapma: hikâye planını, sesi veya süreyi yeniden değiştirme; küçük örneklemde (80–100 TikTok izlenmesi) tek bölüme göre karar verme.
+
+### Nişte işe yarayan formüller
+Niş taraması (kendi kanal ortalamasını aşan dış videolar) YAPILAMADI: vidiq_outliers/arama kredili, web araması izlenme/medyan vermedi. Aşağıdakiler KENDİ kanal verimizden, küçük örneklem; neden-sonuç kanıtı değil.
+1. Adlı kahraman + somut eylem, ≤5 kelime ("Börte okunu kardeşine çevirdi!"): TikTok 3. sn B15 %57, B7 %58; diğer bölümlerde %22–48.
+2. Hayatta kalma kaynağı + bedelli ikilem (su, açlık, erzak): YouTube medyanına göre B6 2,8×, B7 2,7×, B11 2,5×.
+- B8 TikTok (35.480, medyanın çok üstü; 24 yorum) tek seferlik; sebebi bilinmiyor, formül sayılmadı.
+
+### 7 bölümlük plan (günde 1, 18:00; plan olayları aynen, yalnız kanca/başlık/tempo)
+| Tarih | Bölüm / plan olayı | Kanca önerisi | Başlık önerisi | Tempo |
+|---|---|---|---|---|
+| 15.12 | 19 Kış habercisi: ilk kar, hazırlık yarışı | "Kar başladı, hazır değiliz!" | İlk Kar Erken Geldi \| Altay GÜN 19/60 #Shorts | B18 oyunun (pusu/kaçış) sonucu 0–4 sn'de görüntüyle; 4–7 sn'de kar |
+| 16.12 | 20 Kıtlık sınavı (sabit) | "Düşman kapıda, ambar boş!" | Açlık ve Baskın Aynı Gece \| Altay GÜN 20/60 #Shorts | Perde finali: en sık kesme; iki oy da aynı noktaya birleşir |
+| 17.12 | 21 Kış sonu: kaybedenler ve kazananlar | "Börte, kimi kaybettik?" | Kış Bitti, Kimi Kaybettik? \| Altay GÜN 21/60 #Shorts | Yüz yakın planı, sonra bahar yabancısı |
+| 18.12 | 22 Yeni katılanlar | "Yüzlerce atlı kapımıza dayandı!" | Yüzlerce Yabancı Kapıda \| Altay GÜN 22/60 #Shorts | Kalabalık tek hamlede; 4–7 sn'de casus ipucu |
+| 19.12 | 23 İlk pazar | "Pazarda kavga çıktı, Börte!" | İlk Pazar, İlk Kavga \| Altay GÜN 23/60 #Shorts | Kavga ile aç, pazarı sonra göster |
+| 20.12 | 24 Altın madeni | "Altın bulduk, herkes istiyor!" | Dağdaki Altın Kimin? \| Altay GÜN 24/60 #Shorts | Altın ilk karede; adaylar 4–7 sn |
+| 21.12 | 25 At yetiştirme | "Atımız yok, ordu yürüyemez!" | Atsız Ordu Olmaz \| Altay GÜN 25/60 #Shorts | Koşan at ile aç; bedel kartta açık |
+Bekleyen oylama (B19'da işlenecek): A = pusu kuralım, B = obayı kaçıralım. Açık merak: "MEKTUBU KİM YAZDI?". 21.12'den sonraki haftalık rapora kadar plan yeter; yetişmezse 24–25 ertelenebilir.
+
+### Günlük hazırlık görevine en fazla 3 öneri
+1. İlk cümle: adlı kişi + eylem/tehlike, ≤5 kelime; ilk karede o yüz (yukarıdaki kancalar).
+2. 4–7. sn'de yeni bir olay ve görüntü; ilk 8 sn'de açıklama cümlesi yok.
+3. (KULLANICI ONAYI GEREKİR) 3–5. sn'de küçük ekran yazısı "SEÇİMİNİZ: …" ile önceki oyun sonucu. 'Aynı anda tek odak' ve 11.12 video yapısıyla çakışabilir.
+- Kural çelişkisi (onay/netleştirme gerekir): süre 29.11 kuralında 22–25 sn, 11.12 yapısında ~20–22 sn (B18 24,8 sn); sayaç cümlesi 29.11'de seslendirilecekti, 09.12'den beri yalnız ekran yazısı.
+
+Sources (yalnız biçim örneği olarak arandı, rakam doğrulanmadı): https://www.youtube.com/channel/UCSHWZ5iXDFysXFqGOvsg9qw · https://www.youtube.com/@wrongchoiceseries/shorts
