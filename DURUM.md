@@ -1148,3 +1148,7 @@ Sources (yalnız biçim örneği olarak arandı, rakam doğrulanmadı): https://
 - YouTube video id: 0jBZMMTxvBA (18:00 TSİ, herkese açık; Windsor privacy_status=public). https://www.youtube.com/watch?v=0jBZMMTxvBA
 - TikTok video id: 7719176366813465857 (18:06 TSİ, ~6 dk geç; vidIQ completed, Windsor listeliyor). https://www.tiktok.com/@0danimparatorluk/video/7719176366813465857
 - Instagram: yayınlanmadı (hesap hacklendi).
+
+## Oy durumu (14.12 20:36 TSİ, IG/TT yorum görevi)
+- B18 (A = pusu kuralım, B = obayı kaçıralım): TikTok A 0 – B 0, Instagram yayınlanmadı. Toplam (TikTok+IG) A 0 – B 0.
+- B17 (kapalı): TikTok A 0 – B 0, Instagram yayınlanmadı. Kayıtlı sonuç (B, YouTube 1–0) değişmedi.
