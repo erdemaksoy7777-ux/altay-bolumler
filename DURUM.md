@@ -2,7 +2,7 @@
 
 - EN ÖNCELİKLİ (kullanıcı 11.12 isteği): 'YENİ VİDEO YAPISI (11.12)' bölümünü (dosya sonu) uygula; görev metni ve eski B14+ kurallarıyla çelişirse bu geçerlidir.
 - ÖNCELİKLİ (kullanıcı 09.12 isteği): Bölüm 14 ve sonrası için 'B14+ ZORUNLU DEĞİŞİKLİKLER' bölümünü (dosya sonu) uygula; bölüm hazırlamadan önce oku.
-- Son hazırlanan bölüm: 18 (14.12; kullanıcı onayladı, YouTube+TikTok 18:00'e zamanlandı). Son yayınlanan: 17 (13.12; YouTube QhBFbrTBcH8, TikTok 7718804906588638482; Instagram YAYINLANAMADI, 16 da yayınlanmadı).
+- Son hazırlanan bölüm: 18 (14.12). Son yayınlanan: 18 (14.12; YouTube 0jBZMMTxvBA, TikTok 7719176366813465857; Instagram hesap hacklendi, yayın yok. Önceki 17: YouTube QhBFbrTBcH8, TikTok 7718804906588638482; Instagram YAYINLANAMADI, 16 da yayınlanmadı).
 - Önceki kayıt: Bölüm 16 (12.12; YouTube qJvPFCGxLWQ, TikTok 7718434102705163528).
 - Önceki hazırlanan: 12 (08.12.2026; yayınlandı).
 - Daha eski kayıt: 10 (06.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor). Önceki: 9 (05.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor; ilk kez kullanıcının sesi). Son yayınlanan: 8 (04.12). Önceki: 7 (03.12). Önceki: Bölüm 5 (01.12), Bölüm 4 (30.11, yayınlandı). Önceki: Bölüm 3 (29.11). Önceki: Bölüm 2 (28.11). Bölüm 1: Instagram medya id 17998742472100586, YouTube video id 8PVLImXc_W0 (kullanıcı elle yükledi)
@@ -1143,3 +1143,8 @@ Sources (yalnız biçim örneği olarak arandı, rakam doğrulanmadı): https://
 - TikTok: vidIQ'da zamanlandı (publicationId 0ef1a52d-e508-4741-8dff-3a4230b6432b).
 - INSTAGRAM (kullanıcı 14.12): hesap HACKLENMİŞ, erişim engeli var. Instagram'a yayın, yorum veya yanıt YAPMA ve Windsor'a yeniden bağlamayı isteme; kullanıcı hesabı geri aldığını söyleyene kadar geçerli.
 - 'Altay Instagram akşam yayını' görevi (trig_013oPntH4qHL8iQHEtGTnz6K) kullanıcı onayıyla 14.12 16:53'te KAPATILDI; hesap geri alınınca yeniden açılacak.
+
+## Bölüm 18 yayın (14.12)
+- YouTube video id: 0jBZMMTxvBA (18:00 TSİ, herkese açık; Windsor privacy_status=public). https://www.youtube.com/watch?v=0jBZMMTxvBA
+- TikTok video id: 7719176366813465857 (18:06 TSİ, ~6 dk geç; vidIQ completed, Windsor listeliyor). https://www.tiktok.com/@0danimparatorluk/video/7719176366813465857
+- Instagram: yayınlanmadı (hesap hacklendi).
