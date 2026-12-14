@@ -1086,3 +1086,8 @@ Amaç: ilk 3-5 sn kaydırmayı azaltmak ve A/B çağrısını izleyici gitmeden 
 - TikTok: Müzik Kullanım Onayı verilmediği için reddedildi, hedef ve metni taslakta saklanmadı; onayda bolum18/tiktok_aciklama.txt metni ve tüm ayarlar (PUBLIC_TO_EVERYONE, yorum açık, yapay zekâ etiketi açık, musicUsageConfirmed) yeniden verilmeli.
 - Hiçbir şey yayınlanmadı veya zamanlanmadı. Kullanıcı 'paylaş' demeden yayınlanmaz.
 - Video: https://raw.githubusercontent.com/erdemaksoy7777-ux/altay-bolumler/bd94ee0f508dd3bdffbe66e40e3c655702b97e59/bolum18/bolum18.mp4
+
+## Oy durumu (14.12 12:36 TSİ, IG/TT yorum görevi)
+- B17 (A = çocukları kurtaralım, B = savaşçıları kurtaralım): TikTok A 0 – B 0, Instagram yayınlanmadı. Toplam (TikTok+IG) A 0 – B 0. B18'de kullanılan sonuç (B, YouTube 1–0) ile çelişen oy yok.
+- B16 (kapalı): TikTok A 0 – B 0, Instagram yayınlanmadı. Kayıtlı sonuç (B, YouTube 1–0) değişmedi.
+- Instagram: Windsor hesabı hâlâ pasif (sign_in_again). Yeni yorum yok, yanıt gönderilmedi.
