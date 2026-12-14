@@ -2,7 +2,8 @@
 
 - EN ÖNCELİKLİ (kullanıcı 11.12 isteği): 'YENİ VİDEO YAPISI (11.12)' bölümünü (dosya sonu) uygula; görev metni ve eski B14+ kurallarıyla çelişirse bu geçerlidir.
 - ÖNCELİKLİ (kullanıcı 09.12 isteği): Bölüm 14 ve sonrası için 'B14+ ZORUNLU DEĞİŞİKLİKLER' bölümünü (dosya sonu) uygula; bölüm hazırlamadan önce oku.
-- Son hazırlanan bölüm: 17 (13.12; YouTube+TikTok taslağı onay bekliyor). Son yayınlanan: 16 (12.12; YouTube qJvPFCGxLWQ, TikTok 7718434102705163528; Instagram YAYINLANAMADI).
+- Son hazırlanan bölüm: 18 (14.12; YouTube+TikTok taslağı onay bekliyor). Son yayınlanan: 17 (13.12; YouTube QhBFbrTBcH8, TikTok 7718804906588638482; Instagram YAYINLANAMADI, 16 da yayınlanmadı).
+- Önceki kayıt: Bölüm 16 (12.12; YouTube qJvPFCGxLWQ, TikTok 7718434102705163528).
 - Önceki hazırlanan: 12 (08.12.2026; yayınlandı).
 - Daha eski kayıt: 10 (06.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor). Önceki: 9 (05.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor; ilk kez kullanıcının sesi). Son yayınlanan: 8 (04.12). Önceki: 7 (03.12). Önceki: Bölüm 5 (01.12), Bölüm 4 (30.11, yayınlandı). Önceki: Bölüm 3 (29.11). Önceki: Bölüm 2 (28.11). Bölüm 1: Instagram medya id 17998742472100586, YouTube video id 8PVLImXc_W0 (kullanıcı elle yükledi)
 - Bölüm 1 oyu: A = kafile yürüsün, B = yavruyu bekleyelim. Sonuç: A 0 - B 0 (yalnızca kanal sahibinin soru yorumları vardı, sayılmadı) → kural gereği A
@@ -1055,3 +1056,26 @@ Amaç: ilk 3-5 sn kaydırmayı azaltmak ve A/B çağrısını izleyici gitmeden 
 ## Oy durumu (13.12 23:35 TSİ, IG/TT yorum görevi)
 - B17 (bekleyen; A = çocukları kurtaralım, B = savaşçıları kurtaralım): TikTok A 0 – B 0, Instagram yayınlanmadı. Toplam (TikTok+IG) A 0 – B 0.
 - B16 (kapalı): TikTok A 0 – B 0, Instagram yayınlanmadı. Kayıtlı sonuç (B, YouTube 1–0) değişmedi.
+
+## Analiz (14.12) — vidIQ kredisi kullanılmadı, Metricool sorgulanmadı
+- Kaynaklar: Windsor tiktok_organic (saniye saniye), youtube; Apify (TikTok B17 yorum). yt-retention yüklendi.
+- TikTok B17 (24,4 sn): 81 izlenme, 1 beğeni, ort. 4,39 sn, tam izleme %2,0 · tutma 1s %75, 2s %44, 3s %34, 5s %18, 6s %14, 10s %8, 15s %7. B16: 79 izlenme, ort. 5,44 sn, 1s %69, 3s %31, 5s %19, 10s %9.
+- YouTube: B15 953 izlenme, ort. 15,7 sn (%45); eğri 4,0 sn'ye kadar düz (~1,05), 7,8 sn'de 0,56, 11,9 sn'de 0,37, sonda 0,07. B16 1102, B17 801 izlenme; ayrıntı henüz yok.
+- Tahmin (küçük örnek): TikTok en çok 1-3. sn'de, YouTube 4-8. sn'de (kancanın cevabı verilip açıklamaya geçilince) kaybediyor.
+- Önceki değişiklik (B17: hasta çocuk yüzü, soru 12,1 sn): 3. sn %34 (B16 %31, hafif iyi), ort. süre 4,39 (B16 5,44, kötü). Sonuç belirsiz.
+- Bu bölümde değişiklik: kancanın merakı (mektubu kim yazdı) sona kadar ÇÖZÜLMÜYOR; 3-8. sn'de her ~1,5 sn'de yeni görsel ve büyüyen tehdit (07.12 haftalık rapor: 4-7 sn ikinci vuruş).
+
+## Bölüm 18 (14.12.2026) — "Gizli mektup"
+- Oy (B17): B = savaşçıları kurtaralım, 1–0 (YouTube @EmirKılıç-d6q "B"; TikTok 0 yorum, Windsor+Apify; Instagram yayınlanmadı). Gerekçeli yorum yok → izleyici gerekçesi gösterilmedi.
+- Sayaçlar: NÜFUS 39 (YT 10 + TikTok 10 + IG 19 son bilinen), HAZİNE 227 (YT 61 + TikTok 101 + IG 65 son bilinen).
+- Kancalar (açıklık 3, tehlike 3, somutluk 2, ≤3 sn 2): SEÇİLEN "Gizli mektup! Yarın gece beni öldürecekler!" 9,5; "Yastığımın altında mektup var, ve imza yok!" 8; "Birisi çadırıma girdi, ve bunu bıraktı!" 8; "Gizli bir mektup buldum, imza yok." (plan) 6,5.
+- Metin: Gizli mektup! Yarın gece beni öldürecekler! Savaşçılar ayağa kalktı, ama anneler bize küstü. Börte bu mektubu, küskün bir annenin eşiğinde buldu. Bey benim mavi bayrağımı istiyor, ve içeriden biri kapıyı açacak! Peki bu gece ne yapalım? A: Pusu kuralım, ama obada kan dökülür. B: Obayı kaçıralım, ama mavi tuğ kalır. Cevabını yorumlara yaz.
+- Cevaplanan merak: "BEY NE İSTİYOR?" → "BEY İSTİYOR: MAVİ TUĞ". Açık merak sorusu (B 18): "MEKTUBU KİM YAZDI?". Plan B19: Kış habercisi (ilk kar, hazırlık yarışı).
+- Oylanacak (B19): A = pusu kuralım (obada kan dökülür); B = obayı kaçıralım (mavi tuğ kalır).
+- Ses: kullanıcının Cartesia klonu (Speko, sonic-3.5), es18.py; döküm metinle uyumlu, kulakla dinlenmedi.
+- Video: bolum18/bolum18.mp4, 24,8 sn, 1080x1920/30fps, -14,0 LUFS. CUT: 0, 1.25, 2.15, 3.1, 4.8, 6.35, 7.6, 9.55, 10.45, 11.6, 12.65, 13.55, 15.1, 16.7, 18.3, 20.35, 21.84, 23.3. Kaynak: kaynak/scene18.html, gen18.py, new18.js, ses_efekt18.py, es18.py, thumb18.py. Render: SCENE=scene18.html Q="?pop=39&gold=227&v=B" DURV=24.8.
+- Başlık (title.py 98/100): "İmzasız Mektup: Yarın Gece Ölüm | Altay GÜN 18/60 #Shorts". Küçük resim "KİM YAZDI?". Etiketler bolum18/etiketler.txt. Sorgular: "türk tarihi hikaye", "göçebe türkler", "bozkır hikayesi".
+- SABİT YORUM – YouTube: "🐺 Sence bu gece ne yapalım? A: Pusu kuralım, kan dökülür · B: Obayı kaçıralım, tuğ kalır. Tek harf yaz, yarını oylar belirler."
+- SABİT YORUM – TikTok: "🐺 A mı B mi? Pusu mu kuralım, obayı mı kaçıralım? Tek harf yaz, yarın kazanan şık oynanacak! Önceki 17 bölüm profilde 👆"
+- IG/TikTok yorum yanıtları: ayrı görev (05.12 kararı); taslak hazırlanmadı (yt-comment yüklenmedi).
+- Beceriler: yt-retention, yt-script, yt-seo, yt-package.
