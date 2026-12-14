@@ -1142,3 +1142,4 @@ Sources (yalnız biçim örneği olarak arandı, rakam doğrulanmadı): https://
 - YouTube: video id 0jBZMMTxvBA, yüklendi, 14.12 16:52'de gizli (Windsor privacy_status=private); 18:00'de açılması bekleniyor.
 - TikTok: vidIQ'da zamanlandı (publicationId 0ef1a52d-e508-4741-8dff-3a4230b6432b).
 - INSTAGRAM (kullanıcı 14.12): hesap HACKLENMİŞ, erişim engeli var. Instagram'a yayın, yorum veya yanıt YAPMA ve Windsor'a yeniden bağlamayı isteme; kullanıcı hesabı geri aldığını söyleyene kadar geçerli.
+- 'Altay Instagram akşam yayını' görevi (trig_013oPntH4qHL8iQHEtGTnz6K) kullanıcı onayıyla 14.12 16:53'te KAPATILDI; hesap geri alınınca yeniden açılacak.
