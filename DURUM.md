@@ -1152,3 +1152,7 @@ Sources (yalnız biçim örneği olarak arandı, rakam doğrulanmadı): https://
 ## Oy durumu (14.12 20:36 TSİ, IG/TT yorum görevi)
 - B18 (A = pusu kuralım, B = obayı kaçıralım): TikTok A 0 – B 0, Instagram yayınlanmadı. Toplam (TikTok+IG) A 0 – B 0.
 - B17 (kapalı): TikTok A 0 – B 0, Instagram yayınlanmadı. Kayıtlı sonuç (B, YouTube 1–0) değişmedi.
+
+## Oy durumu (14.12 23:35 TSİ, IG/TT yorum görevi)
+- B18 (A = pusu kuralım, B = obayı kaçıralım): TikTok A 0 – B 0, Instagram yayınlanmadı. Toplam (TikTok+IG) A 0 – B 0.
+- B17 (kapalı): TikTok A 0 – B 0, Instagram yayınlanmadı. Kayıtlı sonuç (B, YouTube 1–0) değişmedi.
