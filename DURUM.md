@@ -1156,3 +1156,32 @@ Sources (yalnız biçim örneği olarak arandı, rakam doğrulanmadı): https://
 ## Oy durumu (14.12 23:35 TSİ, IG/TT yorum görevi)
 - B18 (A = pusu kuralım, B = obayı kaçıralım): TikTok A 0 – B 0, Instagram yayınlanmadı. Toplam (TikTok+IG) A 0 – B 0.
 - B17 (kapalı): TikTok A 0 – B 0, Instagram yayınlanmadı. Kayıtlı sonuç (B, YouTube 1–0) değişmedi.
+
+## Analiz (15.12) — vidIQ kredisi kullanılmadı (kredi bitmiş: 5 kredilik tiktok_profile reddedildi), Metricool sorgulanmadı
+- Kaynaklar: Windsor youtube (video_view_count / video_like_count). TikTok ve Instagram bu çalıştırmada okunmadı (Instagram hacklendi, dokunulmadı; TikTok B18 yorumu Windsor'da boş, 14.12 23:35 Apify okumasında 0). yt-retention yüklendi; saniye saniye yeni eğri yok, 14.12 analizi geçerli.
+- YouTube izlenme / beğeni (Windsor, 15.12 sabah): B18 1013 / 5, B16 1187 / 2, B15 1049 / 4, B10 467 / 1. Küçük örnek, ipucu.
+- Tahmin (14.12 verisi, değişmedi): TikTok en çok 1-3. sn, YouTube 4-8. sn'de kaybediyor.
+- Bu bölümde değişiklik (en fazla 2): (1) ilk kare yakın plan korkmuş yüz + yoğun kar, kriz yazısı 1,15 sn'de bitiyor; (2) 3-11 sn arası her ~1 sn'de yeni görsel (pusu, kan, Börte, mektup, kapı, ufuk, kar duvarı), açıklama cümlesi yok.
+- Önceki değişikliğin (B18: 3-8 sn'de sık görsel) etkisi: B18 YouTube 1013 izlenme (B16 1187, B15 1049), ort. süre okunamadı → belirsiz.
+
+## Bölüm 19 (15.12.2026) — "Kış habercisi"
+- Oy (B18): A = pusu kuralım. YouTube'da B18 videosunda yalnız kanal dışı tek yorum "😮😊" (@Emir-f1c7u), A/B oyu yok; TikTok 0 yorum (Windsor boş, Apify 14.12 23:35: 0); Instagram okunmadı (hesap hacklendi). Hiç oy yok → A seçildi. Gerekçeli yorum yok → izleyici gerekçesi gösterilmedi.
+- Sayaçlar: NÜFUS 39 (YT 10 + TikTok 10 + IG 19 son bilinen; vidIQ TikTok profili kredisiz okunamadı), HAZİNE 232 (YT 66 [Windsor, tüm videolar toplamı, özet video dahil] + TikTok 101 + IG 65 son bilinen).
+- Kancalar (açıklık 3, tehlike 3, somutluk 2, ≤3 sn 2): SEÇİLEN "Kar erken başladı, ambarımız yarı boş!" 9,5; "Pusu kurduk, ama kış bizi vurdu!" 8; "Kar başladı, hazır değiliz!" (plan) 8,5.
+- Metin: Kar erken başladı! Ambarımız yarı boş! Pusuda baskını püskürttük, ama obada kan döküldü. Börte uyardı: yakacak da yetmez. Kış kapıya dayandı, ve ufukta kar fırtınası göründü! Peki önce neye yetişelim? A: Ava çıkalım, ama oba korumasız kalır. B: Odun toplayalım, ama ambar boş kalır. Cevabını yorumlara yaz.
+- Cevaplanan merak: "MEKTUBU KİM YAZDI?" → ekranda "MEKTUBU YAZAN: BEYİN CASUSU" (7-9 sn). Açık merak sorusu (B 19): "CASUS KİM?". Plan B20: Kıtlık sınavı (sabit).
+- Oylanacak (B20): A = ava çıkalım (oba korumasız kalır); B = odun toplayalım (ambar boş kalır).
+- Ses: kullanıcının Cartesia klonu (Speko, sonic-3.5, speed 0.9), 11 parça, es19.py; kelime zamanları parça sınırlarından tahmin (transkript alınmadı), kulakla dinlenmedi. A:/B: harfleri ayrı parça.
+- Video: bolum19/bolum19.mp4, 23,2 sn, 1080x1920/30fps, ~-14,9 LUFS. CUT: 0, 1.15, 2.3, 3.3, 4.4, 5.8, 7.0, 8.1, 9.0, 10.0, 10.6, 11.2, 12.7, 14.3, 16.0, 17.6, 19.36, 20.9. Kart 12,62 sn, A sesi 12,8, B 16,09, çağrı 19,36. Kaynak: kaynak/scene19.html, gen19.py, new19.js, ses_efekt19.py, es19.py, thumb19.py. Render: SCENE=scene19.html Q="?pop=39&gold=232&v=A" DURV=23.2.
+- Başlık (title.py 100/100): "İlk Kar Erken Geldi | Altay GÜN 19/60 #Shorts". Küçük resim "AMBAR BOŞ!" (yüklenmedi, dosyada). Etiketler bolum19/etiketler.txt. Sorgular: "türk tarihi hikaye", "bozkırda kış hikayesi", "göçebe türkler".
+- SABİT YORUM – YouTube: "🐺 Sence önce neye yetişelim? A: Ava çıkalım, oba korumasız kalır · B: Odun toplayalım, ambar boş kalır. Tek harf yaz, yarını oylar belirler."
+- SABİT YORUM – TikTok: "🐺 A mı B mi? Ava mı çıkalım, odun mu toplayalım? Tek harf yaz, yarın kazanan şık oynanacak! Önceki 18 bölüm profilde 👆"
+- Yorum yanıt taslakları: IG/TikTok'ta yanıtlanacak yeni yorum yok (Instagram hacklendi, dokunulmadı).
+- Beceriler: yt-retention, yt-script, yt-seo, yt-package (yt-comment: yanıtlanacak yorum olmadığı için yüklenmedi).
+
+## Bölüm 19 taslak durumu (15.12)
+- vidIQ postId c85fa260-c67e-41b1-ad6c-bcf015a7c569 (revision df55918b), uploadId d6ae07b2-0f3f-4810-9f8d-b68279fe9363.
+- YouTube: taslak hazır (publicationId e54a495e-c2f2-4dc8-8960-b7eeb8db3c32), metin dolu, herkese açık, kayıtlı saat 18:00 +03:00 (onayda yeniden verilmeli).
+- TikTok: Müzik Kullanım Onayı verilmediği için reddedildi; onayda bolum19/tiktok_aciklama.txt metni ve tüm ayarlar (PUBLIC_TO_EVERYONE, yorum açık, yapay zekâ etiketi açık, musicUsageConfirmed) yeniden verilmeli.
+- Hiçbir şey yayınlanmadı veya zamanlanmadı. Kullanıcı 'paylaş' demeden yayınlanmaz.
+- Video: https://raw.githubusercontent.com/erdemaksoy7777-ux/altay-bolumler/2fa794b8161a53b1f5172ed7742487aaea08129d/bolum19/bolum19.mp4
