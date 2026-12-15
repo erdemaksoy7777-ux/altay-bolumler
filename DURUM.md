@@ -1189,3 +1189,9 @@ Sources (yalnız biçim örneği olarak arandı, rakam doğrulanmadı): https://
 ## Oy durumu (15.12 12:35 TSİ, IG/TT yorum görevi)
 - B18 (A = pusu kuralım, B = obayı kaçıralım): TikTok A 0 – B 0, Instagram yayınlanmadı (hesap hacklendi). Toplam A 0 – B 0.
 - B17 (kapalı): TikTok A 0 – B 0, Instagram yayınlanmadı. Kayıtlı sonuç (B, YouTube 1–0) değişmedi.
+## Bölüm 19 yayın (15.12, ~18:30 TSİ)
+- Kullanıcı: "Paylaş" (TikTok Müzik Kullanım Onayı dahil). 18:00 geçmişti (18:29 TSİ); kullanıcı "Hemen yayınla" seçti, publishAt sıfırlanıp anında yayınlandı (YouTube ~18:31, TikTok ~18:34).
+- YouTube video id: Ul-XrePTiL4, herkese açık. https://www.youtube.com/watch?v=Ul-XrePTiL4
+- TikTok video id: 7719554082658176276 (vidIQ completed). https://www.tiktok.com/@0danimparatorluk/video/7719554082658176276
+- Instagram: yayınlanmadı (hesap hacklendi).
+- Not: sabit yorumlar kullanıcı tarafından elle yazılacak (YouTube + TikTok metinleri B19 bölümünde).
