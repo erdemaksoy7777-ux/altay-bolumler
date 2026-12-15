@@ -1195,3 +1195,7 @@ Sources (yalnız biçim örneği olarak arandı, rakam doğrulanmadı): https://
 - TikTok video id: 7719554082658176276 (vidIQ completed). https://www.tiktok.com/@0danimparatorluk/video/7719554082658176276
 - Instagram: yayınlanmadı (hesap hacklendi).
 - Not: sabit yorumlar kullanıcı tarafından elle yazılacak (YouTube + TikTok metinleri B19 bölümünde).
+
+## Oy durumu (15.12 20:36 TSİ, IG/TT yorum görevi)
+- B19 (A = pusu kuralım, B = obayı kaçıralım): TikTok A 0 – B 0, Instagram yayınlanmadı (hesap hacklendi). Toplam A 0 – B 0.
+- B18 (kapalı): TikTok A 0 – B 0, Instagram yok. Kayıtlı sonuç (hiç oy yok → A) değişmedi.
