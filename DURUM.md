@@ -1227,3 +1227,10 @@ Sources (yalnız biçim örneği olarak arandı, rakam doğrulanmadı): https://
 - SABİT YORUM – TikTok: "🐺 A mı B mi? Ambar mı, aileler mi? Tek harf yaz, yarın kazanan şık oynanacak! Önceki 19 bölüm profilde 👆"
 - Yorum yanıt taslağı: yok (yeni yorum yok). Instagram: hesap hacklendi, yayın yok.
 - Beceriler: yt-retention, yt-script, yt-seo, yt-package (yt-comment gerekmedi).
+
+## Bölüm 20 taslak durumu (16.12)
+- vidIQ postId e7df1d25-20f2-4863-b53c-a26c90dab5ad (revision 9814a563), uploadId 1743a0d4-0d0c-4a96-ac09-99330b9a804a. Çift kontrol: B20 YouTube/TikTok'ta yoktu.
+- YouTube: taslak hazır (publicationId 5abb48be-add6-45b2-a61a-38a38a58baac), metin dolu, herkese açık; planlanan saat okumada boş, onayda 2026-12-16T18:00:00+03:00 yeniden verilmeli.
+- TikTok: Müzik Kullanım Onayı verilmediği için reddedildi, taslakta yok; onayda bolum20/tiktok_aciklama.txt metni ve tüm ayarlar (PUBLIC_TO_EVERYONE, yorum açık, yapay zekâ etiketi açık, musicUsageConfirmed, 18:00) yeniden verilmeli.
+- Hiçbir şey yayınlanmadı veya zamanlanmadı. Kullanıcı 'paylaş' demeden yayınlanmaz.
+- Video: https://raw.githubusercontent.com/erdemaksoy7777-ux/altay-bolumler/c4577ad2c9706522d38188aca2dcaec8324a94db/bolum20/bolum20.mp4
