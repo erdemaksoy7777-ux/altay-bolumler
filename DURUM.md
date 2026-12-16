@@ -1254,3 +1254,7 @@ Sources (yalnız biçim örneği olarak arandı, rakam doğrulanmadı): https://
 ## Oy durumu (16.12 20:36 TSİ, IG/TT yorum görevi)
 - B20 (A = ambarı tutalım, B = aileleri kaçıralım): TikTok A 0 – B 0, Instagram yayınlanmadı (hesap hacklendi). Toplam A 0 – B 0.
 - B19 (kapalı): TikTok A 0 – B 0, Instagram yok. Kayıtlı sonuç (hiç oy yok → A) değişmedi.
+
+## Oy durumu (16.12 23:35 TSİ, IG/TT yorum görevi)
+- B20 (A = ambarı tutalım, B = aileleri kaçıralım): TikTok A 0 – B 0, Instagram yayınlanmadı (hesap hacklendi). Toplam A 0 – B 0.
+- B19 (kapalı): TikTok A 0 – B 0, Instagram yok. Kayıtlı sonuç (hiç oy yok → A) değişmedi.
