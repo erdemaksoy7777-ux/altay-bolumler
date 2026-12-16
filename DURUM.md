@@ -1203,3 +1203,27 @@ Sources (yalnız biçim örneği olarak arandı, rakam doğrulanmadı): https://
 ## Oy durumu (15.12 23:35 TSİ, IG/TT yorum görevi)
 - B19 (A = pusu kuralım, B = obayı kaçıralım): TikTok A 0 – B 0, Instagram yayınlanmadı (hesap hacklendi). Toplam A 0 – B 0.
 - B18 (kapalı): TikTok A 0 – B 0, Instagram yok. Kayıtlı sonuç (hiç oy yok → A) değişmedi.
+
+## Analiz (16.12) — vidIQ kredili araç kullanılmadı
+- Kaynaklar: Windsor tiktok_organic ve youtube, Apify (B19 yorum/izlenme). Instagram okunmadı (hacklendi).
+- TikTok izlenme/beğeni/ort. sn: B16 79/3/5,44; B17 86/1/4,32; B18 108/5/3,71; B19 94/3/4,68. B19 elde tutma: 0 sn %100, 1 %76, 2 %50, 3 %34, 4 %26, 5 %20, 10 %14, 20 %7.
+- YouTube B19 (Apify): 929 izlenme, 4 beğeni. B17 eğrisi (B18/B19 henüz yok): ~4,1 sn'ye kadar düz, 4,4–7,3 sn'de %96 → %40 (kanca sonrası açıklama cümlesi).
+- Tahmin: TikTok 1–3. sn, YouTube 4–7. sn'de kaybediyor.
+- B19 değişikliğinin etkisi: TikTok 3. sn %34 (B16 %31, B17 %34), ort. 4,68 sn → belirsiz.
+- Bu bölümde değişiklik (2): (1) ilk kare hareket hâlinde baskın, ikinci çekim 0,8 sn'de; (2) kancadan sonra açıklama cümlesi yok, 3–8. sn'de yeni olaylar (casus kapıyı açıyor, Börte'nin okları).
+
+## Bölüm 20 (16.12.2026) — "Baskın ve kıtlık"
+- Oy (B19: A = ava çıkalım, B = odun toplayalım): YouTube 0, TikTok 0 yorum (Windsor + Apify), Instagram yayınlanmadı → hiç oy yok → A (ava çıkalım; avcılar dağda, oba savunmasız). İzleyici gerekçesi yok.
+- Not: IG/TT yorum görevinin 15.12 kayıtlarındaki B19 şıkları (pusu/kaçış) yanlış etiket; doğrusu ava/odun.
+- Sayaçlar: NÜFUS 42 (YT 12 + TikTok 11 + IG 19 son bilinen), HAZİNE 244 (YT 70 + TikTok 109 + IG 65 son bilinen).
+- Kancalar (açıklık 3, tehlike 3, somutluk 2, ≤3 sn 2; elle): SEÇİLEN "Baskın! Avcılar dağda, oba savunmasız!" 9,5; "Avcılar gitti, ve düşman kapımıza dayandı!" 9; "Açlık ve düşman aynı gece geldi!" (plan) 7,5.
+- Metin: Baskın! Avcılar dağda, oba savunmasız! Meğer casus demirciymiş, kapıyı o açtı! Börte avdan döndü, okları gökten yağdı! Ama komşu beyin ordusu, hâlâ geliyor! Bu geceyi atlatırsak, beylik doğacak. Peki neyi koruyalım? A şıkkı. Ambarı tutalım, ama çadırlar yanar. B şıkkı. Aileleri kaçıralım, ama erzak gider. Cevabını yorumlara yaz.
+- Cevaplanan merak: "CASUS KİM?" → demirci. Açık merak (B20): "BEYLİK DOĞACAK MI?".
+- Oylanacak (B21): A = ambarı tutalım (çadırlar yanar); B = aileleri kaçıralım (erzak gider). Plan B21: kış bitti, kayıplar; bahar bir yabancı getirir.
+- Ses: Cartesia klonu (Speko, sonic-3.5), es20.py; Speko transkriptiyle kontrol edildi (Casus, A/B, Börte parçaları yeniden üretildi). r parçasındaki iç duraktan 0,28 sn kesildi.
+- Video: bolum20/bolum20.mp4, 25,6 sn, 1080x1920/30fps, -14,0 LUFS, aac. CUT: 0, 0.8, 1.75, 3.2, 4.7, 5.85, 7.0, 7.75, 9.05, 10.3, 11.8, 13.2, 14.45, 15.65, 17.45, 19.05, 20.9, 22.47, 23.9. Kart 15,62; A 15,72; B 19,06; çağrı 22,47. Kaynak: kaynak/scene20.html, gen20.py, new20.js, ses_efekt20.py, es20.py, thumb20.py. Render: SCENE=scene20.html Q="?pop=42&gold=244&v=A" DURV=25.6.
+- Başlık (title.py 98/100): "Baskın! Avcılar Dağda | Altay GÜN 20/60 #Shorts". Küçük resim "KAPI AÇILDI!" (yüklenmedi, dosyada). Etiketler bolum20/etiketler.txt. Sorgular: "türk tarihi hikaye", "gece baskını hikayesi", "bozkır hikayesi".
+- SABİT YORUM – YouTube: "🐺 Sence neyi koruyalım? A: Ambarı tutalım, çadırlar yanar · B: Aileleri kaçıralım, erzak gider. Tek harf yaz, yarını oylar belirler."
+- SABİT YORUM – TikTok: "🐺 A mı B mi? Ambar mı, aileler mi? Tek harf yaz, yarın kazanan şık oynanacak! Önceki 19 bölüm profilde 👆"
+- Yorum yanıt taslağı: yok (yeni yorum yok). Instagram: hesap hacklendi, yayın yok.
+- Beceriler: yt-retention, yt-script, yt-seo, yt-package (yt-comment gerekmedi).
