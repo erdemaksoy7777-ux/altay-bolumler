@@ -1238,3 +1238,9 @@ Sources (yalnız biçim örneği olarak arandı, rakam doğrulanmadı): https://
 ## Oy durumu (16.12 12:36 TSİ, IG/TT yorum görevi)
 - B19 (A = ava çıkalım, B = odun toplayalım): TikTok A 0 – B 0, Instagram yayınlanmadı (hesap hacklendi). Toplam A 0 – B 0.
 - B18 (kapalı): TikTok A 0 – B 0, Instagram yok. Kayıtlı sonuç (hiç oy yok → A) değişmedi.
+
+## Bölüm 20 yayın onayı (16.12 ~17:00 TSİ)
+- Kullanıcı: "Paylaş" (TikTok Müzik Kullanım Onayı dahil). vidIQ postId e7df1d25-20f2-4863-b53c-a26c90dab5ad, hedef saat 18:00 TSİ.
+- YouTube: video id Ed1ZSWZqz9Q, yüklendi, gizli (Windsor privacy_status=private); 18:00'de açılması bekleniyor. https://www.youtube.com/watch?v=Ed1ZSWZqz9Q
+- TikTok: vidIQ'da 18:00'e zamanlandı (publicationId 02822e4f-6623-4160-aef8-317d580e792e).
+- Instagram: yayınlanmadı (hesap hacklendi).
