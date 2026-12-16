@@ -1244,3 +1244,9 @@ Sources (yalnız biçim örneği olarak arandı, rakam doğrulanmadı): https://
 - YouTube: video id Ed1ZSWZqz9Q, yüklendi, gizli (Windsor privacy_status=private); 18:00'de açılması bekleniyor. https://www.youtube.com/watch?v=Ed1ZSWZqz9Q
 - TikTok: vidIQ'da 18:00'e zamanlandı (publicationId 02822e4f-6623-4160-aef8-317d580e792e).
 - Instagram: yayınlanmadı (hesap hacklendi).
+
+## Bölüm 20 yayın (16.12)
+- YouTube video id: Ed1ZSWZqz9Q (18:00 TSİ, herkese açık; Windsor privacy_status=public). https://www.youtube.com/watch?v=Ed1ZSWZqz9Q
+- TikTok video id: 7719918364268727572 (vidIQ completed, 18:00 TSİ). https://www.tiktok.com/@0danimparatorluk/video/7719918364268727572
+- Instagram: yayınlanmadı (hesap hacklendi).
+- Sabit yorumlar kullanıcı tarafından elle yazılacak (metinler B20 bölümünde).
