@@ -27,6 +27,7 @@ Yanıt verilmeyen (spam, hakaret, siyaset/din, kanal sahibi) yorumlar: tarih | y
 12.12.2026 | qJvPFCGxLWQ | Ugze6xN7AG_9jOVRVGN4AaABAg | @EmirKılıç-d6q | B | Atlar obada kalsın diyorsun; aç kışı göze alıp yaya kalmıyorsun. Oyun ocağa yazıldı, yoldaş. Kararı yarın birlikte göreceğiz. 🐺 | Ugze6xN7AG_9jOVRVGN4AaABAg.AeKYzgVfK1FAeKeUBcxMlm
 13.12.2026 | QhBFbrTBcH8 | UgxPW5aVJdLOz8FmBq54AaABAg | @EmirKılıç-d6q | B | Obayı kılıç tutan kollar korusun diyorsun; anaların sitemini de omuzlaman gerekecek. Oyun sayıldı, yoldaş. Yarın ateş başında yine buluşalım. ⚔️ | UgxPW5aVJdLOz8FmBq54AaABAg.AeN3UWqyNGAAeNEE1aGWSY
 14.12.2026 | 0jBZMMTxvBA | Ugy5RcRDHjkcR1eo3ux4AaABAg | @Emir-f1c7u | 😮😊 | O mektup seni de şaşırttı demek, yoldaş. Sen olsan ne yapardın: A, pusu mu kurardın; B, obayı mı kaçırırdın? 🐺 | Ugy5RcRDHjkcR1eo3ux4AaABAg.AePRuK86p1oAePUPAaloEC
+17.12.2026 | WckBWIcADWw | UgwxSpo9cwMX3CgRGFh4AaABAg | @DamlaSancak | ❤😂🎉😢😅😮 (yalnız emoji) | Ateşin başına neşe getirdin, hoş geldin. Yabancının atında Tuğrul'un yayı asılı; sen olsan ne yapardın? A, konuk mu ederdin; B, zincire mi vururdun? 🐺 | UgwxSpo9cwMX3CgRGFh4AaABAg.AeXAqCJzWcQAeXCnksm_LN
 
 ## Kalp listesi
 tarih | video id | yorum id | yazan | bağlantı
@@ -47,3 +48,4 @@ tarih | video id | yorum id | yazan | bağlantı
 12.12.2026 | qJvPFCGxLWQ | Ugze6xN7AG_9jOVRVGN4AaABAg | @EmirKılıç-d6q | https://www.youtube.com/watch?v=qJvPFCGxLWQ&lc=Ugze6xN7AG_9jOVRVGN4AaABAg
 13.12.2026 | QhBFbrTBcH8 | UgxPW5aVJdLOz8FmBq54AaABAg | @EmirKılıç-d6q | https://www.youtube.com/watch?v=QhBFbrTBcH8&lc=UgxPW5aVJdLOz8FmBq54AaABAg
 14.12.2026 | 0jBZMMTxvBA | Ugy5RcRDHjkcR1eo3ux4AaABAg | @Emir-f1c7u | https://www.youtube.com/watch?v=0jBZMMTxvBA&lc=Ugy5RcRDHjkcR1eo3ux4AaABAg
+17.12.2026 | WckBWIcADWw | UgwxSpo9cwMX3CgRGFh4AaABAg | @DamlaSancak | https://www.youtube.com/watch?v=WckBWIcADWw&lc=UgwxSpo9cwMX3CgRGFh4AaABAg
