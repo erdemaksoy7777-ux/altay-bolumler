@@ -2,7 +2,7 @@
 
 - EN ÖNCELİKLİ (kullanıcı 11.12 isteği): 'YENİ VİDEO YAPISI (11.12)' bölümünü (dosya sonu) uygula; görev metni ve eski B14+ kurallarıyla çelişirse bu geçerlidir.
 - ÖNCELİKLİ (kullanıcı 09.12 isteği): Bölüm 14 ve sonrası için 'B14+ ZORUNLU DEĞİŞİKLİKLER' bölümünü (dosya sonu) uygula; bölüm hazırlamadan önce oku.
-- Son hazırlanan bölüm: 18 (14.12). Son yayınlanan: 18 (14.12; YouTube 0jBZMMTxvBA, TikTok 7719176366813465857; Instagram hesap hacklendi, yayın yok. Önceki 17: YouTube QhBFbrTBcH8, TikTok 7718804906588638482; Instagram YAYINLANAMADI, 16 da yayınlanmadı).
+- Son hazırlanan bölüm: 21 (17.12, onay bekliyor). Son yayınlanan: 20 (16.12). Eski kayıt: 18 (14.12). Son yayınlanan: 18 (14.12; YouTube 0jBZMMTxvBA, TikTok 7719176366813465857; Instagram hesap hacklendi, yayın yok. Önceki 17: YouTube QhBFbrTBcH8, TikTok 7718804906588638482; Instagram YAYINLANAMADI, 16 da yayınlanmadı).
 - Önceki kayıt: Bölüm 16 (12.12; YouTube qJvPFCGxLWQ, TikTok 7718434102705163528).
 - Önceki hazırlanan: 12 (08.12.2026; yayınlandı).
 - Daha eski kayıt: 10 (06.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor). Önceki: 9 (05.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor; ilk kez kullanıcının sesi). Son yayınlanan: 8 (04.12). Önceki: 7 (03.12). Önceki: Bölüm 5 (01.12), Bölüm 4 (30.11, yayınlandı). Önceki: Bölüm 3 (29.11). Önceki: Bölüm 2 (28.11). Bölüm 1: Instagram medya id 17998742472100586, YouTube video id 8PVLImXc_W0 (kullanıcı elle yükledi)
@@ -1258,3 +1258,33 @@ Sources (yalnız biçim örneği olarak arandı, rakam doğrulanmadı): https://
 ## Oy durumu (16.12 23:35 TSİ, IG/TT yorum görevi)
 - B20 (A = ambarı tutalım, B = aileleri kaçıralım): TikTok A 0 – B 0, Instagram yayınlanmadı (hesap hacklendi). Toplam A 0 – B 0.
 - B19 (kapalı): TikTok A 0 – B 0, Instagram yok. Kayıtlı sonuç (hiç oy yok → A) değişmedi.
+
+## Analiz (17.12) — vidIQ kredisi kullanılmadı, Metricool/Apify sorgulanmadı
+- Kaynaklar: Windsor tiktok_organic (saniye saniye) ve youtube (ort. süre, B18 eğrisi). yt-retention yüklendi.
+- TikTok B20 (25,6 sn): 91 izlenme, 1 beğeni, ort. 4,08 sn, tam izleme %0,8 · tutma 1s %76, 2s %46, 3s %31, 5s %17, 10s %9. B19 (23,2 sn): 102 izlenme, ort. 4,77, 3s %35, 5s %21, 10s %14.
+- YouTube B18 (24,8 sn): 1014 analitik izlenme, ort. 16,1 sn (%44). Eğri ~4,2 sn'ye kadar düz (~1,0), 10 sn'de 0,37, 12,4 sn'de 0,26, sonda 0,11. B17 ort. 14,4 sn, B16 16,4 sn.
+- Tahmin (küçük örnek): TikTok 1-3. sn, YouTube 4-10. sn'de (kancadan sonraki olay cümleleri) kaybediyor.
+- B20 değişikliğinin (hareketli baskın karesi, açıklama cümlesi yok) etkisi: TikTok'ta B19'dan düşük (3s %31/%35, ort. 4,08/4,77); işe yaradı denemez.
+- Bu bölümde değişiklik (2): (1) kanca adlı kişi + eylem, ilk kare yakın plan yüz ("Börte, küllerde Tuğrul'u arıyor!"); (2) süre 25,6 → 22,2 sn (11.12 yapısındaki ~20-22 hedefi), soru 9,7 sn'de (B20 14,5), şıklar 11,3 sn'de (B20 15,7).
+
+## Bölüm 21 (17.12.2026) — "Kış sonu" (plan: kaybedenler ve kazananlar)
+- Oy (B20: A = ambarı tutalım, B = aileleri kaçıralım): YouTube 0, TikTok 0 yorum (Windsor) → hiç oy yok → A. Instagram yok (hesap hacklendi). İzleyici gerekçesi yok.
+- Sayaçlar: NÜFUS 42 (YT 12 + TikTok 11 + IG 19 son bilinen), HAZİNE 247 (YT 72 [Windsor video_like_count toplamı] + TikTok 110 + IG 65 son bilinen).
+- Kancalar (açıklık 3, tehlike 3, somutluk 2, ≤3 sn 2; elle): SEÇİLEN "Börte, küllerde Tuğrul'u arıyor!" 9,5; "Ambarı kurtardık, ama Tuğrul yok!" 9; "Kış bitti, ama Börte'nin yüzü kül!" 7.
+- Metin: Börte, küllerde Tuğrul'u arıyor! Ambar kurtuldu, ama çadırlar kül oldu. Baharla birlikte bir yabancı geldi. Atında Tuğrul'un yayı asılı! Peki yabancıya ne yapalım? A şıkkı. Konuk edelim, ama casus olabilir. B şıkkı. Zincire vuralım, ama susabilir. Cevabını yorumlara yaz.
+- Cevaplanan merak: "BEYLİK DOĞACAK MI?" → ekranda "BEYLİK AYAKTA!". Açık merak sorusu (B 21): "TUĞRUL YAŞIYOR MU?". Plan B22: Yeni katılanlar (göçebe boylar).
+- Oylanacak (B22): A = konuk edelim (casus olabilir); B = zincire vuralım (susabilir).
+- Ses: kullanıcının Cartesia klonu (Speko, sonic-3.5), es21.py; Speko dökümü metinle birebir (yalnız "Börtte"), kulakla dinlenmedi.
+- Video: bolum21/bolum21.mp4, 22,2 sn, 1080x1920/30fps, -14,0 LUFS, aac. CUT: 0, 1.1, 2.3, 3.55, 5.15, 6.4, 7.7, 8.7, 9.65, 11.2, 13.35, 14.9, 16.85, 18.5, 20.2. Kart 11,2; A 11,31; B 14,95; çağrı 18,5. Kaynak: kaynak/scene21.html, gen21.py, new21.js, ses_efekt21.py, es21.py, thumb21.py. Render: SCENE=scene21.html Q="?pop=42&gold=247&v=A" DURV=22.2.
+- Başlık (title.py 100/100): "Börte Küllerde Kimi Arıyor? | Altay GÜN 21/60 #Shorts". Küçük resim "TUĞRUL NEREDE?" (yüklenmedi, dosyada). Etiketler bolum21/etiketler.txt. Sorgular: "türk tarihi hikaye", "göçebe türkler", "bozkır hikayesi".
+- SABİT YORUM – YouTube: "🐺 Sence yabancıya ne yapalım? A: Konuk edelim, casus olabilir · B: Zincire vuralım, susabilir. Tek harf yaz, yarını oylar belirler."
+- SABİT YORUM – TikTok: "🐺 A mı B mi? Yabancı konuk mu olsun, esir mi? Tek harf yaz, yarın kazanan şık oynanacak! Önceki 20 bölüm profilde 👆"
+- Yorum yanıt taslağı: yok (yeni yorum yok). Instagram: hesap hacklendi, yayın yok (akşam görevi kapalı).
+- Beceriler: yt-retention, yt-script, yt-seo, yt-package (yt-comment gerekmedi).
+
+## Bölüm 21 taslak durumu (17.12)
+- vidIQ postId 8b4c2cfc-6cf6-4d43-b8c8-a5475f28aeda (revision 885bcdac), uploadId 397da096-5301-4a35-8f18-7cce81512efb. Kopya kontrolü: B21 yoktu.
+- YouTube: taslak hazır (publicationId 3f3b098b-c285-4ed6-bcec-f4343e7abfd2), metin dolu, herkese açık; draft_get saat null, onayda 2026-12-17T18:00:00+03:00 yeniden verilmeli.
+- TikTok: Müzik Kullanım Onayı verilmediği için reddedildi, taslakta yok; onayda bolum21/tiktok_aciklama.txt metni ve tüm ayarlar (PUBLIC_TO_EVERYONE, yorum açık, yapay zekâ etiketi açık, musicUsageConfirmed, 18:00) yeniden verilmeli.
+- Hiçbir şey yayınlanmadı veya zamanlanmadı. Kullanıcı 'paylaş' demeden yayınlanmaz.
+- Video: https://raw.githubusercontent.com/erdemaksoy7777-ux/altay-bolumler/8e9cd38d35b0021c0847c0c551527f9796d73a8d/bolum21/bolum21.mp4
