@@ -1288,3 +1288,7 @@ Sources (yalnız biçim örneği olarak arandı, rakam doğrulanmadı): https://
 - TikTok: Müzik Kullanım Onayı verilmediği için reddedildi, taslakta yok; onayda bolum21/tiktok_aciklama.txt metni ve tüm ayarlar (PUBLIC_TO_EVERYONE, yorum açık, yapay zekâ etiketi açık, musicUsageConfirmed, 18:00) yeniden verilmeli.
 - Hiçbir şey yayınlanmadı veya zamanlanmadı. Kullanıcı 'paylaş' demeden yayınlanmaz.
 - Video: https://raw.githubusercontent.com/erdemaksoy7777-ux/altay-bolumler/8e9cd38d35b0021c0847c0c551527f9796d73a8d/bolum21/bolum21.mp4
+
+## Oy durumu (17.12 12:36 TSİ, IG/TT yorum görevi)
+- B20 (A = ambarı tutalım, B = aileleri kaçıralım): TikTok A 0 – B 0, Instagram yayınlanmadı (hesap hacklendi). Toplam A 0 – B 0.
+- B19 (kapalı): TikTok A 0 – B 0, Instagram yok. Kayıtlı sonuç (hiç oy yok → A) değişmedi.
