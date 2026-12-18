@@ -1344,3 +1344,7 @@ Sources (yalnız biçim örneği olarak arandı, rakam doğrulanmadı): https://
 5. Yeni dağıtım kanalları, ek üretim maliyeti yok: Facebook Sayfası Reels ve Threads/YouTube topluluk gönderisi; vidIQ'da bağlı hesap gerekir.
 6. Yayın saati denemesi: 18:00 sabit; Metricool en iyi saat verisiyle bir hafta farklı saat (ör. 20:00-21:00) dene, TikTok ve YouTube ayrı ölç.
 7. Instagram'ı geri kazanmak hâlâ en büyük tek kaldıraç (üç platformdan biri 9 gündür kapalı).
+
+## Bağlantı durumu (18.12, kullanıcı: "Instagram'ı geri aldım, Threads'i o hesapla açtım")
+- Windsor Instagram (17841450896670598) hâlâ pasif: sign_in_again (şifre değişince Windsor oturumu düşer). Kullanıcıya Instagram Login bağlantısı verildi (yorum yanıtı için Instagram Login gerekli; Facebook Login değil).
+- vidIQ (iki vidIQ hesabı da): Threads ve Facebook Sayfası BAĞLI DEĞİL; yalnız YouTube + TikTok. Yeni Threads yetki bağlantısı verildi. Bağlanınca sabah görevine Threads/Facebook hedefi eklenecek.
