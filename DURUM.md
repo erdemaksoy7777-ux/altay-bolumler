@@ -1,5 +1,7 @@
 # Altay – proje durumu (her gün güncellenir)
 
+- EN ÖNCELİKLİ (KULLANICI KARARI 18.12, açık onay: 'yayınlansın ve videolarda hata istemiyorum'): Günlük 'paylaş' onayı KALDIRILDI. Bölüm (18:00), ara içerik (13:00-16:30) ve haftalık özet (pazar 13:00), görev metinlerindeki KALİTE KAPISI'nı (teknik ölçüm, döküm, ≥12 kare kontrolü, imla, bağımsız ikinci göz ajanı, metin doğrulaması) geçerse otomatik zamanlanır; geçmezse yayınlanmaz. Kullanıcı ilgili oturuma 'durdur' yazarak iptal edebilir. Sabit yorum metinleri isteğe bağlı bilgi olarak verilir (kullanıcı yetişebildiğince yazar); kalp listesi kaldırıldı.
+
 ## ORTAK BÜYÜME HEDEFİ (KULLANICI KARARI 18.12 – TÜM GÖREVLER/AJANLAR İÇİN, her çalıştırmada uygula)
 Kullanıcı: "Şu an olan bütün ajanlar Altay'ın sahip olduğu kanalların mümkün olduğu kadar büyümesine yardımcı olsun." Her görev KENDİ yetkisi ve kullanıcı kuralları içinde kalarak bu hedefe çalışır; yayın, onay, kredi ve içerik sınırları DEĞİŞMEZ (onaysız yayın yok, kredili araç yok, siyaset/din yok, sahte etkileşim yok).
 Kanallar: YouTube @0danimparatorluk-f3y, TikTok @0danimparatorluk, Instagram 0danimptorluk, Threads 0danimptorluk, Facebook Sayfası 0danimparatorluk.
