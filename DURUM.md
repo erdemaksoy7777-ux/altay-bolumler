@@ -1,5 +1,17 @@
 # Altay – proje durumu (her gün güncellenir)
 
+## ORTAK BÜYÜME HEDEFİ (KULLANICI KARARI 18.12 – TÜM GÖREVLER/AJANLAR İÇİN, her çalıştırmada uygula)
+Kullanıcı: "Şu an olan bütün ajanlar Altay'ın sahip olduğu kanalların mümkün olduğu kadar büyümesine yardımcı olsun." Her görev KENDİ yetkisi ve kullanıcı kuralları içinde kalarak bu hedefe çalışır; yayın, onay, kredi ve içerik sınırları DEĞİŞMEZ (onaysız yayın yok, kredili araç yok, siyaset/din yok, sahte etkileşim yok).
+Kanallar: YouTube @0danimparatorluk-f3y, TikTok @0danimparatorluk, Instagram 0danimptorluk, Threads 0danimptorluk, Facebook Sayfası 0danimparatorluk.
+Hedefler (31.12.2026'ya kadar; büyüme takibi ölçer): NÜFUS 43 → 100; bölüm başına 5+ A/B oyu (tüm platformlar); TikTok 3. sn tutma %39 → %45; YouTube ort. izlenme %45 → %50; her gün 5 platformda yayın.
+Görev başına büyüme katkısı:
+- Bölüm hazırlığı (09:41): TREND NOTU + SENARYO NOTU'nu uygula; ilk karede adlı kişi + tehlike; başlık/açıklamada arama sorgusu; 5 platform hedefi; her açıklamada "takip et" ve dizi bilgisi; tek harfle cevaplanabilen soru.
+- Yorum görevleri (YouTube, Instagram/TikTok, Threads/Facebook): kanal sahibinin olmayan her uygun yoruma hızlı yanıt; yanıtta uygunsa yorumcuya kısa bir karşı soru sor (sohbeti uzatır, yorum sinyali artar), oy verene yarınki bölümü hatırlat; aynı kalıbı tekrarlama; "takip et" çağrısını en fazla 3 yanıtta bir ve doğal biçimde yap. Sabitlemeye ve kalbe değer yorumları kullanıcıya bildir.
+- Instagram akşam yayını: açıklamada güçlü ilk satır + arama kelimeleri (türk tarihi, bozkır hikayesi), ilk yorumda tek harfle oy çağrısı.
+- Yayın öncesi rapor ve büyüme takibi: rakamları yukarıdaki hedeflere göre raporla (hedefe ne kadar kaldı), en zayıf platformu ve tek aksiyonu söyle.
+- Haftalık rapor, büyüme deneyleri, trend avcısı, senaryo editörü, haftalık özet: önerilerini bu hedeflerden en geride olanına yönelt.
+- Kullanıcının elle yapması gerekenleri (oynatma listesi, profil açıklaması/bağlantısı, sabit yorum, gönderiyi tanıdıklara/topluluklara paylaşma, Instagram Deneme Reels) bildirimlerde kısa ve somut hatırlat; aynı hatırlatmayı haftada birden fazla tekrarlama.
+
 - EN ÖNCELİKLİ (KULLANICI KARARI 18.12, yeni ajanlar): Sabah bölüm hazırlığında (09:41) senaryoyu yazmadan ÖNCE dosya sonundaki o güne ait en son 'TREND NOTU (B N, tarih)' (trend avcısı, 07:24) ve 'SENARYO NOTU (B N, tarih)' (hata analizi, 07:52) bölümlerini oku ve uygula: SENARYO NOTU'ndaki 'uygulanacak değişiklik' ve önerilen metin esas alınır (kancayı yine puanla, kullanıcı kurallarına uymayanı uygulama); 'KULLANICI ONAYI GEREKİR' işaretli öneriler ancak 'KULLANICI KARARI (senaryo)' kaydı varsa uygulanır. Not yoksa normal akış.
 - EN ÖNCELİKLİ (KULLANICI KARARI 18.12, 'hepsini yap'): Günlük taslağa YouTube + TikTok'un yanında THREADS ve FACEBOOK SAYFASI hedefleri de eklenir; ayrıntı dosya sonundaki 'KULLANICI KARARI (18.12) – Threads ve Facebook günlük akışta' bölümünde.
 - EN ÖNCELİKLİ (kullanıcı 11.12 isteği): 'YENİ VİDEO YAPISI (11.12)' bölümünü (dosya sonu) uygula; görev metni ve eski B14+ kurallarıyla çelişirse bu geçerlidir.
