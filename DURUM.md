@@ -1418,3 +1418,9 @@ Sources (yalnız biçim örneği olarak arandı, rakam doğrulanmadı): https://
 ## Oy durumu Threads/Facebook (18.12 12:48 TSİ, Threads/FB yorum görevi)
 - B21 ve B20 bu platformlarda yayınlanmadı; B22 18:00'de çıkacak. Threads'te son 3 günde gönderi yok, Facebook Sayfası'nda 1 metinsiz gönderi (18.12 12:00, 0 yorum). Threads A 0 – B 0, Facebook A 0 – B 0.
 - Not: Windsor facebook_organic yorum yazanın adını vermiyor; aynı kişinin tekrar oyu ve kanal sahibinin yorumu adla ayırt edilemez.
+
+## İKİNCİ SERİ – HAZIRLIK (18.12, kullanıcı kararı; henüz yayın YOK, mevcut görevler değişmez)
+- Kullanıcı: sayfa tek seriye bağlı değil. Altay her gün sürer; yanında ikinci seri: "0'dan İmparatorluk: Şirket" (günümüzde sıfırdan şirket kuran biri). Daha uzun video ve güzel grafik istedi.
+- SES: kullanıcının klonu KULLANILMAZ. Kullanıcı Aylin'i seçti (Speko, cartesia sonic-3.5, voice bb2347fe-69e9-4810-873f-ffd759fe8420).
+- Öneri, kullanıcı onayı BEKLİYOR: karakter Deniz (27, cebinde 100 lira), 45-50 sn, Sal/Per/Cmt 13:00-16:30 (ara içerik yerine), KASA sayacı, B1 "Son 100 Lira", 6 bölüm sonra Altay'la karşılaştırma.
+- Seriden bağımsız banner: banner/genel/ (YouTube 2560x1440, Facebook 1640x624; kaynak genel.html + render.py). Platformlara kullanıcı yükler.
