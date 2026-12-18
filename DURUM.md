@@ -1440,3 +1440,6 @@ Sources (yalnız biçim örneği olarak arandı, rakam doğrulanmadı): https://
 ## Oy durumu (18.12 20:35 TSİ, IG/TT yorum görevi)
 - B22 (A = yurda alalım, B = kapıda tutalım): TikTok A 0 – B 0 (video 7720660300843732244), Instagram A 0 – B 0 (reel DhGBZGkOkWK, yalnız kanal sahibi). Toplam A 0 – B 0.
 - B21 (kapalı): TikTok A 0 – B 0, Instagram yok. Toplam A 0 – B 0; kayıtlı sonuç değişmedi.
+
+## Oy durumu Threads/Facebook (18.12 20:48 TSİ, Threads/FB yorum görevi)
+- B22 (A = yurda alalım, B = kapıda tutalım; iki platformda da yayında): Threads A 0 – B 0 (gönderi 17967504342253042, yanıt yok), Facebook A 0 – B 0 (gönderi 1455426764325368_122100478587586595, yorum yok). B21 bu platformlarda henüz yayınlanmadı. Yanıt gönderilmedi.
