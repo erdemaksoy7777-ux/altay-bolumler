@@ -1,5 +1,6 @@
 # Altay – proje durumu (her gün güncellenir)
 
+- EN ÖNCELİKLİ (KULLANICI KARARI 18.12, 'hepsini yap'): Günlük taslağa YouTube + TikTok'un yanında THREADS ve FACEBOOK SAYFASI hedefleri de eklenir; ayrıntı dosya sonundaki 'KULLANICI KARARI (18.12) – Threads ve Facebook günlük akışta' bölümünde.
 - EN ÖNCELİKLİ (kullanıcı 11.12 isteği): 'YENİ VİDEO YAPISI (11.12)' bölümünü (dosya sonu) uygula; görev metni ve eski B14+ kurallarıyla çelişirse bu geçerlidir.
 - ÖNCELİKLİ (kullanıcı 09.12 isteği): Bölüm 14 ve sonrası için 'B14+ ZORUNLU DEĞİŞİKLİKLER' bölümünü (dosya sonu) uygula; bölüm hazırlamadan önce oku.
 - Son hazırlanan bölüm: 22 (18.12, onay bekliyor). Son yayınlanan: 21 (17.12; YouTube WckBWIcADWw, TikTok 7720290805348486420; Instagram yok). Eski: 20 (16.12). Eski kayıt: 18 (14.12). Son yayınlanan: 18 (14.12; YouTube 0jBZMMTxvBA, TikTok 7719176366813465857; Instagram hesap hacklendi, yayın yok. Önceki 17: YouTube QhBFbrTBcH8, TikTok 7718804906588638482; Instagram YAYINLANAMADI, 16 da yayınlanmadı).
@@ -1361,3 +1362,16 @@ Sources (yalnız biçim örneği olarak arandı, rakam doğrulanmadı): https://
 - YouTube B22 V9M_byM3Etg: yüklü, privacy private (18:00'de public olacak). TikTok B22: 15:00Z zamanlı. Threads B22: 15:00Z zamanlı. Threads B8/B6/B7: 19/20/21.12 09:00Z zamanlı. Instagram özet (18022548845967425) yayında.
 - vidIQ Facebook Sayfası BAĞLANDI: 1455426764325368 (0danimparatorluk, canPublish). B22 Facebook taslağı postId b8141c61-abcd-4a0d-adc8-00825d6a9ee7 (rev f616bab8), 18:00; kullanıcı onayı bekliyor.
 - SORUN: 'Altay Instagram akşam yayını' görevi (trig_013oPntH4qHL8iQHEtGTnz6K, 17:57) 14.12'den beri KAPALI (enabled false). B22 Instagram'a kendiliğinden GİTMEZ. Görevin metni "henüz Instagram'da yayınlanmamış bölüm"ü seçtiği için açılırsa B16'yı seçebilir; açmadan önce metne "yalnız bugünün bölümü, B16–B21 atlanır (özetle kapandı)" eklenmeli. Kullanıcı kararı bekleniyor.
+
+## KULLANICI KARARI (18.12) – Threads ve Facebook günlük akışta (B23'ten itibaren; görev metnindeki 'YouTube + TikTok' adımlarına EK)
+- Kullanıcı "hepsini yap" dedi. Sabah görevi her bölümde vidIQ taslağına iki hedef daha ekler (aynı uploadId, aynı 18:00 +03:00):
+  - THREADS: platformAccountId 29715621134735326 (0danimptorluk), topicTag "Türk Tarihi", metin bolumNN/threads_aciklama.txt (≤500 karakter): 'Bölüm N/60 – <kriz cümlesi>' / 'A: …' / 'B: …' / 'A mı, B mi? Yanıtlara yaz, yarınki bölümü oylar belirler.' / 'Önceki bölümler profilde 👆'.
+  - FACEBOOK_PAGES: platformAccountId 1455426764325368 (0danimparatorluk), metin bolumNN/facebook_aciklama.txt: Threads metni + 'Oylarla yönetilen 60 günlük bozkır hikâyesi. Sayfayı takip et, yarın <N+1>. gün.' + #altay #türktarihi #hikaye #strateji #bozkır.
+- Bir vidIQ taslağında aynı hesap iki kez olamaz; tek taslakta dört hedef (YouTube, TikTok, Threads, Facebook) olabilir. Her draft_update'te DÖRT hedefe de publishAt 18:00 ver; publish öncesi draft_get ile dört metnin dolu olduğunu doğrula.
+- Onay: kullanıcının 'paylaş' cevabı dört platformu birlikte kapsar. Bildirimde Threads ve Facebook metinlerini de göster.
+- Oy sayımı: Threads yanıtları ve Facebook yorumları da oy sayılır (okunabiliyorsa: Windsor threads 29650907101214996, facebook_organic 1455426764325368). Okunamazsa bildirimde söyle.
+- NÜFUS'a Threads takipçisi ve Facebook Sayfa takipçisi de eklenir (okunabiliyorsa; okunamazsa ekleme, bildirimde söyle).
+- Instagram: 'Altay Instagram akşam yayını' görevi 18.12'de yeniden AÇILDI (17:57, yalnız bugünün bölümü). Sabah görevi Instagram'a yayın yapmaz.
+
+## Bölüm 22 Facebook (18.12)
+- vidIQ postId b8141c61-abcd-4a0d-adc8-00825d6a9ee7, 18:00'e zamanlandı (kullanıcı "hepsini yap" onayı).
