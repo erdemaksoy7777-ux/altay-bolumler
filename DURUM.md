@@ -1436,3 +1436,7 @@ Sources (yalnız biçim örneği olarak arandı, rakam doğrulanmadı): https://
 - Threads B8/B6/B7 12:00'den 11:00'e alındı (19/20/21.12; yeni publicationId 63bcf5d5…, 668fad77…, 6cb5ea8c…).
 - GÜNCELLEME (18.12, kullanıcı: "B6, B7, B8'i kaldırıp her bölümü tek tek yükleyelim"): Threads B8/B6/B7 zamanlamaları İPTAL edildi (vidIQ'da cancelled/draft; postId 976326b8…, 3b970179…, 08ba3d4d… ASLA yayınlanmayacak). Threads artık 19.12'den itibaren B1→B21 sırayla, hiçbir bölüm atlanmadan (08.01'de biter). Facebook ile aynı gün aynı bölüm: tek taslak. B22 Threads 18:00'de yayınlandı (completed).
 - KULLANICI KARARI (18.12): Threads/Facebook'ta eski bölümler tamamlanana kadar yeni bölümler DURDURULMAZ; 18:00 yeni bölüm + 11:00 'Baştan izle' birlikte devam eder (profil sırası 08.01'e kadar karışık olabilir, kabul edildi).
+
+## Oy durumu (18.12 20:35 TSİ, IG/TT yorum görevi)
+- B22 (A = yurda alalım, B = kapıda tutalım): TikTok A 0 – B 0 (video 7720660300843732244), Instagram A 0 – B 0 (reel DhGBZGkOkWK, yalnız kanal sahibi). Toplam A 0 – B 0.
+- B21 (kapalı): TikTok A 0 – B 0, Instagram yok. Toplam A 0 – B 0; kayıtlı sonuç değişmedi.
