@@ -1424,6 +1424,7 @@ Sources (yalnız biçim örneği olarak arandı, rakam doğrulanmadı): https://
 - SES: kullanıcının klonu KULLANILMAZ. Kullanıcı Aylin'i seçti (Speko, cartesia sonic-3.5, voice bb2347fe-69e9-4810-873f-ffd759fe8420).
 - Öneri, kullanıcı onayı BEKLİYOR: karakter Deniz (27, cebinde 100 lira), 45-50 sn, Sal/Per/Cmt 13:00-16:30 (ara içerik yerine), KASA sayacı, B1 "Son 100 Lira", 6 bölüm sonra Altay'la karşılaştırma.
 - Seriden bağımsız banner: banner/genel/ (YouTube 2560x1440, Facebook 1640x624; kaynak genel.html + render.py). Platformlara kullanıcı yükler.
+- Ayrıntı, 1. bölüm senaryosu ve 6 bölümlük plan: ikinci_seri.md. Profil fotoğrafları: banner/genel/profil/ (kullanıcı elle yükler).
 
 ## Bölüm 22 Instagram (18.12, ~18:00 TSİ, Instagram akşam görevi)
 - bölüm 22 Instagram'da yayınlandı, medya id 17925242181240898 (ilk yorum id 18123395966084435, A/B oy çağrısı). Tekrar yayınlama.
