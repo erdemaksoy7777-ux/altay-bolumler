@@ -1414,3 +1414,7 @@ Sources (yalnız biçim örneği olarak arandı, rakam doğrulanmadı): https://
 ## Oy durumu (18.12 12:35 TSİ, IG/TT yorum görevi)
 - B21 (A = konuk edelim, B = zincire vuralım): TikTok A 0 – B 0, Instagram yayınlanmadı (hesap hacklendi). Toplam A 0 – B 0.
 - B20 (kapalı): TikTok A 0 – B 0, Instagram yok. Kayıtlı sonuç (hiç oy yok → A) değişmedi.
+
+## Oy durumu Threads/Facebook (18.12 12:48 TSİ, Threads/FB yorum görevi)
+- B21 ve B20 bu platformlarda yayınlanmadı; B22 18:00'de çıkacak. Threads'te son 3 günde gönderi yok, Facebook Sayfası'nda 1 metinsiz gönderi (18.12 12:00, 0 yorum). Threads A 0 – B 0, Facebook A 0 – B 0.
+- Not: Windsor facebook_organic yorum yazanın adını vermiyor; aynı kişinin tekrar oyu ve kanal sahibinin yorumu adla ayırt edilemez.
