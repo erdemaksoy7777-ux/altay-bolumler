@@ -1408,3 +1408,7 @@ Sources (yalnız biçim örneği olarak arandı, rakam doğrulanmadı): https://
 - Paylaşım YouTube/TikTok/Threads/Facebook (vidIQ, zamanlı) + Instagram; yalnız kullanıcı "paylaş" derse. Instagram vidIQ'ya bağlanırsa o da zamanlanır; yoksa Windsor ile yalnız saate yakın onayda.
 - YouTube kotası: günde 3 (ana bölüm + ara içerik = 2; pazar ara içerik yok, özet var).
 - vidIQ Instagram BAĞLANDI (18.12): platformAccountId 27742881602076480 (0danimptorluk), canPublish true. Ara içerik ve haftalık özet taslaklarına INSTAGRAM hedefi eklenir (zamanlı, isAiGenerated true). Günlük ana bölüm Instagram'da hâlâ 17:57 Windsor görevinden çıkar (çift yükleme olmasın diye sabah taslağına Instagram EKLENMEZ).
+
+## Oy durumu (18.12 12:35 TSİ, IG/TT yorum görevi)
+- B21 (A = konuk edelim, B = zincire vuralım): TikTok A 0 – B 0, Instagram yayınlanmadı (hesap hacklendi). Toplam A 0 – B 0.
+- B20 (kapalı): TikTok A 0 – B 0, Instagram yok. Kayıtlı sonuç (hiç oy yok → A) değişmedi.
