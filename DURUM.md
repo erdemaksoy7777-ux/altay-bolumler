@@ -2,7 +2,7 @@
 
 - EN ÖNCELİKLİ (kullanıcı 11.12 isteği): 'YENİ VİDEO YAPISI (11.12)' bölümünü (dosya sonu) uygula; görev metni ve eski B14+ kurallarıyla çelişirse bu geçerlidir.
 - ÖNCELİKLİ (kullanıcı 09.12 isteği): Bölüm 14 ve sonrası için 'B14+ ZORUNLU DEĞİŞİKLİKLER' bölümünü (dosya sonu) uygula; bölüm hazırlamadan önce oku.
-- Son hazırlanan bölüm: 21 (17.12, onay bekliyor). Son yayınlanan: 20 (16.12). Eski kayıt: 18 (14.12). Son yayınlanan: 18 (14.12; YouTube 0jBZMMTxvBA, TikTok 7719176366813465857; Instagram hesap hacklendi, yayın yok. Önceki 17: YouTube QhBFbrTBcH8, TikTok 7718804906588638482; Instagram YAYINLANAMADI, 16 da yayınlanmadı).
+- Son hazırlanan bölüm: 22 (18.12, onay bekliyor). Son yayınlanan: 21 (17.12; YouTube WckBWIcADWw, TikTok 7720290805348486420; Instagram yok). Eski: 20 (16.12). Eski kayıt: 18 (14.12). Son yayınlanan: 18 (14.12; YouTube 0jBZMMTxvBA, TikTok 7719176366813465857; Instagram hesap hacklendi, yayın yok. Önceki 17: YouTube QhBFbrTBcH8, TikTok 7718804906588638482; Instagram YAYINLANAMADI, 16 da yayınlanmadı).
 - Önceki kayıt: Bölüm 16 (12.12; YouTube qJvPFCGxLWQ, TikTok 7718434102705163528).
 - Önceki hazırlanan: 12 (08.12.2026; yayınlandı).
 - Daha eski kayıt: 10 (06.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor). Önceki: 9 (05.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor; ilk kez kullanıcının sesi). Son yayınlanan: 8 (04.12). Önceki: 7 (03.12). Önceki: Bölüm 5 (01.12), Bölüm 4 (30.11, yayınlandı). Önceki: Bölüm 3 (29.11). Önceki: Bölüm 2 (28.11). Bölüm 1: Instagram medya id 17998742472100586, YouTube video id 8PVLImXc_W0 (kullanıcı elle yükledi)
@@ -1300,3 +1300,24 @@ Sources (yalnız biçim örneği olarak arandı, rakam doğrulanmadı): https://
 ## Oy durumu (17.12 23:36 TSİ, IG/TT yorum görevi)
 - B21 (A = konuk edelim, B = zincire vuralım): TikTok A 0 – B 0, Instagram yayınlanmadı (hesap hacklendi). Toplam A 0 – B 0.
 - B20 (kapalı): TikTok A 0 – B 0, Instagram yok. Kayıtlı sonuç (hiç oy yok → A) değişmedi.
+
+## Analiz (18.12) — vidIQ kredisi kullanılmadı (balance/profil çağrılmadı), Metricool/Apify sorgulanmadı
+- Kaynak: Windsor tiktok_organic (saniye saniye). yt-retention yüklendi; saniye saniye YouTube eğrisi okunmadı.
+- TikTok B21 (22,2 sn): 94 izlenme, 10 beğeni, 0 yorum, ort. 4,3 sn, tam izleme %1,4 · tutma 1s %75, 2s %52, 3s %39, 5s %21, 7s %13, 10s %9, 15s %5. B20: 3s %31, 5s %17, ort. 4,08.
+- B21 değişikliği (adlı kişi + eylem kancası, yüz yakın plan, 25,6→22,2 sn, soru 9,7 sn) TikTok'ta işe yaradı gibi: 3s %31→%39, 5s %17→%21 (küçük örnek, ipucu). 10. sn %9 değişmedi.
+- Tahmini kayıp: ortalama 4,3 sn = hook cümlesinden hemen sonraki açıklama cümlesi; en sert düşüş 2-3 ve 3-7 sn arası (%52→%13).
+- YouTube B21 yorum: 2 (A/B yok: "ses nasıl yapıldı?" sorusu, emoji). Instagram: hesap hacklendi, yok.
+- Bu bölümde değişiklik (2): (1) kanca adlı kişi + tehlike yine korundu ("Börte, kapıya yüzlerce atlı dayandı!"), 3-7. sn'de her ~1,4-1,5 sn'de yeni görsel olay (konuk → bey bayrağı → yaralı Tuğrul), (2) açıklama cümleleri ≤6 kelime; süre 22,8 sn.
+
+## Bölüm 22 (18.12.2026) — "Yeni katılanlar" (plan: göçebe boylar)
+- Oy (B21: A = konuk edelim, B = zincire vuralım): YouTube 0 oy (2 alakasız yorum), TikTok 0 yorum (Windsor), Instagram yok → hiç oy yok → A (konuk edelim). İzleyici gerekçesi yok.
+- Sayaçlar: NÜFUS 43 (YT 13 [vidiq_user_channels] + TikTok 11 [Windsor] + IG 19 son bilinen), HAZİNE 262 (YT 77 [Windsor video_like_count toplamı] + TikTok 120 [Windsor total_likes] + IG 65 son bilinen). vidIQ TikTok profili (5 kredi) çağrılmadı.
+- Kancalar (açıklık 3, tehlike 3, somutluk 2, ≤3 sn 2; elle): SEÇİLEN "Börte, kapıya yüzlerce atlı dayandı!" 10 (adlı kişi+tehlike); "Yüzlerce atlı kapımıza dayandı!" 9; "Konuk ettik, ama kapıda yüzlerce atlı!" 8.
+- Metin: Börte, kapıya yüzlerce atlı dayandı! Konuk ettiğimiz yabancı, bir boy beyiymiş. Tuğrul'u yaralı getirmiş! Peşindeki yüz çadır, yurt istiyor. Peki göçebe boyu yurda alalım mı? A şıkkı. Yurda alalım, ama erzak azalır. B şıkkı. Kapıda tutalım, ama düşman olurlar. Cevabını yorumlara yaz.
+- Cevaplanan merak: "TUĞRUL YAŞIYOR MU?" → ekranda "TUĞRUL YAŞIYOR! YARALI AMA SAĞ". Açık merak sorusu (B 22): "BEYİN AMACI NE?". Plan B23: İlk pazar.
+- Oylanacak (B23): A = yurda alalım (erzak azalır); B = kapıda tutalım (düşman olurlar).
+- Ses: kullanıcının Cartesia klonu (Speko, sonic-3.5, speed 0.9, parçalar atempo 1.06), es22.py; Speko dökümü metinle uyumlu ("Börtte", "yüz"→"100" yazım farkı), kulakla dinlenmedi. Etiket metni okunmadı, şık harfleri yapışmadı.
+- Video: bolum22/bolum22.mp4, 22,8 sn, 1080x1920/30fps, -14,4 LUFS, aac. CUT: 0, 1.2, 2.4, 3.9, 5.3, 6.9, 8.5, 9.95, 11.45, 12.2, 14.0, 15.7, 17.5, 19.2, 20.6. Kart 12,2; A 12,4; B 15,8; çağrı 19,2. Kaynak: kaynak/scene22.html, gen22.py, new22.js, ses_efekt22.py, es22.py, thumb22.py. Render: SCENE=scene22.html Q="?pop=43&gold=262&v=A" DURV=22.8.
+- Başlık (title.py 100/100): "Kapıda Yüzlerce Atlı Var | Altay GÜN 22/60 #Shorts". Küçük resim "TUĞRUL YARALI!" (dosyada, yüklenmedi). Etiketler bolum22/etiketler.txt. Sorgular: "türk tarihi hikaye", "göçebe türkler", "bozkır hikayesi".
+- SABİT YORUM metinleri: bolum22/sabit_yorumlar.txt (YouTube 18:00'de elle yazılıp sabitlenir; TikTok).
+- Yorum yanıt taslağı: yok (Instagram/TikTok'ta yeni yorum yok). Beceriler: yt-retention, yt-script, yt-package, yt-seo (yt-comment gerekmedi).
