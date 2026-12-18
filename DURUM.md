@@ -1328,3 +1328,19 @@ Sources (yalnız biçim örneği olarak arandı, rakam doğrulanmadı): https://
 - TikTok: Müzik Kullanım Onayı verilmediği için reddedildi, taslakta yok; onayda bolum22/tiktok_aciklama.txt metni (başa "Börte, kapıya yüzlerce atlı dayandı, ve Tuğrul yaralı döndü!" cümlesiyle) ve tüm ayarlar (PUBLIC_TO_EVERYONE, yorum açık, yapay zekâ etiketi açık, musicUsageConfirmed, 18:00) yeniden verilmeli.
 - Hiçbir şey yayınlanmadı veya zamanlanmadı. Kullanıcı 'paylaş' demeden yayınlanmaz.
 - Video: https://raw.githubusercontent.com/erdemaksoy7777-ux/altay-bolumler/04b95d22422dd8d8bb540ce1a1cf64c28f891c92/bolum22/bolum22.mp4
+
+## Bölüm 22 yayın (18.12, kullanıcı "Paylaşalım" onayı, ~10:00 TSİ)
+- Kopya kontrolü temiz. draft_update: iki hedefe publishAt 18:00 (+03:00), TikTok PUBLIC_TO_EVERYONE, yorum açık, yapay zekâ etiketi, musicUsageConfirmed true; draft_get ile iki metin dolu doğrulandı; publish revision 0e90dbae-6bb8e9e8.
+- YouTube: video id V9M_byM3Etg yüklendi, 18:00'e kadar gizli, 18:00'de herkese açılacak. https://www.youtube.com/watch?v=V9M_byM3Etg
+- TikTok: vidIQ'da 2026-12-18T15:00Z (18:00 TSİ) için zamanlandı, publicationId ccd43edb-2fd3-4b47-9d73-2c2782c1f53b; video id yayından sonra vidiq_social_post_status ile alınacak.
+- vidIQ ücretsiz planda günde 3 YouTube yüklemesi; bugün 2 kaldı.
+- Kullanıcı 18.12: "işler tahmin ettiğimizden yavaş gidiyor", yeni büyüme planları istedi (aşağıda).
+
+## Büyüme planları (18.12, kullanıcı isteği; 09.12 'Büyüme yolları'na ek, uygulama için kullanıcı kararı gerekir)
+1. B8 formülünü tekrar dene: B8 TikTok'ta 35.480 izlenme (diğer bölümler ~90). B8 = 31,6 sn, hayatta kalma ikilemi (nehir/dağ, kış). Haftada bir "tek başına izlenebilir" hayatta kalma ikilemi bölümü + B8'in kendisini TikTok'ta yeniden kurgulanmış "yeni izleyici sürümü" olarak paylaşmak.
+2. Haftalık 45-60 sn "7 gün 1 dakikada" özet Shorts'u (pazar): yeni izleyiciye giriş kapısı, oynatma listesinin başı.
+3. Kamera arkası dalı: YouTube'da @Mikachi-01 "Claude ile video yapıyorum, ses nasıl?" diye sordu. "Bu diziyi yapay zekâyla nasıl yapıyorum" kısa videosu, AI içerik üreticisi kitlesine açılır (konu tutarlılığını bozmamak için ayrı kanal ya da tek seferlik).
+4. Oy zahmetini düşür: TikTok/YouTube'da yorum yerine anket/çıkartma (TikTok'ta elle eklenir; YouTube Shorts'ta ankete bağlanabilir) + bir önceki oyun sonucunu ekranda "SİZ SEÇTİNİZ" ile göstermek (oy gelince).
+5. Yeni dağıtım kanalları, ek üretim maliyeti yok: Facebook Sayfası Reels ve Threads/YouTube topluluk gönderisi; vidIQ'da bağlı hesap gerekir.
+6. Yayın saati denemesi: 18:00 sabit; Metricool en iyi saat verisiyle bir hafta farklı saat (ör. 20:00-21:00) dene, TikTok ve YouTube ayrı ölç.
+7. Instagram'ı geri kazanmak hâlâ en büyük tek kaldıraç (üç platformdan biri 9 gündür kapalı).
