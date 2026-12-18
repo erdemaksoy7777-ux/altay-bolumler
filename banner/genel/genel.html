@@ -52,5 +52,9 @@ const D={
   walker(1010,hy,.5);[946,890,834].forEach(x=>camel(x,hy,.5));castle(1346,hy,.62);
   [[1574,62,330,5,2],[1520,50,262,4,0],[1470,46,200,3,1],[1418,46,140,2,0]].forEach(([x,w,h,k,t])=>tower(x,hy,w,h,k,t));
   reflect(W,H,hy);return title(W/2,172,900)}};
+D.profil=()=>{const W=1080,H=1080,hy=800;cv.width=W;cv.height=H;c=cv.getContext('2d');sky(W,H,hy);stars(W,hy,90);hills(W,hy,720,40,1.1,'rgba(60,28,78,.7)');
+  yurt(225,hy,1.1);[[790,62,190,2,0],[852,66,270,3,1],[918,74,350,5,0]].forEach(([x,w,h,k,t])=>tower(x,hy,w,h,k,t));reflect(W,H,hy);
+  glow(540,480,520,'255,190,80',.6);c.font='800px Anton';c.textAlign='center';const m=c.measureText('0'),h=m.actualBoundingBoxAscent,b=480+h/2;
+  const g=c.createLinearGradient(0,b-h,0,b);g.addColorStop(0,'#fff0b4');g.addColorStop(.5,GOLD);g.addColorStop(1,'#f2862c');c.shadowColor='rgba(8,6,26,.65)';c.shadowBlur=40;c.shadowOffsetY=12;c.fillStyle=g;c.fillText('0',540,b);c.shadowColor='transparent'};
 window.go=async k=>{await Promise.all(['100px Anton','700 50px "Fira Sans"'].map(f=>document.fonts.load(f)));return D[k]()};
 </script>
