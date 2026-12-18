@@ -1356,3 +1356,8 @@ Sources (yalnız biçim örneği olarak arandı, rakam doğrulanmadı): https://
 - Instagram: B16–B21 tek tek yüklenmedi; yerine 46 sn "Kaçırdığın 6 gün" özeti yayınlandı (Windsor, medya id 18022548845967425, yapay zekâ etiketi). Dosya ozet_b16_21/ozet_b16_21.mp4, kaynak kaynak/ozet1621.py + ozet1621_kart.py (her bölümün kanca + merak cümlesi), açıklama ozet_b16_21/aciklama.txt.
 - Threads: B22 18.12 18:00 (postId af0288e7-4a09-4b2c-9241-d67ec192a4f7). Eski en iyi bölümler 12:00'de zamanlandı: B8 19.12 (postId 976326b8-df4a-4b91-ab76-47628c3f624d), B6 20.12 (3b970179-06ed-47fb-9909-d75e7d4fbcb4), B7 21.12 (08ba3d4d-246f-4f94-aa3c-f7baf19d472e). Metinlerde "oylama kapandı" yazıyor. Toplu eski bölüm yüklemesi YAPILMAYACAK.
 - Sabah görevine öneri: B23'ten itibaren taslağa Threads hedefi (29715621134735326, metin threads_aciklama.txt, ≤500 karakter, "Yanıtlara yaz") eklensin; vidIQ Facebook bağlanınca Facebook Reels de.
+
+## Genel kontrol (18.12 ~12:15 TSİ)
+- YouTube B22 V9M_byM3Etg: yüklü, privacy private (18:00'de public olacak). TikTok B22: 15:00Z zamanlı. Threads B22: 15:00Z zamanlı. Threads B8/B6/B7: 19/20/21.12 09:00Z zamanlı. Instagram özet (18022548845967425) yayında.
+- vidIQ Facebook Sayfası BAĞLANDI: 1455426764325368 (0danimparatorluk, canPublish). B22 Facebook taslağı postId b8141c61-abcd-4a0d-adc8-00825d6a9ee7 (rev f616bab8), 18:00; kullanıcı onayı bekliyor.
+- SORUN: 'Altay Instagram akşam yayını' görevi (trig_013oPntH4qHL8iQHEtGTnz6K, 17:57) 14.12'den beri KAPALI (enabled false). B22 Instagram'a kendiliğinden GİTMEZ. Görevin metni "henüz Instagram'da yayınlanmamış bölüm"ü seçtiği için açılırsa B16'yı seçebilir; açmadan önce metne "yalnız bugünün bölümü, B16–B21 atlanır (özetle kapandı)" eklenmeli. Kullanıcı kararı bekleniyor.
