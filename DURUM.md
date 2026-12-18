@@ -1454,3 +1454,6 @@ Sources (yalnız biçim örneği olarak arandı, rakam doğrulanmadı): https://
 ## Oy durumu (18.12 23:35 TSİ, IG/TT yorum görevi)
 - B22 (A = yurda alalım, B = kapıda tutalım): TikTok A 0 – B 0, Instagram A 0 – B 0 (yalnız kanal sahibi). Toplam A 0 – B 0.
 - B21 (kapalı): TikTok A 0 – B 0, Instagram yok. Toplam A 0 – B 0; kayıtlı sonuç değişmedi.
+
+## Oy durumu Threads/Facebook (18.12 23:48 TSİ, Threads/FB yorum görevi)
+- B22 (A = yurda alalım, B = kapıda tutalım): Facebook A 0 – B 0 (yorumlar taze okundu, yorum yok). Threads A 0 – B 0, ama veri ~20:48'e ait: Windsor 3 saatlik önbellek verdi, force_refresh planda yok. 20:48 sonrası gelen Threads oyları GÖRÜLMEDİ; B23 hazırlığında yeniden okunmalı. B21 bu platformlarda yayınlanmadı. Yanıt gönderilmedi.
