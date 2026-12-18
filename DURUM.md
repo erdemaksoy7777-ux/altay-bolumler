@@ -1450,3 +1450,7 @@ Sources (yalnız biçim örneği olarak arandı, rakam doğrulanmadı): https://
 - B15–B21 güncel ortalaması (aynı saat aralığı verisi yok): YouTube 1003, TikTok 93 / ort. 4,81 sn. YouTube B22 şimdiden %57'sinde; TikTok izlenme normal, ort. süre düşük. Instagram son 7 bölüm (B9–B15) ortalaması 33, medyan 14.
 - Öne çıkan: YouTube (haftalık tek takipçi artışı). Facebook ilk gününde ikinci sırada.
 - UYARI: Instagram takipçi 19 → 18; B22 Instagram izlenmesi son 7 bölüm ortalamasının yarısının altında (video yalnız ~4,7 saatlik). Erişim 08.12'den beri çok düşük (B12–B15 erişimi 2–6). Bağlantı hatası yok, B22 beş platformda da yayında.
+
+## Oy durumu (18.12 23:35 TSİ, IG/TT yorum görevi)
+- B22 (A = yurda alalım, B = kapıda tutalım): TikTok A 0 – B 0, Instagram A 0 – B 0 (yalnız kanal sahibi). Toplam A 0 – B 0.
+- B21 (kapalı): TikTok A 0 – B 0, Instagram yok. Toplam A 0 – B 0; kayıtlı sonuç değişmedi.
