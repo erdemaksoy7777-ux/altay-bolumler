@@ -1443,3 +1443,10 @@ Sources (yalnız biçim örneği olarak arandı, rakam doğrulanmadı): https://
 
 ## Oy durumu Threads/Facebook (18.12 20:48 TSİ, Threads/FB yorum görevi)
 - B22 (A = yurda alalım, B = kapıda tutalım; iki platformda da yayında): Threads A 0 – B 0 (gönderi 17967504342253042, yanıt yok), Facebook A 0 – B 0 (gönderi 1455426764325368_122100478587586595, yorum yok). B21 bu platformlarda henüz yayınlanmadı. Yanıt gönderilmedi.
+
+## Büyüme takibi (18.12, 22:38 TSİ; ilk ölçüm, ayrıntı buyume_takip.csv)
+- NÜFUS 43 (YT 14, TikTok 11, IG 18, Threads 0, FB 0). Dün sabah 42 → +1; bu sabah 43 → aynı (YT +1, IG -1). 11.12 civarı 39 → +4 (YT +5, TikTok 0, IG -1). Karşılaştırma sabah 'Sayaçlar' kayıtlarıyladır; IG 19 hack sırasında taşınan son bilinen sayıydı, düşüşün günü bilinmiyor.
+- B22 ilk ~4,6 saat: YouTube 576 (7 beğeni), Facebook 237 (ort. 3,05 sn), TikTok 95 (ort. 3,03 sn, 0 beğeni), Instagram 8 (erişim 4, ort. 4,5 sn), Threads 0 (gecikme olabilir).
+- B15–B21 güncel ortalaması (aynı saat aralığı verisi yok): YouTube 1003, TikTok 93 / ort. 4,81 sn. YouTube B22 şimdiden %57'sinde; TikTok izlenme normal, ort. süre düşük. Instagram son 7 bölüm (B9–B15) ortalaması 33, medyan 14.
+- Öne çıkan: YouTube (haftalık tek takipçi artışı). Facebook ilk gününde ikinci sırada.
+- UYARI: Instagram takipçi 19 → 18; B22 Instagram izlenmesi son 7 bölüm ortalamasının yarısının altında (video yalnız ~4,7 saatlik). Erişim 08.12'den beri çok düşük (B12–B15 erişimi 2–6). Bağlantı hatası yok, B22 beş platformda da yayında.
