@@ -1375,3 +1375,8 @@ Sources (yalnız biçim örneği olarak arandı, rakam doğrulanmadı): https://
 
 ## Bölüm 22 Facebook (18.12)
 - vidIQ postId b8141c61-abcd-4a0d-adc8-00825d6a9ee7, 18:00'e zamanlandı (kullanıcı "hepsini yap" onayı).
+
+## Yeni ajanlar (18.12, kullanıcı: "senin önerdiklerin olsun")
+- 'Altay Threads ve Facebook yorumları' (trig_01NCvBguoXPExHD5BKFJxedd): her gün 12:48, 20:48, 23:48 TSİ. Windsor ile Threads/Facebook yorumlarını okur, oy sayar, otomatik yanıtlar; kayıt yorum_threads_fb.md. Yeni yorum yoksa bildirim göndermez.
+- 'Altay haftalık özet videosu' (trig_01CjSMnGf6TZtjw528twRFfe): her pazar 10:23 TSİ (ilk: 20.12). Son 7 bölümden 45-60 sn özet (yöntem kaynak/ozet1621.py), 13:00 için YouTube/TikTok/Threads/Facebook taslağı + Instagram; yalnız kullanıcı "paylaş" derse yayınlar.
+- 'Altay büyüme deneyleri' (trig_01LJ5xxhizknbXJmk4C7JXPn): her perşembe 15:13 TSİ (ilk: 24.12). Kredisiz veri toplar, önceki deneyi ölçer, yeni tek değişkenli deney önerir; yalnız DURUM.md'ye 'Deney (tarih)' yazar. Onay için kullanıcı "deneyi başlat" yazar → 'KULLANICI KARARI (deney)'.
