@@ -1,5 +1,6 @@
 # Altay – proje durumu (her gün güncellenir)
 
+- EN ÖNCELİKLİ (KULLANICI KARARI 18.12, yeni ajanlar): Sabah bölüm hazırlığında (09:41) senaryoyu yazmadan ÖNCE dosya sonundaki o güne ait en son 'TREND NOTU (B N, tarih)' (trend avcısı, 07:24) ve 'SENARYO NOTU (B N, tarih)' (hata analizi, 07:52) bölümlerini oku ve uygula: SENARYO NOTU'ndaki 'uygulanacak değişiklik' ve önerilen metin esas alınır (kancayı yine puanla, kullanıcı kurallarına uymayanı uygulama); 'KULLANICI ONAYI GEREKİR' işaretli öneriler ancak 'KULLANICI KARARI (senaryo)' kaydı varsa uygulanır. Not yoksa normal akış.
 - EN ÖNCELİKLİ (KULLANICI KARARI 18.12, 'hepsini yap'): Günlük taslağa YouTube + TikTok'un yanında THREADS ve FACEBOOK SAYFASI hedefleri de eklenir; ayrıntı dosya sonundaki 'KULLANICI KARARI (18.12) – Threads ve Facebook günlük akışta' bölümünde.
 - EN ÖNCELİKLİ (kullanıcı 11.12 isteği): 'YENİ VİDEO YAPISI (11.12)' bölümünü (dosya sonu) uygula; görev metni ve eski B14+ kurallarıyla çelişirse bu geçerlidir.
 - ÖNCELİKLİ (kullanıcı 09.12 isteği): Bölüm 14 ve sonrası için 'B14+ ZORUNLU DEĞİŞİKLİKLER' bölümünü (dosya sonu) uygula; bölüm hazırlamadan önce oku.
@@ -1380,3 +1381,9 @@ Sources (yalnız biçim örneği olarak arandı, rakam doğrulanmadı): https://
 - 'Altay Threads ve Facebook yorumları' (trig_01NCvBguoXPExHD5BKFJxedd): her gün 12:48, 20:48, 23:48 TSİ. Windsor ile Threads/Facebook yorumlarını okur, oy sayar, otomatik yanıtlar; kayıt yorum_threads_fb.md. Yeni yorum yoksa bildirim göndermez.
 - 'Altay haftalık özet videosu' (trig_01CjSMnGf6TZtjw528twRFfe): her pazar 10:23 TSİ (ilk: 20.12). Son 7 bölümden 45-60 sn özet (yöntem kaynak/ozet1621.py), 13:00 için YouTube/TikTok/Threads/Facebook taslağı + Instagram; yalnız kullanıcı "paylaş" derse yayınlar.
 - 'Altay büyüme deneyleri' (trig_01LJ5xxhizknbXJmk4C7JXPn): her perşembe 15:13 TSİ (ilk: 24.12). Kredisiz veri toplar, önceki deneyi ölçer, yeni tek değişkenli deney önerir; yalnız DURUM.md'ye 'Deney (tarih)' yazar. Onay için kullanıcı "deneyi başlat" yazar → 'KULLANICI KARARI (deney)'.
+
+## Yeni ajanlar – 2. grup (18.12, kullanıcı: büyümeyi izle, hatayı bul + senaryoyu düzelt, trendleri senaryoya kat)
+- 'Altay trend avcısı' (trig_01HHyaxXC5v7uVGybTqZgUqz): her gün 07:24 TSİ. WebSearch + kredisiz kaynaklar; en fazla 3 trend, 1206 bozkır diline çevrilmiş; 'TREND NOTU (B N, tarih)'. Sınırlar: siyaset/din/marka/ünlü/telifli müzik/gerçek kişi yok.
+- 'Altay hata analizi ve senaryo düzeltme' (trig_01Cq6niF9hfLfFBhnGstVa53): her gün 07:52 TSİ. Saniye saniye tutma + metin eşleştirme; o günün bölümü için en fazla 2 değişiklik, önerilen metin ve kancalar; 'SENARYO NOTU (B N, tarih)'. Kural dışı öneri → 'KULLANICI ONAYI GEREKİR', kullanıcı "onay" derse 'KULLANICI KARARI (senaryo)'.
+- 'Altay büyüme takibi' (trig_01MDVhPoRfhuUttAPyiS4mZP): her gün 22:37 TSİ. Beş platformun takipçi/izlenme verisini buyume_takip.csv'ye ekler; 'Büyüme takibi (tarih)'; yalnız uyarı/sıçrama varsa ve pazar haftalık özet bildirimi.
+- Sıra her sabah: trend avcısı 07:24 → senaryo editörü 07:52 → bölüm hazırlığı 09:41.
