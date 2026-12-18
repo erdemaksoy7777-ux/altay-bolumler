@@ -1321,3 +1321,10 @@ Sources (yalnız biçim örneği olarak arandı, rakam doğrulanmadı): https://
 - Başlık (title.py 100/100): "Kapıda Yüzlerce Atlı Var | Altay GÜN 22/60 #Shorts". Küçük resim "TUĞRUL YARALI!" (dosyada, yüklenmedi). Etiketler bolum22/etiketler.txt. Sorgular: "türk tarihi hikaye", "göçebe türkler", "bozkır hikayesi".
 - SABİT YORUM metinleri: bolum22/sabit_yorumlar.txt (YouTube 18:00'de elle yazılıp sabitlenir; TikTok).
 - Yorum yanıt taslağı: yok (Instagram/TikTok'ta yeni yorum yok). Beceriler: yt-retention, yt-script, yt-package, yt-seo (yt-comment gerekmedi).
+
+## Bölüm 22 taslak durumu (18.12)
+- vidIQ postId 381b57f9-8c71-4cfe-bda3-96bb8560964d (revision bee3c4c9), uploadId d4d6ee1e-417f-4515-a603-84f3f6d23d44. Kopya kontrolü: social_post_list'te B22 yoktu (B21 YouTube WckBWIcADWw, TikTok 7720290805348486420 yayında).
+- YouTube: taslak hazır (publicationId 28eb4a24-ee23-4e82-9d96-239f57fe5852), metin dolu, herkese açık, etiketler eklendi; draft_get saat null gösteriyor, onayda 2026-12-18T18:00:00+03:00 yeniden verilmeli.
+- TikTok: Müzik Kullanım Onayı verilmediği için reddedildi, taslakta yok; onayda bolum22/tiktok_aciklama.txt metni (başa "Börte, kapıya yüzlerce atlı dayandı, ve Tuğrul yaralı döndü!" cümlesiyle) ve tüm ayarlar (PUBLIC_TO_EVERYONE, yorum açık, yapay zekâ etiketi açık, musicUsageConfirmed, 18:00) yeniden verilmeli.
+- Hiçbir şey yayınlanmadı veya zamanlanmadı. Kullanıcı 'paylaş' demeden yayınlanmaz.
+- Video: https://raw.githubusercontent.com/erdemaksoy7777-ux/altay-bolumler/04b95d22422dd8d8bb540ce1a1cf64c28f891c92/bolum22/bolum22.mp4
