@@ -1428,3 +1428,9 @@ Sources (yalnız biçim örneği olarak arandı, rakam doğrulanmadı): https://
 
 ## Bölüm 22 Instagram (18.12, ~18:00 TSİ, Instagram akşam görevi)
 - bölüm 22 Instagram'da yayınlandı, medya id 17925242181240898 (ilk yorum id 18123395966084435, A/B oy çağrısı). Tekrar yayınlama.
+
+## Baştan izle planı (18.12, kullanıcı: "bütün bölümler her platformda olsun, saatlik düzen değişmesin")
+- Platform kontrolü (18.12): YouTube B1–B22 tamam; TikTok B1–B21 tamam (+B22 18:00); Instagram B1–B15 var, B16–B21 YOK; Threads hiç yok; Facebook hiç yok.
+- SABİT GÜNLÜK DÜZEN: 11:00 eski bölüm · 13:00–16:30 ara içerik · 17:57 Instagram yeni bölüm · 18:00 diğer platformlarda yeni bölüm.
+- 'Altay baştan izle (eski bölümler)' (trig_013WsHL7qNWHmWunuQJQp5h1): her gün 10:17, 11:00'e platform başına 1 eski bölüm zamanlar. Instagram B16→B21 (19–24.12), Facebook B1→B21 (19.12–08.01), Threads B1→B21 (22.12–08.01; 6, 7, 8 atlanır).
+- Threads B8/B6/B7 12:00'den 11:00'e alındı (19/20/21.12; yeni publicationId 63bcf5d5…, 668fad77…, 6cb5ea8c…).
