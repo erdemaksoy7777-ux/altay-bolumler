@@ -1399,3 +1399,9 @@ Sources (yalnız biçim örneği olarak arandı, rakam doğrulanmadı): https://
 - 'Altay hata analizi ve senaryo düzeltme' (trig_01Cq6niF9hfLfFBhnGstVa53): her gün 07:52 TSİ. Saniye saniye tutma + metin eşleştirme; o günün bölümü için en fazla 2 değişiklik, önerilen metin ve kancalar; 'SENARYO NOTU (B N, tarih)'. Kural dışı öneri → 'KULLANICI ONAYI GEREKİR', kullanıcı "onay" derse 'KULLANICI KARARI (senaryo)'.
 - 'Altay büyüme takibi' (trig_01MDVhPoRfhuUttAPyiS4mZP): her gün 22:37 TSİ. Beş platformun takipçi/izlenme verisini buyume_takip.csv'ye ekler; 'Büyüme takibi (tarih)'; yalnız uyarı/sıçrama varsa ve pazar haftalık özet bildirimi.
 - Sıra her sabah: trend avcısı 07:24 → senaryo editörü 07:52 → bölüm hazırlığı 09:41.
+
+## Ara içerik ajanı (18.12, kullanıcı: "kur, ana bölümden önceki saatlerde, o saatin akışını yakala")
+- 'Altay ara içerik' (trig_01WeW3ab8fURHNc8NkGQiwEe): pazartesi–cumartesi 11:43 TSİ (ilk 19.12). 8-15 sn animasyon; tür sırası: Pzt/Per 'Sen olsan?' mini ikilem, Sal/Cum gerçek tarih bilgisi (kaynaklı), Çar/Cmt karakter kartı. Sonu 'DEVAMI BUGÜN 18:00 · GÜN N'.
+- Saat: 13:00–16:30 arasında TikTok/Instagram kitle etkinliğine göre en yoğun yarım saat (veri yoksa 15:30), ana bölümle ≥1,5 saat ara. 18.12 TikTok audience_activity (son 7 gün, saat dilimi doğrulanmadı): tepe 15-17, ikinci tepe 13.
+- Paylaşım YouTube/TikTok/Threads/Facebook (vidIQ, zamanlı) + Instagram; yalnız kullanıcı "paylaş" derse. Instagram vidIQ'ya bağlanırsa o da zamanlanır; yoksa Windsor ile yalnız saate yakın onayda.
+- YouTube kotası: günde 3 (ana bölüm + ara içerik = 2; pazar ara içerik yok, özet var).
