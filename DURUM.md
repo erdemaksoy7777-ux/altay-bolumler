@@ -1595,4 +1595,11 @@ Börte, arkanda bıçak var! Tuğrul konuşamadı, gözleriyle uyardı! İlk paz
 - B15 ANLAŞILIR ama zayıf: A kısa "ah", B "be/bey". B17, B20, B21, B22, B23 doğru ("A şıkkı / B şıkkı" kalıbı B20'den beri temiz).
 - Neden: B15–B19'da harf tek başına ("A:", "B:") seslendirildi; tek harfte model bazen İngilizce okuyor.
 - KURAL ÖNERİSİ (mevcut B20+ kalıbının devamı): harf asla tek başına seslendirilmez, hep "A şıkkı." / "B şıkkı."; yayın öncesi pA_harf ve pB_harf parçaları ayrıca dökülür, "A şıkkı"/"B şıkkı" çıkmazsa yeniden sentezlenir.
-- DİKKAT 'Baştan izle' görevi: B19 (Instagram 22.12) ve B18 (21.12) bu sesle gidecek; Threads/Facebook'ta B16, B18, B19 de sırada. Düzeltilmiş sürüm için kullanıcı kararı bekleniyor.
+- (ÇÖZÜLDÜ, aşağıya bak) B18 ve B19 eski sesle gidecekti.
+
+## KULLANICI KARARI (19.12, "Yap acilen") – B16, B18, B19 şık sesi DÜZELTİLDİ
+- bolum16/bolum16.mp4 (24,9 sn, -14,7 LUFS), bolum18/bolum18.mp4 (25,3 sn, -14,0), bolum19/bolum19.mp4 (23,6 sn, -14,0) aynı yolda değiştirildi; eski sürümler git geçmişinde (acd65d9).
+- Tek başına "A:" / "B:" yerine bolum21'deki temiz klon kayıtları ("A şıkkı." / "B şıkkı.") kondu; metin, görüntü ve diğer sesler aynı, zamanlar 0,4–0,6 sn uzadı. Hızlandırma yapılmadı. Araç: kaynak/sik_duzelt.py. es16/18/19.py ve gen16/18/19.py yeniden çalıştırılırsa düzeltme KAYBOLUR.
+- Kontrol: müzikli son sesin dökümü üçünde de "A şıkkı … B şıkkı …"; eski/yeni kareler karşılaştırıldı; siyah kare yok. Kulakla dinlenmedi.
+- 'Baştan izle' bundan sonra BU dosyaları kullanır (Instagram B18 21.12, B19 22.12; Threads/Facebook B16, B18, B19). Instagram B16 (17919828780474567) eski sesle yayında KALIR; yeniden yükleme ya da silme yapılmaz (kullanıcı ayrıca isterse).
+- KURAL (B24+): şık harfi asla tek başına seslendirilmez; hep "A şıkkı." / "B şıkkı.". Yayın öncesi dökümde ikisi de görünmezse yayınlanmaz.
