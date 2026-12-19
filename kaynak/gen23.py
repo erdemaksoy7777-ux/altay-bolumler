@@ -21,7 +21,7 @@ tx=[[0,1.9,'ARKANDA BIÇAK!',104,Wh],
  [5.5,6.7,'DEVRİLDİ!',118,Wh],
  [6.7,7.7,'KAVGA ÇIKTI!',112,R],
  [7.7,8.9,'BIÇAKLI GENÇ',112,Wh],
- [8.9,10.5,'BEYİN AMACI:',100,Wh,'ERZAK!',9.3,130,Y,10],
+ [8.9,10.5,"BEY'İN AMACI:",100,Wh,'ERZAK!',9.3,130,Y,10],
  [10.5,CARD,'BIÇAK ÇEKENE',104,Wh,'NE YAPALIM?',11.0,104,Y,20],
  [CALL,END,'CEVABINI',120,Wh,'YORUMLARA YAZ',CALL,96,Y]]
 d={'dur':DUR,'words':W,'tim':{'card':CARD,'a':A,'b':B,'call':CALL,'sub':END+.1,'lab':None},'cut':cut,'fn':fn,
