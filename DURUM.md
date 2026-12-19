@@ -1564,3 +1564,9 @@ Börte, arkanda bıçak var! Tuğrul konuşamadı, gözleriyle uyardı! İlk paz
 - Okunamayan: Facebook takipçisi, Instagram beğeni (yeniden okunmadı). YouTube containsSyntheticMedia boş bırakıldı.
 - Yayın: video https://raw.githubusercontent.com/erdemaksoy7777-ux/altay-bolumler/fbd0095519e176f57585e61ee34f1cf6b18cff39/bolum23/bolum23.mp4 ; postId 2eaa8ca1-c960-422a-a22f-477055b6c69e ; publicationId YT 167bbfb1-2600-4674-95a1-cfe2be253042, TT bc188ad9-79a4-4ea0-b4d7-f71ad7c2eb02, Threads b71f567f-1956-4177-a48a-76320589e10a, FB f11ecf50-92c9-48d4-8d76-d7d20adfd462. TT/Threads/FB 'scheduled' 18:00 +03; YouTube yüklemesi sürüyordu (private, 18:00'de public).
 - YouTube yüklendi: video id WrAovjQCxqU (18:00'e kadar private, sonra public).
+
+## Baştan izle (19.12.2026, 11:00'e zamanlandı)
+- Facebook → B1: postId 98c69553-bfd9-44fa-851b-2f6bf783fda9, publicationId 3e885d2f-1904-45af-8699-6e7daa63826d.
+- Threads → B1: aynı postId, publicationId d2495226-32d0-476d-ae23-d43bbe80e3f9.
+- Instagram → B16: postId fef74e64-b8be-45ec-a8e6-f4faf0f6c906, publicationId dee56064-89b8-4d30-8af3-7e0dde79277e.
+- B1'in açıklama dosyası yok; kriz cümlesi videonun altyazısından alındı. Sıradaki (20.12): Facebook + Threads B2, Instagram B17.
