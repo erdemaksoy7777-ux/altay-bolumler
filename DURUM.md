@@ -1603,3 +1603,7 @@ Börte, arkanda bıçak var! Tuğrul konuşamadı, gözleriyle uyardı! İlk paz
 - Kontrol: müzikli son sesin dökümü üçünde de "A şıkkı … B şıkkı …"; eski/yeni kareler karşılaştırıldı; siyah kare yok. Kulakla dinlenmedi.
 - 'Baştan izle' bundan sonra BU dosyaları kullanır (Instagram B18 21.12, B19 22.12; Threads/Facebook B16, B18, B19). Instagram B16 (17919828780474567) eski sesle yayında KALIR; yeniden yükleme ya da silme yapılmaz (kullanıcı ayrıca isterse).
 - KURAL (B24+): şık harfi asla tek başına seslendirilmez; hep "A şıkkı." / "B şıkkı.". Yayın öncesi dökümde ikisi de görünmezse yayınlanmaz.
+
+
+## Instagram yayını – Bölüm 23 (19.12.2026 ~18:00 TSİ, Instagram akşam yayını görevi)
+- Bölüm 23 Instagram'da yayınlandı, medya id 18184119631451088 (Reel, share_to_feed, AI etiketi). İlk yorum (A/B oy çağrısı) yazıldı, yorum id 18141327613631220. Başka yorum/yanıt yazılmadı. Tekrar yayınlama.
