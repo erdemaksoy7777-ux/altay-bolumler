@@ -1583,3 +1583,6 @@ Börte, arkanda bıçak var! Tuğrul konuşamadı, gözleriyle uyardı! İlk paz
 
 ## Oy durumu (19.12 12:35 TSİ, IG/TT yorum görevi)
 - B22 (son yayınlanan; A = yurda alalım, B = kapıda tutalım): TikTok A 0 – B 0, Instagram A 0 – B 0. Toplam A 0 – B 0 (yeni yorum yok). B21: A 0 – B 0 (kayıtla aynı). B23 18:00'e zamanlı, bu saatte yayında değil.
+
+## Oy durumu Threads/Facebook (19.12 12:48 TSİ, Threads/FB yorum görevi)
+- B22 (son yayınlanan; A = yurda alalım, B = kapıda tutalım): Threads A 0 – B 0, Facebook A 0 – B 0 (iki platform da taze okundu, yorum yok). B21 bu platformlarda yayınlanmadı. 'Baştan izle' B1 (11:00, oylaması kapalı): iki platformda da yorum yok. B23 18:00'e zamanlı. Yanıt gönderilmedi.
