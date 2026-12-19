@@ -1614,3 +1614,13 @@ Börte, arkanda bıçak var! Tuğrul konuşamadı, gözleriyle uyardı! İlk paz
 
 ## Oy durumu Threads/Facebook (19.12 20:48 TSİ, Threads/FB yorum görevi)
 - B23 (A = obadan kovalım, B = affedelim; iki platformda da yayında): Threads A 0 – B 0 (gönderi 18081861323740767), Facebook A 0 – B 0 (gönderi 1455426764325368_122101450185586595). B22 (kapalı): Threads A 0 – B 0, Facebook A 0 – B 0. İki platform da okundu (önbellek işareti yok); ara içerik ve 'Baştan izle' B1 dahil yorum yok. Yanıt gönderilmedi.
+
+## Büyüme takibi (19.12, 22:39 TSİ; ayrıntı buyume_takip.csv)
+- NÜFUS 44 (YT 14, TikTok 11, IG 18, Threads 0, FB 1). Dünden +1 (Facebook'un ilk takipçisi; diğerleri aynı). 12.12 sabahı 39 → +5 (YT 9→14, FB +1, TikTok 0, IG 19 son bilinen → 18). Hedef 100: 56 kaldı.
+- Toplam izlenme dünden +3.808: Instagram +2.139, YouTube +803, Facebook +688, TikTok +177, Threads +1. Haftalık izlenme farkı yok (kayıt 18.12'de başladı).
+- B23 ilk ~4,6 saat (B22 aynı saatte): YouTube 1 (576), Facebook 245 (237), TikTok 68 (95), Instagram 266 (8), Threads 1 (0).
+- Son 7 bölümün güncel ortalaması (aynı saat verisi yalnız B22'de var): YouTube B16–B22 967; TikTok B16–B22 96, ort. süre 4,33 sn (B23 4,66); Instagram son 7 (B10–B15, B22) 34.
+- Öne çıkan: Instagram. Baştan izle B16 1.376 (erişim 1.287), B23 266, Börte kartı 464. İzlenme takipçiye dönmedi (18 → 18). Not: B16 yanlış şık sesiyle yayındaki sürüm.
+- UYARI 1: YouTube B23 (WrAovjQCxqU) 18:00'den beri public ama 1 izlenme; 16:00'daki Börte kartı (OYiPuCtbZdA) da 6. Eski videolar izlenmeye devam ediyor (B22 793). Nedeni bilinmiyor; sayaç gecikmesi de olabilir. Yapılacak: YouTube Studio'da iki videonun görünürlük/kısıtlama durumuna bakılsın, sabah yeniden okunsun; silme ya da yeniden yükleme yapılmasın.
+- UYARI 2 (olumlu): Instagram B23, son 7 bölüm ortalamasının ~8 katı.
+- Bağlantı hatası yok; B23 beş platformda da yayında.
