@@ -20,7 +20,7 @@ Görev başına büyüme katkısı:
 - EN ÖNCELİKLİ (KULLANICI KARARI 18.12, 'hepsini yap'): Günlük taslağa YouTube + TikTok'un yanında THREADS ve FACEBOOK SAYFASI hedefleri de eklenir; ayrıntı dosya sonundaki 'KULLANICI KARARI (18.12) – Threads ve Facebook günlük akışta' bölümünde.
 - EN ÖNCELİKLİ (kullanıcı 11.12 isteği): 'YENİ VİDEO YAPISI (11.12)' bölümünü (dosya sonu) uygula; görev metni ve eski B14+ kurallarıyla çelişirse bu geçerlidir.
 - ÖNCELİKLİ (kullanıcı 09.12 isteği): Bölüm 14 ve sonrası için 'B14+ ZORUNLU DEĞİŞİKLİKLER' bölümünü (dosya sonu) uygula; bölüm hazırlamadan önce oku.
-- Son hazırlanan bölüm: 22 (18.12, onay bekliyor). Son yayınlanan: 21 (17.12; YouTube WckBWIcADWw, TikTok 7720290805348486420; Instagram yok). Eski: 20 (16.12). Eski kayıt: 18 (14.12). Son yayınlanan: 18 (14.12; YouTube 0jBZMMTxvBA, TikTok 7719176366813465857; Instagram hesap hacklendi, yayın yok. Önceki 17: YouTube QhBFbrTBcH8, TikTok 7718804906588638482; Instagram YAYINLANAMADI, 16 da yayınlanmadı).
+- Son hazırlanan bölüm: 23 (19.12, 18:00'e zamanlandı; kapı geçti). Önceki: 22 (18.12). Son yayınlanan: 21 (17.12; YouTube WckBWIcADWw, TikTok 7720290805348486420; Instagram yok). Eski: 20 (16.12). Eski kayıt: 18 (14.12). Son yayınlanan: 18 (14.12; YouTube 0jBZMMTxvBA, TikTok 7719176366813465857; Instagram hesap hacklendi, yayın yok. Önceki 17: YouTube QhBFbrTBcH8, TikTok 7718804906588638482; Instagram YAYINLANAMADI, 16 da yayınlanmadı).
 - Önceki kayıt: Bölüm 16 (12.12; YouTube qJvPFCGxLWQ, TikTok 7718434102705163528).
 - Önceki hazırlanan: 12 (08.12.2026; yayınlandı).
 - Daha eski kayıt: 10 (06.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor). Önceki: 9 (05.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor; ilk kez kullanıcının sesi). Son yayınlanan: 8 (04.12). Önceki: 7 (03.12). Önceki: Bölüm 5 (01.12), Bölüm 4 (30.11, yayınlandı). Önceki: Bölüm 3 (29.11). Önceki: Bölüm 2 (28.11). Bölüm 1: Instagram medya id 17998742472100586, YouTube video id 8PVLImXc_W0 (kullanıcı elle yükledi)
@@ -1548,3 +1548,18 @@ Börte, arkanda bıçak var! Tuğrul konuşamadı, gözleriyle uyardı! İlk paz
 
 ### KULLANICI ONAYI GEREKİR (uygulanacak metinde YOK)
 - **B24'te tek seferlik 17–18 sn deneme:** 4. cümle çıkar, soru ~7. sn'de gelir (şimdi ~9,6). Gerekçe: TikTok'ta 7. sn'de %11–17, 10. sn'de %8–14 izleyici kalıyor. ~20–22 sn süre kuralını değiştirir. Karşı kanıt: çağrıyı 6 sn'ye alan B14'te TikTok yorumu yine 0 oldu; oy artışı beklenmez, asıl hedef tam izleme. Kullanıcı "onay" yazarsa 'KULLANICI KARARI (senaryo)' kaydı eklenir; o kayıt yoksa UYGULANMAZ.
+
+
+## Bölüm 23 (19.12.2026) – hazırlık ve yayın
+- Oy (22. bölüm): hiçbir platformda A/B oyu yok (Windsor önbellek; Threads verisi bayat olabilir) → A (göçebe boy yurda alındı). Açıklamada 'yorum gelmedi' yazıldı.
+- Sayaçlar: NÜFUS 43 = YT 14 + TT 11 + IG 18 + Threads 0 (Facebook takipçisi okunamadı, eklenmedi). HAZİNE 270 = YT 84 + TT 121 + IG 65 (IG son bilinen).
+- Analiz (19.12): SENARYO NOTU esas; 2. cümlede geriye bakış kaldırıldı; tehlike sözcüğü ≤1,3 sn, kanca ≤1,75 sn (bıçak ekranda). TREND: göz yakın planı ('gözleriyle uyardı'). Ölçüt: TikTok 3 sn ≥%35, 5 sn ≥%21.
+- Kancalar (elle puan): 'Börte, arkanda bıçak var!' 9,5 (seçildi); 'Pazarda kavga çıktı, Börte!' 8; 'Tuğrul, gözleriyle Börte'yi uyardı!' 7,5.
+- Metin (44 kelime): Börte, arkanda bıçak var! Tuğrul konuşamadı, gözleriyle uyardı! İlk pazarda tezgâhlar devrildi, kavga çıktı! Yeni gelen boy, erzak için bıçak çekti. Peki bıçak çekene ne yapalım? A şıkkı. Obadan kovalım, ama boyu düşman olur. B şıkkı. Affedelim, ama kimse pazara gelmez. Cevabını yorumlara yaz.
+- CUT: [0,.8,1.9,3.0,4.4,5.5,6.5,7.7,8.9,10.5,11.5,12.45,14.8,16.5,18.4,20.30,22.1]; kart 12.45, A 12.7, B 16.6, çağrı 20.4, bitiş 22.1, süre 24.1.
+- Ses: Cartesia klon, speed 0.9, hızlandırma yok; kelime_kontrol 44/44 'eksik: YOK'.
+- K1: 1080x1920, 30 fps, 24,10 sn, video=ses, -14,0 LUFS, TP -1,5, blackdetect 0. K2-K4 geçti. K5: iki bağımsız inceleyici; 'Bey'in' hatası düzeltildi; 'Börte' ASR kayması kontrollerle çürütüldü. K6 geçti (listede çift yok).
+- Başlık: Börte, Arkanda Bıçak Var! | Altay GÜN 23/60 #Shorts. Küçük resim: GÖZLERİ UYARDI! (API ile yüklenemez, elle).
+- Cevaplanan merak: BEY'İN AMACI: ERZAK! Yeni açık merak: ALTIN NEREDEN? (B24 altın madeni; genç casus gösterilmez, casus B26). Sonraki oy: A obadan kovalım / B affedelim.
+- Okunamayan: Facebook takipçisi, Instagram beğeni (yeniden okunmadı). YouTube containsSyntheticMedia boş bırakıldı.
+- Yayın: video https://raw.githubusercontent.com/erdemaksoy7777-ux/altay-bolumler/fbd0095519e176f57585e61ee34f1cf6b18cff39/bolum23/bolum23.mp4 ; postId 2eaa8ca1-c960-422a-a22f-477055b6c69e ; publicationId YT 167bbfb1-2600-4674-95a1-cfe2be253042, TT bc188ad9-79a4-4ea0-b4d7-f71ad7c2eb02, Threads b71f567f-1956-4177-a48a-76320589e10a, FB f11ecf50-92c9-48d4-8d76-d7d20adfd462. TT/Threads/FB 'scheduled' 18:00 +03; YouTube yüklemesi sürüyordu (private, 18:00'de public).
