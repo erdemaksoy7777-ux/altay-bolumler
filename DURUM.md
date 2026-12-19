@@ -1580,3 +1580,6 @@ Börte, arkanda bıçak var! Tuğrul konuşamadı, gözleriyle uyardı! İlk paz
 - İnceleyici notu: ilk başlıktaki 'Neden?' videoda cevaplanmıyordu; başlık 'Börte Kim? Okunu Öz Kardeşine Çevirdi | Altay #Shorts' yapıldı. Küçük kusur: yay gerilince el yanağı örtüyor (aim15 çizimi), uzak plan Börte yüzsüz.
 - vidIQ postId 8e600ca6-fc11-4259-84b7-336e7926bef6, uploadId 3a390e67-8315-466d-840a-1e146f914100 (raw commit 54f6f21). publicationId: YT 3b3fd372-6814-4967-a2fb-e508c1489452 (video id OYiPuCtbZdA), TT 65bfd3fc-a63c-4c6e-a5e7-eee9c2e82034, IG a3e2d40c-636a-4107-bf34-2dce9cd62332, Threads dbe54615-8716-4a64-b4e8-c10fc37af571, FB 7e02e38e-27c4-43e8-b2cb-a1d9458fd8ce. TT/IG/Threads/FB 'scheduled' 16:00 +03.
 - YouTube 11:50'de yüklendi, privacy_status 'private' (Windsor ile doğrulandı); 16:00'da public olması bekleniyor. vidIQ, YouTube için 'scheduledFor' alanını boş gösterir (bilinen durum; draft_update 16:00 +03 döndürdü). containsSyntheticMedia boş bırakıldı (B23 gibi).
+
+## Oy durumu (19.12 12:35 TSİ, IG/TT yorum görevi)
+- B22 (son yayınlanan; A = yurda alalım, B = kapıda tutalım): TikTok A 0 – B 0, Instagram A 0 – B 0. Toplam A 0 – B 0 (yeni yorum yok). B21: A 0 – B 0 (kayıtla aynı). B23 18:00'e zamanlı, bu saatte yayında değil.
