@@ -1457,3 +1457,41 @@ Sources (yalnız biçim örneği olarak arandı, rakam doğrulanmadı): https://
 
 ## Oy durumu Threads/Facebook (18.12 23:48 TSİ, Threads/FB yorum görevi)
 - B22 (A = yurda alalım, B = kapıda tutalım): Facebook A 0 – B 0 (yorumlar taze okundu, yorum yok). Threads A 0 – B 0, ama veri ~20:48'e ait: Windsor 3 saatlik önbellek verdi, force_refresh planda yok. 20:48 sonrası gelen Threads oyları GÖRÜLMEDİ; B23 hazırlığında yeniden okunmalı. B21 bu platformlarda yayınlanmadı. Yanıt gönderilmedi.
+
+## TREND NOTU (B 23, 19.12.2026)
+Trend avcısı, 07:24 TSİ. vidIQ kredisi kullanılmadı (trend araçları 5 kredi, çağrılmadı); kaynak yalnız web. Önceki TREND NOTU yok. B23 plan olayı: "İlk pazar kurulur", bitiş "Pazarda kavga çıktı". Hikâye mevsimi BAHAR (B21'de kış bitti): kar/kış sahnesi bugüne konmaz.
+
+**BUGÜN İÇİN TEK ÖNERİ (B23): Trend 1, "gözüyle konuşma".** Yaralı Tuğrul pazarda konuşamaz; Börte'yi yalnız gözleriyle uyarır, hemen ardından kavga kopar. Kavga, pazar ve B22 oyunun sonucu aynen kalır; yalnız ilk kare ve kanca açısı değişir.
+
+### Trend 1 – Yalnız gözle mesaj verme ("eye trend")
+- Nedir: kişi kameraya bakar, "yardım et" gibi mesajları yalnız gözleriyle anlatır, karşısındaki tahmin eder.
+- Kaynak: https://virlo.ai/trends/eye-trend-acting-challenge (son 7 günde 219 üretici, önceki hafta 1; 292 video, 69,8 M izlenme) · https://meme.com/memes/eye-trend-acting-challenge
+- Neden bugün: geçen hafta patladı. Yüz yakın planı bizde de B21'de 3. sn tutmasının %31→%39 çıktığı bölümde vardı (küçük örnek). "Ne demek istiyor?" merakı ilk 3 sn'ye uyuyor.
+- 1206 hâli: ilk kare Tuğrul'un gözleri (yakın plan), bakış yana kayar; kesme: Börte anlar; kesme: tezgâh devrilir, kavga.
+- Kanca/seslendirme önerisi (tek cümle): "Tuğrul, gözleriyle Börte'yi uyardı!" Yedek, haftalık plandaki: "Pazarda kavga çıktı, Börte!"
+- Ekran yazısı (isteğe bağlı): "GÖZLERİ NE DİYOR?"
+- Dikkat: casusun kim olduğu B26'nın konusu; Tuğrul'un bakışı belli bir kişiyi casus diye göstermesin. Trendin sesi ve koreografisi KULLANILMAZ.
+- Risk: düşük. Veri ağırlıkla İngilizce TikTok'tan; Türkiye'de yayıldığına dair kaynak bulunamadı. Günlük üretici sayısı 14.12'de tepe yaptı (51), ivme düşüyor olabilir.
+- Bölüm: B23 (bugün).
+
+### Trend 2 – Pazar mevsimi (yıl sonu pazarları)
+- Kaynak: https://www.mersinhaber.com/haber-mersin-toroslarda-yilbasi-pazari-18-aralikta-kapilarini-aciyor/877385 (18.12–03.01) · https://vogue.com.tr/yilbasi/istanbulun-christmas-market-takvimi (İstanbul'da ay sonuna kadar açık pazarlar)
+- Neden bugün: insanlar bu günlerde pazar geziyor; B23 zaten "İlk pazar". Ek sahne gerekmez, tanıdıklık yeter.
+- 1206 hâli: kürk, tuz, demir ve at koşumu dolu tezgâhlar, pazarlık eden kalabalık. Yılbaşı, Noel, süs ve ışık YOK.
+- Cümle (Trend 1 kullanılmazsa, hikâye kısmında): "İlk pazar kuruldu, herkes bir şey saklıyor." Kanca açısı: kalabalık neşeli, bir tezgâhın altında bıçak.
+- Risk: düşük. Viral kalıp değil, mevsim ortak anı; etkisi sınırlı olabilir.
+- Bölüm: B23 (bugün), yalnız Trend 1'in yedeği. İkisi birlikte eklenmesin.
+
+### Trend 3 – En uzun gece (21 Aralık Pazartesi, 23:50 TSİ)
+- Kaynak: https://www.milligazete.com.tr/2026-en-uzun-gece-hangi-gun-21-aralik-kac-saat-surecek-kis-gundonumu-saat-kacta-gunler-ne-zaman-uzayacak (İstanbul'da gece yaklaşık 14 sa 47 dk)
+- Neden: herkesin aynı gün konuştuğu, siyaset dışı ortak an; o gün B25 (At yetiştirme) yayında.
+- 1206 hâli: hikâye baharda olduğu için geçmiş kışın tek karelik hatırası: karanlıkta, karda atsız kalan atlı; sonra bugünün boş ağılı.
+- Cümle: "En uzun gecede atsız kaldık, bir daha olmaz!" Kanca açısı: hatıradaki korku, at almanın bedelini haklı kılar.
+- Dikkat: "Nardugan" adı ve kutlaması KULLANILMASIN: eski Türklerde kutlandığına dair kayıt olmadığı belirtiliyor (https://www.malumatfurus.org/nardugan-bayrami/), ayrıca inanç tartışmasına açık.
+- Risk: orta (mevsim tutarlılığı; hatıra olduğu ilk anda anlaşılmalı).
+- Bölüm: B25 (21.12). Bugün KULLANILMAZ.
+
+### Elenenler
+- "Doomsday" röportajı, "Panem", "Jingle Bell Rock" ve diğer dans/ses kalıpları: film, ünlü ya da telifli ses (https://virlo.ai/trends, https://newengen.com/insights/tiktok-trends/).
+- Kar/soğuk hava: hikâye baharda. Maç heyecanı: bu hafta büyük derbi görünmüyor (https://www.turkgun.com/futbol/super-lig-maclari-16-hafta-18-21-aralik-2026/427457).
+- Tarih "POV / o çağda uyan" kalıbı: bulunan kaynaklarda bu haftaya ait yükseliş verisi yok. Tarih/strateji nişinin güncel Shorts sıralaması kredisiz kaynaktan çıkarılamadı.
