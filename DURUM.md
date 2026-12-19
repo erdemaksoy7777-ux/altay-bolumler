@@ -1607,3 +1607,7 @@ Börte, arkanda bıçak var! Tuğrul konuşamadı, gözleriyle uyardı! İlk paz
 
 ## Instagram yayını – Bölüm 23 (19.12.2026 ~18:00 TSİ, Instagram akşam yayını görevi)
 - Bölüm 23 Instagram'da yayınlandı, medya id 18184119631451088 (Reel, share_to_feed, AI etiketi). İlk yorum (A/B oy çağrısı) yazıldı, yorum id 18141327613631220. Başka yorum/yanıt yazılmadı. Tekrar yayınlama.
+
+## Oy durumu (19.12 20:38 TSİ, IG/TT yorum görevi)
+- B23 (A = obadan kovalım, B = affedelim): TikTok A 1 – B 0, Instagram A 1 – B 0. Toplam A 1 – B 0.
+- B22 (kapalı; A = yurda alalım, B = kapıda tutalım): TikTok A 0 – B 0, Instagram A 0 – B 0; kayıtlı sonuç (A) değişmedi.

@@ -27,6 +27,8 @@ Biçim: tarih | platform | bölüm | yorum id | yazan | yorum | yanıt | yanıt 
 - 10.12 20:37 | Instagram | B14 | 18163242535516195 | akbab.us | "A" | "Gece yola düşmek diyorsun. Karanlık hem izciye hem pusuya yol verir; yürekli bir söz bu, ateş başında duydum 🐺" | 18147089329723352
 - 10.12 23:37 | Instagram | B14 | 18076322186497409 | ademaksyy57 | "A" | "İz tazeyken eyere atlayalım diyorsun. Yürekli söz; ama karanlıkta kulağımız kirişte olmalı. Sesini obada duydum ⚔️" | 17902731783395429
 - 12.12 12:38 | TikTok | B15 | 7718327597234684693 | hafiz.exe.1 | "a" | "Hükmü ben vereyim diyorsun, hafız. Avcımın küsmesi ağır bedel; bunu göze alan yürek az bulunur ⚔️" | 7718337957748343553
+- 19.12 20:38 | TikTok | B23 | 7721034222529479445 | user61838298146830 | "a" | "Sözün kayda geçti, yiğit. Boyu ne yapacağımıza halk karar verecek 🐺" | 7721059086989017877
+- 19.12 20:38 | Instagram | B23 | 18109743725457982 | akbab.us | "A" | "Oyunu aldım, yiğit. Pazardaki kavganın hesabı herkesin sözüyle görülecek, bey kararını halkıyla verir ⚔️" | 18136038841938934
 
 ## Atlananlar
 - 05.12 20:40 | Instagram | B8 | 18347801713287157 | efyatin5 | önceden yanıtlandı (05.12 ~17:45, yanıt id 18093131093516525)
@@ -72,3 +74,4 @@ Biçim: tarih | platform | bölüm | yorum id | yazan | yorum | yanıt | yanıt 
 - 18.12 20:35 | çalıştırma notu | B21-B22 | yeni yorum yok; TikTok Windsor boş (video listesi taze, yorum yok) + Apify taze (B22 7720660300843732244 ve B21 7720290805348486420: 0 yorum); Instagram Apify taze (B22 reel DhGBZGkOkWK: yalnız kanal sahibinin oy çağrısı; B21 Instagram'da yok). Yanıt gönderilmedi. Apify ~0,01 USD (tahmini)
 - 18.12 23:35 | çalıştırma notu | B21-B22 | yeni yorum yok; TikTok Windsor boş (önbellek ~3 saat) + Apify taze (B22 7720660300843732244 ve B21 7720290805348486420: 0 yorum); Instagram Apify taze (B22 reel DhGBZGkOkWK: yalnız kanal sahibinin oy çağrısı 18123395966084435; B21 Instagram'da yok). Yanıt gönderilmedi. Apify ~0,01 USD (tahmini)
 - 19.12 12:35 | çalıştırma notu | B21-B22 | yeni yorum yok; TikTok Windsor boş + Apify taze (B22 7720660300843732244 ve B21 7720290805348486420: 0 yorum); Instagram Apify taze (B22 reel DhGBZGkOkWK: yalnız kanal sahibinin oy çağrısı 18123395966084435; B21 Instagram'da yok). B23 18:00'de yayınlanacak, bu saatte yayında değil. Yanıt gönderilmedi. Apify ~0,01 USD (tahmini)
+- 19.12 20:38 | çalıştırma notu | B22-B23 | TikTok B23 (7721031468662672641): 1 oy (A), Instagram B23 (DhImLpGND23): 1 oy (A, akbab.us); ikisi yanıtlandı. B22: yorum yok (yalnız kanal sahibi). Apify ~0,01 USD
