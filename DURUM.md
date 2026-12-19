@@ -1586,3 +1586,13 @@ Börte, arkanda bıçak var! Tuğrul konuşamadı, gözleriyle uyardı! İlk paz
 
 ## Oy durumu Threads/Facebook (19.12 12:48 TSİ, Threads/FB yorum görevi)
 - B22 (son yayınlanan; A = yurda alalım, B = kapıda tutalım): Threads A 0 – B 0, Facebook A 0 – B 0 (iki platform da taze okundu, yorum yok). B21 bu platformlarda yayınlanmadı. 'Baştan izle' B1 (11:00, oylaması kapalı): iki platformda da yorum yok. B23 18:00'e zamanlı. Yanıt gönderilmedi.
+
+## A/B ŞIK OKUNUŞU KONTROLÜ (19.12 ~17:45 TSİ, kullanıcı isteği; B15–B23)
+- Yöntem: Speko dökümü (tüm ses + şüpheli harf parçaları tek tek) ve ünlü ölçümü (formant). Kulakla dinlenmedi; kontrol edilen dosyalar depodaki ses_es.wav / pX_harf_ham.wav.
+- **B16 YANLIŞ:** A = "ey" (döküm "Hey"/"Ey"), B = "bay" (döküm "Vay"/"Bye"). Instagram'da 'Baştan izle' ile 19.12'de çıkan B16 budur (medya 17919828780474567; 1.369 görüntülenme, erişim 1.281).
+- **B19 YANLIŞ:** A = "ay/ey" (döküm "Eyvah"/"AI"), B = "bü/bu" (döküm "Büyü"/"Bu").
+- B18 ŞÜPHELİ: B tek başına "Ben" duyuldu, cümle içinde "B"; ünlü normalden açık. A doğru.
+- B15 ANLAŞILIR ama zayıf: A kısa "ah", B "be/bey". B17, B20, B21, B22, B23 doğru ("A şıkkı / B şıkkı" kalıbı B20'den beri temiz).
+- Neden: B15–B19'da harf tek başına ("A:", "B:") seslendirildi; tek harfte model bazen İngilizce okuyor.
+- KURAL ÖNERİSİ (mevcut B20+ kalıbının devamı): harf asla tek başına seslendirilmez, hep "A şıkkı." / "B şıkkı."; yayın öncesi pA_harf ve pB_harf parçaları ayrıca dökülür, "A şıkkı"/"B şıkkı" çıkmazsa yeniden sentezlenir.
+- DİKKAT 'Baştan izle' görevi: B19 (Instagram 22.12) ve B18 (21.12) bu sesle gidecek; Threads/Facebook'ta B16, B18, B19 de sırada. Düzeltilmiş sürüm için kullanıcı kararı bekleniyor.
