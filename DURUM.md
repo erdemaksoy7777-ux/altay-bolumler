@@ -1563,3 +1563,4 @@ Börte, arkanda bıçak var! Tuğrul konuşamadı, gözleriyle uyardı! İlk paz
 - Cevaplanan merak: BEY'İN AMACI: ERZAK! Yeni açık merak: ALTIN NEREDEN? (B24 altın madeni; genç casus gösterilmez, casus B26). Sonraki oy: A obadan kovalım / B affedelim.
 - Okunamayan: Facebook takipçisi, Instagram beğeni (yeniden okunmadı). YouTube containsSyntheticMedia boş bırakıldı.
 - Yayın: video https://raw.githubusercontent.com/erdemaksoy7777-ux/altay-bolumler/fbd0095519e176f57585e61ee34f1cf6b18cff39/bolum23/bolum23.mp4 ; postId 2eaa8ca1-c960-422a-a22f-477055b6c69e ; publicationId YT 167bbfb1-2600-4674-95a1-cfe2be253042, TT bc188ad9-79a4-4ea0-b4d7-f71ad7c2eb02, Threads b71f567f-1956-4177-a48a-76320589e10a, FB f11ecf50-92c9-48d4-8d76-d7d20adfd462. TT/Threads/FB 'scheduled' 18:00 +03; YouTube yüklemesi sürüyordu (private, 18:00'de public).
+- YouTube yüklendi: video id WrAovjQCxqU (18:00'e kadar private, sonra public).
