@@ -1611,3 +1611,6 @@ Börte, arkanda bıçak var! Tuğrul konuşamadı, gözleriyle uyardı! İlk paz
 ## Oy durumu (19.12 20:38 TSİ, IG/TT yorum görevi)
 - B23 (A = obadan kovalım, B = affedelim): TikTok A 1 – B 0, Instagram A 1 – B 0. Toplam A 1 – B 0.
 - B22 (kapalı; A = yurda alalım, B = kapıda tutalım): TikTok A 0 – B 0, Instagram A 0 – B 0; kayıtlı sonuç (A) değişmedi.
+
+## Oy durumu Threads/Facebook (19.12 20:48 TSİ, Threads/FB yorum görevi)
+- B23 (A = obadan kovalım, B = affedelim; iki platformda da yayında): Threads A 0 – B 0 (gönderi 18081861323740767), Facebook A 0 – B 0 (gönderi 1455426764325368_122101450185586595). B22 (kapalı): Threads A 0 – B 0, Facebook A 0 – B 0. İki platform da okundu (önbellek işareti yok); ara içerik ve 'Baştan izle' B1 dahil yorum yok. Yanıt gönderilmedi.
