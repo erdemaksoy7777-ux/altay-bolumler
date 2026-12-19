@@ -1624,3 +1624,6 @@ Börte, arkanda bıçak var! Tuğrul konuşamadı, gözleriyle uyardı! İlk paz
 - UYARI 1: YouTube B23 (WrAovjQCxqU) 18:00'den beri public ama 1 izlenme; 16:00'daki Börte kartı (OYiPuCtbZdA) da 6. Eski videolar izlenmeye devam ediyor (B22 793). Nedeni bilinmiyor; sayaç gecikmesi de olabilir. Yapılacak: YouTube Studio'da iki videonun görünürlük/kısıtlama durumuna bakılsın, sabah yeniden okunsun; silme ya da yeniden yükleme yapılmasın.
 - UYARI 2 (olumlu): Instagram B23, son 7 bölüm ortalamasının ~8 katı.
 - Bağlantı hatası yok; B23 beş platformda da yayında.
+
+## Oy durumu (19.12 23:35 TSİ, IG/TT yorum görevi)
+- B23 (son yayınlanan; A = obadan kovalım, B = affedelim): TikTok A 1 – B 0, Instagram A 1 – B 0. Toplam A 1 – B 0 (yeni yorum yok). B22 (kapalı; A = yurda alalım, B = kapıda tutalım): TikTok A 0 – B 0, Instagram A 0 – B 0; kayıtlı sonuç (A) değişmedi.
