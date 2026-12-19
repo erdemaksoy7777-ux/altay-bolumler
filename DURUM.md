@@ -1570,3 +1570,13 @@ Börte, arkanda bıçak var! Tuğrul konuşamadı, gözleriyle uyardı! İlk paz
 - Threads → B1: aynı postId, publicationId d2495226-32d0-476d-ae23-d43bbe80e3f9.
 - Instagram → B16: postId fef74e64-b8be-45ec-a8e6-f4faf0f6c906, publicationId dee56064-89b8-4d30-8af3-7e0dde79277e.
 - B1'in açıklama dosyası yok; kriz cümlesi videonun altyazısından alındı. Sıradaki (20.12): Facebook + Threads B2, Instagram B17.
+
+## Ara içerik (19.12.2026)
+- Tür: karakter kartı (Cumartesi), BÖRTE. 12,6 sn, 4 sahne (3 kesme): 'BÖRTE OKUNU KARDEŞİNE ÇEVİRDİ!' (B15) → 'BÖRTE KİM?' kartı (obanın avcısı; baskında okları yağdı; av sırrı ?) → 'RÜZGÂRA KARŞI YAKLAŞIR' → 'DEVAMI BUGÜN 18:00 · GÜN 23' + 'Takip et' (3 sn). B23 olayları açıklanmadı. Börte kartı KULLANILDI, tekrar etme; sıradaki karakterler Tuğrul, Altay.
+- TREND NOTU: göz trendi B23'te kullanıldığı için bu videoya eklenmedi.
+- Ses: klon ses bolum15/n1_ham.wav yeniden kullanıldı (yeni sentez yok) + telifsiz sentez müzik. Üretim: ara_icerik/2026-12-19/ (gen.py, yeni.js, veri.js, ses.py; render sorgusu ?pop=43&gold=270).
+- Saat: 16:00 TSİ. TikTok audience_activity (12–17.12 tam günler): 22–03 saatlerinde dip var; saat UTC ise dip 01–06 TSİ olur, bu yüzden veri UTC sayıldı (alan açıklaması saat dilimini yazmıyor). UTC 10/11/12/13 toplamı 19/23/28/37 → 13:00–16:30 penceresinin en yoğunu 16:00 TSİ. Veri yerel saat olsa da 16 yüksek (37). Instagram çevrimiçi takipçi alanı Windsor'da yok.
+- Kalite kapısı GEÇTİ: K1 1080x1920, 30 fps, 12,6 sn, -14,6 LUFS, TP -1,6, siyah kare yok. K2 4/4 kelime. K3 kareler temiz. K4 imla tamam. K5 bağımsız inceleyici GEÇTİ. K6 beş metin dosyalarla aynı, kopya yok.
+- İnceleyici notu: ilk başlıktaki 'Neden?' videoda cevaplanmıyordu; başlık 'Börte Kim? Okunu Öz Kardeşine Çevirdi | Altay #Shorts' yapıldı. Küçük kusur: yay gerilince el yanağı örtüyor (aim15 çizimi), uzak plan Börte yüzsüz.
+- vidIQ postId 8e600ca6-fc11-4259-84b7-336e7926bef6, uploadId 3a390e67-8315-466d-840a-1e146f914100 (raw commit 54f6f21). publicationId: YT 3b3fd372-6814-4967-a2fb-e508c1489452 (video id OYiPuCtbZdA), TT 65bfd3fc-a63c-4c6e-a5e7-eee9c2e82034, IG a3e2d40c-636a-4107-bf34-2dce9cd62332, Threads dbe54615-8716-4a64-b4e8-c10fc37af571, FB 7e02e38e-27c4-43e8-b2cb-a1d9458fd8ce. TT/IG/Threads/FB 'scheduled' 16:00 +03.
+- YouTube 11:50'de yüklendi, privacy_status 'private' (Windsor ile doğrulandı); 16:00'da public olması bekleniyor. vidIQ, YouTube için 'scheduledFor' alanını boş gösterir (bilinen durum; draft_update 16:00 +03 döndürdü). containsSyntheticMedia boş bırakıldı (B23 gibi).
