@@ -1495,3 +1495,56 @@ Trend avcısı, 07:24 TSİ. vidIQ kredisi kullanılmadı (trend araçları 5 kre
 - "Doomsday" röportajı, "Panem", "Jingle Bell Rock" ve diğer dans/ses kalıpları: film, ünlü ya da telifli ses (https://virlo.ai/trends, https://newengen.com/insights/tiktok-trends/).
 - Kar/soğuk hava: hikâye baharda. Maç heyecanı: bu hafta büyük derbi görünmüyor (https://www.turkgun.com/futbol/super-lig-maclari-16-hafta-18-21-aralik-2026/427457).
 - Tarih "POV / o çağda uyan" kalıbı: bulunan kaynaklarda bu haftaya ait yükseliş verisi yok. Tarih/strateji nişinin güncel Shorts sıralaması kredisiz kaynaktan çıkarılamadı.
+
+## SENARYO NOTU (B 23, 19.12.2026)
+Senaryo editörü, 07:52 TSİ. vidIQ kullanılmadı (0 kredi); kaynak Windsor. yt-retention ve yt-script yüklendi (hookscore.py İngilizce olduğu için kanca puanı elle). Plan olayı (İlk pazar kurulur → kavga) ve B22 oylaması DEĞİŞMEDİ.
+
+### Hata analizi
+| Bölüm | TikTok izl. / ort. sn | 1s | 2s | 3s | 5s | 10s | 2. cümle (sn) |
+|---|---|---|---|---|---|---|---|
+| B19 | 102 / 4,71 | %75 | %50 | %34 | %20 | %14 | "Pusuda baskını püskürttük, ama…" (2,9–5,5; ondan önce iki kısa kanca parçası) |
+| B20 | 93 / 4,14 | %73 | %45 | %31 | %17 | %9 | "Meğer casus demirciymiş, kapıyı o açtı!" (3,4–5,6) |
+| B21 | 95 / 4,30 | %75 | %53 | %39 | %21 | %9 | "Ambar kurtuldu, ama çadırlar kül oldu." (2,3–4,8) |
+| B22 | 101 / 3,48 | %74 | %47 | %27 | %17 | %8 | "Konuk ettiğimiz yabancı, bir boy beyiymiş." (2,7–5,1) |
+- **EN BÜYÜK HATA: kancadan sonraki cümle DÜNE dönüyor (özet/açıklama).** YouTube eğrisi: B20 4,1 sn'de 1,05 → 6,1 sn'de 0,76 → 8,4 sn'de 0,54; B19 4,2 sn'de 1,07 → 6,0 sn'de 0,69 → 8,4 sn'de 0,45. İki bölümde de düşüş bu cümle söylenirken başlıyor. B21 ve B22 YouTube eğrisi henüz yok.
+- **İkinci hata: tehlike kelimesi geç geliyor.** TikTok'ta ham olarak en sert düşüş 0–2. sn (her bölümde yaklaşık yarısı gidiyor). B22'de "dayandı!" 1,8–2,4 sn'de bitti; 2→3. sn kaybı 20 puan (B21 14, B20 14, B19 16). Kanca biterken dün konuk edilen yabancının oturan yüzüne geçildi: tehlike ekrandan kalktı.
+- Karşı örnek: B15'in 2. cümlesi 1,4 sn'lik yeni bilgiydi ("Sürümüzü çalan oymuş!"); TikTok ort. 7,0 sn, 3. sn %57 (eski kayıt).
+- Soru geç: B22'de soru 9,95, şıklar 12,4 sn'de; TikTok'ta 10. sn'de %8, 12. sn'de %7 kalıyor. B22 oyu bu okumada 0 (TikTok, Instagram, Facebook; YouTube'da yorum satırı dönmedi; Threads 0, ama görüntüleme de 0 göründüğü için gecikmeli olabilir).
+- Diğer: YouTube ort. izlenme yüzdesi B17 %40,7 → B18 %43,6 → B19 %47,0 → B20 %49,1 (hedef %50; yükseliyor). Windsor'un YouTube 'ort. süre (sn)' alanı bu yüzdeyle uyuşmuyor (B20: 19,0 sn ama %49,1 × 25,6 = 12,6 sn) → saniyeyi değil yüzdeyi kullan. Facebook B22 229 oynatma, ort. 3,05 sn, 1 tam izleme. Instagram B22 erişim 5: yorumlanamaz.
+- Güven: TikTok ~100 izlenme, YouTube etkin izlenme ~250; hepsi İPUCU. Cümle eşleştirmesi tahmindir, neden kanıtı değil.
+
+### Önceki değişiklik işe yaradı mı?
+- Önceki SENARYO NOTU yok (bu ilk). Sabah görevinin B22 değişikliği (kanca adlı kişi + tehlike; 3–7. sn'de ~1,5 sn'de bir yeni görsel): TikTok'ta İŞE YARAMADI gibi; 3s %39 → %27, 5s %21 → %17, ort. 4,30 → 3,48 sn. B22 yalnız ~14 saatlik. Çıkarım: kesme sıklığı tek başına yetmiyor, 2. cümlenin ne söylediği önemli olabilir.
+
+### B23'te UYGULANACAK değişiklikler (2)
+1. **2. cümlede geçmişe dönme YOK:** kancadan hemen sonra aynı tehlikenin devamı gelir. B22 oyunun sonucu 4. cümleye (~7. sn) olay olarak gömülür; 'şıkkı seçildi' denmez.
+2. **Tehlike kelimesi ≤1,3 sn'de, kanca ≤1,6 sn:** tehlike (bıçak) kanca bitene kadar ekranda kalır.
+
+### Kancalar (açıklık 3, tehlike 3, somutluk 2, ≤3 sn 2)
+1. **SEÇİLEN: "Börte, arkanda bıçak var!"** 9,5 (3/3/1,5/2)
+2. "Pazarda kavga çıktı, Börte!" 8 (3/2/1/2)
+3. "Tuğrul, gözleriyle Börte'yi uyardı!" 7,5 (2/2/1,5/2); TREND NOTU kancası. Tehlikeyi söylemiyor (02.12 'kriz açıklanır' kuralı), bu yüzden kanca değil 2. cümle yapıldı: trend aynen kullanılıyor.
+
+### Önerilen seslendirme (44 kelime; tahmin ~22 sn, kendi hece hızımızdan)
+Börte, arkanda bıçak var! Tuğrul konuşamadı, gözleriyle uyardı! İlk pazarda tezgâhlar devrildi, kavga çıktı! Yeni gelen boy, erzak için bıçak çekti. Peki bıçak çekene ne yapalım? A şıkkı. Obadan kovalım, ama boyu düşman olur. B şıkkı. Affedelim, ama kimse pazara gelmez. Cevabını yorumlara yaz.
+- Görevdeki ≈45–50 kelimenin alt sınırında bırakıldı: speed 0,9 üstü yasak ve süre hedefi ~20–22 sn. Taşarsa önce "Yeni gelen boy" → "Yeni boy" yap.
+- **Oy kontrolü:** metin A (yurda alalım) sonucuna göredir; şu an oy yok → kural gereği A. Sabah sayımında B çıkarsa yalnız 4. cümle değişir: "Kapıda kalan boy, erzak için bıçak çekti." ve A şıkkı: "Uzağa kovalım, ama boyu düşman olur."
+
+### Sahne, ekran yazısı, kesme (saniyeler tahmin; gerçek parca_zaman.json'a göre kaydır)
+| Sn | Cümle | Sahne | Ekran yazısı |
+|---|---|---|---|
+| 0–1,6 | Börte, arkanda bıçak var! | 0: Börte yakın plan yüz, omzunun arkasında parlayan bıçak (ilk karede ikisi de). 0,8: bıçağa hızlı yakınlaşma | ARKANDA BIÇAK! |
+| 1,65–4,2 | Tuğrul konuşamadı, gözleriyle uyardı! | 1,65: başı sarılı Tuğrul, yalnız gözleri; bakış yana kayar. 2,9: Börte döner, bileği yakalar | GÖZLERİ NE DİYOR? (2,9'da kalkar) |
+| 4,3–7 | İlk pazarda tezgâhlar devrildi, kavga çıktı! | 4,3: pazar geniş plan (kürk, tuz, demir). 5,3: tezgâh devrilir. 6,2: kalabalık itişir | İLK PAZAR / KAVGA! |
+| 7,1–9,5 | Yeni gelen boy, erzak için bıçak çekti. | 7,1: boş çuval, bıçaklı genç göçebe. 8,3: yere düşen bıçak, sapı altın | BEYİN AMACI: ERZAK (B22 merakının cevabı) |
+| 9,6–11,4 | Peki bıçak çekene ne yapalım? | 9,6: genç diz çökmüş, beyi arkasında. 10,6: Altay'ın yüzü | NE YAPALIM? + seri şeridi |
+| 11,5–18,6 | A / B | 11,5 ve 13,6: A ve bedeli; 15,2 ve 16,9: B ve bedeli | Obadan kovalım / Ama boyu düşman olur · Affedelim / Ama kimse pazara gelmez |
+| 18,7–20,3 | Cevabını yorumlara yaz. | iki şık yan yana | CEVABINI YORUMLARA YAZ |
+| 20,3–22,3 | (bitiş kartı) | altın saplı bıçak, döngü karesine bağlanır | BIÇAKTAKİ ALTIN NEREDEN? |
+- CUT taslağı: 0, .8, 1.65, 2.9, 4.3, 5.3, 6.2, 7.1, 8.3, 9.6, 10.6, 11.5, 13.6, 15.2, 16.9, 18.7, 20.3. İlk 11,5 sn'de ortalama ~1 sn'de bir kesme; 11,5'ten sonra ~1,6–2,1 sn.
+- Merak sorusu B24'e (Altın madeni) bağlanır: bıçağın altını dağdan gelmiş olabilir. Bıçaklı genç casus diye GÖSTERİLMEZ (casus B26). Kan ve yaralama gösterme. Mevsim bahar, kar yok.
+- Oylanacak (B24): A = obadan kovalım (boyu düşman olur); B = affedelim (kimse pazara gelmez).
+- Ölçüt: TikTok 3. sn ≥%35, 5. sn ≥%21; YouTube eğrisinde 6. sn >0,76 (B20). Tutmazsa bu değişiklik işe yaramadı say.
+
+### KULLANICI ONAYI GEREKİR (uygulanacak metinde YOK)
+- **B24'te tek seferlik 17–18 sn deneme:** 4. cümle çıkar, soru ~7. sn'de gelir (şimdi ~9,6). Gerekçe: TikTok'ta 7. sn'de %11–17, 10. sn'de %8–14 izleyici kalıyor. ~20–22 sn süre kuralını değiştirir. Karşı kanıt: çağrıyı 6 sn'ye alan B14'te TikTok yorumu yine 0 oldu; oy artışı beklenmez, asıl hedef tam izleme. Kullanıcı "onay" yazarsa 'KULLANICI KARARI (senaryo)' kaydı eklenir; o kayıt yoksa UYGULANMAZ.
