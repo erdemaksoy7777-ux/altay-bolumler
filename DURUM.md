@@ -1745,3 +1745,9 @@ Börte, madeni sardılar! Kovduğumuz gencin boyu, altını istiyor! Beyleri ba�
 - Yayın: video https://raw.githubusercontent.com/erdemaksoy7777-ux/altay-bolumler/9f08c951b4afedaab4e4e1d59e9f6424437451b9/bolum24/bolum24.mp4 ; postId e6d56175-23bd-42b9-ac53-7f6edc8abb93 ; publicationId YT 0fe8ac39-8d25-4e46-89df-4622935e0112 (video id kc3bWgiShRs, 18:00'e kadar private), TT e72a8111-56c8-499b-8352-54dc8a2eb593, Threads 6c10bdcb-06a2-4698-a2e8-81e9476e222d, FB 6dc7a0af-8112-4e17-a81d-6ce9f837dedb; TT/Threads/FB 'scheduled' 18:00 +03.
 - Okunamayan: Instagram beğeni (son bilinen), Threads takipçi (0 varsayıldı). YouTube containsSyntheticMedia boş.
 - vidIQ ücretsiz plan: bugün YouTube yüklemesinden 1 hak kaldı.
+
+## Baştan izle (20.12.2026, 11:00'e zamanlandı)
+- Facebook → B2: postId 7c3f6a8f-6e51-4895-a8d7-684d58c59ca5, publicationId 55938da3-a210-43a3-ab8f-6039ad2cb838.
+- Threads → B2: aynı postId, publicationId 4071cf2e-3f10-4e4c-9202-a61f68d8b08a.
+- Instagram → B17: postId 5943a50c-20d9-4bfc-acd1-433a4e1891d0, publicationId 321fe4fd-9dea-4d5d-87f8-f658273c3f7e.
+- 19.12 paylaşımları (Facebook + Threads B1, Instagram B16) vidIQ'da 'completed'. Sıradaki (21.12): Facebook + Threads B3, Instagram B18 (düzeltilmiş ses).
