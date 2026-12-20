@@ -16,9 +16,9 @@ for ep,parts in SEG:
     for x,y in parts:
         a,b=max(0,z[x][0]-P),z[y][1]+T
         d=round((b-a)*30)/30; b=a+d
-        vs=max([a]+[c for c in cut if a<c<a+.3]);
+        vs=max([a]+[c for c in cut if a<c<a+.3])
         if (ep,x)==(21,'s'): vs=5.34  # onceki cumlenin altyazisi ('oldu.') gorunmesin
-         ve=min([b]+[c for c in cut if b-T-.1<c<b])
+        ve=min([b]+[c for c in cut if b-T-.1<c<b])
         fl.append(f"[sv{n}]trim={vs-.005 if vs else 0:.3f}:{ve-.005:.3f},setpts=PTS-STARTPTS,fps=30,tpad=start_mode=clone:start_duration={vs-a:.3f}:stop_mode=clone:stop_duration=1,trim=end_frame={round(d*30)},setpts=PTS-STARTPTS,setsar=1[v{n}];"
                   f"[sa{n}]atrim={a:.3f}:{b:.3f},asetpts=PTS-STARTPTS,aresample=48000,afade=t=in:d=0.03,afade=t=out:st={d-0.12:.3f}:d=0.12[a{n}]")
         log.append({'gun':ep,'parca':x+'-'+y,'bas':round(t0,3),'son':round(t0+d,3),'kaynak':[round(a,3),round(b,3)],'goruntu':[vs,ve]}); t0+=d; n+=1
