@@ -1,3 +1,5 @@
+- EN ÖNCELİKLİ (KULLANICI KARARI 20.12, Instagram hacklendi): Instagram hesabı yeniden hacklendi; Windsor bağlantısı 'password_changed' ile koptu. Kullanıcı yeniden bildirene kadar Instagram'a HİÇBİR ŞEY yayınlanmaz, yorum/yanıt yazılmaz, bağlantı yeniden kurulmaz (Windsor Instagram, vidIQ Instagram, 'baştan izle' Instagram B18+ ve Instagram akşam yayını dahil). Hesap kurtarılınca kullanıcı onaylar; kaçırılan günler tek özetle kapatılır (18.12'deki gibi). Diğer platformlar normal sürer. Son Instagram yayını: B24, medya id 18142175674726697.
+
 # Altay – proje durumu (her gün güncellenir)
 
 - EN ÖNCELİKLİ (KULLANICI KARARI 18.12, açık onay: 'yayınlansın ve videolarda hata istemiyorum'): Günlük 'paylaş' onayı KALDIRILDI. Bölüm (18:00), ara içerik (13:00-16:30) ve haftalık özet (pazar 13:00), görev metinlerindeki KALİTE KAPISI'nı (teknik ölçüm, döküm, ≥12 kare kontrolü, imla, bağımsız ikinci göz ajanı, metin doğrulaması) geçerse otomatik zamanlanır; geçmezse yayınlanmaz. Kullanıcı ilgili oturuma 'durdur' yazarak iptal edebilir. Sabit yorum metinleri isteğe bağlı bilgi olarak verilir (kullanıcı yetişebildiğince yazar); kalp listesi kaldırıldı.
