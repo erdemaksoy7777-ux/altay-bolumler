@@ -1751,3 +1751,14 @@ Börte, madeni sardılar! Kovduğumuz gencin boyu, altını istiyor! Beyleri ba�
 - Threads → B2: aynı postId, publicationId 4071cf2e-3f10-4e4c-9202-a61f68d8b08a.
 - Instagram → B17: postId 5943a50c-20d9-4bfc-acd1-433a4e1891d0, publicationId 321fe4fd-9dea-4d5d-87f8-f658273c3f7e.
 - 19.12 paylaşımları (Facebook + Threads B1, Instagram B16) vidIQ'da 'completed'. Sıradaki (21.12): Facebook + Threads B3, Instagram B18 (düzeltilmiş ses).
+
+## Haftalık özet (20.12.2026) – GÜN 17–23, 13:00'e zamanlandı
+- Dosyalar: ozet_hafta_2026-12-20/ (ozet_hafta.mp4 52,1 sn; ozet.py, kart.py, b19_yazi.py, cikis_ses.py; metinler). Yeniden üretim sırası: kart.py → b19_yazi.py → cikis_ses.py → ozet.py. Sonraki hafta ozet.py kopyalanıp SEG değiştirilir.
+- Parçalar: her bölümden kanca (h1+h2; B21'de yalnız h1) + sorudan önceki doruk (B17 r, B18 m, B19 m, B20 n, B21 s+r, B22 r, B23 r).
+- Yöntem iyileştirmesi: sahne kesmesi parça kuyruğuna denk gelirse son kare dondurulur (sonraki sahne yanıp sönmez); kart yakınlaştırması merkezden. B19'un ekran yazıları özette söylenen cümleye uyarlandı ('AMBAR YARI BOŞ!', 'KIŞ KAPIDA!'); bolum19.mp4 değişmedi.
+- KALİTE KAPISI GEÇTİ: K1 1080x1920, 30 fps, 52,10 sn, video=ses, -13,9 LUFS, TP -3,8, siyah kare 0, dökümde bütün cümleler tam. K2 32+ kare bakıldı, gün sayaçları 17→23. K3 imla ve gün aralığı tutarlı. K4 bağımsız inceleyici 1. tur KALDI (çıkış kartında 'MADENİ SARDILAR!' sağdan taşıyordu) → düzeltildi → 2. tur GEÇTİ. K5 beş metin dosyalarla aynı, kopya yok. Kulakla dinlenmedi.
+- İnceleyici notu: B17'de 'BEYİN ATLILARI', B23'te 'BEY'İN AMACI' yazımı farklı (kaynak bölümlerden); ileride tek yazım seçilmeli.
+- Başlık: 7 Günde Salgın, Baskın ve Bıçak! | Altay GÜN 17–23 #Shorts (title.py 98/100).
+- Video: https://raw.githubusercontent.com/erdemaksoy7777-ux/altay-bolumler/1325d05dbe20576ac841ae51356459839b0fbe6c/ozet_hafta_2026-12-20/ozet_hafta.mp4 ; uploadId 03d067cb-97a8-42f3-9e11-1904821400e0.
+- vidIQ postId 67906f89-bad7-48cf-ba88-f4f2dd11fc6b. publicationId: YT c063ad33-97df-4f9c-90e1-b7d1631ecc95 (video id PXuaAP0McZ8, yüklendi; 13:00'te public olması bekleniyor, gizlilik durumu ayrıca okunmadı), TT 7a6c8210-a5e0-44a8-802f-5895100d44fe, IG 489a2f67-ed58-4c6f-a26b-d93108132227, Threads fc8f8e0d-be0a-4685-b8d3-8c2897022107, FB f9e1fc0f-e536-4ca4-bc24-70c490f11eaa; TT/IG/Threads/FB 'scheduled' 13:00 +03. containsSyntheticMedia boş bırakıldı.
+- Bugünün 3 YouTube yükleme hakkı doldu. vidIQ kredisi kullanılmadı.
