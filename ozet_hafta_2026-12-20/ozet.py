@@ -5,7 +5,7 @@ O='ozet_hafta_2026-12-20/'; T=.25; P=.05
 SEG=[(17,[('h1','h2'),('r','r')]),(18,[('h1','h2'),('m','m')]),(19,[('h1','h2'),('m','m')]),(20,[('h1','h2'),('n','n')]),
      (21,[('h1','h1'),('s','r')]),(22,[('h1','h2'),('r','r')]),(23,[('h1','h2'),('r','r')])]
 ins=['-i',O+'giris.png','-ss','20.6','-t','2.2','-i','bolum22/ses_mix.wav']; fl=[]
-fl.append("[0:v]scale=1080:1920,zoompan=z='1+0.0015*on':d=66:s=1080x1920:fps=30,setsar=1[v0];[1:a]aresample=48000,afade=t=in:d=0.05,afade=t=out:st=2.0:d=0.2,apad=whole_dur=2.2,atrim=0:2.2[a0]")
+fl.append("[0:v]scale=1080:1920,zoompan=z='1+0.0008*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=66:s=1080x1920:fps=30,setsar=1[v0];[1:a]aresample=48000,afade=t=in:d=0.05,afade=t=out:st=2.0:d=0.2,apad=whole_dur=2.2,atrim=0:2.2[a0]")
 idx,n,t0,log=2,1,2.2,[]
 for ep,parts in SEG:
     z=json.load(open(f'bolum{ep}/parca_zaman.json'))
@@ -24,7 +24,7 @@ for ep,parts in SEG:
         log.append({'gun':ep,'parca':x+'-'+y,'bas':round(t0,3),'son':round(t0+d,3),'kaynak':[round(a,3),round(b,3)],'goruntu':[vs,ve]}); t0+=d; n+=1
     idx=vi+1
 ins+=['-i',O+'cikis.png','-i',O+'cikis_ses.wav']
-fl.append(f"[{idx}:v]scale=1080:1920,zoompan=z='1+0.0015*on':d=96:s=1080x1920:fps=30,setsar=1[v{n}];[{idx+1}:a]aresample=48000,aformat=channel_layouts=stereo,apad=whole_dur=3.2,atrim=0:3.2[a{n}]")
+fl.append(f"[{idx}:v]scale=1080:1920,zoompan=z='1+0.0008*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=96:s=1080x1920:fps=30,setsar=1[v{n}];[{idx+1}:a]aresample=48000,aformat=channel_layouts=stereo,apad=whole_dur=3.2,atrim=0:3.2[a{n}]")
 log.append({'gun':'cikis','bas':round(t0,3),'son':round(t0+3.2,3)}); n+=1
 fl.append(''.join(f'[v{i}][a{i}]' for i in range(n))+f'concat=n={n}:v=1:a=1[v][a];[a]loudnorm=I=-14:TP=-1.5:LRA=9[an]')
 json.dump(log,open(O+'zaman.json','w'),indent=0)
