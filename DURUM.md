@@ -20,7 +20,7 @@ Görev başına büyüme katkısı:
 - EN ÖNCELİKLİ (KULLANICI KARARI 18.12, 'hepsini yap'): Günlük taslağa YouTube + TikTok'un yanında THREADS ve FACEBOOK SAYFASI hedefleri de eklenir; ayrıntı dosya sonundaki 'KULLANICI KARARI (18.12) – Threads ve Facebook günlük akışta' bölümünde.
 - EN ÖNCELİKLİ (kullanıcı 11.12 isteği): 'YENİ VİDEO YAPISI (11.12)' bölümünü (dosya sonu) uygula; görev metni ve eski B14+ kurallarıyla çelişirse bu geçerlidir.
 - ÖNCELİKLİ (kullanıcı 09.12 isteği): Bölüm 14 ve sonrası için 'B14+ ZORUNLU DEĞİŞİKLİKLER' bölümünü (dosya sonu) uygula; bölüm hazırlamadan önce oku.
-- Son hazırlanan bölüm: 23 (19.12, 18:00'e zamanlandı; kapı geçti). Önceki: 22 (18.12). Son yayınlanan: 21 (17.12; YouTube WckBWIcADWw, TikTok 7720290805348486420; Instagram yok). Eski: 20 (16.12). Eski kayıt: 18 (14.12). Son yayınlanan: 18 (14.12; YouTube 0jBZMMTxvBA, TikTok 7719176366813465857; Instagram hesap hacklendi, yayın yok. Önceki 17: YouTube QhBFbrTBcH8, TikTok 7718804906588638482; Instagram YAYINLANAMADI, 16 da yayınlanmadı).
+- Son hazırlanan bölüm: 24 (20.12, 18:00'e zamanlandı; kapı geçti). Önceki: 23 (19.12). Önceki: 22 (18.12). Son yayınlanan: 21 (17.12; YouTube WckBWIcADWw, TikTok 7720290805348486420; Instagram yok). Eski: 20 (16.12). Eski kayıt: 18 (14.12). Son yayınlanan: 18 (14.12; YouTube 0jBZMMTxvBA, TikTok 7719176366813465857; Instagram hesap hacklendi, yayın yok. Önceki 17: YouTube QhBFbrTBcH8, TikTok 7718804906588638482; Instagram YAYINLANAMADI, 16 da yayınlanmadı).
 - Önceki kayıt: Bölüm 16 (12.12; YouTube qJvPFCGxLWQ, TikTok 7718434102705163528).
 - Önceki hazırlanan: 12 (08.12.2026; yayınlandı).
 - Daha eski kayıt: 10 (06.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor). Önceki: 9 (05.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor; ilk kez kullanıcının sesi). Son yayınlanan: 8 (04.12). Önceki: 7 (03.12). Önceki: Bölüm 5 (01.12), Bölüm 4 (30.11, yayınlandı). Önceki: Bölüm 3 (29.11). Önceki: Bölüm 2 (28.11). Bölüm 1: Instagram medya id 17998742472100586, YouTube video id 8PVLImXc_W0 (kullanıcı elle yükledi)
@@ -1729,3 +1729,19 @@ Börte, madeni sardılar! Kovduğumuz gencin boyu, altını istiyor! Beyleri ba�
 
 ### KULLANICI ONAYI GEREKİR (uygulanacak metinde YOK)
 - **B25'te tek seferlik 17–18 sn deneme** (dünkü B24 önerisi onaylanmadı; tarih B25'e kaydı): 4. cümle çıkar, soru ~7. sn'de gelir (B24 taslağında ~9,5). Gerekçe: TikTok'ta 10. sn'de son dört bölümde yalnız %4–10 izleyici kalıyor. ~20–22 sn süre kuralını değiştirir. Karşı kanıt: YouTube'da 22 sn'lik B21 %60,9 izlendi; kısaltmanın orada gereği görünmüyor. 'KULLANICI KARARI (senaryo)' kaydı yoksa UYGULANMAZ.
+
+
+## Bölüm 24 (20.12.2026) – hazırlık ve yayın
+- Oy (B23): A 2 – B 0 (TikTok 1 'a', Instagram 1 'A' akbab.us; YouTube/Threads/Facebook yorum yok) → A (obadan kovduk). Windsor önbellekli; 20:48 sonrası değil, bugün 09:45 okundu.
+- Sayaçlar: NÜFUS 44 = YT 14 + TT 11 + IG 18 + Threads 0 + FB 1. HAZİNE 276 = YT 85 + TT 126 + IG 65 (IG son bilinen, yeniden okunamadı).
+- Analiz (20.12): SENARYO NOTU esas: (1) tek ip (tehlike sorudan önce çözülmüyor), (2) tek mekân iç içe uzaklaşma (altın avuçtan geri çekilir). B25'te 17-18 sn deneme UYGULANMADI (kullanıcı kararı yok). TREND 1 görsel olarak uygulandı; trend sesi/çerçeve yok.
+- Kancalar: 'Börte, madeni sardılar!' 9,5 (seçildi); 'Börte, altını gördüler!' 8,5; 'Altın bulduk, herkes peşinde!' 8.
+- Metin (39 kelime): Börte, madeni sardılar! Kovduğumuz gencin boyu, altını istiyor! Beyleri bağırdı: bu dağ bizim! Madenciler kazmayı bıraktı! Peki madeni kim işletsin? A şıkkı. Biz işletelim, ama o boy saldırır. B şıkkı. Ortak olalım, ama altın yarıya iner. Cevabını yorumlara yaz.
+- CUT: [0,.8,1.9,3.1,4.7,5.8,7.1,8.2,9.1,9.9,10.6,12.6,14.65,16.8,18.49,20.2]; kart 10.6, A 10.92, B 14.65, çağrı 18.54, bitiş 20.2, süre 22.2.
+- Ses: Cartesia klon, speed 0.9 (yalnız 'Madenciler kazmayı bıraktı' parçası ASR belirsizliği yüzünden 0.85 ile yeniden sentezlendi), hızlandırma yok. kelime_kontrol 39/39 'eksik: YOK'. 'altını' ek ünsüz: tam dosya dökümünde bir ASR 'altın' dedi, h2 parçası iki ASR'de 'altını' çıktı. Kulakla dinlenmedi.
+- K1: 1080x1920, 30 fps, 22,20 sn, video=ses, -14,1 LUFS, TP -1,5, blackdetect 0, sessizlik >0,6 sn yok. K3: 26+ kare incelendi (HUD, şıklar, bitiş kartı doğru). K4: yazım/numara tutarlı. K5: bağımsız ajan 1. turda 'BIÇAKTAKİ ALTIN' başlığını söylenenle uyumsuz buldu → 'BU DAĞ BİZİM! / ALTIN BU DAĞDAN!' yapıldı; 2. tur GEÇTİ. K6: dört hedef dolu, listede çift yok.
+- Başlık: Börte, Madeni Sardılar! | Altay GÜN 24/60 #Shorts. Küçük resim: BU ALTIN KİMİN? (API ile yüklenemez, elle).
+- Cevaplanan merak: ALTIN NEREDEN? → BU DAĞDAN. Yeni açık merak: MADENCİLER NE PLANLIYOR? (casus gösterilmedi). Sonraki oy: A biz işletelim / B ortak olalım.
+- Yayın: video https://raw.githubusercontent.com/erdemaksoy7777-ux/altay-bolumler/9f08c951b4afedaab4e4e1d59e9f6424437451b9/bolum24/bolum24.mp4 ; postId e6d56175-23bd-42b9-ac53-7f6edc8abb93 ; publicationId YT 0fe8ac39-8d25-4e46-89df-4622935e0112 (video id kc3bWgiShRs, 18:00'e kadar private), TT e72a8111-56c8-499b-8352-54dc8a2eb593, Threads 6c10bdcb-06a2-4698-a2e8-81e9476e222d, FB 6dc7a0af-8112-4e17-a81d-6ce9f837dedb; TT/Threads/FB 'scheduled' 18:00 +03.
+- Okunamayan: Instagram beğeni (son bilinen), Threads takipçi (0 varsayıldı). YouTube containsSyntheticMedia boş.
+- vidIQ ücretsiz plan: bugün YouTube yüklemesinden 1 hak kaldı.
