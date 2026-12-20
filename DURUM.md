@@ -1771,3 +1771,6 @@ Börte, madeni sardılar! Kovduğumuz gencin boyu, altını istiyor! Beyleri ba�
 
 ## Instagram B24 (20.12.2026 ~18:00)
 - bölüm 24 Instagram'da yayınlandı, medya id 18142175674726697 (ilk yorum id 18125703014091425, A/B oy çağrısı). Tekrar yayınlama.
+
+## Oy durumu (20.12 20:38 TSİ, IG/TT yorum görevi)
+- B24 (son yayınlanan; A = biz işletelim (o boy saldırır), B = ortak olalım (altın yarıya iner)): TikTok A 0 – B 0, Instagram A 0 – B 0. Toplam A 0 – B 0. B23 (kapalı; A = obadan kovalım, B = affedelim): TikTok A 1 – B 0, Instagram A 1 – B 0, toplam A 1 – B 0; kayıtlı sonuç (A) değişmedi. Yeni yorum yok, yanıt gönderilmedi.
