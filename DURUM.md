@@ -1765,3 +1765,6 @@ Börte, madeni sardılar! Kovduğumuz gencin boyu, altını istiyor! Beyleri ba�
 
 ## Oy durumu (20.12 12:35 TSİ, IG/TT yorum görevi)
 - B23 (son yayınlanan; A = obadan kovalım, B = affedelim): TikTok A 1 – B 0, Instagram A 1 – B 0. Toplam A 1 – B 0 (yeni yorum yok). B22 (kapalı; A = yurda alalım, B = kapıda tutalım): TikTok A 0 – B 0, Instagram A 0 – B 0; kayıtlı sonuç (A) değişmedi.
+
+## Oy durumu Threads/Facebook (20.12 12:48 TSİ, Threads/FB yorum görevi)
+- B23 (son yayınlanan; A = obadan kovalım, B = affedelim): Threads A 0 – B 0, Facebook A 0 – B 0. B22 (kapalı; A = yurda alalım, B = kapıda tutalım): iki platformda da A 0 – B 0. İki platform da okundu (önbellek işareti yok); ara içerik ve 'Baştan izle' B1, B2 dahil yorum yok. B24 18:00'e zamanlı. Yanıt gönderilmedi.
