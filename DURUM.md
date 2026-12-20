@@ -1671,3 +1671,61 @@ Trend avcısı, 07:24 TSİ. vidIQ kredisi kullanılmadı (trend/outlier araçlar
 - "Doomsday" röportajı, "Panem", "Avril Lavigne", "Boom Clap", "Jingle Bell Brazil" ve benzerleri: film, ünlü ya da telifli ses/dans (https://virlo.ai/trends, https://maketrendai.com/tiktok-trends/2026-12-16).
 - "2026'da geride bıraktıklarım" listesi: güncel yıl ve geriye bakış gerektiriyor (https://newengen.com/insights/instagram-trends/).
 - Tarih/strateji nişi: bu haftaya ait yükseliş verisi kredisiz kaynakta yok. AI Shorts haftalık verisinde (17.12) ilk 10'da komedi ağırlıklı, tarih konusu görünmüyor (https://vuela.ai/data-studies/viral-ai-shorts).
+
+## SENARYO NOTU (B 24, 20.12.2026)
+Senaryo editörü, 07:52 TSİ. vidIQ kullanılmadı (0 kredi); kaynak Windsor + depodaki B15/B23 videolarının kareleri. yt-retention ve yt-script yüklendi (hookscore.py İngilizce; kanca puanı elle). Plan olayı (Altın madeni: madeni kim işletsin) ve B23 oylaması DEĞİŞMEDİ.
+
+### Hata analizi
+| Bölüm | TikTok izl. / ort. sn | 1s | 2s | 3s | 4s | 5s | 6s | 10s |
+|---|---|---|---|---|---|---|---|---|
+| B15 (en iyi) | 89 / 7,00 | %82 | %63 | %56 | %38 | %31 | %28 | %21 |
+| B20 | 93 / 4,14 | %73 | %45 | %31 | %20 | %17 | %16 | %9 |
+| B21 | 97 / 4,40 | %75 | %53 | %39 | %29 | %21 | %17 | %10 |
+| B22 | 104 / 3,65 | %74 | %48 | %28 | %19 | %18 | %16 | %9 |
+| B23 | 104 / 3,87 | %72 | %51 | %36 | %23 | %17 | %10 | %4 |
+- **EN BÜYÜK HATA: kancadaki tehlike 4. sn'de çözülüyor, sonra sakin ve yeni bir konu açılıyor.** B23'te 3,0–4,4 sn'de Börte dönüp bileği yakaladı ("BÖRTE DÖNDÜ!"), 4,4–5,5 sn'de güneşli geniş "İLK PAZAR" planı geldi ("İlk pazarda tezgâhlar devrildi…", 4,7–7,6). 5→6. sn'de kalan izleyicinin ~%41'i gitti (%17→%10; aynı saniyede B15 ~%10, B20 ~%6, B21 ~%19, B22 ~%11). 10. sn %4, tablodaki en düşük.
+- Kalıp adı: **konu zıplaması.** B23'te 4 cümle = 4 ayrı özne (bıçak → Tuğrul → pazar → yeni boy). B15'te ilk dört cümle tek suçun peşindeydi (kardeş → sürüyü çalan → sürü kime → komşu beye).
+- Ham puanla en sert kayıp yine 0–2. sn (her bölümde yaklaşık yarısı).
+- YouTube eğrisi: B15, B20 ve B21'de ~4 sn'ye kadar düz, sonra düşüyor (en sert pencere B21 4,0–5,1 sn; B20 4,6–5,9; B15 4,3–5,5). **DÜZELTME:** dünkü not bu düşüşü "düne dönen 2. cümle"ye bağlamıştı. Geriye dönmeyen B15 de aynı yerde düşüyor; YouTube eğrisi o iddiayı desteklemiyor. Ortak neden ya da ölçüm biçimi olabilir, bilinmiyor.
+- Olumlu: YouTube ort. izlenme B20 %49,3 → B21 %60,9 (hedef %50; 183 etkin izlenme). B22 ve B23 eğrisi/yüzdesi henüz yok.
+- Instagram (erişim ilk kez >1.000): B23 erişim 1.177, ort. 6,27 sn, atlama %38,4; Baştan izle B16 erişim 1.294, ort. 8,15 sn, atlama %34,3. Facebook B23 246 oynatma, ort. 3,09 sn. Threads B23 1 görüntülenme.
+- **UYARI (senaryo dışı): YouTube B23 (WrAovjQCxqU) ~14 saatte 3 izlenme, Börte kartı (OYiPuCtbZdA) 9;** B22 801. İkisi de 'public'. Neden bilinmiyor; B4 (37), B5 (19), B13 (149) de düşük kalmıştı. Kullanıcı YouTube Studio'da kısıtlama/görünürlük uyarısına bakmalı. Silme ya da yeniden yükleme YAPILMASIN.
+- Güven: TikTok ~100 izlenme (B23'te 5→6. sn farkı yaklaşık 7 kişi). Hepsi İPUCU; sahne eşleştirmesi tahmindir.
+
+### Önceki değişiklik (B23) işe yaradı mı?
+- **Yarım.** Erken tehlike kancası: 3. sn %28 → %36, ölçüt (≥%35) TUTTU. 2. cümlede geriye dönmeme: 5. sn %17, ölçüt (≥%21) TUTMADI; 10. sn %9 → %4. YouTube ölçütü (6. sn >0,76) ölçülemedi. Kanca kalıbı korunur, devamı değişir.
+
+### B24'te UYGULANACAK değişiklikler (2)
+1. **Tek ip:** kancadan soruya kadar her cümle aynı tehlikeyi (madeni saran boy) büyütür. Yeni konu yok, tehlike sorudan önce ÇÖZÜLMEZ.
+2. **Tek mekân, iç içe uzaklaşma (TREND NOTU, Trend 1):** 0–4,4 sn aynı dağda kalınır; her kesmede geri çekildikçe saran atlı çoğalır. Sakin geniş plan YOK. Çerçeve, telefon, trend şarkısı yok.
+- Süre değişiklik değil, kurala dönüş: B23 24,1 sn çıktı (kural ~20–22).
+
+### Kancalar (açıklık 3, tehlike 3, somutluk 2, ≤3 sn 2)
+1. **SEÇİLEN: "Börte, madeni sardılar!"** 9,5 (2,5/3/2/2)
+2. "Börte, altını gördüler!" 8,5 (2,5/2/2/2)
+3. "Altın bulduk, herkes peşinde!" 8 (3/1,5/1,5/2); TREND NOTU cümlesi. Tehlike zayıf, adlı kişi yok; trendin kurgusu kullanılıyor, cümlesi değil.
+
+### Önerilen seslendirme (39 kelime; tahmin ~22 sn, B23'ün hece hızından)
+Börte, madeni sardılar! Kovduğumuz gencin boyu, altını istiyor! Beyleri bağırdı: bu dağ bizim! Madenciler kazmayı bıraktı! Peki madeni kim işletsin? A şıkkı. Biz işletelim, ama o boy saldırır. B şıkkı. Ortak olalım, ama altın yarıya iner. Cevabını yorumlara yaz.
+- 45–50 kelimenin altında: B23'ün 44 kelimesi 24,1 sn tuttu, hızlandırma yasak. Kelime EKLENMESİN.
+- "Beyleri bağırdı:" ile "bu dağ bizim!" ayrı parça (iki nokta durağı ~0,35 sn).
+- **Oy kontrolü:** 07:52 okuması A 2 – B 0 (TikTok 1, Instagram 1; Facebook 0; Threads yanıt 0; YouTube yorum sayısı 0) → A = obadan kovalım. Sabah yeniden say. B kazanırsa yalnız 2. cümle değişir: "Affettiğimiz gencin boyu, altını istiyor!" Açıklamada "2 oyla kovduk" denebilir (sayı güncel okunsun).
+
+### Sahne, ekran yazısı, kesme (saniyeler tahmin; gerçek parca_zaman.json'a göre kaydır)
+| Sn | Cümle | Sahne | Ekran yazısı |
+|---|---|---|---|
+| 0–1,5 | Börte, madeni sardılar! | 0: önde avuçta parlayan altın, hemen arkasında Börte'nin yüzü (ikisi ilk karede). 0,7: geri sıçrama: arkasında maden ağzı, sırtta atlı siluetleri | MADENİ SARDILAR! |
+| 1,8–4,4 | Kovduğumuz gencin boyu, altını istiyor! | 1,8: daha geri: sırtların hepsi atlı. 3,1: önde kovulan genç, arkasında boyu | KOVDUĞUMUZ BOY! |
+| 4,7–6,9 | Beyleri bağırdı: bu dağ bizim! | 4,7: bey yakın plan, bağırıyor. 5,8: elinde altın saplı bıçak, dağı gösterir | BIÇAKTAKİ ALTIN BU DAĞDAN! (B23 merakının cevabı) |
+| 7,3–9,1 | Madenciler kazmayı bıraktı! | 7,3: kazmalar yere düşer. 8,2: madenciler omuz omuza, sessiz | KAZMALAR SUSTU! |
+| 9,5–11,1 | Peki madeni kim işletsin? | 9,5: Altay ve bey karşı karşıya, altın aralarında. 10,4: Altay'ın yüzü | MADENİ KİM İŞLETSİN? + seri şeridi |
+| 11,5–18,5 | A / B | 11,5 ve 13,3: A ve bedeli; 15,0 ve 16,9: B ve bedeli | Biz işletelim / Ama o boy saldırır · Ortak olalım / Ama altın yarıya iner |
+| 18,8–20,4 | Cevabını yorumlara yaz. | iki şık yan yana | CEVABINI YORUMLARA YAZ |
+| 20,4–22,1 | (bitiş kartı) | fısıldaşan madenciler → avuçtaki altın, ilk kareye bağlanır | MADENCİLER NE PLANLIYOR? |
+- CUT taslağı: 0, .7, 1.8, 3.1, 4.7, 5.8, 7.3, 8.2, 9.5, 10.4, 11.5, 13.3, 15.0, 16.9, 18.8, 20.4. Soruya kadar ~1–1,5 sn'de bir; sonra ~1,6–2 sn.
+- Oylanacak (B25): A = biz işletelim (o boy saldırır); B = ortak olalım (altın yarıya iner).
+- Mevsim bahar. Göçük/maden kazası, altın fiyatı, kan yok. Kimse casus diye öne çıkarılmaz (B26).
+- Ölçüt: TikTok 3. sn ≥%35, 6. sn ≥%16, 10. sn ≥%9. 6. sn tutmazsa "tek ip" işe yaramadı say.
+
+### KULLANICI ONAYI GEREKİR (uygulanacak metinde YOK)
+- **B25'te tek seferlik 17–18 sn deneme** (dünkü B24 önerisi onaylanmadı; tarih B25'e kaydı): 4. cümle çıkar, soru ~7. sn'de gelir (B24 taslağında ~9,5). Gerekçe: TikTok'ta 10. sn'de son dört bölümde yalnız %4–10 izleyici kalıyor. ~20–22 sn süre kuralını değiştirir. Karşı kanıt: YouTube'da 22 sn'lik B21 %60,9 izlendi; kısaltmanın orada gereği görünmüyor. 'KULLANICI KARARI (senaryo)' kaydı yoksa UYGULANMAZ.
