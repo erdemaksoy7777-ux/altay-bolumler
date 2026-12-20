@@ -16,7 +16,7 @@ assert len(cut)==len(fn)
 Wh,Y,R='#ffffff','#ffd23f','#ff6a4a'
 tx=[[0,2.4,'MADENİ SARDILAR!',100,Wh],
  [2.4,4.7,'KOVDUĞUMUZ BOY!',100,Y],
- [4.7,7.1,'BIÇAKTAKİ ALTIN',92,Wh,'BU DAĞDAN!',5.6,130,Y,10],
+ [4.7,7.1,'BU DAĞ BİZİM!',112,Wh,'ALTIN BU DAĞDAN!',5.7,88,Y,12],
  [7.1,9.1,'KAZMALAR SUSTU!',100,R],
  [9.1,CARD,'MADENİ KİM',110,Wh,'İŞLETSİN?',9.4,120,Y,10],
  [CALL,END,'CEVABINI',120,Wh,'YORUMLARA YAZ',CALL,96,Y]]
