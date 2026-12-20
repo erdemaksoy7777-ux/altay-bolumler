@@ -1791,3 +1791,6 @@ Börte, madeni sardılar! Kovduğumuz gencin boyu, altını istiyor! Beyleri ba�
 - UYARI 2: Instagram okunamadı; Windsor bağlantısı 'password_changed' ile pasif. Hesap yeniden hacklendi (dosya başındaki 20.12 KULLANICI KARARI): yayın, yanıt ve yeniden bağlama yok, kullanıcı haber verene kadar Instagram 'okunamadı' yazılır. vidIQ Instagram bağlantısı hâlâ 'aktif, canPublish' görünüyor; 21.12 için vidIQ listesinde zamanlanmış Instagram gönderisi yok.
 - UYARI 3: TikTok takipçi 11 → 10.
 - Yayın: B24 YouTube, TikTok, Threads ve Facebook'ta görüldü; Instagram'da yayın kaydı ve 20:38 yorum okuması var, bu çalıştırmada doğrulanamadı.
+
+## Oy durumu (20.12 23:35 TSİ, IG/TT yorum görevi)
+- B24 (son yayınlanan; A = biz işletelim, B = ortak olalım): TikTok A 0 – B 0, Instagram A 0 – B 0 (yalnız okundu). Toplam A 0 – B 0. B23 (kapalı; A = obadan kovalım, B = affedelim): TikTok A 1 – B 0, Instagram A 1 – B 0, toplam A 1 – B 0; kayıtlı sonuç (A) değişmedi. Yeni yorum yok, yanıt gönderilmedi (Instagram'a kullanıcı kararı gereği yazılmaz).
