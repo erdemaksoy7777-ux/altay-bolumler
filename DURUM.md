@@ -1762,3 +1762,6 @@ Börte, madeni sardılar! Kovduğumuz gencin boyu, altını istiyor! Beyleri ba�
 - Video: https://raw.githubusercontent.com/erdemaksoy7777-ux/altay-bolumler/1325d05dbe20576ac841ae51356459839b0fbe6c/ozet_hafta_2026-12-20/ozet_hafta.mp4 ; uploadId 03d067cb-97a8-42f3-9e11-1904821400e0.
 - vidIQ postId 67906f89-bad7-48cf-ba88-f4f2dd11fc6b. publicationId: YT c063ad33-97df-4f9c-90e1-b7d1631ecc95 (video id PXuaAP0McZ8, yüklendi; 13:00'te public olması bekleniyor, gizlilik durumu ayrıca okunmadı), TT 7a6c8210-a5e0-44a8-802f-5895100d44fe, IG 489a2f67-ed58-4c6f-a26b-d93108132227, Threads fc8f8e0d-be0a-4685-b8d3-8c2897022107, FB f9e1fc0f-e536-4ca4-bc24-70c490f11eaa; TT/IG/Threads/FB 'scheduled' 13:00 +03. containsSyntheticMedia boş bırakıldı.
 - Bugünün 3 YouTube yükleme hakkı doldu. vidIQ kredisi kullanılmadı.
+
+## Oy durumu (20.12 12:35 TSİ, IG/TT yorum görevi)
+- B23 (son yayınlanan; A = obadan kovalım, B = affedelim): TikTok A 1 – B 0, Instagram A 1 – B 0. Toplam A 1 – B 0 (yeni yorum yok). B22 (kapalı; A = yurda alalım, B = kapıda tutalım): TikTok A 0 – B 0, Instagram A 0 – B 0; kayıtlı sonuç (A) değişmedi.
