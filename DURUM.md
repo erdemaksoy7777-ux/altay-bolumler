@@ -1768,3 +1768,6 @@ Börte, madeni sardılar! Kovduğumuz gencin boyu, altını istiyor! Beyleri ba�
 
 ## Oy durumu Threads/Facebook (20.12 12:48 TSİ, Threads/FB yorum görevi)
 - B23 (son yayınlanan; A = obadan kovalım, B = affedelim): Threads A 0 – B 0, Facebook A 0 – B 0. B22 (kapalı; A = yurda alalım, B = kapıda tutalım): iki platformda da A 0 – B 0. İki platform da okundu (önbellek işareti yok); ara içerik ve 'Baştan izle' B1, B2 dahil yorum yok. B24 18:00'e zamanlı. Yanıt gönderilmedi.
+
+## Instagram B24 (20.12.2026 ~18:00)
+- bölüm 24 Instagram'da yayınlandı, medya id 18142175674726697 (ilk yorum id 18125703014091425, A/B oy çağrısı). Tekrar yayınlama.
