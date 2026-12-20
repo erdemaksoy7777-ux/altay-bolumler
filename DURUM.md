@@ -1630,3 +1630,44 @@ Börte, arkanda bıçak var! Tuğrul konuşamadı, gözleriyle uyardı! İlk paz
 
 ## Oy durumu Threads/Facebook (19.12 23:48 TSİ, Threads/FB yorum görevi)
 - B23 (A = obadan kovalım, B = affedelim): Threads A 0 – B 0, Facebook A 0 – B 0. B22 (kapalı): iki platformda da A 0 – B 0. DİKKAT: iki platformun verisi de ~20:48'e ait (Windsor 3 saatlik önbellek, force_refresh planda yok); 20:48 sonrası gelen oy/yorum GÖRÜLMEDİ, B24 hazırlığında yeniden okunmalı. Yanıt gönderilmedi.
+
+
+## TREND NOTU (B 24, 20.12.2026)
+Trend avcısı, 07:24 TSİ. vidIQ kredisi kullanılmadı (trend/outlier araçları 5 kredi, çağrılmadı); kaynak yalnız web. Plan okundu: B24 "Altın madeni – Madeni kim işletsin", açılış "Dağda altın var, ama kimin için çıkacak?", bitiş "Madenciler sessizce toplanıyor". Mevsim BAHAR. B23 trendleri (göz, pazar) tekrar önerilmedi.
+
+**BUGÜN İÇİN TEK ÖNERİ (B24): Trend 1, "iç içe uzaklaşma".** Bölüm altının çok yakın planıyla açılır; görüntü kısa sıçramalarla geri çekildikçe altını isteyenler çoğalır. Maden ikilemi, B23 oyunun sonucu ve seslendirme uzunluğu değişmez; yalnız ilk ~2 sn'nin kurgusu değişir.
+
+### Trend 1 – İç içe uzaklaşma ("photo inside a photo" / sonsuz zoom)
+- Nedir: yıl sonu özeti kalıbı. Her kare küçülüp bir sonrakinin içine girer; geçiş akıcı değil, küçük sıçramalıdır; son kare ilk kareye bağlanır.
+- Kaynak: https://newengen.com/insights/instagram-trends/ (18.12 tarihli; birden çok haftalık trend derlemesinde yer aldığını, kullanılan sesin 28 bin Reels'i geçtiğini ve döngünün yeniden izlettiğini yazıyor) · https://desisubtitles.com/blog/my-2026-in-pictures-zoom-out-reel (16.12; kurgu tarifi)
+- Neden bugün: yıl sonu kalıbı olduğu için tazeliği 31.12'ye kadar. Şarkısız da çalışan bir KURGU hilesi. "Altın ilk karede" planına ve döngülü bitişe uyuyor; B23'ün açık merakı "ALTIN NEREDEN?" ilk karede cevaplanmaya başlar.
+- 1206 hâli (sahne, saniyeler öneri): 0 avuçtaki altın parçası tüm ekranda → 0,5 avucun sahibi Börte → 1,0 arkasında dağ ve maden ağzı → 1,5 sırtlarda altına bakan kalabalık. Bitiş kartı yine altının yakın planı olursa döngü kapanır.
+- Seslendirme önerisi (tek cümle): "Altın bulduk, herkes peşinde!" Yedek, haftalık plandaki: "Altın bulduk, herkes istiyor!"
+- Ekran yazısı: "BU ALTIN KİMİN?"
+- Kanca açısı: ödül önce, tehlike her geri çekilişte büyüyor. 19.12 dersi "tehlike ≤1,3 sn" için kalabalık karesi gerekirse 1,0'a alınsın.
+- Dikkat: fotoğraf çerçevesi, telefon, "2026 özeti" yazısı YOK; trendin şarkısı KULLANILMAZ. Geçmiş bölümlerin özetine çevrilmesin (19.12 bulgusu: geriye bakış izleyici düşürüyor). Kimse casus diye öne çıkarılmasın (B26).
+- Risk: düşük. Veri İngilizce ve ağırlıkla Instagram'dan; Türkiye'de yayıldığına dair kaynak bulunamadı. Tutmayı artıracağı bizim kanalda denenmedi.
+- Bölüm: B24 (bugün).
+
+### Trend 2 – Altın gündemi (Türkiye)
+- Kaynak: https://www.habermeydan.com/ekonomi/altin-fiyatlarinda-dusus-suruyor-yeni-haftada-6-kritik-seviye-h234153/ (19.12; iki haftadır düşüş) · https://rayhaber.com/2026/12/gram-altin-19-aralik-2026-hafta-sonu-fiyatlari/ (19.12)
+- Neden bugün: altın bu hafta Türkiye'de haber konusu ve B24'ün konusu zaten altın. Ek sahne gerekmez, tanıdıklık yeter.
+- 1206 hâli: terazide tartılan altın; bir yanda altın, öbür yanda tahıl çuvalı.
+- Cümle (yalnız hikâye kısmında, Trend 1 cümlesi kullanılmazsa): "Altın çok, ama karın doyurmuyor!" Kanca açısı: zenginlik bela getirir.
+- Dikkat: fiyat, "düştü/yükseldi", "gram", "yatırım" ve "al/sat" çağrışımı YOK. Göçük ve maden kazası sahnesi YOK (gerçek felaket mağdurları).
+- Risk: orta (para gündemine bağlanırsa hikâye bozulur). Altın, Google'ın Türkiye 2026 listesinin okunabilen kısmında yok; arama artışı verisi bulunamadı (https://www.memurlar.net/haber/1186672/google-2026-nin-arama-trendlerini-acikladi-turkiye-de-en-cok-neler-arandi.html).
+- Bölüm: B24 (bugün), yalnız Trend 1'in yedeği. İkisi birlikte eklenmesin.
+
+### Trend 3 – Hayal / gerçek ("vision board vs. reality")
+- Kaynak: https://newengen.com/insights/instagram-trends/ (18.12; bu hafta her gün yeni örnek çıktığını yazıyor, sayı vermiyor)
+- Neden: yıl sonunda umulanla olanı yan yana koyma kalıbı; sese bağlı değil, iki karede anlaşılır.
+- 1206 hâli: Altay'ın hayali: ufku dolduran atlılar. Kesme: ağılda üç yorgun at.
+- Cümle: "Ordu kuracaktık, üç atımız var!" Ekran yazısı: "HAYAL" → "GERÇEK". Kanca açısı: ani düş kırıklığı, sonra ağır bedelli at teklifi.
+- Dikkat: at sayısı önceki bölümlerle çelişmesin; emin olunamazsa "atımız yetmiyor" denir.
+- Risk: düşük-orta (tonu hafif; çaresizlik korunmalı).
+- Bölüm: B25 (21.12). Dünkü "en uzun gece" önerisi de B25 içindi: ikisinden yalnız BİRİ seçilsin. Mevsim tutarlılığı açısından bu daha güvenli.
+
+### Elenenler
+- "Doomsday" röportajı, "Panem", "Avril Lavigne", "Boom Clap", "Jingle Bell Brazil" ve benzerleri: film, ünlü ya da telifli ses/dans (https://virlo.ai/trends, https://maketrendai.com/tiktok-trends/2026-12-16).
+- "2026'da geride bıraktıklarım" listesi: güncel yıl ve geriye bakış gerektiriyor (https://newengen.com/insights/instagram-trends/).
+- Tarih/strateji nişi: bu haftaya ait yükseliş verisi kredisiz kaynakta yok. AI Shorts haftalık verisinde (17.12) ilk 10'da komedi ağırlıklı, tarih konusu görünmüyor (https://vuela.ai/data-studies/viral-ai-shorts).
