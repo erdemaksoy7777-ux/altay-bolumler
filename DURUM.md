@@ -1779,3 +1779,15 @@ Börte, madeni sardılar! Kovduğumuz gencin boyu, altını istiyor! Beyleri ba�
 
 ## Oy durumu Threads/Facebook (20.12 20:48 TSİ, Threads/FB yorum görevi)
 - B24 (A = biz işletelim, B = ortak olalım; iki platformda da yayında): Threads A 0 – B 0 (gönderi 18364810447173366), Facebook A 0 – B 0 (gönderi 1455426764325368_122102536593586595). B23 (kapalı): iki platformda da A 0 – B 0. İki platform da okundu (önbellek işareti yok); haftalık özet, ara içerik ve 'Baştan izle' B1, B2 dahil yorum yok. Yanıt gönderilmedi.
+
+
+## Büyüme takibi (20.12, 22:40 TSİ; ayrıntı buyume_takip.csv)
+- NÜFUS 43 (YT 14, TikTok 10, IG 18 son bilinen, Threads 0, FB 1). Dünden −1 (TikTok 11 → 10; Instagram okunamadı). 13.12 sabahı 39 → +4 (YT 9→14, FB +1, TikTok 11→10, IG 19 son bilinen → 18 son bilinen). Hedef 100: 57 kaldı.
+- Toplam izlenme (Instagram hariç) dünden +1.106: Facebook +816, TikTok +261, YouTube +26, Threads +3. Haftalık fark bütün platformlar için yok (kayıt 18.12'de başladı); YouTube kanal toplamı 14.12 10.446 → 15.477 (+5.031).
+- B24 ilk ~4,6 saat (B23 / B22 aynı saatte): YouTube 0 (1 / 576), Facebook 256 (245 / 237; ort. 2,52 sn, 3,11 / 3,05'ten düşük), TikTok 94 (68 / 95; ort. 4,32 sn), Threads 2 (1 / 0), Instagram okunamadı (266 / 8).
+- Son 7 bölümün güncel ortalaması: YouTube B17–B23 799, TikTok B17–B23 101 izlenme / ort. 4,12 sn. TikTok normal.
+- Öne çıkan platform: Facebook (bugünkü 3 reel 256–294 oynatma), ama takipçi 1'de kaldı.
+- UYARI 1: YouTube'da 19.12'den beri yüklenen 4 Short neredeyse hiç gösterilmiyor: B23 4, Börte kartı 19, haftalık özet 1, B24 0; hepsi public. Kanal toplamı bir günde +26 (bir önceki gün +803). Nedeni bilinmiyor. Günde birden çok YouTube yüklemesinin başlaması (19.12) aynı güne denk geliyor, ama bu yalnız eşzamanlılık; 09.12'de de kanal 108 izlenmeye düşüp ertesi gün toparlanmıştı. YouTube Studio'da kısıtlama/uyarı bakılsın; silme ya da yeniden yükleme yapılmasın.
+- UYARI 2: Windsor Instagram (17841450896670598) pasif, neden 'password_changed' (Meta: şifre değişti ya da oturum güvenlik için kapatıldı). Şifreyi kullanıcı değiştirmediyse hesap güvenliği kontrol edilmeli (hesap 14.12'de hacklenmişti). Yeniden bağlanmazsa 21.12 17:57 Instagram yayını ve yorum yanıtları çalışmaz. vidIQ Instagram bağlantısı 'aktif' görünüyor; token ayrıca denenmedi.
+- UYARI 3: TikTok takipçi 11 → 10.
+- Yayın: B24 YouTube, TikTok, Threads ve Facebook'ta görüldü; Instagram'da yayın kaydı ve 20:38 yorum okuması var, bu çalıştırmada doğrulanamadı.
