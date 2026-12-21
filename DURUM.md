@@ -22,7 +22,7 @@ Görev başına büyüme katkısı:
 - EN ÖNCELİKLİ (KULLANICI KARARI 18.12, 'hepsini yap'): Günlük taslağa YouTube + TikTok'un yanında THREADS ve FACEBOOK SAYFASI hedefleri de eklenir; ayrıntı dosya sonundaki 'KULLANICI KARARI (18.12) – Threads ve Facebook günlük akışta' bölümünde.
 - EN ÖNCELİKLİ (kullanıcı 11.12 isteği): 'YENİ VİDEO YAPISI (11.12)' bölümünü (dosya sonu) uygula; görev metni ve eski B14+ kurallarıyla çelişirse bu geçerlidir.
 - ÖNCELİKLİ (kullanıcı 09.12 isteği): Bölüm 14 ve sonrası için 'B14+ ZORUNLU DEĞİŞİKLİKLER' bölümünü (dosya sonu) uygula; bölüm hazırlamadan önce oku.
-- Son hazırlanan bölüm: 24 (20.12, 18:00'e zamanlandı; kapı geçti). Önceki: 23 (19.12). Önceki: 22 (18.12). Son yayınlanan: 21 (17.12; YouTube WckBWIcADWw, TikTok 7720290805348486420; Instagram yok). Eski: 20 (16.12). Eski kayıt: 18 (14.12). Son yayınlanan: 18 (14.12; YouTube 0jBZMMTxvBA, TikTok 7719176366813465857; Instagram hesap hacklendi, yayın yok. Önceki 17: YouTube QhBFbrTBcH8, TikTok 7718804906588638482; Instagram YAYINLANAMADI, 16 da yayınlanmadı).
+- Son hazırlanan bölüm: 25 (21.12, 18:00'e zamanlandı; kapı geçti). Önceki: 24 (20.12). Eski: 23 (19.12). Önceki: 22 (18.12). Son yayınlanan: 21 (17.12; YouTube WckBWIcADWw, TikTok 7720290805348486420; Instagram yok). Eski: 20 (16.12). Eski kayıt: 18 (14.12). Son yayınlanan: 18 (14.12; YouTube 0jBZMMTxvBA, TikTok 7719176366813465857; Instagram hesap hacklendi, yayın yok. Önceki 17: YouTube QhBFbrTBcH8, TikTok 7718804906588638482; Instagram YAYINLANAMADI, 16 da yayınlanmadı).
 - Önceki kayıt: Bölüm 16 (12.12; YouTube qJvPFCGxLWQ, TikTok 7718434102705163528).
 - Önceki hazırlanan: 12 (08.12.2026; yayınlandı).
 - Daha eski kayıt: 10 (06.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor). Önceki: 9 (05.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor; ilk kez kullanıcının sesi). Son yayınlanan: 8 (04.12). Önceki: 7 (03.12). Önceki: Bölüm 5 (01.12), Bölüm 4 (30.11, yayınlandı). Önceki: Bölüm 3 (29.11). Önceki: Bölüm 2 (28.11). Bölüm 1: Instagram medya id 17998742472100586, YouTube video id 8PVLImXc_W0 (kullanıcı elle yükledi)
@@ -1893,3 +1893,17 @@ Börte, atlılar geliyor, atlar yetmiyor! Herkes ata bindi, bir tek Börte yaya!
 
 ### KULLANICI ONAYI GEREKİR
 - Bugün yeni öneri yok. 19.12'den beri iki kez sorulan "tek seferlik 17–18 sn deneme" yanıtsız; 'KULLANICI KARARI (senaryo)' yok, UYGULANMAZ. B24'te tam izleme düzeldiği için tekrar sorulmadı.
+
+## Bölüm 25 (21.12.2026) – hazırlık ve yayın
+- Oy (B24): A 0 – B 0 (TikTok/Threads/Facebook yorum yok; YouTube okunamadı: Windsor günlük kotası dolu) → oy yok, kural gereği A (biz işletelim, o boy saldırıyor); açıklamada belirtildi.
+- Sayaçlar: NÜFUS 44 = YT 14 (vidIQ canlı) + TT 11 (Windsor) + IG 18 (son bilinen, okunamadı) + Threads 0 + FB 1. HAZİNE 284 = YT 85 (son bilinen, okunamadı) + TT 134 + IG 65 (son bilinen).
+- Analiz (21.12): SENARYO NOTU esas: (1) kancadan sonra ölü an ≤0,45 sn: h1→h2 arası ses boşluğu 0,22 sn (es25.py), 2. kesme 2. cümlenin ilk hecesinde (3,1 sn); (2) TREND 1 ('herkes ata bindi, bir tek Börte yaya') 2. cümle olarak. Tek ip korundu. 17-18 sn deneme uygulanmadı (kullanıcı kararı yok).
+- Kancalar: 'Börte, atlılar geliyor, atlar yetmiyor!' 9,5 (seçildi); 'Herkes ata bindi, bir tek Börte yaya!' 8,5; 'Atsız ordu olmaz, atlarımız yetmiyor.' 6,5. Becerilerin hookscore'u kullanılmadı, elle puan.
+- Metin (40 kelime): Börte, atlılar geliyor, atlar yetmiyor! Herkes ata bindi, bir tek Börte yaya! Komşu bey güldü: atlarım hazır, bedeli ağır! Peki atları nereden bulalım? A şıkkı. Komşudan alalım, ama altın biter. B şıkkı. Kendimiz yetiştirelim, ama yıllar sürer. Cevabını yorumlara yaz.
+- CUT: [0,.9,1.85,3.1,4.3,6.2,7.75,9.0,10.25,11.78,13.5,15.65,17.6,19.41,21.1]; kart 11.78, A 12.09, B 15.65, çağrı 19.46, bitiş 21.1, süre 23.1.
+- Ses: Cartesia klon, speed 0.9, hızlandırma yok; kelime_kontrol 40/40 'eksik: YOK' (ayrıca bağımsız ajan aynı sonucu aldı). Kulakla dinlenmedi.
+- K1: 1080x1920, 30 fps, 23,10 sn, video=ses, -14,1 LUFS, TP -1,4, blackdetect 0, ses sırasında >0,6 sn sessizlik yok. K3: 16 kare + ajan 21 kare; 1. turda 'ATLARI HAZIR…' yazısı 'Atlarım hazır' ile uyumsuzdu, 'ATLARIM HAZIR…' yapıldı, yeniden render. K5 bağımsız ajan: GEÇTİ. K6: dört hedef dosyalarla aynı, listede çift yok.
+- Başlık: Atlılar Geliyor, Börte Yaya! | Altay GÜN 25/60 #Shorts. Küçük resim: ATSIZ ORDU? (API ile yüklenemez, elle).
+- Cevaplanan merak: MADENCİLER NE PLANLIYOR? → kısmen (atlılar geliyor: saldıran boy); casus B26'ya bırakıldı (senaryo notu). Yeni açık merak: KOMŞU NE İSTİYOR? Sonraki oy: A komşudan alalım (altın biter) / B kendimiz yetiştirelim (yıllar sürer).
+- Yayın: video https://raw.githubusercontent.com/erdemaksoy7777-ux/altay-bolumler/7d2cb79b787d648634d1f1939eb3f866cf27f0df/bolum25/bolum25.mp4 ; uploadId 9ce0368b-d9e4-46f7-b710-d82251cf260b ; postId 6d7c82c7-b1be-4cef-9ddf-63c6bc135ba1 ; YouTube video id sCgA2d2zxgU (publicationId c599962e-7889-403f-82d9-2a07a5681892, 18:00'e kadar private), TT 27a46f58-5a14-486a-a2c1-b1438190f147, Threads ff9d13cd-c7cc-414c-8363-ec96b2320211, FB 80318716-60be-40c9-8967-5519f4b88860; TT/Threads/FB 'scheduled' 18:00 +03.
+- Okunamayan: YouTube beğeni/yorum (Windsor kotası), Instagram (kullanıcı kararı), Threads takipçi 0 okundu. vidIQ ücretsiz plan: bugün 2 YouTube yükleme hakkı kaldı.
