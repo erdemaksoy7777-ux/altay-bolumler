@@ -1976,3 +1976,6 @@ Maliyet: günlük hazırlık görevi mevcut akışla; ek saat yok. Hafta bozulur
 
 ## Oy durumu (21.12 20:35 TSİ, IG/TT yorum görevi)
 - B25 (son yayınlanan; A = komşudan alalım, B = kendimiz yetiştirelim): TikTok A 0 – B 0, Instagram okunmadı (kullanıcı kararı). Toplam A 0 – B 0. B24 (kapalı; A = biz işletelim, B = ortak olalım): TikTok A 0 – B 0; kayıtlı sonuç (A) değişmedi. Yeni yorum yok, yanıt gönderilmedi. TikTok B25 video id 7721773233787391252.
+
+## Oy durumu Threads/Facebook (21.12 20:48 TSİ, Threads/FB yorum görevi)
+- B25 (son yayınlanan; A = komşudan alalım, B = kendimiz yetiştirelim): Threads A 0 – B 0 (18669267835009885), Facebook A 0 – B 0 (1455426764325368_122103553935586595). B24 (kapalı; A = biz işletelim, B = ortak olalım): iki platformda da A 0 – B 0; kayıtlı sonuç (A) değişmedi. İki platform da okundu (önbellek işareti yok; yanıt/yorum satırı gelmedi, Facebook tüm gönderilerde yorum sayısı 0). Ara içerik ve 'Baştan izle' B1–B3 dahil yorum yok. Yanıt gönderilmedi.
