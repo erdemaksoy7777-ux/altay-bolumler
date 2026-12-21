@@ -1907,3 +1907,10 @@ Börte, atlılar geliyor, atlar yetmiyor! Herkes ata bindi, bir tek Börte yaya!
 - Cevaplanan merak: MADENCİLER NE PLANLIYOR? → kısmen (atlılar geliyor: saldıran boy); casus B26'ya bırakıldı (senaryo notu). Yeni açık merak: KOMŞU NE İSTİYOR? Sonraki oy: A komşudan alalım (altın biter) / B kendimiz yetiştirelim (yıllar sürer).
 - Yayın: video https://raw.githubusercontent.com/erdemaksoy7777-ux/altay-bolumler/7d2cb79b787d648634d1f1939eb3f866cf27f0df/bolum25/bolum25.mp4 ; uploadId 9ce0368b-d9e4-46f7-b710-d82251cf260b ; postId 6d7c82c7-b1be-4cef-9ddf-63c6bc135ba1 ; YouTube video id sCgA2d2zxgU (publicationId c599962e-7889-403f-82d9-2a07a5681892, 18:00'e kadar private), TT 27a46f58-5a14-486a-a2c1-b1438190f147, Threads ff9d13cd-c7cc-414c-8363-ec96b2320211, FB 80318716-60be-40c9-8967-5519f4b88860; TT/Threads/FB 'scheduled' 18:00 +03.
 - Okunamayan: YouTube beğeni/yorum (Windsor kotası), Instagram (kullanıcı kararı), Threads takipçi 0 okundu. vidIQ ücretsiz plan: bugün 2 YouTube yükleme hakkı kaldı.
+
+## Baştan izle (21.12.2026, 11:00'e zamanlandı)
+- Facebook → B3: postId a6b87689-b18e-4304-bb01-c399278f0358, publicationId 2d784322-37df-4302-b99a-00d00c54cdcb.
+- Threads → B3: aynı postId, publicationId db8d8863-38c7-4e8e-ab41-cfc095680c05 (topicTag 'Türk Tarihi').
+- Video: raw d47e00c9…/bolum03/bolum03.mp4 (1080x1920, 30,65 sn), uploadId ecc28886-4a73-4b91-9062-a1d6d0d3b1f3. Oy sonucu: A 1 – B 0 → geçide girdik.
+- Instagram → ATLANDI (B18): 20.12 kullanıcı kararı, hesap hacklendi; kullanıcı bildirene kadar Instagram'a yayın yok. Instagram sırası B18'de bekliyor.
+- 20.12 paylaşımları (Facebook + Threads B2) vidIQ'da 'completed'. Sıradaki (22.12): Facebook + Threads B4; Instagram B18 (yalnız kullanıcı hesabın kurtarıldığını bildirirse).
