@@ -1927,3 +1927,6 @@ Börte, atlılar geliyor, atlar yetmiyor! Herkes ata bindi, bir tek Börte yaya!
 
 ## Oy durumu (21.12 12:35 TSİ, IG/TT yorum görevi)
 - B24 (son yayınlanan; A = biz işletelim, B = ortak olalım): TikTok A 0 – B 0, Instagram A 0 – B 0 (yalnız okundu). Toplam A 0 – B 0. B23 (kapalı; A = obadan kovalım, B = affedelim): TikTok A 1 – B 0, Instagram A 1 – B 0, toplam A 1 – B 0; kayıtlı sonuç (A) değişmedi. Yeni yorum yok, yanıt gönderilmedi (Instagram'a kullanıcı kararı gereği yazılmaz).
+
+## Oy durumu Threads/Facebook (21.12 12:48 TSİ, Threads/FB yorum görevi)
+- B24 (son yayınlanan; A = biz işletelim, B = ortak olalım): Threads A 0 – B 0 (18364810447173366), Facebook A 0 – B 0 (1455426764325368_122102536593586595). B23 (kapalı; A = obadan kovalım, B = affedelim): iki platformda da A 0 – B 0. İki platform da okundu (önbellek işareti yok; Facebook yorum satırı gelmedi, gönderi sorgusunda tüm gönderilerde yorum sayısı 0). Haftalık özet, ara içerik ve 'Baştan izle' B1–B3 dahil yorum yok. B25 18:00'e zamanlı, bu saatte yayında değil. Yanıt gönderilmedi.
