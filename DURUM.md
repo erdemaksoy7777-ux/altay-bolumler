@@ -1987,3 +1987,6 @@ Maliyet: günlük hazırlık görevi mevcut akışla; ek saat yok. Hafta bozulur
 - Öne çıkan platform: YouTube. 19.12'den beri neredeyse sıfır gösterim alan kanal toparlandı: bugünkü ara içerik 'Sen Olsan?' 1.085 izlenme/4 yorum (16:00), B25 289. B23 (6) ve B24 (2) hâlâ ölü.
 - UYARI (hafif): YouTube B25 289, son 7 bölümün (B18–B24) güncel ortalaması 657'nin yarısının (328) altında; ama karşılaştırılan bölümler günlerce birikmiş, B25 yalnız ~4,6 saatlik ve gidişat toparlanma yönünde. Yarın tekrar bakılsın.
 - Yayın: B25 YouTube (sCgA2d2zxgU), TikTok (7721773233787391252), Threads (18669267835009885) ve Facebook'ta görüldü. Instagram kullanıcı kararıyla yayınlanmadı. Bağlantı hatası yok (Instagram bilerek okunmadı).
+
+## Oy durumu (21.12 23:35 TSİ, IG/TT yorum görevi)
+- B25 (son yayınlanan; A = komşudan alalım, B = kendimiz yetiştirelim): TikTok A 0 – B 0, Instagram okunmadı (kullanıcı kararı 20.12). Toplam A 0 – B 0. B24 (kapalı; A = biz işletelim, B = ortak olalım): TikTok A 0 – B 0; kayıtlı sonuç (A) değişmedi. Yeni yorum yok, yanıt gönderilmedi.
