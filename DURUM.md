@@ -1839,3 +1839,57 @@ Trend avcısı, 07:24 TSİ. vidIQ kredisi kullanılmadı (kredisiz trend aracı 
 - https://virlo.ai/trends/2026-12
 - https://www.socialpilot.co/blog/tiktok-trends&
 - https://newengen.com/insights/instagram-trends/
+
+## SENARYO NOTU (B 25, 21.12.2026)
+Senaryo editörü, 07:52 TSİ. vidIQ kullanılmadı (0 kredi). Kaynak: Windsor TikTok (saniye saniye), kaynak/gen20–24.py kelime zamanları. YouTube OKUNAMADI (Windsor'un günlük YouTube API kotası doldu), Instagram okunamadı (bağlantı kopuk, 20.12 kullanıcı kararı), Facebook gönderi başı süre boş döndü. yt-retention yüklendi (yt-script dünkü ölçütlerle elle uygulandı; kanca puanı elle). Plan olayı (B25 At yetiştirme: "Atsız ordu olmaz…" → bitiş "Bir komşu çok iyi atlar satıyor, bedeli ağır.") ve bekleyen B24 oyu (A biz işletelim / B ortak olalım) DEĞİŞMEDİ.
+
+### Hata analizi (TikTok, ~100 izlenme: hepsi İPUCU)
+| Bölüm | izl. / ort. sn / tam izleme | 1s | 2s | 3s | 4s | 5s | 6s | 8s | 10s | 20s | kancadan sonraki sessizlik |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| B21 | 101 / 4,31 / %2,0 | %74 | %51 | %38 | %28 | %21 | %17 | %10 | %10 | %4 | 0,24 sn |
+| B22 | 105 / 3,63 / %0,7 | %74 | %48 | %28 | %19 | %18 | %16 | %12 | %9 | %4 | 0,30 sn |
+| B23 | 108 / 4,01 / %1,4 | %73 | %52 | %37 | %24 | %18 | %12 | %8 | %6 | %2 | 0,35 sn |
+| B24 | 101 / 4,29 / **%4,3** | **%79** | **%46** | %31 | %24 | %18 | %14 | %12 | %9 | **%5** | **0,60 sn** |
+- **EN BÜYÜK HATA (B24): kanca iyi, ama kancadan sonra 0,6 sn sessizlik.** 1. sn'de %79 ile son bölümlerin en iyisi; 1→2. sn'de %46'ya düştü: 1. sn'de kalanların %42'si bir saniyede gitti, son dört bölümün en sert kaybı. O anda "Börte, madeni sardılar!" 1,8'de bitiyor, 2. cümle 2,4'te başlıyor; 1,9'daki kesme sessizliğe denk geliyor. Bu boşluk son bölümlerin en uzunu (0,24–0,35 sn idi). 2→3. sn'de geriye bakan 2. cümle ("Kovduğumuz gencin boyu…") başladı: %46 → %31.
+- Kalıp adı: **kancadan sonra ölü an.** Ses boşluğu ile 2. saniye kaybının ilişkisi zayıf (B20'de boşluk 0,32 sn, 2. sn yine %45); 2. sn farkları ±5 puan, yaklaşık 5 kişi. Tahmindir.
+- Olumlu: **tek ip işe yaradı gibi (sonlarda).** 8–10. sn B24 %12/%11/%9 (B23 %8/%5/%6), 20. sn %5, tam izleme %4,3 (önceki üç bölüm %0,7–%2,0). Ort. 4,29 sn (B23 4,01).
+- 3. sn bir haftadır %28–38 arasında yerinde sayıyor (hedef %45). Kanca kalıbı tavana yakın; iyileşme 1–3. sn'nin akışından gelmeli.
+- Diğer: Facebook B24 ort. 2,52 sn (büyüme takibinden; B23 3,11). YouTube'da B23–B24 neredeyse hiç gösterilmiyor (dünkü uyarı sürüyor; senaryo dışı, Studio'ya bakılmalı).
+
+### Önceki değişiklik (B24) işe yaradı mı?
+- **Yarım.** Ölçütler: 3. sn ≥%35 → %31 TUTMADI; 6. sn ≥%16 → %14 TUTMADI (kıl payı); 10. sn ≥%9 → %9 TUTTU. Tam izleme en iyi düzeyde. Tek ip ve tek mekân korunur; sorun 1–3. sn'ye kaydı.
+
+### B25'te UYGULANACAK değişiklikler (2)
+1. **Kancadan sonra ölü an yok:** kanca ile 2. cümle arası ≤0,45 sn (kullanıcının ~0,5 sn cümle sonu kuralı içinde; B24'te 0,6). es25.py'de bu durak ayrıca ölçülsün. 2. cümle kancanın aynı anının devamı olsun, düne dönmesin; 2. kesme sessizliğe değil 2. cümlenin ilk hecesine konsun.
+2. **TREND NOTU, Trend 1 2. cümle olarak + 3 hikâye cümlesi:** "Herkes ata bindi, bir tek Börte yaya!" görsel karşıtlıkla (atlılar yaklaşıyor, Börte ipi elinde, atsız). Tehlike sorudan önce çözülmez. Soruya kadar 4 değil 3 cümle var (kural içinde; süre ~20–21 sn tahmini).
+
+### Kancalar (açıklık 3, tehlike 3, somutluk 2, ≤3 sn 2)
+1. **SEÇİLEN: "Börte, atlılar geliyor, atlar yetmiyor!"** 9,5 (3/3/1,5/2). Adlı kişi + tehlike + plan kancasının özü ("atlarımız yetmiyor").
+2. "Herkes ata bindi, bir tek Börte yaya!" 8,5 (3/1,5/2/2). TREND NOTU cümlesi; tek başına tehlike yok, bu yüzden 2. cümle yapıldı.
+3. "Atsız ordu olmaz, atlarımız yetmiyor." 6,5 (2/1/1,5/2). Plan kancası; adlı kişi ve anlık tehlike yok.
+
+### Önerilen seslendirme (38 kelime; tahmin ~20,5–21,5 sn, B24'ün hızından)
+Börte, atlılar geliyor, atlar yetmiyor! Herkes ata bindi, bir tek Börte yaya! Komşu bey güldü: atlarım hazır, bedeli ağır! Peki atları nereden bulalım? A şıkkı. Komşudan alalım, ama altın biter. B şıkkı. Kendimiz yetiştirelim, ama yıllar sürer. Cevabını yorumlara yaz.
+- 45–50 kelimenin altında bilerek: B23'ün 44 kelimesi 24,1 sn tuttu, hızlandırma yasak. Kelime EKLENMESİN.
+- "Komşu bey güldü:" ile "atlarım hazır, bedeli ağır!" ayrı parça (iki nokta ~0,35 sn). Her parça ≤10 kelime.
+- "hiç atımız yok" denmez (trend notu); Börte'nin atsız kalması "atlar yetmiyor"un yüzü.
+- **Oy:** 20.12 23:35/23:48 okumasında B24 A 0 – B 0 → oy gelmezse A (biz işlettik, o boy saldırıyor): metin aynen. Sabah yeniden say. **B kazanırsa** yalnız 1. cümle: "Börte, ortaklar atlandı, atlar yetmiyor!" (atlılar tehdit değil, "bizden güçlü" karşıtlığı); ekran yazısı "ORTAKLAR ATLI, BİZ YAYA!".
+- Oylanacak (B26): A = komşudan alalım (altın biter); B = kendimiz yetiştirelim (yıllar sürer). İkisi de ≤7 kelime, bedelli. Sabah görevi başka şık seçerse bu öneriyi geçersiz say.
+
+### Sahne, ekran yazısı, kesme (saniyeler tahmin; gerçek parca_zaman.json'a göre kaydır)
+| Sn | Cümle | Sahne | Ekran yazısı |
+|---|---|---|---|
+| 0–1,8 | Börte, atlılar geliyor, atlar yetmiyor! | 0: Börte'nin yüzü önde, arkasında sırtta toz bulutu (ikisi ilk karede). 0,9: geri çekilme: sırt boyunca atlılar | ATLILAR GELİYOR! |
+| ~2,2–4,6 | Herkes ata bindi, bir tek Börte yaya! | 2,2 (2. cümlenin ilk hecesinde): obada herkes ata atlar, toz. 3,4: Börte tek başına yaya, ipi elinde, boş ağıl | HERKES ATLI… BÖRTE YAYA! |
+| ~5,1–8,0 | Komşu bey güldü: atlarım hazır, bedeli ağır! | 5,1: komşu bey yakın plan, gülüyor. 6,3: arkasında sıra sıra parlak atlar. 7,2: bey keseyi işaret eder | ATLARI HAZIR… BEDELİ AĞIR! |
+| ~8,5–9,9 | Peki atları nereden bulalım? | 8,5: Altay, atlılar ve bey arasında. 9,3: Altay'ın yüzü | ATLARI NEREDEN BULALIM? + seri şeridi |
+| ~10,2–17,5 | A / B | A ve bedeli (2 kesme); B ve bedeli (2 kesme) | Komşudan alalım / Ama altın biter · Kendimiz yetiştirelim / Ama yıllar sürer |
+| ~17,9–19,3 | Cevabını yorumlara yaz. | iki şık yan yana | CEVABINI YORUMLARA YAZ |
+| ~19,3–21,3 | (bitiş kartı) | atlılar sırtta durur → Börte'nin yüzü, ilk kareye bağlanır | KOMŞU NE İSTİYOR? (yeni açık merak; casus gösterilmez, B26) |
+- CUT taslağı: 0, .9, 2.2, 3.4, 4.4, 5.1, 6.3, 7.2, 8.5, 9.3, ~10.2 (kart), ~12.2, B, ~16.0, çağrı−.05, bitiş. Soruya kadar ~1–1,3 sn'de bir; sonra ~1,8–2 sn; son 10 sn'de ≥4 kesme.
+- İsteğe bağlı (TREND NOTU Trend 2): bitiş kartında keseden tek tek düşen altın; kancaya girmez (tek odak).
+- Mevsim bahar. Kan, ölüm, gerçek fiyat yok. Madenciler planı (B24 bitiş merakı) bu bölümde çözülmez; casus B26.
+- Ölçüt: TikTok 2. sn ≥%50, 3. sn ≥%35, 6. sn ≥%16, tam izleme ≥%4. 2. sn tutmazsa "ölü an" açıklaması yanlış say.
+
+### KULLANICI ONAYI GEREKİR
+- Bugün yeni öneri yok. 19.12'den beri iki kez sorulan "tek seferlik 17–18 sn deneme" yanıtsız; 'KULLANICI KARARI (senaryo)' yok, UYGULANMAZ. B24'te tam izleme düzeldiği için tekrar sorulmadı.
