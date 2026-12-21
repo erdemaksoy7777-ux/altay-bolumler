@@ -1973,3 +1973,6 @@ Maliyet: günlük hazırlık görevi mevcut akışla; ek saat yok. Hafta bozulur
 2. KULLANICI ONAYI GEREKİR: YouTube dağıtım düşüşü teşhisi için 7 gün boyunca YouTube'a günde yalnız 1 yükleme (bölüm); ara içerik ve haftalık özet o hafta YouTube'a yüklenmez (TikTok/Threads/Facebook'ta sürer). Çelişki: 'her gün 5 platformda yayın' ve mevcut ara içerik düzeni. Ayrıca kullanıcı elle Studio'da kısıtlama/uyarı baksın.
 3. KULLANICI ONAYI GEREKİR: B8 formülünün tek seferlik tekrarı: haftada 1 bölümde (ör. B28) çağrıdan sonra ~10–12 sn tırmanan gizem kuyruğu (28–32 sn). Çelişki: kullanıcı kuralı süre 22–25 sn ve 17–18 sn deneme kararı bekliyor. Ölçüt: TikTok >1.000 izlenme veya ort. süre >6 sn.
 - Okunamayanlar: Instagram tümü; Metricool YouTube; TikTok ort. süre/tam izleme (bu rapor), Threads/Facebook bugün yeniden çekilmedi; niş geneli viral videolar (kredisiz kaynak yok).
+
+## Oy durumu (21.12 20:35 TSİ, IG/TT yorum görevi)
+- B25 (son yayınlanan; A = komşudan alalım, B = kendimiz yetiştirelim): TikTok A 0 – B 0, Instagram okunmadı (kullanıcı kararı). Toplam A 0 – B 0. B24 (kapalı; A = biz işletelim, B = ortak olalım): TikTok A 0 – B 0; kayıtlı sonuç (A) değişmedi. Yeni yorum yok, yanıt gönderilmedi. TikTok B25 video id 7721773233787391252.
