@@ -1979,3 +1979,11 @@ Maliyet: günlük hazırlık görevi mevcut akışla; ek saat yok. Hafta bozulur
 
 ## Oy durumu Threads/Facebook (21.12 20:48 TSİ, Threads/FB yorum görevi)
 - B25 (son yayınlanan; A = komşudan alalım, B = kendimiz yetiştirelim): Threads A 0 – B 0 (18669267835009885), Facebook A 0 – B 0 (1455426764325368_122103553935586595). B24 (kapalı; A = biz işletelim, B = ortak olalım): iki platformda da A 0 – B 0; kayıtlı sonuç (A) değişmedi. İki platform da okundu (önbellek işareti yok; yanıt/yorum satırı gelmedi, Facebook tüm gönderilerde yorum sayısı 0). Ara içerik ve 'Baştan izle' B1–B3 dahil yorum yok. Yanıt gönderilmedi.
+
+## Büyüme takibi (21.12, 22:38 TSİ; ayrıntı buyume_takip.csv)
+- NÜFUS 43 (YT 14, TikTok 10, IG 18 son bilinen, Threads 0, FB 1). Dünden 0. 18.12 (kaydın ilk günü) 43 → 0; 13.12 sabahı 39 → +4. Hedef 100: 57 kaldı.
+- Toplam izlenme (Instagram hariç) 57.292, dünden +2.268: YouTube +1.396 (Windsor video toplamı 16.873; vidIQ kanal sayacı 15.489 gecikmeli), Facebook +651, TikTok +219, Threads +2. YouTube kanal toplamı 14.12 10.446 → 16.873 (+6.427/hafta).
+- B25 ilk ~4,6 saat (B24 / B23 / B22 aynı saatte): YouTube 289 (0 / 1 / 576), Facebook 208 (256 / 245 / 237; ort. 3,17 sn, B24 2,52), TikTok 94 (94 / 68 / 95; ort. 4,87 sn, son 7 bölüm ort. 4,12 → en iyi değerlerden), Threads 1 (2 / 1 / 0), Instagram okunmadı (kullanıcı kararı).
+- Öne çıkan platform: YouTube. 19.12'den beri neredeyse sıfır gösterim alan kanal toparlandı: bugünkü ara içerik 'Sen Olsan?' 1.085 izlenme/4 yorum (16:00), B25 289. B23 (6) ve B24 (2) hâlâ ölü.
+- UYARI (hafif): YouTube B25 289, son 7 bölümün (B18–B24) güncel ortalaması 657'nin yarısının (328) altında; ama karşılaştırılan bölümler günlerce birikmiş, B25 yalnız ~4,6 saatlik ve gidişat toparlanma yönünde. Yarın tekrar bakılsın.
+- Yayın: B25 YouTube (sCgA2d2zxgU), TikTok (7721773233787391252), Threads (18669267835009885) ve Facebook'ta görüldü. Instagram kullanıcı kararıyla yayınlanmadı. Bağlantı hatası yok (Instagram bilerek okunmadı).
