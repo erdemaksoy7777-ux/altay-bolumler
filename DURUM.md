@@ -1924,3 +1924,6 @@ Börte, atlılar geliyor, atlar yetmiyor! Herkes ata bindi, bir tek Börte yaya!
 - INSTAGRAM YOK (20.12 kullanıcı kararı, hesap hacklendi): 4 platform.
 - Başlık: Atlılar Geliyor, Börte Yaya Kaldı: Sen Olsan? | Altay #Shorts
 - vidIQ postId 02ee35d0-d657-42f9-9dfb-32869c7f3cf0, uploadId fdda43d3-0c86-42f9-8091-1c7abf4a6b5a (raw commit ba1f92a). publicationId: YT 170ff04f-2e81-43f5-8d56-93480b2fe5d0 (video id 0uO94__OFXk, 16:00'a kadar private), TT 3d3ccdb5-734d-420b-946c-d374d733fdca, Threads 3549415e-3a68-4d62-9ae4-264b500dfca4, FB d1b3ef16-d675-4396-9b23-3a6a731b82a0; TT/Threads/FB 'scheduled' 13:00Z = 16:00 TSİ. vidIQ YouTube scheduledFor boş gösterir (bilinen durum; draft_update 16:00 +03 döndürdü). vidIQ: bugün 2 YouTube yükleme hakkı kaldı (sayaç PT gece yarısı sıfırlanır).
+
+## Oy durumu (21.12 12:35 TSİ, IG/TT yorum görevi)
+- B24 (son yayınlanan; A = biz işletelim, B = ortak olalım): TikTok A 0 – B 0, Instagram A 0 – B 0 (yalnız okundu). Toplam A 0 – B 0. B23 (kapalı; A = obadan kovalım, B = affedelim): TikTok A 1 – B 0, Instagram A 1 – B 0, toplam A 1 – B 0; kayıtlı sonuç (A) değişmedi. Yeni yorum yok, yanıt gönderilmedi (Instagram'a kullanıcı kararı gereği yazılmaz).
