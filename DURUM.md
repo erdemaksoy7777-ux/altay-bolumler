@@ -1797,3 +1797,45 @@ Börte, madeni sardılar! Kovduğumuz gencin boyu, altını istiyor! Beyleri ba�
 
 ## Oy durumu Threads/Facebook (20.12 23:48 TSİ, Threads/FB yorum görevi)
 - B24 (son yayınlanan; A = biz işletelim, B = ortak olalım): Threads A 0 – B 0 (18364810447173366), Facebook A 0 – B 0 (1455426764325368_122102536593586595). B23 (kapalı; A = obadan kovalım, B = affedelim): iki platformda da A 0 – B 0. İki platform da okundu; Facebook verisi Windsor önbelleğinden, ~3 saatlik (20:48 civarı). Haftalık özet, ara içerik ve 'Baştan izle' B1, B2 dahil yorum yok. Yanıt gönderilmedi.
+
+## TREND NOTU (B 25, 21.12.2026)
+Trend avcısı, 07:24 TSİ. vidIQ kredisi kullanılmadı (kredisiz trend aracı yok, çağrılmadı); kaynak yalnız web. Plan okundu (Claude Docs): B25 "At yetiştirme – Orduya hazırlık", kanca "Atsız ordu olmaz, atlarımız yetmiyor.", bitiş "Bir komşu çok iyi atlar satıyor, bedeli ağır." Bekleyen oy (B24): A = biz işletelim / B = ortak olalım; DEĞİŞMEZ. Mevsim BAHAR. Önceki notların trendleri (göz, pazar, en uzun gece, iç içe uzaklaşma, altın gündemi, hayal/gerçek) tekrar önerilmedi.
+
+**BUGÜN İÇİN TEK ÖNERİ (B25): Trend 1, "herkes …, bir ben hariç" kalıbı.** Kanca ya da 2. cümle bu kalıpla kurulur: obada herkes atlanır, adlı bir kişi yaya kalır. At ihtiyacı, B24 oyunun sonucu ve plan bitişi (ağır bedelli at teklifi) aynen kalır. 20.12 notunda B25 için önerilen "hayal/gerçek" ve 19.12'deki "en uzun gece" ile BİRLİKTE kullanılmasın; bugün yalnız biri seçilecekse bu öneriliyor (geriye bakış/mevsim riski yok, tek cümleyle ilk 2 sn'ye sığar).
+
+### Trend 1 – "Herkes …, bir ben hariç" (In this town / In my hood)
+- Nedir: tek satırlık kurulum, "Bu kasabada herkes X yapıyor, bir ben hariç", ardından karşıt görüntü. Yaratıcılar artık kendi cümlelerini yazıyor.
+- Kaynak: https://virlo.ai/trends/in-this-town-everybody-goes-out-partying-except (20.12 verisi: "Rising", son 7 günde 19 üretici, önceki hafta 7, +%171; toplam 493,8 M izlenme; 19.12'de günlük tepe 8) · https://www.socialpilot.co/blog/tiktok-trends& (15–25.12 listesi; "In My Hood" animasyon versiyonu 11–13.12'de milyonlarca izlenme, cümle kalıbı serbest)
+- Neden bugün: iki ayrı listede aynı cümle kalıbı yükselişte; sese bağlı olmadan tek cümleyle çalışır. Bizim kanca kuralına (adlı kişi + tehlike, ≤1,6 sn) uyar ve ilk karede karşıtlık (atlılar / yaya kişi) merak kurar.
+- 1206 hâli (sahne): 0 sn obada herkes ata atlar, toz kalkar → 0,7 tek kişi (Börte ya da Altay) yaya, ipi elinde, atsız → 1,4 ufukta yaklaşan atlılar (B24 A kazanırsa saldıran boy; B kazanırsa ortak boyun atlıları, tehdit değil "bizden güçlü" karşıtlığı).
+- Seslendirme önerisi (tek cümle): "Herkes atlandı, Börte yaya kaldı!" Yedek (plana daha yakın): "Bozkırda herkesin atı var, bizim yok!"
+- Ekran yazısı: "HERKES ATLI… BİZ HARİÇ!"
+- Kanca açısı: yalnız kalma + çaresizlik; at eksikliği somut bir yüzde görülür, sonra "bedeli ağır" teklif bunu haklı kılar.
+- Dikkat: trendin sesi, "Huss!" efekti, dudak senkronu ve parti teması KULLANILMAZ; yalnız cümle kalıbı. At sayısı önceki bölümlerle çelişmesin ("hiç atımız yok" denmez, "yetmiyor"/"yaya kaldı" denir). Kimse casus diye öne çıkarılmasın (B26).
+- Risk: düşük. Veri İngilizce TikTok'tan; Türkiye'de yayıldığına dair kaynak bulunamadı. Mutlak hacim küçük (haftada 19 üretici), ama kalıp yükselişte.
+- Bölüm: B25 (bugün).
+
+### Trend 2 – "Paran nereye gitti?" (Where Did All Your Money Go)
+- Nedir: her bip sesiyle bir ödemenin daha yapıldığı, para tek tek eriyen kısa Reels kalıbı; orijinal ses, şarkı yok.
+- Kaynak: https://newengen.com/insights/instagram-trends/ (18.12 güncellemesi, bu haftanın 10 Instagram trendi arasında)
+- Neden: yıl sonu harcama ortak anı; B25 bitişi zaten "bedeli ağır" ve B24 altını bu bedele bağlanabilir.
+- 1206 hâli: bitiş kartında keseden altın parçaları tek tek düşer, her düşüşte bir kalem: at… eyer… yem… çoban. Kese boşalır. Kart, ödeme sesi ya da modern nesne YOK; ses olarak yalnız altının tıkırtısı.
+- Ekran yazısı önerisi: "BİR AT = ? ALTIN" ya da sayaç gibi azalan "HAZİNE" (kanaldaki HAZİNE sayacıyla çakışırsa yalnız kese görüntüsü).
+- Kanca açısı: ödülün (altın) hemen bedele dönüşmesi; şıkların bedel cümlesine görsel destek.
+- Dikkat: fiyat, faiz, "indirim", gerçek para birimi ve alışveriş çağrışımı YOK. Trend 1 kancada kullanılırsa bu yalnız bitiş kartına girer (tek odak kuralı).
+- Risk: düşük-orta (tek kaynak; Instagram ağırlıklı, sayı verilmiyor).
+- Bölüm: B25 bitiş kartı (isteğe bağlı) ya da B26/B27'de bedel konuşulursa.
+
+### Elenenler
+- "Boss vs New Guy" skeci: belli bir yaratıcının serisine bağlı (https://www.socialpilot.co/blog/tiktok-trends&).
+- "Losing Our Baby Faces Together" (eski foto → yeni foto geçişi, 11.12'den beri): zamansız özü uygun, ama geriye bakış gerektiriyor (19.12 bulgusu: izleyici düşürüyor) ve karakterlerin çocukluğu planda yok; tay→at geçişi zaman çizgisini bozar (aynı kaynak).
+- "A Study I Just Made Up": uydurma istatistik tarihî makullüğü bozar (newengen, 18.12).
+- Kış gündönümü (21.12): 19.12 notunda zaten önerildi; tekrar edilmedi.
+- "Boom Clap", "Mambo No. 5", "I'm With You", "Underneath the Tree", "Dunesday", Spotify Wrapped, TikTok Shop: telifli şarkı, film ya da marka (https://virlo.ai/trends/2026-12, https://newengen.com/insights/instagram-trends/).
+- Tarih/strateji nişi: bu haftaya ait Shorts yükseliş verisi kredisiz kaynakta bulunamadı.
+
+### Kaynaklar
+- https://virlo.ai/trends/in-this-town-everybody-goes-out-partying-except
+- https://virlo.ai/trends/2026-12
+- https://www.socialpilot.co/blog/tiktok-trends&
+- https://newengen.com/insights/instagram-trends/
