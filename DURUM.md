@@ -1930,3 +1930,46 @@ Börte, atlılar geliyor, atlar yetmiyor! Herkes ata bindi, bir tek Börte yaya!
 
 ## Oy durumu Threads/Facebook (21.12 12:48 TSİ, Threads/FB yorum görevi)
 - B24 (son yayınlanan; A = biz işletelim, B = ortak olalım): Threads A 0 – B 0 (18364810447173366), Facebook A 0 – B 0 (1455426764325368_122102536593586595). B23 (kapalı; A = obadan kovalım, B = affedelim): iki platformda da A 0 – B 0. İki platform da okundu (önbellek işareti yok; Facebook yorum satırı gelmedi, gönderi sorgusunda tüm gönderilerde yorum sayısı 0). Haftalık özet, ara içerik ve 'Baştan izle' B1–B3 dahil yorum yok. B25 18:00'e zamanlı, bu saatte yayında değil. Yanıt gönderilmedi.
+
+## Haftalık rapor (21.12.2026) – YouTube Agent (yt-audit, yt-viral, yt-plan yüklendi)
+Kaynaklar: Metricool brandId 8440712 (TikTok; YouTube 'all videos' BOŞ döndü), Windsor YouTube hesap 129064 (son 30 gün). vidIQ kredili araçlar (outliers, trending, channel_audit, channel_stats: 5-10 kredi) ÇAĞRILMADI. Hiçbir şey yayınlanmadı/zamanlanmadı/yanıtlanmadı.
+
+### Rakamlar (son 30 gün)
+- YouTube: abone 14 (13.12'de 9), kanal toplam izlenme 15.486 (dünkü kayıt 15.477: +9). 23 videonun 30 günlük izlenmesi 15.450, medyan 794. B18–B22 ort. 916 izlenme, ort. izlenen % ≈ 50 (hedef %50'ye ulaştı; B21 %61, B22 %52). B23–B24: 20.12 kaydına göre 4 / 0 izlenme, Windsor'da henüz satır yok. 30 günde +14 abone (≈ %0,09 dönüşüm). Beğeni 0–9/video, yorum 0–5.
+- TikTok (Metricool, 24 video): toplam 37.550, bunun 35.482'si B8 (%94,5). B8 hariç medyan ~97 izlenme, B17–B23 aralığı 75–108 (B23 75, B23 ara içerik 89). Beğeni 1–11, yorum 0–2 (B8 24). Ort. izlenme süresi ve tam izleme Metricool'da boş (okunamadı); 20.12 Windsor kaydı: ort. 4,29 sn, 3. sn %31 (hedef %45), tam izleme %4,3 (B24). Takipçi 10–11.
+- Instagram: OKUNAMADI (Windsor 'instagram hesabı yapılandırılmamış'; 20.12 kullanıcı kararı: hacklendi, bağlantı kurulmaz). Son bilinen takipçi 18.
+- Threads/Facebook (20.12 kaydı, bugün yeniden çekilmedi): Facebook B24 256 oynatma, takipçi 1; Threads takipçi 0.
+- NÜFUS 44 (YT 14 + TT 11 + IG 18 son bilinen + FB 1); hedef 100'e 56 kaldı. En geride: bölüm başına 5+ oy (0 oy) ve TikTok 3. sn (%31 / %45).
+
+### Denetim (yt-audit) – ilk 3 düzeltme
+1. YouTube dağıtımı: B23 (4 izlenme), B24 (0), Börte kartı (19), haftalık özet (1) yayında ama gösterilmiyor; kanal bir günde +9. Zamanlama 19.12'de günde birden çok yüklemenin başlamasıyla çakışıyor (yalnız eşzamanlılık, neden kanıtlanmadı; 09.12'de de benzer düşüş toparlanmıştı). Önce YouTube Studio'da kısıtlama/uyarı/telif kontrolü (kullanıcı elle); silme/yeniden yükleme YOK.
+2. İlk 3 sn: TikTok 1. sn %79 → 2. sn %46 → 3. sn %31. Kancadan sonra ölü an (0,6 sn) ve geriye bakan 2. cümle. Düzeltme: kanca–2. cümle arası ≤0,45 sn, 2. kesme 2. cümlenin ilk hecesinde, 2. cümle aynı anın devamı (B25'te uygulandı; sonucu B25 verisiyle ölç: 2. sn ≥%50, 3. sn ≥%35).
+3. Tavan: YouTube ~1.000 / TikTok ~100 izlenme sabit (B6'dan beri), format değişikliklerine rağmen kırılma yok; tek istisna TikTok B8. Dönüşüm düşük (izlenme→abone %0,09). Dağıtımı açan denenmiş tek şey B8'in uzun, tırmanan kuyruğu (aşağıda; kullanıcı onayı gerekir).
+- İşleyen 3 şey (bozma): (a) YouTube izleyici kaldığında ort. izlenen % ≈ 50 (B21 %61), (b) tek ip + tek mekân + adlı kişi + tehlike kancası, (c) günlük 18:00 düzeni: 30 günde 24 TikTok / 23 YouTube videosu, boşluk yok.
+- Başlıklar: hepsi 'kanca | Altay GÜN N/60 #Shorts' kalıbı (seri için doğru); Shorts küçük resmi API ile ayarlanamaz, elle. Şimdi yapma: yeni kalıp/marka değişikliği, yeniden yükleme, ek ara içerik.
+
+### Nişte işe yarayan formüller (yt-viral)
+- Niş geneli: vidIQ outliers/trending kredili (5 kredi) → ATLANDI; WebSearch niş videosu listesi vermedi (yalnız genel rehber bağlantıları, kullanılabilir veri yok). Bu yüzden kanalın KENDİ medyanını aşanlar:
+  1. B8 (TikTok 35.482 = ~365× medyan; 31,6 sn): çağrıdan sonra ~12 sn tırmanan gizem (yabancı izler → kalabalık atlılar → kurt başlı mühür → 'biri bizi buraya çekti'), 6 sahne, her ~1,3–2,4 sn'de kesme. Tek örnek; B9'dan beri tekrarlanmadı (süre kuralı).
+  2. B6 / B7 (YouTube 1.261 / 1.242 = ~1,6× medyan): temel ihtiyaç krizi (kuyu, erzak, aç halk) + tek avcı (Börte) + 'tek ok' gibi somut nesne. B16 (1.186, 'kervan atlarımızı istiyor': takas/bedel) ve B11 (1.157) aynı çizgide: tehlike + bedelli takas.
+  3. B14 (ort. izlenen %122, tekrar izleme): 'hırsız kim?' tipi gizem sorusu döngü yaptı; yalnız 310 izlenme, küçük örnek.
+- Ortak yapı: ilk saniyede adlı kişi + somut kayıp, sonda açık bırakılan gizem.
+
+### 7 bölümlük plan (yt-plan; günde 1, 18:00; plan olayları ve A/B oylaması DEĞİŞMEDİ)
+B25 (bugün 18:00) oyu: A komşudan alalım / B kendimiz yetiştirelim; sonucu B26 açılışına gömülür. Öneriler yalnız kanca/başlık/tempo; kancaya seçenek, 'takip et', ABONE OL girmez; ≤1,8 sn, adlı kişi + tehlike.
+| Gün | Bölüm | Plan olayı | Kanca önerisi | Başlık önerisi | Tempo |
+|---|---|---|---|---|---|
+| 22.12 | 26 | Casus: obada casus var | 'Börte, aramızda bir casus var!' | Obada Casus Var! | Oy sonucu 2. cümleye gömülür; casus adı/yüzü sonda açılmaz, plan bitişi 'öğrendim' |
+| 23.12 | 27 | Elçi: komşu beylikten teklif | 'Elçi güldü, ama elinde kılıç var!' | Elçinin Hediyesi Tuzak mı? | Hediye + gülümseme karşıtlığı ilk karede; 2. kesme 2. cümlenin ilk hecesi |
+| 24.12 | 28 | Evlilik ittifakı | 'Altay, seni evlendirmek istiyorlar!' | Altay'a Siyasi Evlilik Teklifi | Cevap beklenmeden konuşan 'başkası' son 5 sn'de; modern kelime yok |
+| 25.12 | 29 | Kurultay çağrısı | 'Boylar kapıda, hepsi bir şey istiyor!' | Boylar Geliyor, Hepsi Bir Şey İstiyor | Üç boyun üç talebi tek cümlede; soruya kadar ≤3 cümle |
+| 26.12 | 30 | Kurultay (SABİT: ittifak, bir boy karşı) | 'Kurultayda bir boy kılıç çekti!' | Kurultayda Kılıç Çekildi | Hikâye hangi oydan gelirse gelsin aynı noktaya; son 10 sn ≥4 kesme |
+| 27.12 | 31 | Savaş haberi (Perde IV) | 'Savaş geliyor, haberi ben duydum!' | Savaş Haberi Geldi | Düşmanın 'düşündüğümden güçlü' bilgisi bitiş kartında |
+| 28.12 | 32 | Ordu sayımı | 'Kaç askerim var? Çok az!' | Ordumuz Kaç Kişi? | Sayı uydurma yok: sayaç gerçek NÜFUS'a bağlı veya sayı söylenmez; bitişte 'bir kişi daha ayrıldı' |
+Maliyet: günlük hazırlık görevi mevcut akışla; ek saat yok. Hafta bozulursa ilk bırakılacak: ara içerik (13:00–16:30).
+
+### Günlük hazırlık görevinin uygulayacağı öneriler (en fazla 3)
+1. Her bölümde kanca–2. cümle arası ≤0,45 sn ve 2. cümle kancanın devamı (B26–B32; kullanıcı kuralıyla çelişmez). B25 sonrası 2. sn/3. sn ölçülsün.
+2. KULLANICI ONAYI GEREKİR: YouTube dağıtım düşüşü teşhisi için 7 gün boyunca YouTube'a günde yalnız 1 yükleme (bölüm); ara içerik ve haftalık özet o hafta YouTube'a yüklenmez (TikTok/Threads/Facebook'ta sürer). Çelişki: 'her gün 5 platformda yayın' ve mevcut ara içerik düzeni. Ayrıca kullanıcı elle Studio'da kısıtlama/uyarı baksın.
+3. KULLANICI ONAYI GEREKİR: B8 formülünün tek seferlik tekrarı: haftada 1 bölümde (ör. B28) çağrıdan sonra ~10–12 sn tırmanan gizem kuyruğu (28–32 sn). Çelişki: kullanıcı kuralı süre 22–25 sn ve 17–18 sn deneme kararı bekliyor. Ölçüt: TikTok >1.000 izlenme veya ort. süre >6 sn.
+- Okunamayanlar: Instagram tümü; Metricool YouTube; TikTok ort. süre/tam izleme (bu rapor), Threads/Facebook bugün yeniden çekilmedi; niş geneli viral videolar (kredisiz kaynak yok).
