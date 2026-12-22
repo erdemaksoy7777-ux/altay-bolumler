@@ -2132,3 +2132,6 @@ Aramızda casus var, Börte! Komşu atları sattı, ama altınımızı önceden 
 - Öne çıkan platform: Facebook (izlenmede günün en büyük artışı, ara içerik 265). YouTube'da 15:30 ara içerik (1206 ak bayrak) 634 izlenme aldı; TikTok'ta B26 izleyiciyi en uzun tutan bölüm oldu.
 - UYARI: YouTube B26 12 izlenme, son 7 bölümün (B19–B25) güncel ortalaması 562'nin yarısının (281) çok altında. B23/B24'teki 18:00 bölüm bastırılması tekrarlıyor; aynı gün ara içerik normal gösterildi. Studio'da B26'nın kısıtlama/telif/gösterim durumuna bakılmalı.
 - Yayın: B26 YouTube (jwmWUnWMWo4, public), TikTok (7722144376859725108), Threads (18103183634232697), Facebook (122104661619586595) görüldü. Instagram kullanıcı kararıyla yayınlanmadı. Bağlantı hatası yok (Windsor verisi önbellekten ama B26 satırları güncel; deneme planı 30 günden eski veriyi vermiyor).
+
+## Oy durumu (22.12 23:35 TSİ, IG/TT yorum görevi)
+- B26 (son yayınlanan; A/B şıkları videodaki kartla aynı): TikTok A 0 – B 0, Instagram okunmadı (kullanıcı kararı 20.12). Toplam A 0 – B 0. B25 (kapalı; A = komşudan alalım, B = kendimiz yetiştirelim): TikTok A 0 – B 0; kayıtlı sonuç değişmedi. Yeni yorum yok, yanıt gönderilmedi.
