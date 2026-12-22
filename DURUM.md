@@ -2028,3 +2028,54 @@ Trend avcısı, 07:24 TSİ. vidIQ kredisi kullanılmadı (kredisiz trend aracı 
 - https://virlo.ai/trending/2026-12-20
 - https://virlo.ai/trending/2026-12-19
 - https://newengen.com/insights/instagram-trends/
+
+## SENARYO NOTU (B 26, 22.12.2026)
+Senaryo editörü, 07:52 TSİ. vidIQ kullanılmadı (0 kredi). Kaynak: Windsor TikTok (saniye saniye, 18–21.12), kaynak/gen25.py kelime zamanları, bolum23–25/parca_zaman.json, plan dokümanı (okundu: B26 "Aramızda bir casus var." → bitiş "Casusun kim olduğunu öğrendim."). YouTube OKUNAMADI (Windsor günlük YouTube kotası yine dolu), Instagram okunmadı (20.12 kullanıcı kararı), Facebook için dünkü büyüme kaydı kullanıldı (B25 ort. 3,17 sn, B24 2,52). yt-retention ve yt-script yüklendi; kanca puanı önceki notlarla aynı elle ölçüt (hookscore İngilizce, kullanılmadı). Plan olayı ve bekleyen B25 oyu (A komşudan alalım, altın biter / B kendimiz yetiştirelim, yıllar sürer; 21.12 23:48'de A 0 – B 0 → oy gelmezse A) DEĞİŞMEDİ.
+
+### Hata analizi (TikTok, ~100 izlenme: hepsi İPUCU)
+| Bölüm | izl. / ort. sn / tam izleme | 1s | 2s | 3s | 4s | 5s | 6s | 8s | 10s | 20s | 2→3 sn kaybı (kalanın %) |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| B22 | 106 / 3,66 / %0,7 | %74 | %48 | %29 | %19 | %19 | %16 | %12 | %9 | %4 | %40 |
+| B23 | 108 / 4,01 / %1,4 | %73 | %52 | %37 | %24 | %18 | %12 | %8 | %6 | %2 | %29 |
+| B24 | 103 / 4,33 / %4,2 | %79 | %46 | %31 | %24 | %19 | %14 | %12 | %10 | %4 | %33 |
+| B25 | 96 / **4,81** / **%4,9** | %77 | **%53** | %35 | %27 | %22 | **%21** | **%15** | **%14** | **%6** | **%34** |
+- **EN BÜYÜK HATA (B25): uzayan kanca, 2–3. sn'de kancanın tekrarı.** Kanca üç parçalı ve iki virgüllü oldu ("Börte, / atlılar geliyor, / atlar yetmiyor!"), 0–2,9 sn sürdü (B23 1,75, B24 2,0). 2–3. sn'de söylenen "atlar yetmiyor!" kancanın açıklaması, ekranda 1,85–3,1 arası tek sabit plan (boş ağıl) ve 2,8–3,1 boşluk: %53 → %35, 2. sn'de kalanların %34'ü gitti, B25'in en sert göreli kaybı. 2→3 sn son beş bölümün dördünde en sert ya da ikinci sert kayıp (%29–40): kalıp adı **"3. saniye duvarı"**: o saniyede yeni bir şey olmayınca üçte biri gidiyor.
+- İkinci kayıp: **yeni karakter tanıtımı.** 6→8 sn %21 → %15 (kalanın %29'u), tam "Komşu bey güldü:" (6,3–7,3) anında. Buna karşılık TREND cümlesi "Herkes ata bindi, bir tek Börte yaya!" sırasında 5→6 sn yalnız 1 puan (%22 → %21): görsel karşıtlık tuttu.
+- Olumlu: ort. süre 4,81 sn, tam izleme %4,9, 10. sn %14, 20. sn %6: son bölümlerin en iyisi. Ara içerik (21.12, 12,6 sn) tam izleme %8,0.
+- Farklar ±5 puan, yaklaşık 5 kişi. Tahmindir; YouTube eğrisi yok.
+
+### Önceki değişiklik (B25) işe yaradı mı?
+- **Evet (küçük örneklem).** Dört ölçüt de tuttu: 2. sn ≥%50 → %53; 3. sn ≥%35 → %35 (sınırda); 6. sn ≥%16 → %21; tam izleme ≥%4 → %4,9. Kanca–2. cümle arası 0,22 sn idi (B24 0,6). "Ölü an" düzeltmesi ve TREND cümlesi korunur. 3. sn hâlâ hedefin (%45) çok altında; sıradaki kaldıraç kancanın uzunluğu.
+
+### B26'da UYGULANACAK değişiklikler (2)
+1. **Kanca tek nefes, ≤1,8 sn; 2. cümle ≤2,2 sn'de ve yeni görsel olayla.** Kanca tek parça, virgül dizisi yok; ad cümle sonunda (klon ses cümle başı "Börte"yi bozuyor, 21.12 ara içerik notu). 2. cümle kancayı açıklamaz, kanıtı gösterir (komşu altını sayıyor). 2–3. sn arasında en az bir kesme ve hareketli plan; 1,85–3,1 gibi tek sabit plan yok. Kanca–2. cümle arası ≤0,45 sn (dünkü kural sürüyor).
+2. **5. saniyeden sonra yeni karakter tanıtılmaz.** "X güldü:" tipi tanıtım cümlesi yok; 3. cümle plan bitişi, Altay'ın eylemi olarak ("izini sürdüm"). TREND NOTU ("Beni tanıdın mı?") yalnız ekranda: 3. cümlede sırtı dönük, yüzü gölgede siluet; bitiş kartında "ONU TANIDIN MI?". Seslendirmeye trend cümlesi eklenmez (süre: 45 kelimeye çıkarıyordu).
+
+### Kancalar (açıklık 3, tehlike 3, somutluk 2, ≤1,8 sn 2)
+1. **SEÇİLEN: "Aramızda casus var, Börte!"** 9,5 (3/3/1,5/2). Plan kancasının özü, tek nefes (~1,5 sn), ad sonda.
+2. "Börte, aramızda bir casus var!" 9,0 (3/3/1,5/1,5). Haftalık planın önerisi; virgül duraklı ~2 sn, cümle başı "Börte" riski.
+3. "Biri altınımızı gece komşuya saymış!" 8,0 (2,5/2,5/2/1). Somut ama ~2,2 sn; "casus" kelimesi yok.
+
+### Önerilen seslendirme (39 kelime; tahmin ~20,5–21,5 sn, B25'in hızından: 40 kelime = 23,1 sn)
+Aramızda casus var, Börte! Komşu atları sattı, ama altınımızı önceden biliyordu! Gece izini sürdüm: casusun kim olduğunu öğrendim! Peki casusa ne yapalım? A şıkkı. Hemen yakalayalım, ama arkasındaki kaçar. B şıkkı. Sahte haber taşıtalım, ama oyun tehlikeli. Cevabını yorumlara yaz.
+- Oy gömme: 2. cümle B25 oyunun A sonucunu olay olarak taşır (atları komşudan aldık, altın gitti). **B kazanırsa** yalnız 2. cümle: "Taylarımızı saydılar, ama ağıla kimse girmedi!" (yetiştirme kararı, ağıl bilgisi sızmış); ekran yazısı "AĞILI KİM SAYDI?".
+- Parçalar: h1 "Aramızda casus var, Börte!" (tek parça) · h2 7 kelime · s "Gece izini sürdüm:" + "casusun kim olduğunu öğrendim!" ayrı parça (iki nokta ~0,35 sn) · q · A · B · çağrı. Her parça ≤10 kelime; hızlandırma yok; kelime EKLENMESİN.
+- Casusun adı/yüzü AÇILMAZ (plan ve haftalık plan). Siluet adlı karaktere benzetilmez.
+- Oylanacak (B27'ye gömülür): A = hemen yakalayalım (arkasındaki kaçar) / B = sahte haber taşıtalım (oyun tehlikeli). İkisi ≤7 kelime, bedelli; B, B27 "elçi"ye doğal köprü. Sabah görevi başka şık seçerse bu öneriyi geçersiz say.
+
+### Sahne, ekran yazısı, kesme (saniyeler tahmin; gerçek parca_zaman.json'a göre kaydır)
+| Sn | Cümle | Sahne | Ekran yazısı |
+|---|---|---|---|
+| 0–1,5 | Aramızda casus var, Börte! | 0: gece, çadır ateşi; Börte'nin yüzü önde, arkada çadır aralığında kıpırdayan gölge (ikisi ilk karede). 0,8: gölge kayar | ARAMIZDA CASUS VAR! |
+| ~1,8–4,5 | Komşu atları sattı, ama altınımızı önceden biliyordu! | 1,8 (ilk hecede): atlar teslim edilir. 2,8: komşu bey keseyi açmadan altını tek tek sayar (hareket). 3,7: bey sinsice gülümser, parmağında tam sayı | ATLARI SATTI… / ALTINIMIZI BİLİYORDU! |
+| ~5,0–8,0 | Gece izini sürdüm: casusun kim olduğunu öğrendim! | 5,0: Altay karanlıkta iz (çamurda ayak izi, meşale). 6,2: obadan çıkan sırtı dönük siluet, yüzü gölgede (TREND). 7,2: Altay'ın yüzü, gözleri kısılır | İZİNİ SÜRDÜM… / KİM OLDUĞUNU ÖĞRENDİM! |
+| ~8,5–9,9 | Peki casusa ne yapalım? | 8,5: siluet ateşe döner, yüz yok. 9,3: Altay | CASUSA NE YAPALIM? + seri şeridi |
+| ~9,9–16,9 | A / B | A ve bedeli (2 kesme: yakalama → gölgede kaçan ikinci kişi); B ve bedeli (2 kesme: sahte mektup → riskli bakış) | Hemen yakalayalım / Ama arkasındaki kaçar · Sahte haber taşıtalım / Ama oyun tehlikeli |
+| ~17,3–18,7 | Cevabını yorumlara yaz. | iki şık yan yana | CEVABINI YORUMLARA YAZ |
+| ~18,9–20,9 | (bitiş kartı) | ateş önünde sırtı dönük siluet, kamera yaklaşır, yüz görünmeden kesilir; ilk karenin ateş ışığına bağlanır | ONU TANIDIN MI? |
+- CUT taslağı: 0, .8, 1.8, 2.8, 3.7, 5.0, 6.2, 7.2, 8.5, 9.3, ~9.9 (kart), ~11.6, B, ~15.3, çağrı−.05, bitiş. 2–3. sn'de kesme zorunlu (2,8); soruya kadar ~1 sn'de bir; son 10 sn'de ≥4 kesme.
+- Mevsim bahar. Kan, ölüm yok. Yorum çağrısı yalnız A/B için (tek çağrı). "ONU TANIDIN MI?" seslendirilmez.
+- Ölçüt (B26 TikTok): 3. sn ≥%40, 2→3 sn kaybı kalanın <%30'u, 6→8 sn kaybı <%25, tam izleme ≥%4. 3. sn tutmazsa "kanca uzunluğu" açıklaması yanlış say.
+
+### KULLANICI ONAYI GEREKİR
+- Bugün yeni öneri yok. "Tek seferlik 17–18 sn deneme" (19.12'den beri) yanıtsız; 'KULLANICI KARARI (senaryo)' yok, UYGULANMAZ. B25'te tam izleme ve 10. sn düzeldiği için yeniden sorulmadı.
