@@ -2112,3 +2112,6 @@ Aramızda casus var, Börte! Komşu atları sattı, ama altınımızı önceden 
 - INSTAGRAM YOK (20.12 kullanıcı kararı, hesap hacklendi): 4 platform.
 - Başlık: 1206'da Dikilen Dokuz Flamalı Ak Bayrak | Altay #Shorts
 - vidIQ postId 25183726-dbf0-4270-a982-4e101159cc7b, uploadId 3d4bf98f-1c72-457b-82f2-cbdeb4aae743 (raw commit ebc9739). publicationId: YT d0910984-c7cc-4028-934b-4dc79674125e (video id KoH8sKQvv4Q, 15:30'a kadar private), TT e4bd4a3b-0915-41cd-8a8a-fa1cf8c3e047, Threads d32454bf-4bc2-440b-8f52-0fc1acdbe34c (topicTag 'Türk Tarihi'), FB fe7920ec-33fe-43b5-863e-b29644e8f2c6; TT/Threads/FB 'scheduled' 12:30Z = 15:30 TSİ. vidIQ YouTube scheduledFor boş gösterir (bilinen durum; draft_update 15:30 +03 döndürdü). vidIQ: bugün 2 YouTube yükleme hakkı kaldı (PT gece yarısı sıfırlanır).
+
+## Oy durumu (22.12 12:35 TSİ, IG/TT yorum görevi)
+- B25 (son yayınlanan; A = komşudan alalım, B = kendimiz yetiştirelim): TikTok A 0 – B 0, Instagram okunmadı (kullanıcı kararı 20.12). Toplam A 0 – B 0. B24 (kapalı; A = biz işletelim, B = ortak olalım): TikTok A 0 – B 0; kayıtlı sonuç (A) değişmedi. Yeni yorum yok, yanıt gönderilmedi.
