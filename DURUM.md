@@ -2124,3 +2124,11 @@ Aramızda casus var, Börte! Komşu atları sattı, ama altınımızı önceden 
 
 ## Oy durumu Threads/Facebook (22.12 20:48 TSİ, Threads/FB yorum görevi)
 - B26 (son yayınlanan; A = hemen yakalayalım (arkasındaki kaçar), B = sahte haber taşıtalım (oyun tehlikeli)): Threads A 0 – B 0 (18103183634232697), Facebook A 0 – B 0 (1455426764325368_122104661619586595). B25 (kapalı; A = komşudan alalım, B = kendimiz yetiştirelim): iki platformda da A 0 – B 0. İki platform da okundu (önbellek işareti yok; Threads 9 gönderi, yanıt satırı yok; Facebook 9 gönderi, tümünde yorum sayısı 0). 'Baştan izle' B2–B4, 1206 tarih gönderisi ve eğlence sorusu dahil yorum yok. Yanıt gönderilmedi.
+
+## Büyüme takibi (22.12, 22:40 TSİ; ayrıntı buyume_takip.csv)
+- NÜFUS 43 (YT 14, TikTok 10, IG 18 son bilinen, Threads 0, FB 1). Dünden 0; 18.12'den (kaydın ilk günü, 7 günlük satır henüz yok) 0; 13.12 sabahı 39 → +4. Hedef 100: 57 kaldı. Takipçi düşüşü yok (Windsor TikTok 21.12 satırı 0 döndü, veri hatası; bugün 10).
+- Toplam izlenme (Instagram hariç) 59.103, dünden +1.811: Facebook +822 (13 reel, 3.214), YouTube +765 (Windsor 31 video, 17.638; vidIQ sayacı 16.940), TikTok +219, Threads +5.
+- B26 ilk ~4,6 saat (B25 / B24 / B23 / B22 aynı saatte): YouTube 12 (289 / 0 / 1 / 576), TikTok 106 (94 / 94 / 68 / 95; ort. 5,02 sn, bölüm rekoru), Facebook 177 (208 / 256 / 245 / 237; ort. 2,85 sn), Threads 0 (1 / 2 / 1 / 0), Instagram okunmadı (kullanıcı kararı).
+- Öne çıkan platform: Facebook (izlenmede günün en büyük artışı, ara içerik 265). YouTube'da 15:30 ara içerik (1206 ak bayrak) 634 izlenme aldı; TikTok'ta B26 izleyiciyi en uzun tutan bölüm oldu.
+- UYARI: YouTube B26 12 izlenme, son 7 bölümün (B19–B25) güncel ortalaması 562'nin yarısının (281) çok altında. B23/B24'teki 18:00 bölüm bastırılması tekrarlıyor; aynı gün ara içerik normal gösterildi. Studio'da B26'nın kısıtlama/telif/gösterim durumuna bakılmalı.
+- Yayın: B26 YouTube (jwmWUnWMWo4, public), TikTok (7722144376859725108), Threads (18103183634232697), Facebook (122104661619586595) görüldü. Instagram kullanıcı kararıyla yayınlanmadı. Bağlantı hatası yok (Windsor verisi önbellekten ama B26 satırları güncel; deneme planı 30 günden eski veriyi vermiyor).
