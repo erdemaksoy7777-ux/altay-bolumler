@@ -2094,3 +2094,10 @@ Aramızda casus var, Börte! Komşu atları sattı, ama altınımızı önceden 
 - Oy gömme: B kazanırsa B27'de 'Sahte haberi taşıttık'.
 - Yayın: video https://raw.githubusercontent.com/erdemaksoy7777-ux/altay-bolumler/8305d6fc0bca4a3651652d5b9347d9bad44febcf/bolum26/bolum26.mp4 ; uploadId 219951a5-93c0-4d55-af59-bb3ee7d89840 ; postId f48b5800-b5cc-45ba-b806-71c87525c2fb ; YouTube video id jwmWUnWMWo4 (publicationId cfb39810-fbf4-464a-b449-3fe6fad67a99, 18:00'e kadar private), TT 8c995b53-e05b-4374-a42e-d974fbeef6c9, Threads 1968233a-aa07-4ea0-9545-b545c90082b1, FB 96cd6964-96e7-41e4-8f7c-0af5f22836cf; TT/Threads/FB 'scheduled' 18:00 +03. Instagram YOK (20.12 kullanıcı kararı).
 - Okunamayan: YouTube beğeni (son bilinen 85), Instagram (kullanıcı kararı), Threads takipçi. vidIQ ücretsiz plan: bugün 1 YouTube yükleme hakkı kaldı.
+
+## Baştan izle (22.12.2026, 11:00'e zamanlandı)
+- Facebook → B4: postId a0a48736-95fd-4158-b280-67e945f27984, publicationId d7c0f6c0-4d4b-4d4b-81a9-ea8a53acda66.
+- Threads → B4: aynı postId, publicationId 8bb68e96-80ec-4010-b89e-334b0e889cad (topicTag 'Türk Tarihi').
+- Video: raw d5538997…/bolum04/bolum04.mp4 (1080x1920, 25,2 sn), uploadId 72ffd221-71d4-4beb-91d2-1b838556cf31. Oy sonucu: A 1 – B 0 → davete git (şıklar videodaki kartla aynı).
+- Instagram → ATLANDI (B18): 20.12 kullanıcı kararı, hesap hacklendi; kullanıcı bildirene kadar Instagram'a yayın yok. Instagram sırası B18'de bekliyor.
+- 21.12 paylaşımları (Facebook + Threads B3) vidIQ'da 'completed'. Sıradaki (23.12): Facebook + Threads B5; Instagram B18 (yalnız kullanıcı hesabın kurtarıldığını bildirirse).
