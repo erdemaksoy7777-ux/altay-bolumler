@@ -1993,3 +1993,38 @@ Maliyet: günlük hazırlık görevi mevcut akışla; ek saat yok. Hafta bozulur
 
 ## Oy durumu Threads/Facebook (21.12 23:48 TSİ, Threads/FB yorum görevi)
 - B25 (son yayınlanan; A = komşudan alalım, B = kendimiz yetiştirelim): Threads A 0 – B 0, Facebook A 0 – B 0. B24 (kapalı): iki platformda da A 0 – B 0; kayıtlı sonuç (A) değişmedi. İki platform da okundu (Threads 9 gönderi, yanıt satırı yok; Facebook 9 gönderi, tümünde yorum sayısı 0). 'Baştan izle' B1–B3 ve ara içerik dahil yorum yok. Yanıt gönderilmedi.
+
+## TREND NOTU (B 26, 22.12.2026)
+Trend avcısı, 07:24 TSİ. vidIQ kredisi kullanılmadı (kredisiz trend aracı yok, çağrılmadı); kaynak yalnız web. Plan okundu (Claude Docs): B26 "Casus – Obada casus var", kanca "Aramızda bir casus var.", bitiş "Casusun kim olduğunu öğrendim." Bekleyen oy (B25): A = komşudan alalım (altın biter) / B = kendimiz yetiştirelim (yıllar sürer); DEĞİŞMEZ. Mevsim BAHAR. Önceki notların trendleri (göz, pazar, en uzun gece, iç içe uzaklaşma, altın gündemi, hayal/gerçek, "herkes …, bir ben hariç", "paran nereye gitti") tekrar önerilmedi.
+
+**BUGÜN İÇİN TEK ÖNERİ (B26): Trend 1, "Beni tanıdın mı?".** Yalnız bitiş kartına girer: plan bitişi "Casusun kim olduğunu öğrendim." aynen kalır, ardından yüzü gölgede, tanıdık duruşlu bir obalı silueti ve ekran yazısı "ONU TANIDIN MI?". Casusun adı/yüzü AÇILMAZ (haftalık plan kuralı). Kanca, oy sonucu, A/B şıkları ve seslendirme uzunluğu değişmez; seslendirmeye ek cümle zorunlu değil.
+
+### Trend 1 – "Beni tanıdın mı?" (Tell me baby do you recognize me glow up)
+- Nedir: kişinin zaman içindeki dönüşümünü gösteren foto/video serisi; izleyiciye "beni tanıdın mı?" sorusu sorulur. Zamansız özü: tanıdık sanılan yüzün başka biri çıkması, kimlik merakı.
+- Kaynak: https://virlo.ai/trends/tell-me-baby-do-you-recognize-me-glow (21.12 verisi: "Fresh", son 7 günde 225 üretici, önceki hafta 15; toplam 129,4 M izlenme; günlük tepe 45, 16.12) · https://virlo.ai/trends (21.12 haftalık tablo: 3. sırada)
+- Neden bugün: haftanın en hızlı büyüyen kalıplarından (≈15 kat). B26'nın konusu tam olarak "aramızdaki tanıdık yüz kim?" ve plan bitişi açık merak bırakıyor; kanalın kendi verisinde gizem sorusu döngü yapmıştı (B14, ort. izlenen %122, 21.12 haftalık rapor).
+- 1206 hâli (sahne): bitiş kartında çadır ateşinin önünde sırtı dönük, yüzü gölgede bir obalı; kürk yakası ve kemeri obanın herkesininki gibi. Kamera yavaşça yaklaşır, yüz görünmeden kesilir. Döngü için ilk kareyle (kanca) aynı ateş ışığı.
+- Ekran yazısı önerisi: "ONU TANIDIN MI?" (yedek: "TANIDIK BİR YÜZ…").
+- Seslendirme (isteğe bağlı, yalnız hikâye kısmında, soru/şıklardan önce, kelime kuralına sığarsa): "Yüzünü tanıyorum, ama artık bizden değil!" Sığmazsa yalnız ekran yazısı.
+- Kanca açısı: tehlike dışarıda değil içeride, üstelik tanıdık biri; izleyici kendi tahminini yapmak için tekrar izler/yorum yazar.
+- Dikkat: trendin sesi, öncesi/sonrası "güzelleşme" kurgusu, makyaj/filtre YOK; yalnız "tanıdın mı" sorusu. Siluet adlı bir karaktere (Börte, Altay, komşu bey, madenciler) benzetilmez; yorum çağrısı yine yalnız A/B oyu için (tek çağrı kuralı). Klon ses cümle başı "Börte"yi bozuyor (21.12 ara içerik notu); bu cümlede isim yok.
+- Risk: düşük. Veri İngilizce TikTok'tan; Türkiye'de yayıldığına dair kaynak bulunamadı. Mutlak hacim orta (haftada 225 üretici).
+- Bölüm: B26 (bugün). B27 (elçi) de "tanıdık yüz" açısını taşıyabilir, ama aynı kalıp iki gün üst üste kullanılmasın.
+
+### Elenenler
+- "Theater going insane" (yapay zekâ ile sinema salonu coşku tepkisi, +%11.600): sinema/film bağlamı ve coşkulu ton casus bölümünün gerilimine uymuyor (https://virlo.ai/trends).
+- "Doomsday" röportaj taklidi (+%24.367), "Dunesday", Marvel düzenlemeleri: film ve ünlü kişiye bağlı (https://virlo.ai/trends, https://virlo.ai/trending/2026-12-20).
+- "In this town everybody's easy except me and my bros": 21.12'de önerilip B25'te kullanılan kalıbın varyantı; tekrar (https://virlo.ai/trends).
+- Eye trend: 19.12 notunda önerildi; tekrar.
+- "Unicorn toothpaste", "Lalala Pipipi", "Boom Clap", "My Moon My Man", "I'm With You": belli bir sese/şarkıya bağlı (https://virlo.ai/trends).
+- Zemheri (22.12'de başlıyor, kar uyarıları): hikâyenin mevsimi BAHAR, kış görüntüsü süreklilik bozar; bulunan haber de 2025 tarihli (https://www.yenisafak.com/meteoroloji-bircok-ili-uyarida-bulundu-zemheri-soguklari-basladi-kuvvetli-kar-yagisi-h-4781105).
+- Belçika'da çarşafla firar haberi: gerçek suç/gerçek kişi (https://virlo.ai/trending/2026-12-19).
+- Instagram haftalık listesi (newengen, 18.12) önceki notlarda tarandı; yeni madde yok. SocialPilot TikTok listesi 10.12'den beri güncellenmemiş.
+- Tarih/strateji nişi: bu haftaya ait Shorts yükseliş verisi kredisiz kaynakta bulunamadı.
+
+### Kaynaklar
+- https://virlo.ai/trends/tell-me-baby-do-you-recognize-me-glow
+- https://virlo.ai/trends
+- https://virlo.ai/trending/2026-12-20
+- https://virlo.ai/trending/2026-12-19
+- https://newengen.com/insights/instagram-trends/
