@@ -2135,3 +2135,6 @@ Aramızda casus var, Börte! Komşu atları sattı, ama altınımızı önceden 
 
 ## Oy durumu (22.12 23:35 TSİ, IG/TT yorum görevi)
 - B26 (son yayınlanan; A/B şıkları videodaki kartla aynı): TikTok A 0 – B 0, Instagram okunmadı (kullanıcı kararı 20.12). Toplam A 0 – B 0. B25 (kapalı; A = komşudan alalım, B = kendimiz yetiştirelim): TikTok A 0 – B 0; kayıtlı sonuç değişmedi. Yeni yorum yok, yanıt gönderilmedi.
+
+## Oy durumu Threads/Facebook (22.12 23:48 TSİ, Threads/FB yorum görevi)
+- B26 (son yayınlanan; A = hemen yakalayalım, B = sahte haber taşıtalım): Threads A 0 – B 0, Facebook A 0 – B 0. B25 (kapalı): iki platformda da A 0 – B 0. İki platform okundu (önbellek yok; Threads 9 gönderi, yanıt satırı yok; Facebook 9 gönderi, tümünde yorum sayısı 0). Baştan izle B2–B4 ve ara içerikler dahil yorum yok. Yanıt gönderilmedi.
