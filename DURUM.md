@@ -2102,6 +2102,13 @@ Aramızda casus var, Börte! Komşu atları sattı, ama altınımızı önceden 
 - Instagram → ATLANDI (B18): 20.12 kullanıcı kararı, hesap hacklendi; kullanıcı bildirene kadar Instagram'a yayın yok. Instagram sırası B18'de bekliyor.
 - 21.12 paylaşımları (Facebook + Threads B3) vidIQ'da 'completed'. Sıradaki (23.12): Facebook + Threads B5; Instagram B18 (yalnız kullanıcı hesabın kurtarıldığını bildirirse).
 
+
+## Baştan izle (23.12.2026, 11:00'e zamanlandı)
+- Facebook → B5: postId 03c8f05e-8b65-4c1e-84e2-fb01e4b81d9a, publicationId 49f656dd-505c-4240-b168-7e4a7591cfe5.
+- Threads → B5: aynı postId, publicationId 00f8c9ec-1a92-4638-a7af-82faf5546e64 (topicTag 'Türk Tarihi').
+- Video: raw 5a5c444a…/bolum05/bolum05.mp4 (1080x1920, 23,0 sn), uploadId 498a263a-567a-46c5-84d4-f846176fb31f. Oy sonucu: oy yok → A (geri dön); metin 'hikâye A ile devam etti', şıklar videodaki kartla aynı (A: Geri dön / B: Yürü).
+- Instagram → ATLANDI (B18): 20.12 kullanıcı kararı (hesap hacklendi); kullanıcıdan kurtarıldı bildirimi yok. Instagram sırası B18'de bekliyor.
+- Kopya kontrolü: vidIQ listesinde (Threads/Facebook, completed/scheduled) B1–B4 var, B5 yoktu. 22.12 paylaşımları (B4) 'completed'. Sıradaki (24.12): Facebook + Threads B6; Instagram B18 (yalnız kullanıcı bildirirse).
 ## Ara içerik (22.12.2026)
 - Tür: gerçek tarih bilgisi (Salı, serinin ilk tarih ara içeriği). 12,6 sn, 4 sahne (3 kesme): '1206 / BÜYÜK KURULTAY' (ak bayrak kalkıyor, kalabalık) → 'AK BAYRAK / DOKUZ FLAMALI' (yakın plan, 9 flama; 'Kurultayda dikildi') → 'TÜM MOĞOLLAR TANIDI: / CENGİZ HAN' + 'Kaynak: Moğolların Gizli Tarihi (çev. U. Onon)' → 'DEVAMI BUGÜN 18:00 · GÜN 26' + 'Takip et' (2 sn). B26 olayları açıklanmadı. 'Dokuz flamalı ak bayrak / 1206 kurultayı' KULLANILDI, tekrar etme (sıradaki tarih fikirleri: onluk/yüzlük/binlik ordu düzeni, keşik muhafızları – kaynakla doğrulanmalı).
 - Kaynak (WebSearch/WebFetch ile doğrulandı): Moğolların Gizli Tarihi, İngilizce çev. Urgunge Onon (RoutledgeCurzon 2001; https://eclass-b.uoa.gr/modules/document/file.php/SLAVSTUD130/The%20secret%20history%20of%20the%20Mongols.pdf): §202 Kaplan Yılı (dipnot: 1206) toplantısı, "white banner with nine pennants", Chinggis'e 'Qan' unvanı; Giriş: "first elevated as Chinggis Qahan by his tribe, in 1189, and confirmed as such by all the Mongols in 1206". Toplantı YERİ kaynaklar arasında farklı (§202 Onon'un kaynağı; aynı kitabın girişi ve worldhistory.org Kerulen) → yer bilgisi videodan ve metinlerden ÇIKARILDI. 'Temüçin'e unvan: Cengiz Han' yerine 'Tüm Moğollar tanıdı' yazıldı (unvan 1189'da ilk kez verilmişti).
