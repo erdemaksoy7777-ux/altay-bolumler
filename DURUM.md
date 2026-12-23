@@ -2294,3 +2294,6 @@ Gülen elçi kılıcını saklıyor! Casusu yakaladık, ama elçiyi arkasındaki
 - UYARI: YouTube B27 12 izlenme; son 7 bölüm (B20–B26) ortalaması 429'un yarısının (215) çok altında. 18:00 bölüm bastırılması üst üste ikinci gün (B26 de 12), aynı gün 15:00 ara içerik normal. Studio'da B26/B27 kısıtlama/gösterim durumuna elle bakılmalı. Not (uyarı koşulu değil): TikTok B27 ort. süre 2,95 sn, serinin son haftasının en düşüğü.
 - Yayın: B27 YouTube (VfK-9cS2bZE, public), TikTok (7722515666514758964), Threads (18086177957598028), Facebook (reel, 23.12) görüldü. Instagram kullanıcı kararıyla yayınlanmadı. Bağlantı hatası yok (TikTok verisi Windsor önbelleğinden; planda zorla yenileme yok).
 
+
+## Oy durumu (23.12 23:35 TSİ, IG/TT yorum görevi)
+- B27 (son yayınlanan; A = Alalım, B = Geri çevirelim): TikTok A 0 – B 0, Instagram okunmadı (kullanıcı kararı 20.12). Toplam A 0 – B 0. B26 (kapalı; A = hemen yakalayalım, B = sahte haber taşıtalım): TikTok A 0 – B 0; kayıtlı sonuç değişmedi. Yeni yorum yok, yanıt gönderilmedi.
