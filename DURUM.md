@@ -2273,3 +2273,6 @@ Gülen elçi kılıcını saklıyor! Casusu yakaladık, ama elçiyi arkasındaki
 - Başlık: Tuğrul Kim? Oğlu Aç Diye Erzak Çaldı | Altay #Shorts
 - vidIQ postId e28f70c4-fbf3-46d1-87eb-323a485fa33d, uploadId c00ab55a-29a1-4241-92f3-c6071e45e7eb (raw commit 04e1c63). publicationId: YT b851b954-9103-46d0-89fb-e9a4726fb9b8 (video id D6xn9O9ixQA, 15:00'e kadar private), TT 46eb564a-bcb6-443b-b0e6-ec1630a2fc20, Threads c222e574-1d35-4c37-971a-09e192f4626e (topicTag 'Türk Tarihi'), FB 8be732b6-34a8-401a-8bd1-33deb4c4989a; TT/Threads/FB 'scheduled' 12:00Z = 15:00 TSİ. vidIQ YouTube scheduledFor boş gösterir (bilinen durum). vidIQ: bugün 2 YouTube yükleme hakkı kaldı (PT gece yarısı sıfırlanır).
 
+
+## Oy durumu (23.12 12:35 TSİ, IG/TT yorum görevi)
+- B26 (son yayınlanan; A = hemen yakalayalım, B = sahte haber taşıtalım): TikTok A 0 – B 0, Instagram okunmadı (kullanıcı kararı 20.12). Toplam A 0 – B 0. B25 (kapalı; A = komşudan alalım, B = kendimiz yetiştirelim): TikTok A 0 – B 0; kayıtlı sonuç değişmedi. Yeni yorum yok, yanıt gönderilmedi. B27 18:00'de yayınlanacak.
