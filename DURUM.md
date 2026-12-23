@@ -2235,3 +2235,23 @@ Gülen elçi kılıcını saklıyor! Casusu yakaladık, ama elçiyi arkasındaki
 ### KULLANICI ONAYI GEREKİR
 - Bugün yeni öneri yok. "Tek seferlik 17–18 sn deneme" (19.12'den beri) yanıtsız; 'KULLANICI KARARI (senaryo)' yok, UYGULANMAZ. B26'da ort. süre rekor olduğu için yeniden sorulmadı.
 - Senaryo dışı not: YouTube B26 ilk 4,6 saatte 12 izlenme (22.12 büyüme takibi); 18:00 bölümleri YouTube'da üçüncü kez bastırılıyor, ara içerik normal. Bu senaryodan değil dağıtımdan; Studio'ya elle bakılması öneriliyor (21.12 haftalık rapor, öneri 2).
+
+## Bölüm 27 (23.12.2026) – hazırlık ve yayın
+- Oy (B26): A 0 – B 0 → A (casus hemen yakalandı, arkadaki kaçtı); açıklamada "oy çıkmadı" belirtildi. YouTube yalnız 21.12 ara içerik videosunda 2 B yorumu (hikâye oyu değil, sayılmadı).
+- Sayaçlar: NÜFUS 43 = YT 14 + TikTok 10 + IG 18 (son bilinen) + Threads 0 + FB 1. HAZİNE 302 = YT 85 (son bilinen, Windsor kotası dolu) + TikTok 152 + IG 65 (son bilinen). Instagram okunmadı (kullanıcı kararı).
+- Analiz (23.12): B26 en büyük kayıp 1→2. sn (TikTok %79→%54, konu değişimi); ikinci: sessiz bitiş kartı. Değişiklik 1: 2. cümle kancaya bağlandı, elçi ekranda, 2,8 sn'de kesme. Değişiklik 2: bitiş kartı 2,0→1,2 sn.
+- Kanca puanları (elle): "Gülen elçi kılıcını saklıyor!" 9,5 (seçildi); "Elçi gülüyor, ama sandık tıkırdıyor!" 9,0; "Komşu beylik elçi gönderdi, gülümsüyor." 6,0.
+- Metin (40 kelime): Gülen elçi kılıcını saklıyor! Biz casusu yakaladık, ama elçiyi yollayan kaçtı! Sizi neden kandırayım, beyim? Getirdiği hediye bir tuzak olabilir! Peki hediyeyi alalım mı? A şıkkı. Alalım, ama içini bilmiyoruz. B şıkkı. Geri çevirelim, ama savaş çıkar. Cevabını yorumlara yaz.
+- CUT=[0,.8,1.9,2.8,3.9,5.4,6.4,7.62,8.7,10.0,11.2,12.9,14.8,16.4,18.45,20.15]; kart 11.2, A 11.57, B 14.8, çağrı 18.5, bitiş 20.15, süre 21.33.
+- Ses: Cartesia klon, speed 0.9, atempo yok. "casusu"/"elçiyi" sorunu: h2 yeniden yazıldı ve 0.9'da sentezlendi; kelime_kontrol 40/40 eksik: YOK. h1 angry ile 1,76 sn.
+- Kalite kapısı: K1 1080x1920, 30 fps, 21,333 sn, -14,0 LUFS, tepe -1,5 dBFS, siyah kare 0, >0,6 sn sessizlik yok. K2 geçti. K3 27+18 kare incelendi. K4 geçti. K5 bağımsız inceleyici tek hata buldu (sabit_yorumlar'da "ama" eksik), düzeltildi (c243dcc). K6 draft metinleri dosyalarla birebir, TikTok "Bölüm 27/60" ile başlıyor, başlıkta 27, listede kopya yok.
+- Başlık: "Gülen Elçi Kılıcını Saklıyor! | Altay GÜN 27/60 #Shorts". Küçük resim: GÜN 27/60 + İÇİNDE NE VAR? (Shorts için API'den ayarlanmaz, elle).
+- Cevaplanan merak: ONU TANIDIN MI? (kısmen). Yeni açık merak: İÇİNDE NE VAR? (sandık). B28'de oylanacak: A Alalım (ama içini bilmiyoruz) / B Geri çevirelim (ama savaş çıkar).
+- Video: https://raw.githubusercontent.com/erdemaksoy7777-ux/altay-bolumler/c243dccdb1eb35af6de03f27ac738c91f8a60b7b/bolum27/bolum27.mp4
+- Becerilerde not: yt-seo ve yt-package yüklendi; yt-retention ve yt-script bu çalışmada yüklenmedi (07:52 SENARYO NOTU esas alındı).
+
+### Bölüm 27 yayın
+- vidIQ uploadId c1627f45-4a74-4098-b260-c5bf623b3ca0, postId 65669ead-e7f2-4217-baaf-e7dfe93985d2.
+- YouTube video id VfK-9cS2bZE (public, 18:00 TSİ). publicationId 7855ffa5-e6f3-4a6f-a5cf-33b2a010abb7.
+- TikTok 8db8485b-bd2e-4894-8cc2-a5b69566691b, Threads 5d96df27-7719-44b6-afac-2796ad8c7ef2, Facebook eeb5d98a-5e95-4239-949a-34d8833a980a: hepsi scheduled 15:00Z (18:00 TSİ). Instagram 17:57 görevi.
+- containsSyntheticMedia ayarlanmadı (görevde belirtilmemiş).
