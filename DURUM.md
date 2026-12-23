@@ -2276,3 +2276,6 @@ Gülen elçi kılıcını saklıyor! Casusu yakaladık, ama elçiyi arkasındaki
 
 ## Oy durumu (23.12 12:35 TSİ, IG/TT yorum görevi)
 - B26 (son yayınlanan; A = hemen yakalayalım, B = sahte haber taşıtalım): TikTok A 0 – B 0, Instagram okunmadı (kullanıcı kararı 20.12). Toplam A 0 – B 0. B25 (kapalı; A = komşudan alalım, B = kendimiz yetiştirelim): TikTok A 0 – B 0; kayıtlı sonuç değişmedi. Yeni yorum yok, yanıt gönderilmedi. B27 18:00'de yayınlanacak.
+
+## Oy durumu Threads/Facebook (23.12 12:48 TSİ, Threads/FB yorum görevi)
+- B26 (son yayınlanan; A = hemen yakalayalım, B = sahte haber taşıtalım): Threads A 0 – B 0, Facebook A 0 – B 0. B25 (kapalı): iki platformda da A 0 – B 0. B27 18:00'e zamanlı, henüz yayında değil. İki platform okundu (önbellek yok; Threads 7 gönderi, yanıt satırı yok; Facebook 7 gönderi, tümünde yorum sayısı 0). Baştan izle B3–B5 ve ara içerikler dahil yorum yok. Yanıt gönderilmedi.
