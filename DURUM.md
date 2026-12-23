@@ -2285,3 +2285,12 @@ Gülen elçi kılıcını saklıyor! Casusu yakaladık, ama elçiyi arkasındaki
 
 ## Oy durumu Threads/Facebook (23.12 20:48 TSİ, Threads/FB yorum görevi)
 - B27 (son yayınlanan; A = Alalım, B = Geri çevirelim): Threads A 0 – B 0, Facebook A 0 – B 0. B26 (kapalı; A = hemen yakalayalım, B = sahte haber taşıtalım): iki platformda da A 0 – B 0; kayıtlı sonuç değişmedi. İki platform okundu (Threads 9 gönderi, yanıt satırı yok; Facebook gönderi+yorum sorgusu boş döndü, gönderi sorgusu 7 gün 19 gönderi, tümünde yorum sayısı 0). Baştan izle B3–B5 ve ara içerikler dahil yorum yok. Yanıt gönderilmedi.
+
+## Büyüme takibi (23.12, 22:45 TSİ; ayrıntı buyume_takip.csv)
+- NÜFUS 43 (YT 14, TikTok 10, IG 18 son bilinen, Threads 0, FB 1). Dünden 0; 18.12'den (kaydın ilk günü; 16.12 satırı yok) 0. Hedef 100: 57 kaldı. Takipçi düşüşü yok (TikTok 17.12'de 11 idi, 20.12'den beri 10).
+- Toplam izlenme (Instagram hariç) 61.072, dünden +1.969: YouTube +929 (Windsor 33 video; ara içerik Tuğrul kartı 792), Facebook +823, TikTok +200, Threads +17.
+- B27 ilk ~4,7 saat (B26 / B25 aynı saatte): YouTube 12 (12 / 289), TikTok 102 (106 / 94; ort. 2,95 sn, son 7 bölüm ort. 4,32), Facebook 218 (177 / 208; ort. 2,27 sn), Threads 1 (0 / 1), Instagram okunmadı (kullanıcı kararı).
+- Öne çıkan platform: YouTube'da ara içerik (792) ve Facebook (B27 son 3 bölümün en iyisi).
+- UYARI: YouTube B27 12 izlenme; son 7 bölüm (B20–B26) ortalaması 429'un yarısının (215) çok altında. 18:00 bölüm bastırılması üst üste ikinci gün (B26 de 12), aynı gün 15:00 ara içerik normal. Studio'da B26/B27 kısıtlama/gösterim durumuna elle bakılmalı. Not (uyarı koşulu değil): TikTok B27 ort. süre 2,95 sn, serinin son haftasının en düşüğü.
+- Yayın: B27 YouTube (VfK-9cS2bZE, public), TikTok (7722515666514758964), Threads (18086177957598028), Facebook (reel, 23.12) görüldü. Instagram kullanıcı kararıyla yayınlanmadı. Bağlantı hatası yok (TikTok verisi Windsor önbelleğinden; planda zorla yenileme yok).
+
