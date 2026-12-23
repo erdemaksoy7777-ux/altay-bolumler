@@ -2181,3 +2181,57 @@ Trend avcısı, 07:24 TSİ. vidIQ kredisi kullanılmadı (kredisiz trend aracı 
 - https://virlo.ai/data/emerging-trends
 - https://virlo.ai/trending/2026-12-21
 - https://virlo.ai/trends/2026-12
+
+## SENARYO NOTU (B 27, 23.12.2026)
+Senaryo editörü, 07:52 TSİ. vidIQ kullanılmadı (0 kredi). Kaynak: Windsor TikTok (saniye saniye, 18–22.12), bolum26/parca_zaman.json, B26 metni ve CUT (dünkü kayıt), plan (TREND NOTU'ndan: B27 kanca "Komşu beylik elçi gönderdi, gülümsüyor.", bitiş "Elçinin getirdiği hediye bir tuzak olabilir."; plan dokümanı bu oturumda ayrıca açılmadı). YouTube OKUNAMADI (Windsor günlük YouTube kotası yine dolu, 3. gün), Instagram okunmadı (20.12 kullanıcı kararı), Facebook için dünkü büyüme kaydı (B26 ort. 2,85 sn; B25 3,17). yt-retention ve yt-script yüklendi; hookscore.py çalıştırıldı ama Türkçe kancaları ayırt etmiyor (hepsi 34, 'Unclassified') → kanca puanı önceki notlarla aynı elle ölçüt. Plan olayı ve bekleyen B26 oyu (A hemen yakalayalım, arkasındaki kaçar / B sahte haber taşıtalım, oyun tehlikeli; 22.12 23:48'de A 0 – B 0 → oy gelmezse A) DEĞİŞMEDİ.
+
+### Hata analizi (TikTok, ~105 izlenme: hepsi İPUCU)
+| Bölüm | izl. / ort. sn / tam izleme | 1s | 2s | 3s | 4s | 5s | 6s | 8s | 10s | 20s | 1→2 sn kaybı (kalanın %) | bitiş kartında kayıp |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| B23 | 108 / 4,01 / %1,4 | %73 | %52 | %37 | %24 | %18 | %12 | %8 | %6 | %2 | %29 | – |
+| B24 | 103 / 4,33 / %4,2 | %79 | %46 | %31 | %24 | %19 | %14 | %12 | %10 | %4 | %42 | %4→%3 |
+| B25 | 96 / 4,81 / %4,9 | %77 | %53 | %35 | %27 | %22 | %21 | %15 | %14 | %6 | %31 | %6→%4 |
+| B26 | 107 / **4,96** / %3,3 | %79 | %54 | **%42** | **%36** | **%30** | **%25** | **%19** | %15 | %6 | **%32** | **%6→%3** |
+- **EN BÜYÜK HATA (B26): 2. saniyede konu değişiyor.** 1→2 sn %79 → %54: 1. sn'de kalanların %32'si bir saniyede gitti, B26'nın en sert göreli kaybı. Tam o anda kanca biter (1,59) ve 2. cümle başlar (1,81): "Komşu atları sattı, ama altınımızı önceden biliyordu!" Kanca casustan (içerideki tehlike) söz ederken 2. cümle başka özneye (komşu, atlar, dünkü oy sonucu) döner, üstelik 3,2 sn sürer. Son beş bölümde 1→2 sn kaybı %29–42 ile HER bölümde en sert ya da ikinci sert kayıp. Kalıp adı: **"2. saniyede konu kayması"** (oy sonucu cümlesi kancanın anına bağlanmadan dünü özetliyor).
+- İkinci: **sessiz bitiş kartı tam izlemeyi yiyor.** 20→21 sn %6 → %3: çağrıyı (18,5–19,9) dinleyenlerin yarısı 2 sn'lik sessiz kartta (20,1–22,1) gitti; B25'te %6→%4, B24'te %4→%3. Tam izleme bu yüzden %4,9'dan %3,3'e indi (yaklaşık 3 kişi).
+- Üçüncü (küçük): A şıkkı ortasında 12→14 sn %13 → %8 ("Hemen yakalayalım, ama arkasındaki kaçar", 2,7 sn). Bugün dokunulmuyor (en fazla 2 değişiklik).
+- Olumlu: ort. süre 4,96 sn bölüm rekoru; 3. sn %42 (hedef %45'e en yakın), 4–6. sn %36/%30/%25 serinin en iyisi. Farklar ±5 puan ≈ 5 kişi; tahmindir, YouTube eğrisi yok.
+
+### Önceki değişiklik (B26) işe yaradı mı?
+- **Büyük ölçüde evet (küçük örneklem).** Ölçütler: 3. sn ≥%40 → %42 TUTTU; 2→3 sn kaybı <%30 → %22 TUTTU (son 5 bölümün en düşüğü); 6→8 sn kaybı <%25 → %24 TUTTU (sınırda); tam izleme ≥%4 → %3,3 TUTMADI (bitiş kartı, yukarıda). Tek nefes kanca (1,59 sn), 2,8 sn'deki kesme ve "5. sn'den sonra yeni karakter yok" korunur.
+
+### B27'de UYGULANACAK değişiklikler (2)
+1. **2. cümle kancanın anına bağlı, ≤6 kelime, ≤2,3 sn.** Oy sonucu (kural: 2–5 sn'de, olay olarak gömülü) dünü özetlemez; kancadaki tehlikenin SEBEBİ olarak söylenir ("casusu yakaladık, ama elçiyi arkasındaki yolladı"). Özne kancayla aynı kişi (elçi). 2. cümle boyunca ekranda elçi kalır (yeni mekâna/at sahnesine geçilmez); kesme 2. cümlenin ilk hecesinde ve ~2,8 sn'de (dünkü kural). Kanca–2. cümle arası ≤0,45 sn (sürüyor).
+2. **Bitiş kartı 2,0 → 1,2 sn.** Çağrıdan sonra sessiz kart kısalır; döngü karesi, 'Takip et' yazısı ve ABONE OL rozeti aynen kalır (yalnız süresi kısalır; süre ~21 sn, 20–22 kuralının içinde). Kart görüntüsü: sandığın kapağı bir parmak aralanır, içi gösterilmeden ilk kareye (elçinin yüzü) bağlanır.
+
+### Kancalar (açıklık 3, tehlike 3, somutluk 2, ≤1,8 sn 2)
+1. **SEÇİLEN: "Gülen elçi kılıcını saklıyor!"** 9,5 (3/3/1,5/2). 4 kelime, tek nefes (~1,4 sn), gülümseme + gizli silah karşıtlığı ilk karede; isim yok (klon ses 'Börte' riski yok).
+2. "Elçi gülüyor, ama sandık tıkırdıyor!" 9,0 (3/2,5/2/1,5). Hediyeyi kancaya bağlar ama virgüllü, ~1,9 sn.
+3. "Komşu beylik elçi gönderdi, gülümsüyor." 6,0 (2/1/1,5/1,5). Plan kancası; tehlike yok, ~2,3 sn.
+
+### Önerilen seslendirme (40 kelime; tahmin ~19,8 sn ses + 1,2 sn kart ≈ 21 sn; B26: 40 kelime, ses 19,86 sn)
+Gülen elçi kılıcını saklıyor! Casusu yakaladık, ama elçiyi arkasındaki yolladı! Sizi neden kandırayım, beyim? Getirdiği hediye bir tuzak olabilir! Peki hediyeyi alalım mı? A şıkkı. Alalım, ama içini bilmiyoruz. B şıkkı. Geri çevirelim, ama savaş çıkar. Cevabını yorumlara yaz.
+- 3. cümle TREND NOTU Trend 1 ("Seni neden kandırayım?"): elçinin sözü, ilk 5 sn içinde (~4,3 sn), elçi kancada tanıtıldığı için yeni karakter değil; tanıtım cümlesi ("Elçi dedi ki:") YOK, ekranda tırnaklı yazı sözün elçiye ait olduğunu gösterir.
+- 4. cümle plan bitişi ("Elçinin getirdiği hediye bir tuzak olabilir.") kısaltılmış hâli; anlam aynı.
+- Parçalar: h1 tek parça (virgülsüz) · h2 6 kelime · r (elçi sözü) · s · q · A harf · A · B harf · B · çağrı. Her parça ≤10 kelime; hızlandırma yok; kelime EKLENMESİN.
+- **Oy:** 22.12 23:48 okumasında B26 A 0 – B 0 → oy gelmezse A: metin aynen (A = yakaladık ama arkasındaki kaçtı → elçiyi o yolladı). Sabah yeniden say. **B kazanırsa** yalnız 2. cümle: "Sahte haberi taşıttık, elçi hemen geldi!" (6 kelime); ekran yazısı "SAHTE HABER… ELÇİ GELDİ!".
+- Oylanacak (B28'e gömülür): A = alalım (içini bilmiyoruz) / B = geri çevirelim (savaş çıkar). İkisi ≤7 kelime, bedelli. Sabah görevi başka şık seçerse bu öneriyi geçersiz say.
+
+### Sahne, ekran yazısı, kesme (saniyeler tahmin; gerçek parca_zaman.json'a göre kaydır)
+| Sn | Cümle | Sahne | Ekran yazısı |
+|---|---|---|---|
+| 0–1,4 | Gülen elçi kılıcını saklıyor! | 0: otağ önü, elçinin gülümseyen yüzü önde; kaftan eteğinden kılıç kabzası görünür (ikisi ilk karede). 0,8: eli kabzanın üstünü örter | KILICINI SAKLIYOR! |
+| ~1,6–3,9 | Casusu yakaladık, ama elçiyi arkasındaki yolladı! | 1,6 (ilk hecede): bağlı casus (yüzü gölgede) diz çökmüş. 2,8: arkada karanlıkta kaçan ikinci gölge (hareket). 3,4: aynı gölge elçiye işaret eder / elçi dönüp gülümser | CASUS YAKALANDI… / ELÇİYİ O YOLLADI! |
+| ~4,3–5,6 | Sizi neden kandırayım, beyim? | 4,3: elçi eğilir, eli göğsünde, gülümser. 5,0: gözleri bir an arkadaki kapalı sandığa kayar | «NEDEN KANDIRAYIM?» |
+| ~6,0–7,9 | Getirdiği hediye bir tuzak olabilir! | 6,0: iki adam kapalı sandığı yere koyar. 7,0: sandığın kilidine yakın plan, hafif kıpırtı | HEDİYE… TUZAK MI? |
+| ~8,3–9,5 | Peki hediyeyi alalım mı? | 8,3: Altay sandık ile elçi arasında. 9,0: Altay'ın yüzü | HEDİYEYİ ALALIM MI? + seri şeridi |
+| ~9,9–17,5 | A / B | A ve bedeli (2 kesme: sandığa uzanan el → kapalı kapak); B ve bedeli (2 kesme: elçi sandıkla döner → ufukta atlılar) | Alalım / Ama içini bilmiyoruz · Geri çevirelim / Ama savaş çıkar |
+| ~17,9–19,2 | Cevabını yorumlara yaz. | iki şık yan yana | CEVABINI YORUMLARA YAZ |
+| ~19,4–20,6 | (bitiş kartı, 1,2 sn) | sandığın kapağı bir parmak aralanır, içi görünmeden kesilir → ilk karenin gülen yüzüne bağlanır | İÇİNDE NE VAR? + Takip et / ABONE OL |
+- CUT taslağı: 0, .8, 1.6, 2.8, 3.4, 4.3, 5.0, 6.0, 7.0, 8.3, 9.0, ~9.9 (kart), ~11.6, B, ~15.3, çağrı−.05, bitiş (çağrı sonu +0,2), son = bitiş +1,2. 2–3. sn'de kesme zorunlu (2,8); soruya kadar ~1 sn'de bir; son 10 sn'de ≥4 kesme.
+- "İÇİNDE NE VAR?" yalnız yazı (TREND NOTU Trend 2'nin görsel özü; seslendirilmez, ikinci yorum çağrısı değildir). Mevsim bahar; kan, ölüm yok; sandığın içi açılmaz. Filmin sesi/adı/görüntüsü kullanılmaz (trend notu).
+- Ölçüt (B27 TikTok): 1→2 sn kaybı kalanın <%28'i (B26 %32), 3. sn ≥%42, tam izleme ≥%4, son saniyedeki kayıp çağrı sonundakinin yarısından az. 1→2 sn tutmazsa "konu kayması" açıklaması yanlış say.
+
+### KULLANICI ONAYI GEREKİR
+- Bugün yeni öneri yok. "Tek seferlik 17–18 sn deneme" (19.12'den beri) yanıtsız; 'KULLANICI KARARI (senaryo)' yok, UYGULANMAZ. B26'da ort. süre rekor olduğu için yeniden sorulmadı.
+- Senaryo dışı not: YouTube B26 ilk 4,6 saatte 12 izlenme (22.12 büyüme takibi); 18:00 bölümleri YouTube'da üçüncü kez bastırılıyor, ara içerik normal. Bu senaryodan değil dağıtımdan; Studio'ya elle bakılması öneriliyor (21.12 haftalık rapor, öneri 2).
