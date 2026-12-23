@@ -2138,3 +2138,46 @@ Aramızda casus var, Börte! Komşu atları sattı, ama altınımızı önceden 
 
 ## Oy durumu Threads/Facebook (22.12 23:48 TSİ, Threads/FB yorum görevi)
 - B26 (son yayınlanan; A = hemen yakalayalım, B = sahte haber taşıtalım): Threads A 0 – B 0, Facebook A 0 – B 0. B25 (kapalı): iki platformda da A 0 – B 0. İki platform okundu (önbellek yok; Threads 9 gönderi, yanıt satırı yok; Facebook 9 gönderi, tümünde yorum sayısı 0). Baştan izle B2–B4 ve ara içerikler dahil yorum yok. Yanıt gönderilmedi.
+
+## TREND NOTU (B 27, 23.12.2026)
+Trend avcısı, 07:24 TSİ. vidIQ kredisi kullanılmadı (kredisiz trend aracı yok, çağrılmadı). yt-viral yüklendi ama niş taraması YAPILAMADI (YouTube bu oturumun ağ izninde yok, yt-dlp 403); kaynak yalnız web. Plan okundu (Claude Docs): B27 kanca "Komşu beylik elçi gönderdi, gülümsüyor.", bitiş "Elçinin getirdiği hediye bir tuzak olabilir." Bekleyen oy (B26): A = hemen yakalayalım (arkasındaki kaçar) / B = sahte haber taşıtalım (oyun tehlikeli); DEĞİŞMEZ (B kazanırsa açılış 'Sahte haberi taşıttık'). Mevsim BAHAR. Önceki notların trendleri (göz, pazar, en uzun gece, iç içe uzaklaşma, altın gündemi, hayal/gerçek, "herkes …, bir ben hariç", "paran nereye gitti", "Beni tanıdın mı?") tekrar önerilmedi.
+
+**BUGÜN İÇİN TEK ÖNERİ (B27): Trend 1, "Seni neden kandırayım?".** Elçinin gülümseyerek söylediği tek cümle olarak (seslendirmede, kelime kuralına sığarsa) ya da yalnız ekran yazısı olarak girer. Kanca ve plan bitişi ("Elçinin getirdiği hediye bir tuzak olabilir.") aynen kalır; A/B oyu ve şıkları değişmez. Güç: ORTA (kalıp ayın listesinde, ama bu haftaya ait sayısal büyüme verisi bulunamadı) → bildirim gönderilmedi.
+
+### Trend 1 – "Seni neden kandırayım?" ("Why would I deceive you?")
+- Nedir: içerik üreticileri, açıkça şüpheli/fazla masum bir bahanenin üzerine "Why would I deceive you?" repliğini koyuyor. Zamansız özü: fazla iyi niyetli görünen birinin dürüstlük yemini – izleyici yalanı sezer.
+- Kaynak: https://startups.co.uk/news/social-media-trends-december-2026/ (1.12.2026, "6 social media trends you shouldn't miss this December 2026", 3. madde; TikTok ve Instagram örnekleri).
+- Neden bugün: B27'nin özü birebir bu: gülümseyen elçi + hediye + "tuzak olabilir". Kalıp izleyiciye "yalan mı söylüyor?" sorusunu sordurur, yorum/tekrar izleme getirir; B26'da gizem sorusu TikTok'ta bölüm rekoru tutma verdi (ort. 5,02 sn, 22.12 büyüme takibi).
+- 1206 hâli (sahne): elçi otağın önünde, eli göğsünde, hafif eğilip gülümsüyor; arkasında iki adamın taşıdığı kapalı hediye sandığı. Kamera elçinin yüzünden gözlerine yaklaşır, gülümseme bir an donar (gözler sandığa kayar) – kesme.
+- Seslendirme önerisi (≤10 kelime, tek parça, isim yok): "Beyim, sizi neden kandırayım?" (5 kelime). Sığmazsa yalnız ekran yazısı: "NEDEN KANDIRAYIM?" (yedek: "BİZ DOSTUZ…").
+- Kanca açısı: dostluk sözünün kendisi tehlike işareti; izleyici elçinin yalanını yakalamaya çalışır.
+- Dikkat: replik bir belgesel filmin fragmanından geliyor; filmin sesi, adı, kişisi, görüntüsü KULLANILMAZ, yalnız genel Türkçe cümle. Yorum çağrısı yine yalnız A/B oyu (tek çağrı kuralı). Elçinin yüzü yeni karakter sayılırsa (5. saniyeden sonra yeni karakter tanıtılmaz kuralı, 22.12 senaryo notu) cümle kanca bölümünde (ilk 5 sn) veya ekran yazısında kalsın.
+- Risk: düşük. Bölüm: B27 (bugün). Yedek: B28'e taşınmaz (plan konusuna özgü).
+
+### Trend 2 – Gizemli hediye kutusu açılışı ("Fell Off the Truck" / Christmas gift box)
+- Nedir: kamyondan düşen kutu açılır, içinde minik bir yılbaşı odası ve şaşkın bir kişi/evcil hayvan çıkar (yapay zekâ şablonu). Zamansız özü: kapalı hediyenin içinde ne olduğunun merakı; yılbaşı hediye mevsimi.
+- Kaynak: https://www.media.io/ai/explore/zone/christmas-gift-box-ai-trend (7.12.2026 tarihli sayfa; kullanım sayısı yok).
+- 1206 hâli: plan bitişinde sandığın kapağı bir parmak aralanır, içinden ışık değil kısa bir tıkırtı/kıpırtı; içi GÖSTERİLMEDEN kesilir. Ekran yazısı: "İÇİNDE NE VAR?" Kanca açısı: açılmayan kutu = döngü ve yorum.
+- Risk: düşük (görsel kalıp; sese, markaya bağlı değil). Kanıt zayıf (istatistik yok). Bölüm: B27 bitiş kartı yalnız Trend 1 kullanılmazsa; aynı gün ikisi birden önerilmez. B28'e plan konusu belirsizse taşınmaz.
+
+### Trend 3 – "Bu yıl pek bir şey yapmadım sanıyordum" (ay ay yıl özeti)
+- Nedir: her ay için bir kare/klip gösterilip "aslında çok şey yapmışım" sonucuna varılıyor. Zamansız özü: yıl sonu muhasebesi, kısa kurgu montajı.
+- Kaynak: https://startups.co.uk/news/social-media-trends-december-2026/ (1. madde).
+- 1206 hâli: "27 günde ne yaptık?" hızlı montaj: GÜN 1 göç → kuyu → av → casus → elçi; her karede HUD GÜN sayısı. Ekran yazısı: "PEK BİR ŞEY YAPMADIK SANIYORDUM…". Kanca açısı: yeni izleyici için hızlı "önceki bölümler" girişi.
+- Dikkat: trendin şarkısı (telifli) KULLANILMAZ; telifsiz kendi müziğimiz.
+- Risk: düşük. Bölüm: ana bölüme değil; pazar 27.12 haftalık özet veya 31.12 ara içerik (yıl sonu). Ara içerik / haftalık özet görevi değerlendirir.
+
+### Elenenler
+- Virlo Emerging Trends (22.12): Nike–Durant, Frankie Valli ölümü, Kanye West, Taylor Swift, Avengers: Doomsday, Chalamet/Jenner, Zelda filmi, Zendaya – ünlü kişi/marka/film (https://virlo.ai/data/emerging-trends).
+- Virlo 21.12 günlük: Tevez/Messi, Costco gümrük, siyasi protestolar, kış gündönümü (en uzun gece 19.12'de önerilmişti), kraliyet kartı – gerçek kişi/siyaset/tekrar (https://virlo.ai/trending/2026-12-21).
+- Virlo aralık tablosu: "My moon my man", "Boom Clap", "The Night We Met" – şarkıya bağlı; "In this town everybody goes out partying except me" – B25'te kullanılan kalıp; "Wearing vs Styling", "Piggyback flip", "Shoulder carry mirror selfie" – modern moda/çift içeriği (https://virlo.ai/trends/2026-12).
+- "Dear Santa, I'm a size…", "Deck the Halls", "But you're not Buddhist?" (din), "He wanna pay full price" (SNL) – şarkı/dizi/din bağı (startups.co.uk).
+- Kar/zemheri uyarıları: hikâye mevsimi BAHAR; Milli Piyango yılbaşı çekilişi: para/kumar, modern (önceki notlarla aynı gerekçe).
+- Tarih/strateji nişi: YouTube'a ağ erişimi yok, kredisiz kaynakta bu haftanın Shorts yükseliş verisi bulunamadı.
+
+### Kaynaklar
+- https://startups.co.uk/news/social-media-trends-december-2026/
+- https://www.media.io/ai/explore/zone/christmas-gift-box-ai-trend
+- https://virlo.ai/data/emerging-trends
+- https://virlo.ai/trending/2026-12-21
+- https://virlo.ai/trends/2026-12
