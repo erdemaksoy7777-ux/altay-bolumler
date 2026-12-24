@@ -2483,3 +2483,6 @@ Kaynaklar (hepsi kredisiz): Windsor YouTube 129064 (son 30 gün; B26–B27 satı
 - Öne çıkan platform: YouTube. 18:00 bölüm bastırması 2 gün sonra kalktı: B28 389, önceki 6 bölümün aynı saat ortalamasının (148) 2,6 katı. Buna karşılık aynı gün 16:00 ara içerik yalnız 26 (önceki ara içerikler 700–1.100). Deney ajanının 'günün 2. yüklemesi bastırılıyor' hipotezi için not: bugün bastırılan erken yükleme oldu, yani sıra değil, YouTube günde tek videoyu öne çıkarıyor gibi.
 - Not (uyarı eşiği değil): TikTok B28 56, son 7 bölüm ortalamasının (104) yarısının (52) hemen üstünde, haftanın en düşüğü.
 - Yayın: B28 YouTube (-s3rL583Yrg, public), TikTok (7722886803966971188), Threads (18143711968725859), Facebook (122106618267586595) görüldü. Instagram kullanıcı kararıyla yayınlanmadı. Bağlantı hatası yok (Windsor verisi önbellekten; planda zorla yenileme yok). Deney onayı ('KULLANICI KARARI (deney)') yok, 'Deney' notu yazılmadı.
+
+## Oy durumu (24.12 23:35 TSİ, IG/TT yorum görevi)
+- B28 (son yayınlanan; A = Kabul edelim, B = Reddedelim): TikTok A 0 – B 0, Instagram okunmadı (kullanıcı kararı 20.12). Toplam A 0 – B 0. B27 (kapalı; A = Alalım, B = Geri çevirelim): TikTok A 0 – B 0; kayıtlı sonuç değişmedi. Yeni yorum yok, yanıt gönderilmedi. Apify ~0,01 USD.
