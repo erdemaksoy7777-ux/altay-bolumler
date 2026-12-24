@@ -22,7 +22,8 @@ Görev başına büyüme katkısı:
 - EN ÖNCELİKLİ (KULLANICI KARARI 18.12, 'hepsini yap'): Günlük taslağa YouTube + TikTok'un yanında THREADS ve FACEBOOK SAYFASI hedefleri de eklenir; ayrıntı dosya sonundaki 'KULLANICI KARARI (18.12) – Threads ve Facebook günlük akışta' bölümünde.
 - EN ÖNCELİKLİ (kullanıcı 11.12 isteği): 'YENİ VİDEO YAPISI (11.12)' bölümünü (dosya sonu) uygula; görev metni ve eski B14+ kurallarıyla çelişirse bu geçerlidir.
 - ÖNCELİKLİ (kullanıcı 09.12 isteği): Bölüm 14 ve sonrası için 'B14+ ZORUNLU DEĞİŞİKLİKLER' bölümünü (dosya sonu) uygula; bölüm hazırlamadan önce oku.
-- Son hazırlanan bölüm: 26 (22.12, 18:00'e zamanlandı; kapı geçti). Önceki: 25 (21.12, kapı geçti). Eski: 24 (20.12). Eski: 23 (19.12). Önceki: 22 (18.12). Son yayınlanan: 21 (17.12; YouTube WckBWIcADWw, TikTok 7720290805348486420; Instagram yok). Eski: 20 (16.12). Eski kayıt: 18 (14.12). Son yayınlanan: 18 (14.12; YouTube 0jBZMMTxvBA, TikTok 7719176366813465857; Instagram hesap hacklendi, yayın yok. Önceki 17: YouTube QhBFbrTBcH8, TikTok 7718804906588638482; Instagram YAYINLANAMADI, 16 da yayınlanmadı).
+- Son hazırlanan bölüm: 28 (24.12, 18:00'e zamanlandı; kapı geçti). Önceki: 27 (23.12). Son yayınlanan: 27 (YouTube VfK-9cS2bZE, TikTok 7722515666514758964).
+- Eski kayıt: Son hazırlanan bölüm: 26 (22.12, 18:00'e zamanlandı; kapı geçti). Önceki: 25 (21.12, kapı geçti). Eski: 24 (20.12). Eski: 23 (19.12). Önceki: 22 (18.12). Son yayınlanan: 21 (17.12; YouTube WckBWIcADWw, TikTok 7720290805348486420; Instagram yok). Eski: 20 (16.12). Eski kayıt: 18 (14.12). Son yayınlanan: 18 (14.12; YouTube 0jBZMMTxvBA, TikTok 7719176366813465857; Instagram hesap hacklendi, yayın yok. Önceki 17: YouTube QhBFbrTBcH8, TikTok 7718804906588638482; Instagram YAYINLANAMADI, 16 da yayınlanmadı).
 - Önceki kayıt: Bölüm 16 (12.12; YouTube qJvPFCGxLWQ, TikTok 7718434102705163528).
 - Önceki hazırlanan: 12 (08.12.2026; yayınlandı).
 - Daha eski kayıt: 10 (06.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor). Önceki: 9 (05.12.2026; 18:00 hedefi, YouTube/TikTok onay bekliyor; ilk kez kullanıcının sesi). Son yayınlanan: 8 (04.12). Önceki: 7 (03.12). Önceki: Bölüm 5 (01.12), Bölüm 4 (30.11, yayınlandı). Önceki: Bölüm 3 (29.11). Önceki: Bölüm 2 (28.11). Bölüm 1: Instagram medya id 17998742472100586, YouTube video id 8PVLImXc_W0 (kullanıcı elle yükledi)
@@ -2393,3 +2394,21 @@ Komşu bey avcımızı gelin istiyor! Sandığı aldık, içinden başlık çık
 ### KULLANICI ONAYI GEREKİR
 - Bugün yeni öneri yok. "Tek seferlik 17–18 sn deneme" (19.12'den beri) yanıtsız; 'KULLANICI KARARI (senaryo)' yok, UYGULANMAZ.
 - Senaryo dışı not: Windsor YouTube kotası 4. gün dolu; YouTube eğrisi yalnız Studio'dan okunabilir (kullanıcı B26/B27 Studio tutma grafiğini DURUM.md'ye yazarsa öncelikli sayılır).
+
+## Bölüm 28 (24.12.2026) – hazırlık ve yayın
+- Oy (B27): A 0 – B 0 (TikTok, Threads, Facebook yorum yok; YouTube Windsor kotası dolu, okunamadı; Instagram okunmadı, kullanıcı kararı) → oy yok, kural gereği A (hediye sandığını aldık); açıklamada belirtildi.
+- Sayaçlar: NÜFUS 43 = YT 14 (vidIQ canlı) + TikTok 10 + IG 18 (son bilinen) + Threads 0 + FB 1. HAZİNE 312 = YT 89 (Windsor video_like_count, 33 video, 30 gün) + TikTok 158 (total_likes) + IG 65 (son bilinen).
+- Analiz (24.12): SENARYO NOTU esas (B27 en büyük kayıp 0→1 sn %37, "yumuşak ilk kare"; ikinci 3→4 sn %39, uzun 2. cümle). Değişiklik 1: ilk kare yakın plan Börte + ortada büyük kırmızı gelin başlığı, "BÖRTE'Yİ İSTİYOR!", kanca yumuşak sıfatsız. Değişiklik 2: 2. cümle 5 kelime (2,29 sn), 2-5 sn arası her kesme yeni görüntü (sandık → başlık → coşkulu elçi). TREND 1 yalnız ekran yazısı: «BEĞENDİN Mİ?» / «PEK DEĞİL.». Beceriler: yt-retention/yt-script/yt-seo/yt-package bu çalışmada Skill ile yüklenmedi (07:52 SENARYO NOTU ve açık kural esas alındı); bildirimde belirtildi.
+- Kancalar (elle): "Komşu bey avcımızı gelin istiyor!" 9,0 (seçildi); "Sandıktan evlilik teklifi çıktı!" 8,5; "Bir evlilik teklifi tüm dengeyi değiştirebilir." 5,5.
+- Metin (43 kelime): Komşu bey avcımızı gelin istiyor! Sandığı aldık, içinden başlık çıktı! Evet dersek, komşu bey kardeşimiz olur. Ama ben cevap vermeden biri konuştu. Peki teklifi kabul edelim mi? A şıkkı. Kabul edelim, ama avcımız küser. B şıkkı. Reddedelim, ama ittifak biter. Cevabını yorumlara yaz.
+- CUT=[0,.8,2.15,3.2,4.7,5.9,7.5,8.95,9.9,11.45,13.0,15.07,16.7,18.79,20.5]; kart 11.45, A 11.75, B 15.07, çağrı 18.84, bitiş 20.5, süre 21.7.
+- Ses: Cartesia klon 072a92f5, sonic-3.5, speed 0.9, atempo yok, 10 parça ≤10 kelime, ilk denemede; kelime_kontrol 43/43 eksik: YOK (bolum28/kelime_kontrol_sonuc.txt).
+- Kalite kapısı: K1 1080x1920, 30 fps, 21,700 sn, video=ses, -14,6 LUFS, tepe -1,5 dBTP, blackdetect 0, >0,6 sn sessizlik yok, speed 0.9, atempo yok. K2 geçti. K3 ben 31 kare (24 sayfada tek tek), bağımsız ajan 22 kare: taşma/binme yok, HUD GÜN 28/60 · NÜFUS 43 · HAZİNE 312, şıklar sesle aynı. K4 imla geçti. K5 bağımsız ajan: GEÇTİ (kozmetik: 16-17,5 sn kart altında koyu şerit). K6: dört hedef metni dosyalarla birebir, TikTok "Bölüm 28/60" ile başlıyor, başlıkta 28, listede önceden yok, saat 09:5x (erken).
+- Başlık: "Komşu Bey Avcımızı Gelin İstiyor! | Altay GÜN 28/60 #Shorts" (59 karakter). Küçük resim: GÜN 28/60 + NEDEN / PEK DEĞİL? (Shorts için API'den ayarlanmaz, elle).
+- Cevaplanan merak: İÇİNDE NE VAR? (gelin başlığı). Yeni açık merak: NEDEN "PEK DEĞİL"? (kayıtsız yüz). B29'da oylanacak: A Kabul edelim (ama avcımız küser) / B Reddedelim (ama ittifak biter).
+- Video: https://raw.githubusercontent.com/erdemaksoy7777-ux/altay-bolumler/edfa55543d6567aaba7b2305a08d1eb646efe28a/bolum28/bolum28.mp4
+
+### Bölüm 28 yayın
+- vidIQ uploadId ccb4cbe9-7a08-4fe7-a3ae-f1bbf4389c18, postId 763500eb-4aed-49ad-80a1-b9900c85c8a2.
+- YouTube video id -s3rL583Yrg (public, 18:00 TSİ'ye kadar private; publicationId 8a61c0fe-1281-4278-bab4-4d86b96893a0). TikTok 3d61e23b-8929-49b7-b8f3-526d975c80e7, Threads 6440812e-5f3d-42e2-92d7-240474ea6c4e, Facebook bf93af34-1f14-4cd1-98a9-736e9e105b65: hepsi scheduled 15:00Z (18:00 TSİ). Instagram 17:57 görevi (hesap hacklendi kararı: yayın yok).
+- vidIQ ücretsiz plan: bugün 1 YouTube yükleme hakkı kaldı. containsSyntheticMedia ayarlanmadı.
