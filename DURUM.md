@@ -2300,3 +2300,42 @@ Gülen elçi kılıcını saklıyor! Casusu yakaladık, ama elçiyi arkasındaki
 
 ## Oy durumu Threads/Facebook (23.12 23:48 TSİ, Threads/FB yorum görevi)
 - B27 (son yayınlanan; A = Alalım, B = Geri çevirelim): Threads A 0 – B 0, Facebook A 0 – B 0. B26 (kapalı; A = hemen yakalayalım, B = sahte haber taşıtalım): iki platformda da A 0 – B 0; kayıtlı sonuç değişmedi. İki platform okundu (Windsor önbelleği ~3 sa, planda yenileme yok; Threads 9 gönderi, yanıt satırı yok; Facebook gönderi+yorum sorgusu boş, gönderi sorgusu 9 gönderi, tümünde yorum sayısı 0). Baştan izle B3–B5 ve ara içerikler dahil yorum yok. Yanıt gönderilmedi.
+
+## TREND NOTU (B 28, 24.12.2026)
+Trend avcısı, 07:24 TSİ. vidIQ kredisi kullanılmadı (hiçbir vidIQ aracı çağrılmadı). yt-viral yüklenmedi: YouTube bu oturumun ağ izninde yok (23.12'de yt-dlp 403), kaynak yalnız web. Plan okundu (Claude Docs): B28 "Evlilik ittifakı – siyasi evlilik teklifi"; kanca "Bir evlilik teklifi tüm dengeyi değiştirebilir.", bitiş "Cevabımı beklemeden bir başkası konuştu." Bekleyen oy (B27): A = Alalım (ama içini bilmiyoruz) / B = Geri çevirelim (ama savaş çıkar); 23.12 23:48'de tüm platformlarda A 0 – B 0. DEĞİŞMEZ. Mevsim BAHAR. Önceki notların trendleri (göz, pazar, en uzun gece, iç içe uzaklaşma, altın gündemi, hayal/gerçek, "herkes …, bir ben hariç", "paran nereye gitti", "Beni tanıdın mı?", "Seni neden kandırayım?", hediye kutusu, yıl özeti) tekrar önerilmedi.
+
+**BUGÜN İÇİN TEK ÖNERİ (B28): Trend 1, "Beğendin mi? / Pek değil." (coşkulu teklif, kayıtsız cevap).** Plan bitişindeki "bir başkası"nın sözü olarak YALNIZ EKRAN YAZISI: teklif coşkuyla duyurulur, kesme, başkasının düz/kayıtsız yüzü + "PEK DEĞİL." Seslendirmeye kelime eklenmez (süre kuralı). Kanca, plan olayı, A/B oyu ve şıkları değişmez. Güç: YÜKSEK (Virlo 23.12: yükselen format, haftalık +%125 içerik üreticisi; 14.12 haftası +%486, haftanın 1 numaralı formatı) → bildirim gönderildi.
+
+### Trend 1 – "You like that? / Not really. Okay." (coşkulu duyuru, kayıtsız cevap)
+- Nedir: içerik üreticileri bir röportaj kesitinde iki tarafı oynuyor: biri büyük bir haberi/teklifi heyecanla söyler ("Beğendin mi?"), karşısındaki düz bir yüzle "Pek değil. Tamam." der. Ekran yazısı soğuk karşılanan bir haber, karar ya da hediyeyi kurar. Zamansız özü: büyük teklif karşısında beklenmedik soğukluk; heyecan ile kayıtsızlığın çarpışması.
+- Kaynak: https://virlo.ai/trends (23.12.2026 durumu: "Rising", bu hafta 456 içerik üreticisi, +%125, ilk görülme 9.12); https://virlo.ai/trending-on-tiktok-this-week/2026-12-14 (haftanın 1 numaralı formatı, 750 gönderi, +%486); kalıbın tarifi: https://newengen.com/insights/december-2025-tiktok-trends (sayfa Aralık 2026, güncelleme 18.12.2026).
+- Neden bugün: B28'in iki ucu birebir bu kalıp: "evlilik teklifi" (coşkulu duyuru) + "cevabımı beklemeden bir başkası konuştu" (beklenmedik cevap). Format şu an yükselişte; izleyici kalıbı tanır, "kim böyle dedi, neden?" merakı yorum getirir. Virlo 14.12 haftası: merak/gizem kancalı videoların %44,8'i virallik eşiğine ulaştı (en yüksek kanca türü).
+- 1206 hâli (sahne): elçi otağda kollarını açıp teklifi coşkuyla söyler (arkasında davul, ipek kumaş); kesme (tek sert kesme, ses bir an düşer): kalabalığın içinden bir yüz, düz ve kayıtsız, tek kaşı bile oynamıyor; Altay daha ağzını açmamış (plan bitişi). Kimin konuştuğu senaryo editörünün seçimi (yeni karakter tanıtma kuralı ve klon seste isim riski gözetilsin; yüz gölgede kalabilir).
+- Ekran yazısı önerisi (seslendirme YOK): elçinin karesinde «BEĞENDİN Mİ?» → kayıtsız yüzde «PEK DEĞİL.» (yedek, daha belirsiz: «…TAMAM.»).
+- Kanca açısı: teklif tüm dengeyi değiştirecek kadar büyük, ama birisi Altay'dan önce soğukça kestirip attı: kim ve neden? (döngü ve yorum).
+- Dikkat: kaynak bir film röportajı; oyuncunun adı, filmin adı, sesi, görüntüsü KULLANILMAZ, yalnız genel Türkçe iki kelime. Mizahi tona kaymasın: kesmeden sonra müzik gerilimle sürer, gülme efekti yok. Yorum çağrısı yine yalnız A/B oyu (tek çağrı kuralı). "PEK DEĞİL" oylanacak şıkları belirlemez; oy Altay'ın kendi kararı olarak kalır.
+- Risk: orta (format bir film röportajından doğdu; özü genel, ama yalnız ekran yazısı olarak ve bağlamdan kopuk kullanılmalı). Bölüm: B28 (bugün). B29'a taşınmaz.
+
+### Trend 2 – Patron ve yeni gelen ("Boss vs. New Guy" skeç)
+- Nedir: sert bir patronun gergin yeni çalışanı tuzaklı sorularla sınadığı kısa skeçler. 9.12 bölümü 1,3 milyon izlenme. Zamansız özü: güçlü birinin yeni geleni sınaması, tek cümlelik tuzaklı soru.
+- Kaynak: https://www.socialpilot.co/blog/tiktok-trends ("TikTok Trends December 2026", haftalık güncellenen liste; "Boss vs. New Guy Skit").
+- 1206 hâli: B29 "Tüm boylar bize geliyor, hepsi bir şey istiyor": yeni gelen genç bir boy beyi Altay'ın önünde diz çöker; Altay tek bir tuzaklı soru sorar (ör. «Atını mı seçersin, sözünü mü?»), beyin gözleri kaçar. Ekran yazısı: «YENİ GELEN SINANIYOR». Kanca açısı: izleyici de soruya cevap verir (yorum).
+- Risk: düşük (dizi/kişi adı kullanılmaz; yalnız kalıp). Kanıt: tek bölümün izlenmesi, haftalık büyüme verisi yok. Bölüm: B29 (N+1), yalnız plan olayını değiştirmeden bir sahne olarak; soru yorum çağrısı yapılmaz (tek çağrı A/B).
+
+### Elenenler
+- Virlo 20.12 günlük: Doomsday/Dune vizyonu, Chalamet, Momoa, BTS, maç sonuçları, ceza davası, kraliyet kartı – ünlü/film/gerçek kişi/haber (https://virlo.ai/trending/2026-12-20).
+- Unicorn toothpaste glow, Boom Clap confetti, Two boyfriends, Lalala Pipipi animasyonu, "In this town" montajı – şarkı/şablon/modern ürün veya B25'te kullanıldı (https://virlo.ai/trends).
+- "ChatGPT Wrapped", Elf on the Shelf, "December really said…" – modern marka, yılbaşı/din bağlantılı veya yıl özetiyle aynı öz (23.12 Trend 3) (https://www.socialpilot.co/blog/instagram-reels-trends).
+- $54 salata, Pinksmas, son dakika hediye/kargo – marka/modern alışveriş (https://blog.mean.ceo/tiktok-trends-december-2026/).
+- Türkiye gündemi: "Ferritin yüz" (sağlık), diğer haberler siyaset/ünlü – uygun değil (https://www.milliyet.com.tr/haberleri/tiktok-akimi). Kar/yılbaşı: hikâye mevsimi BAHAR (önceki gerekçe).
+- Tarih/strateji nişi: YouTube'a ağ erişimi yok; kredisiz kaynakta bu haftanın Shorts yükseliş verisi bulunamadı.
+
+### Kaynaklar
+- https://virlo.ai/trends
+- https://virlo.ai/trending-on-tiktok-this-week/2026-12-14
+- https://newengen.com/insights/december-2025-tiktok-trends
+- https://www.socialpilot.co/blog/tiktok-trends
+- https://virlo.ai/trending/2026-12-20
+- https://www.socialpilot.co/blog/instagram-reels-trends
+- https://blog.mean.ceo/tiktok-trends-december-2026/
+- https://www.milliyet.com.tr/haberleri/tiktok-akimi
