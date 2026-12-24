@@ -2429,3 +2429,6 @@ Komşu bey avcımızı gelin istiyor! Sandığı aldık, içinden başlık çık
 - INSTAGRAM YOK (20.12 kullanıcı kararı, hesap hacklendi): 4 platform.
 - Başlık: Börte'yi İstiyorlar: Sen Olsan İlk Kime Sorardın? | Altay #Shorts
 - vidIQ postId c3f04346-6062-46f1-bd38-d04f128a3128, uploadId 191d9974-053f-464f-b565-b1db50ce2b0e (raw commit 62378da). publicationId: YT 334bccb5-8c7b-4991-a0a8-c22e28fa6ab2 (video id eSZvkmAs2G0, 16:00'ya kadar private), TT 8f0a8624-1352-4fcc-a196-b72c41eff78c, Threads 94f799f1-c679-4990-a954-5ecf8c974435 (topicTag 'Türk Tarihi'), FB 04ac556e-2a89-40f3-8108-282bfc59b2e9; TT/Threads/FB 'scheduled' 13:00Z = 16:00 TSİ. vidIQ YouTube scheduledFor boş gösterir (bilinen durum). vidIQ: bugün 2 YouTube yükleme hakkı kaldı (PT gece yarısı sıfırlanır).
+
+## Oy durumu (24.12 12:35 TSİ, IG/TT yorum görevi)
+- B27 (son yayınlanan; A = Alalım, B = Geri çevirelim): TikTok A 0 – B 0, Instagram okunmadı (kullanıcı kararı 20.12). Toplam A 0 – B 0. B26 (kapalı; A = hemen yakalayalım, B = sahte haber taşıtalım): TikTok A 0 – B 0; kayıtlı sonuç değişmedi. Yeni yorum yok, yanıt gönderilmedi. B28 18:00'de yayınlanacak.
