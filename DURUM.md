@@ -2432,3 +2432,6 @@ Komşu bey avcımızı gelin istiyor! Sandığı aldık, içinden başlık çık
 
 ## Oy durumu (24.12 12:35 TSİ, IG/TT yorum görevi)
 - B27 (son yayınlanan; A = Alalım, B = Geri çevirelim): TikTok A 0 – B 0, Instagram okunmadı (kullanıcı kararı 20.12). Toplam A 0 – B 0. B26 (kapalı; A = hemen yakalayalım, B = sahte haber taşıtalım): TikTok A 0 – B 0; kayıtlı sonuç değişmedi. Yeni yorum yok, yanıt gönderilmedi. B28 18:00'de yayınlanacak.
+
+## Oy durumu Threads/Facebook (24.12 12:49 TSİ, Threads/FB yorum görevi)
+- B27 (son yayınlanan; A = Alalım, B = Geri çevirelim): Threads A 0 – B 0, Facebook A 0 – B 0. B26 (kapalı; A = hemen yakalayalım, B = sahte haber taşıtalım): iki platformda da A 0 – B 0; kayıtlı sonuç değişmedi. B28 18:00'e zamanlı, henüz yayında değil. İki platform okundu (önbellek yok; Threads 7 gönderi, yanıt satırı yok; Facebook gönderi+yorum sorgusu boş, gönderi sorgusu 7 gönderi, tümünde yorum sayısı 0). Baştan izle B4–B6 ve ara içerikler dahil yorum yok. Yanıt gönderilmedi.
