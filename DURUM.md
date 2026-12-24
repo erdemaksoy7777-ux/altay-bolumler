@@ -2435,3 +2435,37 @@ Komşu bey avcımızı gelin istiyor! Sandığı aldık, içinden başlık çık
 
 ## Oy durumu Threads/Facebook (24.12 12:49 TSİ, Threads/FB yorum görevi)
 - B27 (son yayınlanan; A = Alalım, B = Geri çevirelim): Threads A 0 – B 0, Facebook A 0 – B 0. B26 (kapalı; A = hemen yakalayalım, B = sahte haber taşıtalım): iki platformda da A 0 – B 0; kayıtlı sonuç değişmedi. B28 18:00'e zamanlı, henüz yayında değil. İki platform okundu (önbellek yok; Threads 7 gönderi, yanıt satırı yok; Facebook gönderi+yorum sorgusu boş, gönderi sorgusu 7 gönderi, tümünde yorum sayısı 0). Baştan izle B4–B6 ve ara içerikler dahil yorum yok. Yanıt gönderilmedi.
+
+## Deney (24.12.2026) – büyüme ve deney ajanı (ilk çalıştırma)
+Kaynaklar (hepsi kredisiz): Windsor YouTube 129064 (son 30 gün; B26–B27 satırı henüz yok, analitik gecikmeli), vidIQ vidiq_user_channels (0 kredi), Windsor tiktok_organic (video + 1–3. sn tutma), Windsor facebook_organic 1455426764325368, Windsor threads 29650907101214996, buyume_takip.csv (23.12 22:45 kaydı). vidIQ kredili araçlar (user_videos 5 kredi, outliers, channel_audit) ÇAĞRILMADI; Metricool gerekmedi. Instagram OKUNAMADI (20.12 kullanıcı kararı: hesap hacklendi, bağlantı kurulmaz). Beceriler: yt-retention, yt-audit, yt-viral, yt-plan yüklendi (Studio tutma CSV'si yok → yt-retention yalnız TikTok saniye verisiyle; yt-viral niş verisi kredili → yalnız kanalın kendi medyanı). Hiçbir şey yayınlanmadı, zamanlanmadı, yanıtlanmadı.
+
+### Önceki deney
+- Ölçülecek kayıt YOK (ilk 'Deney' bölümü; 'KULLANICI KARARI (deney)' de yok).
+
+### Rakamlar (son 30 gün; ~100 izlenme altı = İPUCU)
+| Platform | Takipçi | Ana bölüm (18:00) | Ara içerik / diğer | Ort. izlenme | Not |
+|---|---|---|---|---|---|
+| YouTube | 14 (vidIQ; kanal 18.625 izlenme, 33 video) | 12–18.12 (B16–B22, günde 1 yükleme): medyan 998 (779–1.186). 19–23.12 (günde 2+ yükleme): B23 7, B24 2, B25 329, B26 60, B27 12 → medyan 12 | Aynı günler: Börte kartı 23, özet 11, 'Sen olsan' (21.12 16:00) 1.094, Tuğrul kartı (23.12 15:00) 792 | B16–B22 ort. izlenen % 41–61; ort. süre 14–21 sn | 30 günde abone +~14; beğeni 0–9 |
+| TikTok | 10 | B19–B27: 93–108 (medyan 103) | Ara içerik 12:00–16:00 TSİ: 97–113; özet 106 | B19–B27 ort. 2,95–4,96 sn | 3. sn tutma B26 %42 (en iyi), B27 %31; hedef %45. Saat fark etmiyor: her slot ~100 (tohum kitlesi, genişleme yok). B8 35.483 tek istisna |
+| Facebook | 1 | B22–B27: 218–289 | Baştan izle (11:00) 238–296; ara 211–275 | 2,3–3,1 sn | Saat fark etmiyor; her reel ~250 |
+| Threads | 0 | 0–2 görüntülenme | Baştan izle B5 11 | okunamadı (alan yok) | Video dağıtımı yok denecek kadar az |
+| Instagram | okunamadı (son bilinen 18) | – | – | – | Kullanıcı kararı |
+- NÜFUS 43 (hedef 100, kalan 57). Oy: bölüm başına 0 (hedef 5+). En geride hedefler: oy ve NÜFUS.
+
+### Bulgu (yt-audit: tek düzeltme)
+- En büyük kaçak YouTube: 19.12'de günde birden çok yüklemeye geçilince 18:00 bölümü ~1.000'den ~10'a düştü; aynı günün ERKEN yüklenen ara içeriği ise 800–1.100 aldı (21.12, 23.12). Yani kanal ölü değil; günün ikinci yüklemesi gösterilmiyor gibi. Yalnız eşzamanlılık (5 gün), neden kanıtlanmadı; güven ORTA (fark çok büyük, ama örnek 5 gün ve Studio 'görüntülendi/kaydırıldı' verisi yok).
+- TikTok/Facebook'ta yayın saati etkisi yok (her saat aynı ~100 / ~250) → saat denemesi şu an öncelik değil.
+- İşleyen (bozma): YouTube'da izleyen kalıyor (ort. %41–61), TikTok 2. sn tutma B25–B26 %53–54'e çıktı (kanca–2. cümle düzeltmesi), 5 platformda boşluksuz günlük düzen.
+
+### Yeni deney (KULLANICI ONAYI GEREKİR)
+- Hipotez: YouTube aynı kanala aynı gün gelen 2. Shorts'u bastırıyor; günde tek yüklemeye dönülürse 18:00 bölümü yeniden ~1.000 bandına çıkar.
+- Tek değişken: 7 gün (25.12–31.12, B29–B35) YouTube'a günde YALNIZ 1 yükleme = 18:00 bölümü. Ara içerik, 'Baştan izle' ve pazar haftalık özeti o hafta YouTube'a YÜKLENMEZ; TikTok, Facebook, Threads'te (ve Instagram dönerse) aynen sürer. Süre, ses, yapı, yayın saati DEĞİŞMEZ.
+- Ölçüt: YouTube B29–B35 izlenmesi, yayından 24 saat sonra (büyüme takibi 22:37 kaydı + ertesi gün kaydı).
+- Başarı eşiği: 7 bölümün 24 saatlik medyanı ≥300 VE en az 4 bölüm ≥300. Başarısız: medyan <100 → sorun yükleme sayısı değil; sonraki deney ara içeriği 18:00 bölümünden 'sonra' değil yalnız 'sen olsan' formatını bölüme taşımak olur. Arada kalırsa (100–300) 7 gün uzatılır.
+- Neden onay: 'her gün 5 platformda yayın' hedefi ve ara içerik / baştan izle / haftalık özet düzeni YouTube tarafında 7 gün daralır. Onaysız UYGULANMAZ.
+- Kullanıcıya ayrıca (elle, deneyden bağımsız): Studio'da B23/B24/B26/B27 için kısıtlama/uyarı ve 'Görüntülendi vs Kaydırıldı' oranı.
+
+### Sabah görevine talimat
+- Onay YOK → talimat yok; mevcut akış sürer. Onay gelirse ('KULLANICI KARARI (deney, tarih)' kaydı) uygulanacak olanlar:
+  1. Bölüm hazırlığı (09:41) ve ara içerik ajanı: 25.12–31.12 arası YouTube hedefi YALNIZ 18:00 bölüm taslağında olur; ara içerik, baştan izle ve haftalık özet taslaklarına YouTube hedefi EKLENMEZ (diğer platformlar aynen).
+  2. Büyüme takibi: B29–B35 için YouTube 24 saatlik izlenmeyi 'Deney' notuyla buyume_takip.csv'ye yazsın; 01.01 perşembe deney ajanı ölçer.
