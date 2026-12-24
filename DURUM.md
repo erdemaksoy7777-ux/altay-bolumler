@@ -2339,3 +2339,57 @@ Trend avcısı, 07:24 TSİ. vidIQ kredisi kullanılmadı (hiçbir vidIQ aracı �
 - https://www.socialpilot.co/blog/instagram-reels-trends
 - https://blog.mean.ceo/tiktok-trends-december-2026/
 - https://www.milliyet.com.tr/haberleri/tiktok-akimi
+
+## SENARYO NOTU (B 28, 24.12.2026)
+Senaryo editörü, 07:52 TSİ. vidIQ kullanılmadı (0 kredi). Kaynak: Windsor TikTok (saniye saniye, 21–23.12; önbellek yok), bolum27/parca_zaman.json, bolum27/senaryo.txt, bolum27.mp4'ten kare kontrolü (0,1 / 1 / 2 / 3 / 3,6 / 4,4 sn; B26 ile yan yana), plan (TREND NOTU'ndan: B28 "Evlilik ittifakı – siyasi evlilik teklifi", kanca "Bir evlilik teklifi tüm dengeyi değiştirebilir.", bitiş "Cevabımı beklemeden bir başkası konuştu."; plan dokümanı ayrıca açılmadı). YouTube OKUNAMADI (Windsor günlük YouTube kotası dolu, 4. gün), Instagram okunmadı (20.12 kullanıcı kararı), Facebook dünkü büyüme kaydından (B27 ort. 2,27 sn; B26 2,85). yt-retention ve yt-script yüklendi; hookscore Türkçe kancaları ayırt etmediği için (23.12 notu) kanca puanı elle, aynı ölçüt. Plan olayı ve bekleyen B27 oyu (A = alalım, ama içini bilmiyoruz / B = geri çevirelim, ama savaş çıkar; 23.12 23:48'de her yerde A 0 – B 0 → oy gelmezse A) DEĞİŞMEDİ.
+
+### Hata analizi (TikTok, ~100 izlenme: hepsi İPUCU)
+| Video | izl. / ort. sn / tam izl. | 1s | 2s | 3s | 4s | 5s | 6s | 8s | 0→1 kayıp | 3→4 kayıp (kalanın %) |
+|---|---|---|---|---|---|---|---|---|---|---|
+| B25 | 96 / 4,81 / %4,9 | %77 | %53 | %35 | %27 | %22 | %21 | %15 | %23 | %23 |
+| B26 | 107 / 4,96 / %3,3 | %79 | %54 | %42 | %36 | %30 | %25 | %19 | %21 | %14 |
+| **B27** | 103 / **3,06** / **%2,0** | **%63** | %42 | %31 | **%19** | %15 | %12 | %6 | **%37** | **%39** |
+| Ara içerik 23.12 (aynı gün) | 97 / 3,60 / %2,7 | %75 | %52 | %38 | %23 | %18 | %14 | %8 | %25 | %39 |
+- **EN BÜYÜK HATA (B27): ilk saniyede kaçış, "yumuşak ilk kare".** 0→1 sn %100→%63: serinin en kötü ilk saniyesi (B23–B26 %21–27 kayıp). O anda ekranda gündüz, pastel bozkır, gülümseyen ADSIZ yeni bir yüz; tehlike (kılıç) sol alt köşede küçük; kanca "Gülen…" diye yumuşak bir sıfatla açılıyor. B26'da ilk kare gece, tanınan karakter (Börte) ve "Aramızda casus var" idi (%79). Aynı gün ara içerik ilk saniyede normal (%75) → bu kayıp günün kitlesinden değil, B27'nin açılışından. Kalıp adı: **"yumuşak ilk kare"** (adsız yüz + gündüz + köşede tehlike; kural "ilk karede adlı kişi + tehlike" uygulanmamış).
+- İkinci: **3→4 sn'de statik tekrar sahnesi + uzun 2. cümle.** %31→%19 (kalanın %39'u; B26 %14). Tam o anda "Biz casusu yakaladık, ama elçiyi yollayan kaçtı!" sürüyor (1,92–5,06; 8 kelime, 3,14 sn) ve 2,8 / 3,6 / 4,4 sn karelerinde aynı elçi yüzü yalnız büyüyor; "casus yakalandı" görüntüsü uzakta iki küçük figür, planlanan diz çökmüş casus ve kaçan gölge yok. Not: aynı gün ara içerikte de 3→4 sn %39 kayıp var → bu düşüşün bir kısmı gün/kitle etkisi olabilir; bu yüzden ikinci sırada.
+- Ort. süre 4,96 → 3,06 sn (rekordan serinin son haftasının en düşüğüne), tam izleme %2,0 (≈2 kişi). Facebook'ta da düşüş (2,85 → 2,27 sn). YouTube eğrisi yok; tahmindir.
+
+### Önceki değişiklik (B27) işe yaradı mı?
+- **Hayır / ölçülemedi.** Değişiklik 1 (2. cümle ≤6 kelime, ≤2,3 sn) UYGULANMADI: üretimde "Biz" eklendi ve "elçiyi arkasındaki yolladı" → "elçiyi yollayan kaçtı" oldu; 8 kelime, 3,14 sn (B26'dan bile uzun). Ölçüt 1→2 sn kaybı <%28 → %33 TUTMADI; 3. sn ≥%42 → %31 TUTMADI; tam izleme ≥%4 → %2 TUTMADI. Değişiklik 2 (bitiş kartı 1,2 sn) uygulandı; 20→21 sn %2→%1 (1 kişi), ölçülemez. Ders: kelime sınırı "öneri" değil SERT sınır yazılmalı (aşağıda).
+
+### B28'de UYGULANACAK değişiklikler (2)
+1. **İlk kare = adı bilinen karakter + görünür tehlike, karanlık/kontrastlı; kanca isim ya da tehditle açılır.** İlk karede yakın plan Börte (B7'den beri tanınan avcı; kırmızı börk, örgüler), alacakaranlık/otağ içi ışık; tehlike nesnesi (elçinin uzattığı kırmızı gelin başlığı) karenin ORTASINDA, köşede değil. Ekran yazısı ilk karede: "BÖRTE'Yİ İSTİYOR!". Kanca yumuşak sıfatla ("Gülen…") başlamaz. İsim yalnız ekranda; klon ses "Börte"yi bozuyor (21.12 notu), seslendirmede "avcımız".
+2. **2. cümle SERT sınır: en fazla 6 kelime, ≤2,3 sn; kelime EKLENMEZ ("Biz" gibi).** Sentez 2,3 sn'yi aşarsa önce cümle kısaltılır (hızlandırma yasak kuralı aynen). Ayrıca 2–5 sn arasında aynı yüz iki kesmede üst üste gösterilmez: her kesme yeni bir görüntü (sandık kapağı → içinden çıkan başlık → coşkulu elçi).
+
+### Kancalar (açıklık 3, tehlike 3, somutluk 2, ≤1,8 sn 2)
+1. **SEÇİLEN: "Komşu bey avcımızı gelin istiyor!"** 9,0 (3/2/2/2). 5 kelime (~1,6 sn), tanınan karakter ilk karede, kaybetme tehlikesi; isim seste yok.
+2. "Sandıktan evlilik teklifi çıktı!" 8,5 (3/1,5/2/2). Dünkü "İÇİNDE NE VAR?" merakını ilk saniyede öder, ama ilk karede adlı kişi yok, tehlike zayıf.
+3. "Bir evlilik teklifi tüm dengeyi değiştirebilir." 5,5 (2/1/1/1,5). Plan kancası; soyut, ~2,4 sn.
+
+### Önerilen seslendirme (42 kelime; tahmin ~19,5–20,5 sn ses + 1,2 sn kart ≈ 21 sn; B27: 40 kelime, 21,33 sn)
+Komşu bey avcımızı gelin istiyor! Sandığı aldık, içinden başlık çıktı! Evet dersek, komşu bey kardeşimiz olur. Ama ben cevap vermeden biri konuştu. Peki teklifi kabul edelim mi? A şıkkı. Kabul edelim, ama avcımız küser. B şıkkı. Reddedelim, ama ittifak biter. Cevabını yorumlara yaz.
+- Parçalar: h1 (5) · h2 (5, oy sonucu gömülü) · r (6) · s (6, plan bitişi "Cevabımı beklemeden bir başkası konuştu."nun kısaltılmışı, anlam aynı) · q · A harf · A (5) · B harf · B (4) · çağrı. Her parça ≤10 kelime; hızlandırma yok.
+- 2. cümle dünkü "İÇİNDE NE VAR?" sorusunu cevaplar (merak sözü) ve kancanın SEBEBİdir (aynı konu, kayma yok).
+- TREND NOTU Trend 1 (coşkulu teklif / kayıtsız cevap) YALNIZ EKRAN YAZISI: r'de coşkulu elçi «BEĞENDİN Mİ?», s sonunda sert kesme → Börte'nin düz, kayıtsız yüzü «PEK DEĞİL.». Seslendirmeye kelime eklenmez; mizah efekti yok, müzik gerilimle sürer.
+- **Oy:** 23.12 23:48 okumasında B27 A 0 – B 0 → oy gelmezse A: metin aynen. Sabah yeniden say. **B kazanırsa** yalnız 2. cümle: "Sandığı geri yolladık, elçi teklifle döndü!" (6 kelime); ekran yazısı "SANDIK GERİ GİTTİ… / TEKLİF GELDİ!".
+- Oylanacak (B29'a gömülür): A = kabul edelim (ama avcımız küser) / B = reddedelim (ama ittifak biter). İkisi ≤5 kelime, bedelli. Sabah görevi başka şık seçerse bu öneriyi geçersiz say.
+- Süre 20 sn'nin altında kalırsa kelime ekleme; bitiş kartı 1,2 → en çok 1,6 sn.
+
+### Sahne, ekran yazısı, kesme (saniyeler tahmin; gerçek parca_zaman.json'a göre kaydır)
+| Sn | Cümle | Sahne | Ekran yazısı |
+|---|---|---|---|
+| 0–1,6 | Komşu bey avcımızı gelin istiyor! | 0: Börte yakın plan, alacakaranlık, kaşları çatık; önünde ortada elçinin elinde kırmızı gelin başlığı. 0,8: başlık Börte'ye doğru uzanır (hareket) | BÖRTE'Yİ İSTİYOR! |
+| ~1,85–4,1 | Sandığı aldık, içinden başlık çıktı! | 1,85 (ilk hecede): sandığın kapağı açılır (dünkü son kare). 2,8: içinden kırmızı başlık kaldırılır, ışık yüzlere vurur. (Aynı yüz tekrar yok) | SANDIĞI ALDIK… / İÇİNDEN BAŞLIK ÇIKTI! |
+| ~4,45–6,6 | Evet dersek, komşu bey kardeşimiz olur. | 4,45: elçi kollarını açmış coşkuyla, arkada davul/ipek. 5,6: iki beyliğin sancakları yan yana | «BEĞENDİN Mİ?» / İTTİFAK! |
+| ~6,95–9,0 | Ama ben cevap vermeden biri konuştu. | 6,95: Altay ağzını açar. 8,0: sert kesme, ses bir an düşer → Börte'nin düz, kayıtsız yüzü | «PEK DEĞİL.» |
+| ~9,35–10,7 | Peki teklifi kabul edelim mi? | Altay, elçi ile Börte arasında | KABUL EDELİM Mİ? + seri şeridi |
+| ~11,0–17,0 | A / B | A ve bedeli (2 kesme: Altay başlığı alır → Börte arkasını döner); B ve bedeli (2 kesme: başlık geri verilir → elçi öfkeyle atına biner) | Kabul edelim / Ama avcımız küser · Reddedelim / Ama ittifak biter |
+| ~17,4–18,8 | Cevabını yorumlara yaz. | iki şık yan yana | CEVABINI YORUMLARA YAZ |
+| ~19,0–20,2 | (bitiş kartı 1,2 sn) | Börte'nin yüzü, başlığa bakar → ilk kareye bağlanır | Takip et / ABONE OL |
+- CUT taslağı: 0, .8, 1.85, 2.8, 3.6, 4.45, 5.6, 6.95, 8.0, 9.35, ~11.0 (kart), ~12.4, B, ~15.6, çağrı−.05, bitiş, son = bitiş +1,2. 2–3. sn'de kesme zorunlu (2,8); soruya kadar ~1 sn'de bir; son 10 sn'de ≥4 kesme.
+- Mevsim bahar; kan, ölüm yok. Gerçek kişi/film adı, sesi, görüntüsü kullanılmaz (trend notu).
+- Ölçüt (B28 TikTok): 0→1 sn kaybı ≤%25 (B27 %37), 3→4 sn kaybı kalanın <%25'i (B27 %39), 3. sn ≥%40, ort. süre ≥4,3 sn. 0→1 tutmazsa "yumuşak ilk kare" açıklaması yanlış say.
+
+### KULLANICI ONAYI GEREKİR
+- Bugün yeni öneri yok. "Tek seferlik 17–18 sn deneme" (19.12'den beri) yanıtsız; 'KULLANICI KARARI (senaryo)' yok, UYGULANMAZ.
+- Senaryo dışı not: Windsor YouTube kotası 4. gün dolu; YouTube eğrisi yalnız Studio'dan okunabilir (kullanıcı B26/B27 Studio tutma grafiğini DURUM.md'ye yazarsa öncelikli sayılır).
