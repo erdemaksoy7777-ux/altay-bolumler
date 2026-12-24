@@ -2475,3 +2475,11 @@ Kaynaklar (hepsi kredisiz): Windsor YouTube 129064 (son 30 gün; B26–B27 satı
 
 ## Oy durumu Threads/Facebook (24.12 20:48 TSİ, Threads/FB yorum görevi)
 - B28 (son yayınlanan; A = Kabul edelim, B = Reddedelim): Threads A 0 – B 0, Facebook A 0 – B 0. B27 (kapalı; A = Alalım, B = Geri çevirelim): iki platformda da A 0 – B 0; kayıtlı sonuç değişmedi. İki platform okundu (Threads 9 gönderi, yanıt satırı yok; Facebook gönderi+yorum sorgusu boş, 9 gönderinin hepsinde yorum sayısı 0). Baştan izle B4–B6 ve ara içerikler dahil yorum yok. Yanıt gönderilmedi. Threads B28 post_id 18143711968725859, Facebook B28 1455426764325368_122106618267586595.
+
+## Büyüme takibi (24.12, 22:40 TSİ; ayrıntı buyume_takip.csv)
+- NÜFUS 44 (YT 15, TikTok 10, IG 18 son bilinen, Threads 0, FB 1). Dünden +1 (YouTube abone 14 → 15). 18.12'den (6 gün; 17.12 satırı yok) +1. Hedef 100: 56 kaldı. Takipçi düşüşü yok.
+- Toplam izlenme (Instagram hariç) 62.537, dünden +1.465: Facebook +786, YouTube +520, TikTok +155, Threads +4. 18.12'den (IG hariç 52.249) +10.288 (YT o gün vidIQ sayacıyla sayılmıştı).
+- B28 ilk ~4,7 saat (B27 / B26 aynı saatte): YouTube 389 (12 / 12), TikTok 56 (102 / 106; ort. 4,00 sn), Facebook 254 (218 / 177), Threads 2 (1 / 0), Instagram okunmadı (kullanıcı kararı).
+- Öne çıkan platform: YouTube. 18:00 bölüm bastırması 2 gün sonra kalktı: B28 389, önceki 6 bölümün aynı saat ortalamasının (148) 2,6 katı. Buna karşılık aynı gün 16:00 ara içerik yalnız 26 (önceki ara içerikler 700–1.100). Deney ajanının 'günün 2. yüklemesi bastırılıyor' hipotezi için not: bugün bastırılan erken yükleme oldu, yani sıra değil, YouTube günde tek videoyu öne çıkarıyor gibi.
+- Not (uyarı eşiği değil): TikTok B28 56, son 7 bölüm ortalamasının (104) yarısının (52) hemen üstünde, haftanın en düşüğü.
+- Yayın: B28 YouTube (-s3rL583Yrg, public), TikTok (7722886803966971188), Threads (18143711968725859), Facebook (122106618267586595) görüldü. Instagram kullanıcı kararıyla yayınlanmadı. Bağlantı hatası yok (Windsor verisi önbellekten; planda zorla yenileme yok). Deney onayı ('KULLANICI KARARI (deney)') yok, 'Deney' notu yazılmadı.
