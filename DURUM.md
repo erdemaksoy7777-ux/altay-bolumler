@@ -2472,3 +2472,6 @@ Kaynaklar (hepsi kredisiz): Windsor YouTube 129064 (son 30 gün; B26–B27 satı
 
 ## Oy durumu (24.12 20:35 TSİ, IG/TT yorum görevi)
 - B28 (son yayınlanan; A = Kabul edelim, B = Reddedelim): TikTok A 0 – B 0, Instagram okunmadı (kullanıcı kararı 20.12). Toplam A 0 – B 0. B27 (kapalı; A = Alalım, B = Geri çevirelim): TikTok A 0 – B 0; kayıtlı sonuç değişmedi. Yeni yorum yok, yanıt gönderilmedi. TikTok B28 video id 7722886803966971188. Apify ~0,01 USD.
+
+## Oy durumu Threads/Facebook (24.12 20:48 TSİ, Threads/FB yorum görevi)
+- B28 (son yayınlanan; A = Kabul edelim, B = Reddedelim): Threads A 0 – B 0, Facebook A 0 – B 0. B27 (kapalı; A = Alalım, B = Geri çevirelim): iki platformda da A 0 – B 0; kayıtlı sonuç değişmedi. İki platform okundu (Threads 9 gönderi, yanıt satırı yok; Facebook gönderi+yorum sorgusu boş, 9 gönderinin hepsinde yorum sayısı 0). Baştan izle B4–B6 ve ara içerikler dahil yorum yok. Yanıt gönderilmedi. Threads B28 post_id 18143711968725859, Facebook B28 1455426764325368_122106618267586595.
