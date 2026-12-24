@@ -2469,3 +2469,6 @@ Kaynaklar (hepsi kredisiz): Windsor YouTube 129064 (son 30 gün; B26–B27 satı
 - Onay YOK → talimat yok; mevcut akış sürer. Onay gelirse ('KULLANICI KARARI (deney, tarih)' kaydı) uygulanacak olanlar:
   1. Bölüm hazırlığı (09:41) ve ara içerik ajanı: 25.12–31.12 arası YouTube hedefi YALNIZ 18:00 bölüm taslağında olur; ara içerik, baştan izle ve haftalık özet taslaklarına YouTube hedefi EKLENMEZ (diğer platformlar aynen).
   2. Büyüme takibi: B29–B35 için YouTube 24 saatlik izlenmeyi 'Deney' notuyla buyume_takip.csv'ye yazsın; 01.01 perşembe deney ajanı ölçer.
+
+## Oy durumu (24.12 20:35 TSİ, IG/TT yorum görevi)
+- B28 (son yayınlanan; A = Kabul edelim, B = Reddedelim): TikTok A 0 – B 0, Instagram okunmadı (kullanıcı kararı 20.12). Toplam A 0 – B 0. B27 (kapalı; A = Alalım, B = Geri çevirelim): TikTok A 0 – B 0; kayıtlı sonuç değişmedi. Yeni yorum yok, yanıt gönderilmedi. TikTok B28 video id 7722886803966971188. Apify ~0,01 USD.
