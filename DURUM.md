@@ -2412,3 +2412,10 @@ Komşu bey avcımızı gelin istiyor! Sandığı aldık, içinden başlık çık
 - vidIQ uploadId ccb4cbe9-7a08-4fe7-a3ae-f1bbf4389c18, postId 763500eb-4aed-49ad-80a1-b9900c85c8a2.
 - YouTube video id -s3rL583Yrg (public, 18:00 TSİ'ye kadar private; publicationId 8a61c0fe-1281-4278-bab4-4d86b96893a0). TikTok 3d61e23b-8929-49b7-b8f3-526d975c80e7, Threads 6440812e-5f3d-42e2-92d7-240474ea6c4e, Facebook bf93af34-1f14-4cd1-98a9-736e9e105b65: hepsi scheduled 15:00Z (18:00 TSİ). Instagram 17:57 görevi (hesap hacklendi kararı: yayın yok).
 - vidIQ ücretsiz plan: bugün 1 YouTube yükleme hakkı kaldı. containsSyntheticMedia ayarlanmadı.
+
+## Baştan izle (24.12.2026, 11:00'e zamanlandı)
+- Facebook → B6: postId bd09e0d7-8060-4dda-9fd4-2515d28418cc, publicationId c9866731-98d9-4751-9466-7247e8a52678.
+- Threads → B6: aynı postId, publicationId 0cb531ea-a7f9-4892-a300-a84fcfd87f01 (topicTag 'Türk Tarihi'). Eski 'en iyi bölümler' B6 taslağı (3b970179…) KULLANILMADI, taslakta kalıyor.
+- Video: raw 8c451f06…/bolum06/bolum06.mp4 (1080x1920, 22,0 sn), uploadId fcd6c80e-1cfc-4df3-87f5-2bb26e1ba6e2. Oy sonucu: A 2 – B 2 beraberlik → kural gereği B (izin iste); metin 'oylar eşit çıktı ve hikâye B ile devam etti' (B7 açılışıyla uyumlu), şıklar videodaki kartla aynı (A: Suyu al / B: İzin iste).
+- Instagram → ATLANDI (B18): 20.12 kullanıcı kararı (hesap hacklendi); kurtarıldı bildirimi yok. Instagram sırası B18'de bekliyor.
+- Kopya kontrolü: vidIQ listesinde (Threads/Facebook) B1–B5 completed, B6 yoktu. Sıradaki (25.12): Facebook + Threads B7; Instagram B18 (yalnız kullanıcı bildirirse).
