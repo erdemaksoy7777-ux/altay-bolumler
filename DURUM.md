@@ -2534,3 +2534,59 @@ Trend avcısı, 07:24 TSİ. vidIQ kredisi kullanılmadı (hiçbir vidIQ aracı �
 - https://www.socialpilot.co/blog/instagram-reels-trends
 - https://www.tubefilter.com/2026/12/10/tiktok-next-2027-predictions-discovery-lore-drops/
 - https://www.milliyet.com.tr/milliyet-tv/istanbulda-yilbasi-gecesi-kar-surprizi-prof-dr-sen-yuzde-verdi-meteoroloji-38-ili-uyardi-video-7510453
+
+## SENARYO NOTU (B 29, 25.12.2026)
+Senaryo editörü, 07:52 TSİ. vidIQ kullanılmadı (0 kredi). Kaynak: Windsor TikTok (saniye saniye, 22–24.12; önbellek yok), bolum28/parca_zaman.json, bolum28/senaryo.txt, bolum28.mp4'ten kare kontrolü (0,1 / 1 / 2 / 2,5 / 3 / 3,5 / 4,2 sn), plan (Claude Docs okundu: B29 "Kurultay çağrısı – Boylar toplanır"; B30 sabit "Kurultay – İttifak kurulur, bir boy karşı çıkar"; kanca/bitiş TREND NOTU'ndan: "Tüm boylar bize geliyor, hepsi bir şey istiyor." / "Kurultay yarın başlıyor."). YouTube OKUNAMADI (Windsor günlük YouTube kotası dolu, 5. gün), Instagram okunmadı (20.12 kullanıcı kararı), Facebook yalnız büyüme kaydından (B28 ilk 4,7 sa 254 izlenme; süre okunmadı). yt-retention ve yt-script Skill ile yüklendi; kanca puanı elle (hookscore Türkçe ayırt etmiyor, 23.12 notu). Plan olayı ve bekleyen B28 oyu (A = Kabul edelim, ama avcımız küser / B = Reddedelim, ama ittifak biter; 24.12 23:48'de her yerde A 0 – B 0 → oy gelmezse A) DEĞİŞMEDİ.
+
+### Hata analizi (TikTok, B28 yalnız 70 izlenme: hepsi İPUCU)
+| Video | izl. / ort. sn / tam izl. | 1s | 2s | 3s | 4s | 5s | 6s | 8s | 0→1 kayıp | 2→3 kayıp (kalanın %) | 3→4 kayıp (kalanın %) |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| B26 | 108 / 4,96 / %3,2 | %79 | %54 | %42 | %36 | %30 | %24 | %19 | %21 | %22 | %14 |
+| B27 | 104 / 3,05 / %1,9 | %63 | %42 | %31 | %19 | %15 | %12 | %6 | %37 | %26 | %39 |
+| **B28** | 70 / 4,15 / %1,7 | **%82** | **%61** | **%37** | %26 | %19 | %14 | %11 | **%18** | **%39** | %30 |
+| Ara içerik 24.12 (aynı gün) | 94 / 4,00 / %3,7 | %76 | %55 | %42 | %28 | %19 | %14 | %9 | %24 | %24 | %33 |
+- **EN BÜYÜK HATA (B28): 2→3 sn, "geri sarma cümlesi + ışık düşüşü".** %61→%37 (kalanın %39'u; aynı gün ara içerik %24). Tam o anda (h2 2,20–4,45) "Sandığı aldık, içinden başlık çıktı!" başlıyor: hikâye ileri gitmiyor, dünkü oy sonucunu ve izleyicinin kancada ZATEN gördüğü kırmızı başlığı yeniden anlatıyor. Görüntüde 2,15 sn kesmesi karanlık yakın plan Börte'den GÜNDÜZ, aydınlık, GENİŞ, statik bozkıra (küçük figürler, kapalı sandık) geçiyor; 3,2'de aynı başlık tekrar. Kalıp adı: **"geri sarma"** (2. cümle = önceki oyun özeti / kancanın tekrarı) + **"ışık düşüşü"** (karanlık yakın plandan aydınlık geniş plana).
+- Tekrar eden kalıp: B27'de de en sert ikinci düşüş oy sonucunu anlatan cümlede ("Biz casusu yakaladık…", 3→4 %39). Kural (B9) oy sonucunu hikâyeye gömmeyi istiyor; sorun gömmek değil, onu GERİYE bakan ayrı bir cümle yapmak.
+- Düzelen: ilk saniye. 0→1 kayıp %18 (serinin en iyisi; B27 %37), 2. sn %61 (en iyisi). Ort. süre 3,05 → 4,15 sn. Tam izleme %1,7 (≈1 kişi), ölçülemez. YouTube eğrisi yok; tahmindir.
+
+### Önceki değişiklik (B28) işe yaradı mı?
+- **Değişiklik 1 (ilk kare: adlı karakter + ortada tehlike, karanlık; "BÖRTE'Yİ İSTİYOR!") → EVET (ipucu).** 0→1 kayıp %37 → %18 (ölçüt ≤%25 TUTTU). "Yumuşak ilk kare" açıklaması doğrulandı; kural kalsın.
+- **Değişiklik 2 (2. cümle ≤6 kelime / ≤2,3 sn; 2–5 sn her kesme yeni görüntü) → uygulandı (5 kelime, 2,25 sn) ama YETMEDİ.** 3. sn %37 (ölçüt ≥%40 ✗), 3→4 kalanın %30'u (ölçüt <%25 ✗), ort. süre 4,15 (ölçüt ≥4,3 ✗, yakın). Ders: uzunluk sorun değildi; cümlenin GERİYE bakması ve yeni görüntünün enerji/ışık düşürmesi sorundu.
+
+### B29'da UYGULANACAK değişiklikler (2)
+1. **Oy sonucu ayrı bir geri-bakış cümlesi OLMAZ; kancanın SEBEBİ olarak ileri giden olaya gömülür.** A (kabul) → "Düğün haberi yayıldı, boylar kapımızda!" (sonuç + yeni olay tek cümlede). 2. cümle yeni bilgi verir ("Hepsi bir şey istiyor."), kancada gösterileni tekrar anlatmaz. Kuralın (B9: sonuç hikâyeye gömülür) uygulanış biçimidir, kural değişmez.
+2. **0–5 sn arasında ışık ve yakınlık düşmez.** İlk 5 sn aynı alacakaranlık/meşale ışığı; 2. kesme (≈2,1 sn) kanca karesinden daha YAKIN ya da hareketli olur, daha geniş/aydınlık değil. Geniş bozkır/gündüz planı ancak 9. sn'den sonra. B28 kuralları korunur: ilk karede adlı karakter + ortada tehlike, 2. cümle ≤6 kelime / ≤2,3 sn SERT sınır, kelime eklenmez, aynı yüz üst üste iki kesmede yok.
+
+### Kancalar (açıklık 3, tehlike 3, somutluk 2, ≤1,8 sn 2)
+1. **SEÇİLEN: "Düğün haberi yayıldı, boylar kapımızda!"** 9,0 (3/2/2/2). 5 kelime (~1,8 sn); oy sonucu (kabul) ileri giden olayın içinde, ayrıca anlatılmaz.
+2. "Bütün boylar kapımızda, hepsi bir şey istiyor!" 7,5 (3/2/1,5/1). Plan kancasının kısası; ama oy sonucunu taşımadığı için arkasına geri-bakış cümlesi gerekir (bugünkü hata).
+3. "Tüm boylar bize geliyor, hepsi bir şey istiyor." 6,5 (2,5/1,5/1,5/1). Plan kancası; ~2,6 sn, tehdit soyut.
+
+### Önerilen seslendirme (43 kelime; tahmin ~19,5 sn ses + 1,2 sn kart ≈ 20,7–21,5 sn; B28: 43 kelime, 21,7 sn)
+Düğün haberi yayıldı, boylar kapımızda! Hepsi bir şey istiyor. Biri hediye getirdi, öteki şart koydu. Avcımız hâlâ küs. Kurultay yarın başlıyor. Peki ilk sözü kime verelim? A şıkkı. Hediyeyle gelene, ama öteki kızar. B şıkkı. Şartla gelene, ama zayıf görünürüz. Cevabını yorumlara yaz.
+- Parçalar (11, her biri ≤10 kelime, hızlandırma yok): h1 (5) · h2 (4) · r (6) · s (3) · t (3, plan bitişi aynen) · q (5) · A harf · A (5) · B harf · B (5) · çağrı (3).
+- "Avcımız hâlâ küs." dünkü açık merakı ("NEDEN PEK DEĞİL?") öder ve A'nın bedelini (avcımız küser) gösterir. İsim seste yok (klon ses "Börte"yi bozuyor); ekranda "BÖRTE".
+- TREND NOTU Trend 1 ("iki tür") kullanıldı: r cümlesinde bölünmüş kadraj + YALNIZ EKRAN YAZISI «HEDİYEYLE GELEN» / «ŞARTLA GELEN»; şıklar aynı iki tipe bağlanır (yeni karakter yükü yok, ikinci yorum çağrısı yok). Trend 2 (boş → dolu) B30'a bırakıldı.
+- **Oy:** 24.12 23:48 okumasında B28 A 0 – B 0 → oy gelmezse A: metin aynen. Sabah yeniden say. **B kazanırsa** yalnız h1 ve s: "Teklifi reddettik, boylar kapımızda!" (5) ve "Komşu bey gelmedi." (3); ekran "TEKLİF REDDEDİLDİ… / BOYLAR KAPIMIZDA!", s'de boş kalan komşu bey sancağı yeri.
+- Oylanacak (B30'a gömülür): A = Hediyeyle gelene (ama öteki kızar) / B = Şartla gelene (ama zayıf görünürüz). İkisi ≤5 kelime, bedelli; B30'daki "bir boy karşı çıkar"a iki yönden de bağlanır (A → şartla gelen; B → hediyeyle gelen karşı çıkar). Sabah görevi başka şık seçerse bu öneriyi geçersiz say.
+- Süre 20 sn'nin altında kalırsa kelime ekleme; bitiş kartı 1,2 → en çok 1,6 sn.
+
+### Sahne, ekran yazısı, kesme (saniyeler tahmin; gerçek parca_zaman.json'a göre kaydır)
+| Sn | Cümle | Sahne | Ekran yazısı |
+|---|---|---|---|
+| 0–1,8 | Düğün haberi yayıldı, boylar kapımızda! | 0: Altay yakın plan, alacakaranlık, meşale ışığı yüzünde; arkasında ORTADA yaklaşan tuğlar ve atlı siluetleri (tehlike merkezde). 0,9: tuğlar büyür/yaklaşır (hareket) | BOYLAR KAPIMIZDA! |
+| ~2,1–3,4 | Hepsi bir şey istiyor. | 2,1 (ilk hecede): DAHA YAKIN, aynı ışık: atından inen beylerin elleri/yüzleri, uzatılan eller. Gündüz/geniş plan YOK | HEPSİ BİR ŞEY İSTİYOR |
+| ~3,75–6,3 | Biri hediye getirdi, öteki şart koydu. | 3,75: bölünmüş kadraj sol: eğilen bey, önüne kürk ve tuz kesesi. 5,0: sağ: atından inmeyen bey, kamçısıyla otlağı gösterir (aynı meşale ışığı) | «HEDİYEYLE GELEN» / «ŞARTLA GELEN» |
+| ~6,65–7,7 | Avcımız hâlâ küs. | Börte otağın kapısında arkasını döner, başlık yerde (dünkü "PEK DEĞİL" bağı) | BÖRTE HÂLÂ KÜS |
+| ~8,05–9,3 | Kurultay yarın başlıyor. | ilk geniş plan: tuğlar çember hâlinde dikilir, gün batımı | KURULTAY YARIN! |
+| ~9,65–11,1 | Peki ilk sözü kime verelim? | Altay iki beyin arasında | İLK SÖZ KİMİN? + seri şeridi |
+| ~11,45–17,7 | A / B | A ve bedeli (2 kesme: hediyeli bey konuşur → şartlı bey öfkeyle kalkar); B ve bedeli (2 kesme: şartlı bey konuşur → hediyeli bey kürkünü geri alır, beyler fısıldaşır) | Hediyeyle gelene / Ama öteki kızar · Şartla gelene / Ama zayıf görünürüz |
+| ~18,05–19,5 | Cevabını yorumlara yaz. | iki şık yan yana | CEVABINI YORUMLARA YAZ |
+| ~19,6–20,8 | (bitiş kartı 1,2 sn) | Altay'ın yüzü, tuğlara bakar → ilk kareye bağlanır | Takip et / ABONE OL |
+- CUT taslağı: 0, .9, 2.1, 3.0, 3.75, 5.0, 6.65, 8.05, 9.65, ~11.45 (kart), ~12.9, B, ~16.1, çağrı−.05, bitiş, son = bitiş +1,2. 2–3. sn'de kesme zorunlu (2,1 ve 3,0), ikisi de yakın/karanlık; soruya kadar ~1 sn'de bir; son 10 sn'de ≥4 kesme.
+- Mevsim bahar; kan, ölüm yok; Noel/hediye paketi yok (trend notu). Gerçek kişi/film adı, sesi, görüntüsü yok.
+- Ölçüt (B29 TikTok): 0→1 kayıp ≤%22, 2→3 kayıp kalanın <%28'i (B28 %39), 3. sn ≥%42, ort. süre ≥4,3 sn. 2→3 tutmazsa "geri sarma" açıklaması yanlış say (o zaman 2–3. sn'deki sorun kitle kaynaklıdır: ara içeriklerde de %24–33).
+
+### KULLANICI ONAYI GEREKİR
+- Bugün yeni öneri yok. "Tek seferlik 17–18 sn deneme" (19.12'den beri) yanıtsız; 'KULLANICI KARARI (senaryo)' yok, UYGULANMAZ.
+- Senaryo dışı not: Windsor YouTube kotası 5. gün dolu; YouTube eğrisi yalnız Studio'dan okunabilir (kullanıcı B27/B28 Studio tutma grafiğini DURUM.md'ye yazarsa öncelikli sayılır).
