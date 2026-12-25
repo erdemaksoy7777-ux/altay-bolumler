@@ -2641,3 +2641,12 @@ Düğün haberi yayıldı, boylar kapımızda! Hepsi bir şey istiyor. Biri hedi
 - UYARI: YouTube B29 (xnWkr1v5YuU) public ama 2 izlenme; son 7 bölüm ortalaması 300, yarısı 150. Aynı gün 16:00 ara içerik de 27 → bugün iki yükleme birden bastırılmış (B23/B24/B26/B27'deki desen; dünkü 'günde tek video' açıklamasına uymuyor). Kullanıcıya: Studio'da B29 için kısıtlama/uyarı kontrolü.
 - Not: Facebook takipçisi Windsor'da 23–24.12 için şimdi 2, bugün 1 görünüyor (kayıtlarımızda dün de 1) → olası 1 kayıp, doğrulanamadı.
 - Yayın: B29 YouTube (public), TikTok (7723257964991089926), Threads (18119887952124681), Facebook görüldü. Instagram kullanıcı kararıyla yayınlanmadı. Bağlantı hatası yok (Windsor önbelleksiz). Deney onayı ('KULLANICI KARARI (deney)') yok, 'Deney' notu yazılmadı.
+
+## KULLANICI KARARI (deney, 25.12.2026)
+- Kullanıcı 25.12.2026 ~23:00 TSİ'de büyüme takibi oturumunda "Deneyi başlat" yazdı. 24.12 'Deney' bölümündeki "Yeni deney" ONAYLANDI.
+- Tarih kaydırması: 25.12'de (B29 günü) YouTube'a zaten 2 video yüklenmişti (16:00 ara içerik + B29), bu yüzden deney 7 gün olarak **26.12–01.01 (B30–B36)** uygulanır. Hipotez, tek değişken, ölçüt ve başarı eşiği 24.12'deki gibi kalır; ölçülecek bölümler B29–B35 yerine B30–B36.
+- Uygulama (24.12 'Sabah görevine talimat' maddeleri artık GEÇERLİ):
+  1. Bölüm hazırlığı ve ara içerik ajanı: 26.12–01.01 arasında YouTube hedefi YALNIZ 18:00 bölüm taslağında olur. Ara içerik, 'Baştan izle' ve pazar (27.12) haftalık özet taslaklarına YouTube hedefi EKLENMEZ. TikTok, Facebook, Threads aynen sürer; süre, ses, yapı ve yayın saati değişmez.
+  2. Büyüme takibi: B30–B36 için YouTube izlenmesini yayından ~4,7 saat sonra ve ertesi günün kaydında (~24 saat sonra) 'Deney' notuyla buyume_takip.csv'ye yazar.
+  3. Deney ajanı 01.01 perşembe B30–B35'i ölçer, B36'nın 24 saatlik sayısını 02.01 büyüme kaydından alır.
+- Karşılaştırma tabanı: B22–B28 YouTube güncel ortalaması 300; tek yüklemeli dönemde (B6–B22) bölümlerin çoğu ~1.000.
