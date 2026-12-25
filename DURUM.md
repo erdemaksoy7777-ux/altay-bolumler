@@ -2489,3 +2489,48 @@ Kaynaklar (hepsi kredisiz): Windsor YouTube 129064 (son 30 gün; B26–B27 satı
 
 ## Oy durumu Threads/Facebook (24.12 23:48 TSİ, Threads/FB yorum görevi)
 - B28 (son yayınlanan; A = Kabul edelim, B = Reddedelim): Threads A 0 – B 0, Facebook A 0 – B 0. B27 (kapalı; A = Alalım, B = Geri çevirelim): iki platformda da A 0 – B 0; kayıtlı sonuç değişmedi. İki platform okundu (Threads 9 gönderi, önbellek yok, yanıt satırı yok; Facebook gönderi+yorum sorgusu boş, 9 gönderinin hepsinde yorum sayısı 0, Facebook önbelleği ~3 saatlik). Baştan izle B4–B6 ve ara içerikler dahil yorum yok. Yanıt gönderilmedi.
+
+## TREND NOTU (B 29, 25.12.2026)
+Trend avcısı, 07:24 TSİ. vidIQ kredisi kullanılmadı (hiçbir vidIQ aracı çağrılmadı). yt-viral yüklenmedi (YouTube bu oturumun ağ izninde yok; kaynak yalnız web). Plan okundu (Claude Docs): B29 "Kurultay çağrısı – Boylar toplanır"; kanca "Tüm boylar bize geliyor, hepsi bir şey istiyor.", bitiş "Kurultay yarın başlıyor." B30 (sabit): "Kurultay – İttifak kurulur, bir boy karşı çıkar". Bekleyen oy (B28): A = Kabul edelim (ama avcımız küser) / B = Reddedelim (ama ittifak biter); 24.12 23:48'de tüm platformlarda A 0 – B 0. DEĞİŞMEZ. Mevsim BAHAR (kar/yılbaşı yine dışarıda). Önceki notların trendleri tekrar önerilmedi; dünkü Trend 2 (Patron ve yeni gelen) B29 adayı olarak duruyor, burada yeniden önerilmedi.
+
+**BUGÜN İÇİN TEK ÖNERİ (B29): Trend 1, "İki tür …" karakter karşıtlığı.** Kancadaki "hepsi bir şey istiyor" cümlesinin hemen ardından YALNIZ EKRAN YAZISI ile iki gelen bey yan yana/arka arkaya: «HEDİYEYLE GELEN» / «ŞARTLA GELEN». Seslendirmeye kelime eklenmez. Kanca, plan olayı, A/B oyu ve şıkları değişmez. Dünkü Trend 2 ile aynı sahneyi (yeni gelen bey) paylaşır; senaryo editörü ikisinden yalnız birini kullanır. Güç: ORTA (tek video verisi, ikincil kaynak, büyüme oranı yok) → bildirim gönderilmedi.
+
+### Trend 1 – "İki tür insan" karşıtlığı ("Careful peeker vs. paper ripper")
+- Nedir: aynı durumda iki zıt insan tipini art arda gösteren çok kısa Shorts (hediyeyi dikkatle açan vs. kâğıdı yırtan). Trends24 dünya Shorts listesinde (23.12) 11 saniyelik bir örnek 52 milyon izlenme; aynı listede yan yana karşılaştırma ("X vs Y") 103 milyon. Zamansız özü: iki tip insanın zıtlığı, izleyicinin "ben hangisiyim / bu kim" diye kendini yerleştirmesi.
+- Kaynak: https://blog.mean.ceo/youtube-shorts-trends-december-2026/ (Trends24 dünya Shorts listesi, 23.12.2026; "Character contrast" ve "Side-by-side comparison"). Bağımsız ikinci kaynak bulunamadı.
+- Neden bugün: B29'un kancası tam bu kalıbı kuruyor (boylar geliyor, hepsi bir şey istiyor); iki zıt istek tipi 2–3 saniyede kalabalığı anlaşılır kılar ve 45 sn'lik bölümde yeni karakter yükü getirmez (isim yok, tip var).
+- 1206 hâli (sahne): otağın önünde iki boy beyi aynı anda iner: biri atından iner, eğilir, önüne kürk ve tuz kesesi koyar; öteki atından inmez, kamçısıyla otlağı işaret eder. Ekranda bölünmüş kadraj ya da iki hızlı kesme.
+- Ekran yazısı önerisi (seslendirme YOK): «HEDİYEYLE GELEN» / «ŞARTLA GELEN» (yedek: «EĞİLEN» / «EĞİLMEYEN»).
+- Kanca açısı: Altay hangisine önce kulak verecek; kurultayda kim sorun çıkaracak? (B30'daki "bir boy karşı çıkar"a tohum ekler, ama kimin karşı çıkacağını söylemez.)
+- Dikkat: kaynak bir Noel hediyesi videosu; Noel, hediye paketi, kişi ve kanal adı KULLANILMAZ, yalnız "iki tip" kalıbı. Yorum çağrısı yine yalnız A/B oyu ("sen hangisisin?" diye ikinci çağrı yapılmaz). Şıkları belirlemez.
+- Risk: düşük. Bölüm: B29 (bugün); kullanılmazsa B30'a taşınabilir (kurultaya gelen iki tip).
+
+### Trend 2 – Sabit kadraj, tek kesme: boş → dolu ("party setup reveal" / NYE transition)
+- Nedir: kamera kilitli, aynı açıdan önce boş oda, tek kesmeyle süslenmiş/dolu oda. Yılbaşı öncesi (son gün paylaşımı önerilen) geçiş kalıbı. Zamansız özü: aynı yerin bir anda dolması, hazırlığın tek kesmede görünmesi.
+- Kaynak: https://newengen.com/insights/new-years-tiktok-instagram-trends/ ("New Year's Eve Transitions" ve "Party setup reveal (empty room to decorated room from the same angle)", güncelleme 04.12.2026).
+- Neden: kurgu hilesi, hikâyeye bir saniyede "toplanma" duygusu verir; yılbaşına doğru (31.12) yaygınlaşır.
+- 1206 hâli (sahne): B30 açılışı: kurultay meydanı aynı açıdan, önce boş çimen ve tek tuğ; tek sert kesme → her boyun tuğu dikilmiş, çember hâlinde oturmuş beyler. (B29'da da "boylar toplanır" için kullanılabilir, ama bugünün tek önerisi Trend 1.)
+- Ekran yazısı önerisi: «DÜN» → «BUGÜN» (ya da yalnız «KURULTAY»).
+- Kanca açısı: bu kadar boy tek çemberde; biri kalkıp gidecek mi? (B30 bitişine bağlanır.)
+- Dikkat: yılbaşı süsü, şarkı, kıyafet yok; yalnız kilitli kamera + tek kesme tekniği. Mevsim bahar.
+- Risk: düşük. Bölüm: B30 (N+1).
+
+### Elenenler
+- "Guess the Flag" tarzı tahmin/quiz (231 milyon) – ikinci bir yorum çağrısı doğurur (tek çağrı kuralı A/B) (https://blog.mean.ceo/youtube-shorts-trends-december-2026/).
+- "While they're out partying btw", "In this town…" – B25'te kullanılan "herkes …, bir ben hariç" ile aynı öz; "My moon my man", Piggyback flip, Shoulder carry, Boom Clap, "The Night We Met" POV – şarkı/modern çift içeriği (https://virlo.ai/trends/2026-12, 24.12 verisi).
+- Accomplishment cake, 2026 recap, resolution carousel, vision board – yıl özeti (23.12 Trend 3) ve hayal/gerçek (önceki not) ile aynı öz ya da yılbaşına bağlı (https://newengen.com/insights/new-years-tiktok-instagram-trends/).
+- 12 üzüm, NYE kıyafeti, ChatGPT Wrapped, "December really said…", Elf on the Shelf – yılbaşı/marka/modern ritüel (aynı kaynak; https://www.socialpilot.co/blog/instagram-reels-trends).
+- Virlo 21.12 günlük gündem: ölüm haberleri, ünlüler, film vizyonu, protesto, siyasetçi, futbol – kişi/haber/siyaset (https://virlo.ai/trending/2026-12-21).
+- TikTok Next 2027 "lore drops / dizi hikâyecilik" – trend değil öngörü raporu; seri zaten bu yapıda (https://www.tubefilter.com/2026/12/10/tiktok-next-2027-predictions-discovery-lore-drops/).
+- Türkiye gündemi: kar/soğuk hava ve "yılbaşında kar" haberleri – hikâye mevsimi BAHAR (https://www.milliyet.com.tr/milliyet-tv/istanbulda-yilbasi-gecesi-kar-surprizi-prof-dr-sen-yuzde-verdi-meteoroloji-38-ili-uyardi-video-7510453).
+- Tarih/strateji nişi: YouTube'a ağ erişimi yok; kredisiz kaynakta bu haftanın tarih Shorts yükseliş verisi bulunamadı.
+
+### Kaynaklar
+- https://blog.mean.ceo/youtube-shorts-trends-december-2026/
+- https://newengen.com/insights/new-years-tiktok-instagram-trends/
+- https://virlo.ai/trends/2026-12
+- https://virlo.ai/trending/2026-12-21
+- https://www.socialpilot.co/blog/tiktok-trends
+- https://www.socialpilot.co/blog/instagram-reels-trends
+- https://www.tubefilter.com/2026/12/10/tiktok-next-2027-predictions-discovery-lore-drops/
+- https://www.milliyet.com.tr/milliyet-tv/istanbulda-yilbasi-gecesi-kar-surprizi-prof-dr-sen-yuzde-verdi-meteoroloji-38-ili-uyardi-video-7510453
