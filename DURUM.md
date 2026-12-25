@@ -2650,3 +2650,6 @@ Düğün haberi yayıldı, boylar kapımızda! Hepsi bir şey istiyor. Biri hedi
   2. Büyüme takibi: B30–B36 için YouTube izlenmesini yayından ~4,7 saat sonra ve ertesi günün kaydında (~24 saat sonra) 'Deney' notuyla buyume_takip.csv'ye yazar.
   3. Deney ajanı 01.01 perşembe B30–B35'i ölçer, B36'nın 24 saatlik sayısını 02.01 büyüme kaydından alır.
 - Karşılaştırma tabanı: B22–B28 YouTube güncel ortalaması 300; tek yüklemeli dönemde (B6–B22) bölümlerin çoğu ~1.000.
+
+## Oy durumu (25.12 23:35 TSİ, IG/TT yorum görevi)
+- B29 (son yayınlanan; A = Hediyeyle gelene, B = Şartla gelene): TikTok A 0 – B 0, Instagram okunmadı (kullanıcı kararı 20.12). Toplam A 0 – B 0. B28 (kapalı; A = Kabul edelim, B = Reddedelim): TikTok A 0 – B 0; kayıtlı sonuç değişmedi. Yeni yorum yok, yanıt gönderilmedi. Apify ~0,01 USD.
