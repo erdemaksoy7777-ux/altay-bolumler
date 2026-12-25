@@ -2602,3 +2602,10 @@ Düğün haberi yayıldı, boylar kapımızda! Hepsi bir şey istiyor. Biri hedi
 - K1: 1080x1920, 30 fps, 22.30 sn (video=ses), −14.0 LUFS, TP −1.4 dBTP, blackdetect 0, uzun sessizlik yok. K2: kelime_kontrol eksik: YOK (44/44; hâlâ/hediyeyle yalnız ASR yazım farkı). K3: 17 kare tek tek temiz. K4 temiz. K5 bağımsız ikinci göz: GEÇTİ. K6 geçti.
 - Başlık: Boylar Geldi, Ne İstiyorlar? | Altay GÜN 29/60 #Shorts. Küçük resim yazısı: GÜN 29/60 + HEDİYE / ŞART? (Shorts küçük resmi API'den ayarlanamaz; dosya bolum29/kucuk_resim_dikey.png).
 - Bölüm 29 yayın: postId 9e9eee3e-6c52-49cd-a940-84c3e43023a6; YouTube id xnWkr1v5YuU (public, 18:00 +03:00'te açılır; yükleme öncesi 1 hak kalmıştı, şimdi 0 olabilir); publicationId: YT 92d4404d-bf77-4ec8-b75a-8a5c2b091a9c, TikTok 99ce4708-38f5-4e32-a4fe-4f0e1158fad8, Threads e19554a7-5cc5-4421-a83b-f11eff06378c, Facebook e247cf25-14db-42ce-a976-d25d50f14bd1 (hepsi 18:00 TSİ'ye zamanlı). Video: https://raw.githubusercontent.com/erdemaksoy7777-ux/altay-bolumler/f8b88da6cd6bc15812e0067394255785f00cb249/bolum29/bolum29.mp4
+
+## Baştan izle (25.12.2026, 11:00'e zamanlandı)
+- Facebook → B7: postId 57bc4feb-828e-4399-b19f-9209c95abd4e, publicationId d8b821c9-1105-40a6-a1e9-1a45f65f6485.
+- Threads → B7: aynı postId, publicationId 7bc8b751-86a5-415b-aea3-1ab150a7f5cd (topicTag 'Türk Tarihi'). Eski 'en iyi bölümler' B7 taslağı (08ba3d4d…) KULLANILMADI, taslakta kalıyor.
+- Video: raw 6eea55ad…/bolum07/bolum07.mp4 (1080x1920, 23,6 sn), uploadId 8c610752-749e-4a79-bd59-14d50deb5af7. Oy sonucu: oy yok → A (Börte tek gitti); metin 'hikâye A ile devam etti', şıklar videodaki kartla aynı (A: Börte tek gitsin / B: Tüm avcılar gitsin).
+- Instagram → ATLANDI (B18): 20.12 kullanıcı kararı (hesap hacklendi); kurtarıldı bildirimi yok. Instagram sırası B18'de bekliyor.
+- Kopya kontrolü: vidIQ listesinde (Threads/Facebook) B1–B6 completed, B7 yoktu; bugün 11:00'de başka gönderi yok. Sıradaki (26.12): Facebook + Threads B8; Instagram B18 (yalnız kullanıcı bildirirse).
