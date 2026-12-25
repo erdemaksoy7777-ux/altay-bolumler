@@ -2590,3 +2590,15 @@ Düğün haberi yayıldı, boylar kapımızda! Hepsi bir şey istiyor. Biri hedi
 ### KULLANICI ONAYI GEREKİR
 - Bugün yeni öneri yok. "Tek seferlik 17–18 sn deneme" (19.12'den beri) yanıtsız; 'KULLANICI KARARI (senaryo)' yok, UYGULANMAZ.
 - Senaryo dışı not: Windsor YouTube kotası 5. gün dolu; YouTube eğrisi yalnız Studio'dan okunabilir (kullanıcı B27/B28 Studio tutma grafiğini DURUM.md'ye yazarsa öncelikli sayılır).
+
+## Bölüm 29 (25.12.2026) – hazırlık ve yayın
+- Oy (B28): hiç oy çıkmadı (YouTube/TikTok/Threads/Facebook yorum yok; Instagram hack yasağı nedeniyle okunmadı) → A (teklif kabul, avcı küstü). Açıklamada belirtildi.
+- Sayaçlar: NÜFUS 44 = YT 15 + TikTok 10 + IG 18 (son bilinen) + Threads 0 + FB 1 (son bilinen). HAZİNE 315 = YT 91 + TikTok 159 + IG 65 (son bilinen). Okunamayan: Instagram, Facebook takipçi.
+- Analiz: B28'de kayıp 2→3 sn geri sarma cümlesi + ışık düşüşü. Değişiklik: oy sonucu ileri akan kancaya gömüldü; ilk 5 sn'de ışık/yakınlık düşüşü yok. Trend: bölünmüş ekran yazısı «HEDİYEYLE GELEN»/«ŞARTLA GELEN».
+- Kanca (el puanı): "Düğün haberi yayıldı, boylar kapımızda!" 9.0 (seçildi); 7.5; 6.5.
+- Metin (43 kelime): Düğün haberi yayıldı, boylar kapımızda! Hepsi bir şey istiyor. Biri hediye getirdi, öteki şart koydu. Avcımız hâlâ küs. Kurultay yarın başlıyor. Peki ilk sözü kime verelim? A şıkkı. Hediyeyle gelene, ama öteki kızar. B şıkkı. Şartla gelene, ama zayıf görünürüz. Cevabını yorumlara yaz.
+- Zamanlar: kart 12.2, A 12.54, B 15.96, çağrı 19.58, bitiş 21.15, süre 22.3. Ses: Cartesia klon, speed 0.9, atempo yok.
+- Cevaplanan merak: NEDEN PEK DEĞİL? Yeni açık merak: KİM KARŞI ÇIKACAK?
+- K1: 1080x1920, 30 fps, 22.30 sn (video=ses), −14.0 LUFS, TP −1.4 dBTP, blackdetect 0, uzun sessizlik yok. K2: kelime_kontrol eksik: YOK (44/44; hâlâ/hediyeyle yalnız ASR yazım farkı). K3: 17 kare tek tek temiz. K4 temiz. K5 bağımsız ikinci göz: GEÇTİ. K6 geçti.
+- Başlık: Boylar Geldi, Ne İstiyorlar? | Altay GÜN 29/60 #Shorts. Küçük resim yazısı: GÜN 29/60 + HEDİYE / ŞART? (Shorts küçük resmi API'den ayarlanamaz; dosya bolum29/kucuk_resim_dikey.png).
+- Bölüm 29 yayın: postId 9e9eee3e-6c52-49cd-a940-84c3e43023a6; YouTube id xnWkr1v5YuU (public, 18:00 +03:00'te açılır; yükleme öncesi 1 hak kalmıştı, şimdi 0 olabilir); publicationId: YT 92d4404d-bf77-4ec8-b75a-8a5c2b091a9c, TikTok 99ce4708-38f5-4e32-a4fe-4f0e1158fad8, Threads e19554a7-5cc5-4421-a83b-f11eff06378c, Facebook e247cf25-14db-42ce-a976-d25d50f14bd1 (hepsi 18:00 TSİ'ye zamanlı). Video: https://raw.githubusercontent.com/erdemaksoy7777-ux/altay-bolumler/f8b88da6cd6bc15812e0067394255785f00cb249/bolum29/bolum29.mp4
