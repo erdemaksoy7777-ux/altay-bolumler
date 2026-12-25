@@ -2653,3 +2653,6 @@ Düğün haberi yayıldı, boylar kapımızda! Hepsi bir şey istiyor. Biri hedi
 
 ## Oy durumu (25.12 23:35 TSİ, IG/TT yorum görevi)
 - B29 (son yayınlanan; A = Hediyeyle gelene, B = Şartla gelene): TikTok A 0 – B 0, Instagram okunmadı (kullanıcı kararı 20.12). Toplam A 0 – B 0. B28 (kapalı; A = Kabul edelim, B = Reddedelim): TikTok A 0 – B 0; kayıtlı sonuç değişmedi. Yeni yorum yok, yanıt gönderilmedi. Apify ~0,01 USD.
+
+## Oy durumu Threads/Facebook (25.12 23:48 TSİ, Threads/FB yorum görevi)
+- B29 (son yayınlanan; A = Hediyeyle gelene, B = Şartla gelene): Threads A 0 – B 0, Facebook A 0 – B 0. B28 (kapalı; A = Kabul edelim, B = Reddedelim): iki platformda da A 0 – B 0; kayıtlı sonuç değişmedi. İki platform okundu (Threads 9 gönderi, yanıt satırı yok; Facebook 9 gönderinin hepsinde yorum sayısı 0, yorum sorgusu boş). Önbellek ~3 saatlik (~20:48 TSİ; plan isteğe bağlı yenilemeye izin vermiyor). Baştan izle B5–B7 ve ara içerikler dahil yorum yok. Yanıt gönderilmedi.
