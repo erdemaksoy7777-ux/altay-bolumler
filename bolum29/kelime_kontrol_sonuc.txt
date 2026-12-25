@@ -1,0 +1,3 @@
+senaryo kelime: 43 döküm kelime: 44 eksik: ['hâlâ', 'hediyeyle']
+senaryo kelime: 44 döküm kelime: 44 eksik: YOK
+Not: ilk satir ham karsilastirma; 'hala'/'hediye ile' yalniz yazim farki (ASR 'hâlâ'yi 'hala', 'hediyeyle'yi 'hediye ile' yazdi, sesteki kelimeler tam). Ikinci satir yazim normalizasyonlu kontrol.
