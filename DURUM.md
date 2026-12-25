@@ -2620,3 +2620,6 @@ Düğün haberi yayıldı, boylar kapımızda! Hepsi bir şey istiyor. Biri hedi
 - INSTAGRAM YOK (20.12 kullanıcı kararı, hesap hacklendi): 4 platform. Deney onayı ('KULLANICI KARARI (deney)') yok → YouTube hedefi görev metnine göre eklendi.
 - Başlık: 1206'da 95 Binliğe Komutan Atandı | Altay #Shorts
 - vidIQ postId de03e5c1-f67d-41a3-9e40-6bc8e923a143, uploadId 677d8d58-55d7-42ec-ae15-41b5346b9f29 (raw commit 0c37113). publicationId: YT a088be0a-ae21-49a2-8a50-c4074ba9128f (video id RfT88BM3HzA, 16:00'ya kadar private), TT 3a658680-d670-4cc1-87a2-230eddd77ffe, Threads 00d37bc8-a171-4f70-b74a-5e0f8d649e67 (topicTag 'Türk Tarihi'), FB 487496a8-8cfd-4bcc-87bc-76e46663310b; TT/Threads/FB 'scheduled' 13:00Z = 16:00 TSİ. vidIQ YouTube scheduledFor boş gösterir (bilinen durum). vidIQ: bugün 2 YouTube yükleme hakkı kaldı (PT gece yarısı sıfırlanır).
+
+## Oy durumu (25.12 12:35 TSİ, IG/TT yorum görevi)
+- B28 (son yayınlanan; A = Kabul edelim, B = Reddedelim): TikTok A 0 – B 0, Instagram okunmadı (kullanıcı kararı 20.12). Toplam A 0 – B 0. B27 (kapalı; A = Alalım, B = Geri çevirelim): TikTok A 0 – B 0; kayıtlı sonuç değişmedi. Yeni yorum yok, yanıt gönderilmedi. B29 18:00'de yayınlanacak. Apify ~0,01 USD.
