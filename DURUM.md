@@ -2632,3 +2632,12 @@ Düğün haberi yayıldı, boylar kapımızda! Hepsi bir şey istiyor. Biri hedi
 
 ## Oy durumu Threads/Facebook (25.12 20:48 TSİ, Threads/FB yorum görevi)
 - B29 (son yayınlanan; A = Hediyeyle gelene, B = Şartla gelene): Threads A 0 – B 0, Facebook A 0 – B 0. B28 (kapalı; A = Kabul edelim, B = Reddedelim): iki platformda da A 0 – B 0; kayıtlı sonuç değişmedi. İki platform okundu (Threads 9 gönderi, önbellek yok, yanıt satırı yok; Facebook önbellek yok, yorum sorgusu boş, 9 gönderinin hepsinde yorum sayısı 0). Baştan izle B5–B7 ve ara içerikler dahil yorum yok. Yanıt gönderilmedi. Threads B29 post_id 18119887952124681, Facebook B29 1455426764325368_122107094919586595.
+
+## Büyüme takibi (25.12, 22:40 TSİ; ayrıntı buyume_takip.csv)
+- NÜFUS 45 (YT 15, TikTok 11, IG 18 son bilinen, Threads 0, FB 1). Dünden +1 (TikTok 10 → 11). 18.12'den (7 gün) +2 (YT +1, FB +1, TikTok 0). Hedef 100: 55 kaldı.
+- Toplam izlenme (Instagram hariç) 63.992, dünden +1.455: Facebook +716, YouTube +497, TikTok +224, Threads +18. Haftalık (18.12, 52.249) +11.743: Facebook +5.302, YouTube +4.936, TikTok +1.455, Threads +50.
+- B29 ilk ~4,7 saat (B28 aynı saatte): YouTube 2 (389), TikTok 89 (56; ort. 4,39 sn), Facebook 224 (254), Threads 2 (3), Instagram okunmadı (kullanıcı kararı).
+- Öne çıkan platform: TikTok (B29 89, dünkü 56'dan toparlandı; ort. süre 4,39 sn, son haftanın en iyisi; takipçi +1).
+- UYARI: YouTube B29 (xnWkr1v5YuU) public ama 2 izlenme; son 7 bölüm ortalaması 300, yarısı 150. Aynı gün 16:00 ara içerik de 27 → bugün iki yükleme birden bastırılmış (B23/B24/B26/B27'deki desen; dünkü 'günde tek video' açıklamasına uymuyor). Kullanıcıya: Studio'da B29 için kısıtlama/uyarı kontrolü.
+- Not: Facebook takipçisi Windsor'da 23–24.12 için şimdi 2, bugün 1 görünüyor (kayıtlarımızda dün de 1) → olası 1 kayıp, doğrulanamadı.
+- Yayın: B29 YouTube (public), TikTok (7723257964991089926), Threads (18119887952124681), Facebook görüldü. Instagram kullanıcı kararıyla yayınlanmadı. Bağlantı hatası yok (Windsor önbelleksiz). Deney onayı ('KULLANICI KARARI (deney)') yok, 'Deney' notu yazılmadı.
