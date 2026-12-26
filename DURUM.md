@@ -2803,3 +2803,6 @@ Senaryo editörü, 07:52 TSİ. vidIQ kullanılmadı (0 kredi). Kaynak: Windsor T
 - Dikkat (uyarı değil): TikTok B30 ort. süre 3,49 sn (son 7 bölüm 4,27; senaryo ölçütü ≥4,4 tutmadı). TikTok ara içerik 69, önceki ara içeriklerin altında.
 - Yayın: B30 YouTube (tnOD4klsUJk), TikTok (7723629152183536902), Threads (18033528371916284), Facebook görüldü. Instagram kullanıcı kararıyla yayınlanmadı. Bağlantı hatası yok (Windsor önbelleksiz). Facebook takipçisi geriye dönük 2 → 1 farkı dünkü gibi, yeni kayıp yok.
 - Deney: B30 YouTube ~4,7 saat = 451 (csv'de 'Deney' notu). 24 saatlik sayı yarınki kayıtta.
+
+## Oy durumu (26.12 23:35 TSİ, IG/TT yorum görevi)
+- B30 (son yayınlanan; A = Peşinden gidelim, B = Bırakalım gitsin): TikTok A 0 – B 0, Instagram okunmadı (kullanıcı kararı 20.12). Toplam A 0 – B 0. B29 (kapalı; A = Hediyeyle gelene, B = Şartla gelene): TikTok A 0 – B 0; kayıtlı sonuç değişmedi. Yeni yorum yok, yanıt gönderilmedi. Apify ~0,01 USD.
