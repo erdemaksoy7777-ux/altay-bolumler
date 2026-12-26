@@ -2766,3 +2766,10 @@ Senaryo editörü, 07:52 TSİ. vidIQ kullanılmadı (0 kredi). Kaynak: Windsor T
 - Bölüm 30 yayın: postId ace12b22-e7c1-49d4-b7d4-264d2d3964f9; YouTube id tnOD4klsUJk (public, 18:00 +03:00'te açılır); publicationId: YT a691909b-9e87-4ecb-b959-826a7a6718d4, TikTok 9367b91a-bdce-4540-9c56-654a4afd741f, Threads 1142c42e-689f-498f-b85e-dee73aa33043, Facebook 02f71cac-d151-418e-9112-dfe46c544d96 (TikTok/Threads/Facebook 18:00 TSİ'ye zamanlı). vidIQ ücretsiz plan: bugün 1 YouTube yükleme hakkı kaldı. Video: https://raw.githubusercontent.com/erdemaksoy7777-ux/altay-bolumler/bb9b14e7b13f25ddc96fdc73ebb845c306c99ce7/bolum30/bolum30.mp4
 - Oylanacak (B31'e gömülür): A = Peşinden gidelim (ama kurultay dağılır) / B = Bırakalım gitsin (ama ordu toplanır). Instagram bu görevde yayınlanmaz (20.12 kullanıcı kararı).
 - Ölçüt (B30 TikTok): 3→4 kayıp kalanın <%25'i (B29 %35), 3. sn ≥%42, 0→1 ≤%22, ort. süre ≥4,4 sn.
+
+## Baştan izle (26.12.2026, 11:00'e zamanlandı)
+- Facebook → B8: postId 37fb11fd-69a4-4680-894e-de28abd7a80d, publicationId 4ea51255-9d49-4a76-8162-6e8fcc47dea7.
+- Threads → B8: aynı postId, publicationId 3d726f6c-ec56-4753-8af3-a399f9fe6a4c (topicTag 'Türk Tarihi'). Eski 'en iyi bölümler' B8 taslağı (976326b8…) KULLANILMADI, taslakta kalıyor.
+- Video: raw 282d042d…/bolum08/bolum08.mp4 (1080x1920, 31,6 sn), uploadId 6ec2e395-586a-483f-a01d-579cd8e8d5d8. Oy sonucu: B 9 – A 4 → dağ eteği; metin 'seyirciler dağ eteğini seçti', şıklar videodaki kartla aynı (A: Nehir kıyısı… / B: Dağ eteği…).
+- Instagram → ATLANDI (B18): 20.12 kullanıcı kararı (hesap hacklendi); kurtarıldı bildirimi yok. Instagram sırası B18'de bekliyor.
+- Kopya kontrolü: vidIQ listesinde (Threads/Facebook) B1–B7 completed, B8 yoktu; bugün 11:00'de başka gönderi yok. Sıradaki (27.12): Facebook + Threads B9; Instagram B18 (yalnız kullanıcı bildirirse).
