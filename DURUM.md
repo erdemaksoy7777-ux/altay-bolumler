@@ -2656,3 +2656,42 @@ Düğün haberi yayıldı, boylar kapımızda! Hepsi bir şey istiyor. Biri hedi
 
 ## Oy durumu Threads/Facebook (25.12 23:48 TSİ, Threads/FB yorum görevi)
 - B29 (son yayınlanan; A = Hediyeyle gelene, B = Şartla gelene): Threads A 0 – B 0, Facebook A 0 – B 0. B28 (kapalı; A = Kabul edelim, B = Reddedelim): iki platformda da A 0 – B 0; kayıtlı sonuç değişmedi. İki platform okundu (Threads 9 gönderi, yanıt satırı yok; Facebook 9 gönderinin hepsinde yorum sayısı 0, yorum sorgusu boş). Önbellek ~3 saatlik (~20:48 TSİ; plan isteğe bağlı yenilemeye izin vermiyor). Baştan izle B5–B7 ve ara içerikler dahil yorum yok. Yanıt gönderilmedi.
+
+## TREND NOTU (B 30, 26.12.2026)
+Trend avcısı, 07:24 TSİ. vidIQ kredisi kullanılmadı (hiçbir vidIQ aracı çağrılmadı). yt-viral yüklenmedi (YouTube bu oturumun ağ izninde yok; kaynak yalnız web). Plan okundu (Claude Docs): B30 (sabit) "Kurultay – İttifak kurulur, bir boy karşı çıkar"; kanca "Kurultayda tek bir yanlış söz her şeyi bitirir.", bitiş "Bir boy salondan çıktı, kılıcı elindeydi." B31: "Savaş haberi – Karşı boy toplanıyor". Bekleyen oy (B29): A = Hediyeyle gelene (ama öteki kızar) / B = Şartla gelene (ama zayıf görünürüz); 25.12 23:48'de tüm platformlarda A 0 – B 0. DEĞİŞMEZ. Mevsim BAHAR. Önceki notların trendleri (göz, pazar, en uzun gece, iç içe uzaklaşma, altın gündemi, hayal/gerçek, "herkes …, bir ben hariç", "paran nereye gitti", "Beni tanıdın mı?", "Seni neden kandırayım?", hediye kutusu, yıl özeti, "Beğendin mi? / Pek değil.", patron ve yeni gelen, "iki tür insan", boş → dolu) tekrar önerilmedi. Dünkü Trend 2 (sabit kadraj boş → dolu) B30 için ayrılmış olarak duruyor; aşağıdaki öneri onun YERİNE değil, senaryo editörü ikisinden yalnız birini seçer.
+
+**BUGÜN İÇİN TEK ÖNERİ (B30): Trend 1, "katılımcının gözünden" alışılmadık kamera açısı.** Plan bitişindeki "Bir boy salondan çıktı, kılıcı elindeydi." anı Altay'ın oturduğu yerden, göz hizasında (birinci şahıs) gösterilir: çemberdeki beyler kameraya, yani izleyiciye bakar; karşı çıkan bey kalkar, kılıcı kınında elinde, otağ kapısından çıkar. Seslendirmeye kelime eklenmez; istenirse tek ekran yazısı. Kanca, plan olayı, B29 oy sonucu ve şıklar değişmez. Dünkü boş → dolu açılışı kullanılacaksa bu öneri atlanabilir (ikisi aynı bölümde ağır gelir). Güç: ORTA (tek ikincil kaynak, 23.12 grafiği, büyüme oranı yok) → bildirim gönderilmedi.
+
+### Trend 1 – "Oyuncunun gözünden" alışılmadık kamera açısı (tenis vuruşu oyuncunun bakışından)
+- Nedir: olayı seyirci yerinden değil, işi yapanın bulunduğu yerden çeken çok kısa Shorts. Trends24 dünya Shorts listesinde (23.12) bir tenis vuruşunun oyuncunun bakışından çekildiği video 41 milyon izlenme. Zamansız özü: izleyiciyi olayın tam ortasına, karar verenin yerine koymak ("o an orada sen olsan").
+- Kaynak: https://blog.mean.ceo/youtube-shorts-trends-december-2026/ (Trends24 dünya Shorts listesi, 23.12.2026, "Unusual camera angle"). Destek (kalıbın genel yükselişi, güncel rakam yok): https://www.vidio.ai/blog/article/athlete-pov-sports-videos-editing-shorts-fall-2026
+- Neden bugün: B30 serinin sabit bölümü ve kanca "tek bir yanlış söz" baskısını kuruyor; çemberdeki gözlerin hepsinin kameraya dönmesi baskıyı izleyiciye geçirir. A/B çağrısı zaten "sen olsan ne yapardın" yapısında; açı bunu görsel olarak destekler, ikinci yorum çağrısı gerektirmez.
+- 1206 hâli (sahne): kurultay otağı/meydanı, kamera Altay'ın göz hizasında, hafif el titremesi; önde Altay'ın kendi eli ve tuğ gölgesi kenarda görünür. Karşıdaki bey ayağa kalkar, kılıcını kınıyla birlikte kavrar, sırtını döner, kapı keçesini iterek çıkar; dışarıdan bahar ışığı vurur. Kan, çekilmiş kılıçla tehdit, yakın dövüş YOK.
+- Ekran yazısı önerisi (seslendirme YOK, isteğe bağlı): «SENİN YERİNDE OLSAM…» (yedek: «HERKES SANA BAKIYOR»). Tek satır, karar kartından önce kalkar.
+- Kanca açısı: ilk 2 sn'de de aynı açı kullanılabilir: çember sessiz, bütün beyler kameraya bakıyor + kanca "Kurultayda tek bir yanlış söz her şeyi bitirir." (kanca cümlesi değişmez).
+- Dikkat: kaynak bir spor videosu; tenis, sporcu, kanal adı ve marka KULLANILMAZ, yalnız kamera açısı tekniği. Kimin karşı çıktığı adlandırılmaz (B31 "karşı boy toplanıyor"a açık kalır). Şıkları belirlemez.
+- Risk: düşük. Bölüm: B30 (bugün); kullanılmazsa B33 "Keşif – öncü atlılar" (atlının gözünden ufuk) ya da B34 "Pusu" için uygun.
+
+### Elenenler
+- "Doomsday" röportaj taklidi (kimsenin umursamadığı konuya takıntılı anlatım; 14.12 haftası 756 gönderi, +%486) – ünlü kişi ve film repliğine dayanıyor, artık "Fading" (https://virlo.ai/trending-on-tiktok-this-week/2026-12-14).
+- "Unicorn toothpaste glow effect" (+%435) – modern ürün/efekt, zamansız özü yok (aynı kaynak).
+- Virlo 23–25.12 günlük gündemleri: ölüm haberleri, ünlüler, boks maçları, film/dizi, uçak olayı, savaş görüntüsü, salgın, siyasetçi görüşmeleri – kişi/haber/siyaset/savaş; yalnız "Noel kaosu" ve "Noel haftası viral anlar" memleri var, format tanımı yok ve Noel'e bağlı (https://virlo.ai/trending/2026-12-23, https://virlo.ai/trending/2026-12-24, https://virlo.ai/trending/2026-12-25). Hafta 52 sayfası boş (https://virlo.ai/trending/2026-w52).
+- Virlo aylık ilk 10 (25.12): yeni format yok; en yenisi 08.11; çoğu şarkı/çift içeriği ya da önceki notlarda elendi (https://virlo.ai/trends/2026-12).
+- "Dear Santa, I'm a size…", "But you're not Buddhist?", "He wanna pay full price", "Deck the Halls" – Noel/dizi repliği/ünlü/şarkı (https://startups.co.uk/news/social-media-trends-december-2026/).
+- "Guess the Flag" quiz ve "Unhealthy vs Healthy" karşılaştırma – ikinci yorum çağrısı doğurur / dünkü "iki tür" ile aynı öz (https://blog.mean.ceo/youtube-shorts-trends-december-2026/).
+- SocialPilot TikTok listesi 15.12'den beri güncellenmedi; maddeleri (Noel ürünleri, en uzun gece, Dunesday, kazak günü, şarkılar) önceki notlarda değerlendirildi ya da sınır dışı (https://www.socialpilot.co/blog/tiktok-trends).
+- Türkiye gündemi: bu hafta öne çıkan siyaset dışı ortak an bulunamadı; son büyük derbi 13.12'de oynandı (https://www.ntv.com.tr/sporskor/futbolda-haftanin-maclari-derbiye-geri-sayim-1754967); kar/yılbaşı hikâye mevsimi BAHAR olduğu için yine dışarıda.
+- Tarih/strateji nişi: YouTube'a ağ erişimi yok; kredisiz kaynakta bu haftanın tarih Shorts yükseliş verisi bulunamadı.
+
+### Kaynaklar
+- https://blog.mean.ceo/youtube-shorts-trends-december-2026/
+- https://www.vidio.ai/blog/article/athlete-pov-sports-videos-editing-shorts-fall-2026
+- https://virlo.ai/trending-on-tiktok-this-week/2026-12-14
+- https://virlo.ai/trends/2026-12
+- https://virlo.ai/trending/2026-12-23
+- https://virlo.ai/trending/2026-12-24
+- https://virlo.ai/trending/2026-12-25
+- https://virlo.ai/trending/2026-w52
+- https://startups.co.uk/news/social-media-trends-december-2026/
+- https://www.socialpilot.co/blog/tiktok-trends
+- https://www.ntv.com.tr/sporskor/futbolda-haftanin-maclari-derbiye-geri-sayim-1754967
