@@ -2785,3 +2785,6 @@ Senaryo editörü, 07:52 TSİ. vidIQ kullanılmadı (0 kredi). Kaynak: Windsor T
 
 ## Oy durumu (26.12 12:35 TSİ, IG/TT yorum görevi)
 - B29 (son yayınlanan; A = Hediyeyle gelene, B = Şartla gelene): TikTok A 0 – B 0, Instagram okunmadı (kullanıcı kararı 20.12). Toplam A 0 – B 0. B28 (kapalı): TikTok A 0 – B 0; kayıtlı sonuç değişmedi. Yeni yorum yok, yanıt gönderilmedi. Apify ~0,01 USD.
+
+## Oy durumu Threads/Facebook (26.12 12:48 TSİ, Threads/FB yorum görevi)
+- B29 (son yayınlanan; B30 18:00'de açılacak; A = Hediyeyle gelene, B = Şartla gelene): Threads A 0 – B 0, Facebook A 0 – B 0. B28 (kapalı; A = Kabul edelim, B = Reddedelim): iki platformda da A 0 – B 0; kayıtlı sonuç değişmedi. İki platform okundu, önbellek yok (Threads 7 gönderi, yanıt satırı yok; Facebook 7 gönderinin hepsinde yorum sayısı 0, yorum sorgusu boş). Baştan izle B6–B8 ve ara içerik dahil yorum yok. Yanıt gönderilmedi.
