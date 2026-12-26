@@ -2791,3 +2791,6 @@ Senaryo editörü, 07:52 TSİ. vidIQ kullanılmadı (0 kredi). Kaynak: Windsor T
 
 ## Oy durumu (26.12 20:35 TSİ, IG/TT yorum görevi)
 - B30 (son yayınlanan; A = Peşinden gidelim, B = Bırakalım gitsin): TikTok A 0 – B 0, Instagram okunmadı (kullanıcı kararı 20.12). Toplam A 0 – B 0. B29 (kapalı; A = Hediyeyle gelene, B = Şartla gelene): TikTok A 0 – B 0; kayıtlı sonuç değişmedi. Yeni yorum yok, yanıt gönderilmedi. TikTok B30 video id 7723629152183536902. Apify ~0,01 USD.
+
+## Oy durumu Threads/Facebook (26.12 20:48 TSİ, Threads/FB yorum görevi)
+- B30 (son yayınlanan; A = Peşinden gidelim, B = Bırakalım gitsin): Threads A 0 – B 0, Facebook A 0 – B 0. B29 (kapalı; A = Hediyeyle gelene, B = Şartla gelene): iki platformda da A 0 – B 0; kayıtlı sonuç değişmedi. İki platform okundu (Threads 9 gönderi, yanıt satırı yok; Facebook 9 gönderinin hepsinde yorum sayısı 0, yorum sorgusu boş). Baştan izle B6–B8 ve ara içerik dahil yorum yok. Yanıt gönderilmedi.
