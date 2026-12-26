@@ -48,7 +48,7 @@
     {
       "text": "verdik.",
       "start_ms": 3400,
-      "end_ms": 3800
+      "end_ms": 3900
     },
     {
       "text": "Diğer",
@@ -73,7 +73,7 @@
     {
       "text": "bastı.",
       "start_ms": 6200,
-      "end_ms": 6700
+      "end_ms": 6800
     },
     {
       "text": "Herkes",
@@ -193,37 +193,37 @@
     {
       "text": "gitsin",
       "start_ms": 18600,
-      "end_ms": 19000
+      "end_ms": 19100
     },
     {
       "text": "ama",
-      "start_ms": 19700,
-      "end_ms": 19900
+      "start_ms": 19500,
+      "end_ms": 19600
     },
     {
       "text": "ordu",
-      "start_ms": 19900,
-      "end_ms": 20200
+      "start_ms": 19600,
+      "end_ms": 19900
     },
     {
-      "text": "topla.",
-      "start_ms": 20200,
-      "end_ms": 20600
+      "text": "toplanır.",
+      "start_ms": 19900,
+      "end_ms": 20500
     },
     {
       "text": "Cevabını",
-      "start_ms": 21200,
-      "end_ms": 21800
+      "start_ms": 21000,
+      "end_ms": 21500
     },
     {
       "text": "yorumlara",
-      "start_ms": 21800,
-      "end_ms": 22200
+      "start_ms": 21500,
+      "end_ms": 22000
     },
     {
       "text": "yaz.",
-      "start_ms": 22200,
-      "end_ms": 22600
+      "start_ms": 22000,
+      "end_ms": 22400
     }
   ]
 }
