@@ -2794,3 +2794,12 @@ Senaryo editörü, 07:52 TSİ. vidIQ kullanılmadı (0 kredi). Kaynak: Windsor T
 
 ## Oy durumu Threads/Facebook (26.12 20:48 TSİ, Threads/FB yorum görevi)
 - B30 (son yayınlanan; A = Peşinden gidelim, B = Bırakalım gitsin): Threads A 0 – B 0, Facebook A 0 – B 0. B29 (kapalı; A = Hediyeyle gelene, B = Şartla gelene): iki platformda da A 0 – B 0; kayıtlı sonuç değişmedi. İki platform okundu (Threads 9 gönderi, yanıt satırı yok; Facebook 9 gönderinin hepsinde yorum sayısı 0, yorum sorgusu boş). Baştan izle B6–B8 ve ara içerik dahil yorum yok. Yanıt gönderilmedi.
+
+## Büyüme takibi (26.12, 22:39 TSİ; ayrıntı buyume_takip.csv)
+- NÜFUS 45 (YT 15, TikTok 11, IG 18 son bilinen, Threads 0, FB 1). Dünden 0. 19.12'den (7 gün) +1 (YT +1). Hedef 100: 55 kaldı.
+- Toplam izlenme (Instagram hariç) 65.584, dünden +1.592: Facebook +836, YouTube +551, TikTok +176, Threads +29. Haftalık (19.12, 53.918) +11.666.
+- B30 ilk ~4,7 saat (B29 aynı saatte): YouTube 451 (2), TikTok 101 (89; ort. 3,49 sn), Facebook 268 (224), Threads 5 (2), Instagram okunmadı (kullanıcı kararı).
+- Öne çıkan platform: YouTube. Deney 1. gün (yalnız 18:00 bölümü yüklendi): B30 451 izlenme; önceki 7 bölümün aynı saatteki ortalaması 101 → 4 kattan fazla (SIÇRAMA). Facebook B30 268 de haftanın en iyisi.
+- Dikkat (uyarı değil): TikTok B30 ort. süre 3,49 sn (son 7 bölüm 4,27; senaryo ölçütü ≥4,4 tutmadı). TikTok ara içerik 69, önceki ara içeriklerin altında.
+- Yayın: B30 YouTube (tnOD4klsUJk), TikTok (7723629152183536902), Threads (18033528371916284), Facebook görüldü. Instagram kullanıcı kararıyla yayınlanmadı. Bağlantı hatası yok (Windsor önbelleksiz). Facebook takipçisi geriye dönük 2 → 1 farkı dünkü gibi, yeni kayıp yok.
+- Deney: B30 YouTube ~4,7 saat = 451 (csv'de 'Deney' notu). 24 saatlik sayı yarınki kayıtta.
