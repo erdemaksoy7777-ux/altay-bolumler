@@ -2695,3 +2695,58 @@ Trend avcısı, 07:24 TSİ. vidIQ kredisi kullanılmadı (hiçbir vidIQ aracı �
 - https://startups.co.uk/news/social-media-trends-december-2026/
 - https://www.socialpilot.co/blog/tiktok-trends
 - https://www.ntv.com.tr/sporskor/futbolda-haftanin-maclari-derbiye-geri-sayim-1754967
+
+## SENARYO NOTU (B 30, 26.12.2026)
+Senaryo editörü, 07:52 TSİ. vidIQ kullanılmadı (0 kredi). Kaynak: Windsor TikTok (saniye saniye, 23–25.12; önbellek yok), bolum29/parca_zaman.json, kaynak/gen29.py + b29.js (CUT, kelime zamanları), bolum29.mp4'ten kare kontrolü (0,1 / 1,5 / 2,5 / 3,3 / 3,9 / 4,4 sn), plan TREND NOTU'ndan (B30 sabit "Kurultay – İttifak kurulur, bir boy karşı çıkar"; kanca "Kurultayda tek bir yanlış söz her şeyi bitirir."; bitiş "Bir boy salondan çıktı, kılıcı elindeydi."; B31 "Savaş haberi – Karşı boy toplanıyor"; plan dokümanı ayrıca açılmadı). YouTube OKUNAMADI (Windsor günlük YouTube kotası dolu, 6. gün), Facebook reel ort. süre alanı 0/boş döndü (okunamadı), Instagram okunmadı (20.12 kullanıcı kararı), Threads'te süre alanı yok. yt-retention ve yt-script Skill ile yüklendi; kanca puanı elle (hookscore Türkçe ayırt etmiyor, 23.12 notu). Plan olayı ve bekleyen B29 oyu (A = Hediyeyle gelene, ama öteki kızar / B = Şartla gelene, ama zayıf görünürüz; 25.12 23:48'de her yerde A 0 – B 0 → oy gelmezse A) DEĞİŞMEDİ.
+
+### Hata analizi (TikTok, ~90 izlenme: hepsi İPUCU)
+| Video | izl. / ort. sn / tam izl. | 1s | 2s | 3s | 4s | 5s | 6s | 8s | 0→1 kayıp | 1→2 (kalanın %) | 2→3 (kalanın %) | 3→4 (kalanın %) |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| B27 | 104 / 3,05 / %1,9 | %63 | %42 | %31 | %19 | %15 | %12 | %6 | %37 | %33 | %26 | %39 |
+| B28 | 86 / 4,13 / %1,4 | %81 | %59 | %38 | %26 | %20 | %15 | %11 | %19 | %27 | %36 | %32 |
+| **B29** | 91 / **4,36** / **%2,9** | %76 | %53 | %40 | **%26** | %21 | %18 | %14 | %24 | %30 | **%25** | **%35** |
+| Ara 25.12 (tarih bilgisi, 12,6 sn) | 104 / 4,40 / %10,3 | %74 | %48 | %37 | %32 | %24 | %21 | %18 | %26 | %35 | %23 | **%14** |
+- **EN BÜYÜK HATA (B29): 3→4 sn, "sakin orta" çukuru.** %40→%26 (kalanın %35'i; en sert oransal düşüş). O anda h2 "Hepsi bir şey istiyor." biter (2,67–3,89) ve 0,36 sn sessizlik gelir (r 4,25'te başlar). Ekranda 3,0 kesmesi: iki beyin NÖTR, sakin, kıpırtısız yüzü yan yana; 3,75: hediyeli bey statik. Tehdit, hareket, somut nesne yok; cümle soyut ("bir şey"). Kalıp adı: **"sakin orta"** = soyut 2. cümle + bekleyen nötr yüzler + cümle arası sessizlik.
+- **Tekrar eden kalıp:** 3→4 sn düşüşü üç bölümdür kalanın üçte biri (B27 %39, B28 %32, B29 %35). Aynı gün ara içerikte (3. sn'de rakamlar sırayla büyüyor: 10/100/1000) yalnız %14 → düşüş kitleden değil, bölümün 3–4. sn'sindeki içerikten.
+- İkincil: kanca 2,45 sn sürdü (hedef ≤1,8; virgül + uzun kelimeler) ve 2. kesme/ekran yazısı «HEPSİ BİR» 2,1'de geldi, ses hâlâ "boylar kapımızda!" diyordu (yazı sesin önüne geçti). 1→2 kayıp kalanın %30'u (B28 %27). YouTube eğrisi yok; tahmindir.
+
+### Önceki değişiklik (B29) işe yaradı mı?
+- **Değişiklik 1 (oy sonucu ayrı geri-bakış cümlesi değil, ileri giden kancaya gömülü) → EVET (ipucu).** 2→3 kayıp kalanın %36'sı → %25'i (ölçüt <%28 TUTTU). "Geri sarma" açıklaması doğrulandı; kural kalsın.
+- **Değişiklik 2 (0–5 sn ışık/yakınlık düşmez) → uygulandı (kareler alacakaranlık, yakın), kısmen.** Ort. süre 4,13 → 4,36 sn (ölçüt ≥4,3 TUTTU), tam izleme %1,4 → %2,9; ama 0→1 %24 (ölçüt ≤%22 ✗, B28 %18) ve 3. sn %40 (ölçüt ≥%42 ✗, yakın). Işık düşüşü giderildi; sorun 3–4. sn'nin içeriğine kaydı.
+
+### B30'da UYGULANACAK değişiklikler (2)
+1. **3–4. sn'de "sakin orta" yok: 2. cümle kancanın SOMUT sebebini söyler ("Çünkü …"), 3. sn kesmesi tehlike nesnesinin hareketli yakın planıdır.** "Bir şey / biri" gibi soyut kelime yok. 3,0 civarındaki kesme: kınlı kılıcın kabzasını sıkan el (hareket), nötr/bekleyen yüz yok. 3. cümle en geç ~4,4 sn'de başlar (2. cümle ≤6 kelime / ≤2,3 sn SERT sınır aynen).
+2. **Kanca ≤5 kelime, VİRGÜLSÜZ, ≤1,9 sn; 2. kesme ve 2. ekran yazısı h2'nin İLK HECESİNDE gelir** (sesten önce değil; parca_zaman.json h2 başlangıcı = cut[2]). B28–B29 kuralları korunur: ilk karede adı/kimliği bilinen karakter + ortada tehlike, 0–5 sn ışık düşmez, oy sonucu kancanın sebebine gömülür, kelime eklenmez, aynı yüz üst üste iki kesmede yok.
+
+### Kancalar (açıklık 3, tehlike 3, somutluk 2, ≤1,8 sn 2)
+1. **SEÇİLEN: "Şartlı bey kılıcını kavradı!"** 9,5 (3/3/2/1,5). 4 kelime, virgülsüz (~1,6–1,8 sn); dünkü «ŞARTLA GELEN» tanınan tip, kılıç ilk karede ortada; sebebi (oy sonucu) 2. cümlede ileri akar.
+2. "Kurultayda bir kılıç parladı!" 8,0 (2,5/3/1,5/1). Kısa, ama kimin olduğu belirsiz (adlı/tanınan kişi yok).
+3. "Kurultayda tek bir yanlış söz her şeyi bitirir." 5,5 (2/1,5/1/1). Plan kancası; 8 kelime ~3 sn, soyut.
+
+### Önerilen seslendirme (44 kelime; tahmin ~20,5 sn ses + 1,2 sn kart ≈ 21,5–22,3 sn; B29: 43 kelime, 22,3 sn)
+Şartlı bey kılıcını kavradı! Çünkü ilk sözü hediyeliye verdik. Diğer boylar ittifaka el bastı. Herkes bana bakıyor. Bir boy salondan çıktı, kılıcı elindeydi. Peki peşinden gidelim mi? A şıkkı. Peşinden gidelim, ama kurultay dağılır. B şıkkı. Bırakalım gitsin, ama ordu toplar. Cevabını yorumlara yaz.
+- Parçalar (11, her biri ≤10 kelime, hızlandırma yok): h1 (4) · h2 (5, oy sonucu = kancanın sebebi) · r (5, plan olayı: ittifak kurulur) · p (3, trend) · s (6, plan bitişi AYNEN) · q (4) · A harf · A (5) · B harf · B (5) · çağrı (3).
+- TREND NOTU Trend 1 ("katılımcının gözünden") kullanıldı: ilk kare ve p–s cümleleri Altay'ın göz hizasından; seslendirmeye yalnız plan uyumlu "Herkes bana bakıyor." (3 kelime) girer, ekran yazısı «HERKES SANA BAKIYOR». Trend 2 (boş → dolu) bu bölümde KULLANILMADI (ikisi birden ağır; trend notu da öyle diyor); B33/B34'e bırakılabilir.
+- **Oy:** 25.12 23:48 okumasında B29 A 0 – B 0 → oy gelmezse A: metin aynen. Sabah yeniden say. **B kazanırsa** yalnız h1 ve h2: "Hediyeli bey kılıcını kavradı!" (4) ve "Çünkü ilk sözü şartlıya verdik." (5); ilk karede kılıcı kavrayan yeşil kaftanlı hediyeli bey, «İLK SÖZ ŞARTLININ!».
+- Oylanacak (B31'e gömülür): A = Peşinden gidelim (ama kurultay dağılır) / B = Bırakalım gitsin (ama ordu toplar). İkisi ≤5 kelime, bedelli; B31 "karşı boy toplanıyor"a iki yönden bağlanır (A → kurultay dağılırken haber gelir; B → toplanan ordu). Sabah görevi başka şık seçerse bu öneriyi geçersiz say.
+- Süre 20 sn'nin altında kalırsa kelime ekleme; bitiş kartı 1,2 → en çok 1,6 sn. Kanca 1,9 sn'yi aşarsa önce kanca kısaltılır ("Şartlı bey kılıç kavradı!"), hızlandırma yok.
+
+### Sahne, ekran yazısı, kesme (saniyeler tahmin; gerçek parca_zaman.json'a göre kaydır)
+| Sn | Cümle | Sahne | Ekran yazısı |
+|---|---|---|---|
+| 0–1,7 | Şartlı bey kılıcını kavradı! | 0: Altay'ın göz hizası (önde kenarda Altay'ın omzu/eli), alacakaranlık otağ, karşıda şartlı bey (siyah börk, kırmızı kaftan; B29'daki) kameraya bakar, eli ORTADA kınlı kılıcın kabzasında. 0,9: el kabzayı sıkar, kın bir parmak öne kayar (hareket) | KILICINI KAVRADI! |
+| ~2,05–4,1 | Çünkü ilk sözü hediyeliye verdik. | 2,05 (h2 ilk hecesinde): hediyeli bey (yeşil kaftan) ayağa kalkmış konuşur, elinde tuz kesesi. 3,0: YAKIN PLAN şartlı beyin parmak eklemleri kabzada beyazlar, meşale titrer (hareket; nötr yüz YOK) | İLK SÖZ / HEDİYELİNİN! |
+| ~4,45–6,4 | Diğer boylar ittifaka el bastı. | 4,45: çemberde beylerin elleri üst üste, ortadaki tuğa basılır. 5,5: tuğlar birlikte kalkar | İTTİFAK KURULDU |
+| ~6,75–7,8 | Herkes bana bakıyor. | Altay'ın gözünden çember: bütün beyler kameraya döner, sessizlik (müzik bir an alçalır) | «HERKES SANA BAKIYOR» |
+| ~8,15–10,3 | Bir boy salondan çıktı, kılıcı elindeydi. | 8,15: şartlı bey kalkar, kınlı kılıcı elinde, sırtını döner. 9,3: otağ kapı keçesini iter, dışarıdan bahar ışığı vurur (aynı göz hizası) | BİR BOY / ÇIKIP GİTTİ! |
+| ~10,65–11,9 | Peki peşinden gidelim mi? | Altay ayağa kalkmış, kapıya bakar | PEŞİNDEN GİDELİM Mİ? + seri şeridi |
+| ~12,2–18,3 | A / B | A ve bedeli (2 kesme: Altay atına biner → çemberde beyler dağılır, tuğ devrilir); B ve bedeli (2 kesme: kapı kapanır → uzak tepede toplanan atlılar ve yeni tuğlar) | Peşinden gidelim / Ama kurultay dağılır · Bırakalım gitsin / Ama ordu toplar |
+| ~18,7–20,1 | Cevabını yorumlara yaz. | iki şık yan yana | CEVABINI YORUMLARA YAZ |
+| ~20,3–21,5 | (bitiş kartı 1,2 sn) | kapı keçesi sallanır, dışarıda uzaklaşan atlı → ilk kareye bağlanır | Takip et / ABONE OL |
+- CUT taslağı: 0, .9, h2 başı (~2.05), 3.0, r başı (~4.45), 5.5, p başı (~6.75), s başı (~8.15), 9.3, q başı (~10.65), ~12.2 (kart), ~13.5, B, ~17.4, çağrı−.05, bitiş, son = bitiş +1,2. 2–3. sn'de kesme zorunlu (h2 başı ve 3,0), soruya kadar ~1–1,2 sn'de bir; son 10 sn'de ≥4 kesme.
+- Mevsim bahar; kan, ölüm, çekilmiş kılıçla tehdit, yakın dövüş yok (kılıç hep kınında). Gerçek kişi/film/spor adı, sesi, görüntüsü yok.
+- Ölçüt (B30 TikTok): 3→4 kayıp kalanın <%25'i (B29 %35), 3. sn ≥%42, 0→1 ≤%22, ort. süre ≥4,4 sn. 3→4 tutmazsa "sakin orta" açıklaması yanlış say (o zaman 3–4. sn düşüşü bölüm uzunluğu/kart beklentisinden olabilir; ara içerik 12,6 sn olduğu için kıyas sınırlı).
+
+### KULLANICI ONAYI GEREKİR
+- Bugün yeni öneri yok. "Tek seferlik 17–18 sn deneme" (19.12'den beri) yanıtsız; 'KULLANICI KARARI (senaryo)' yok, UYGULANMAZ. (Not: aynı gün 12,6 sn'lik ara içerik tam izlemede %10,3, bölüm %2,9; ama süre değil format farkı da olabilir, deney YouTube deneyi bitince (01.01 sonrası) yeniden değerlendirilebilir.)
+- Senaryo dışı not: Windsor YouTube kotası 6. gün dolu, Facebook reel ort. süre 0 dönüyor; YouTube eğrisi yalnız Studio'dan okunabilir (kullanıcı B28/B29 Studio tutma grafiğini DURUM.md'ye yazarsa öncelikli sayılır).
