@@ -1,0 +1,224 @@
+{
+  "words": [
+    {
+      "text": "Şartlı",
+      "start_ms": 100,
+      "end_ms": 400
+    },
+    {
+      "text": "bey",
+      "start_ms": 400,
+      "end_ms": 600
+    },
+    {
+      "text": "kılıcını",
+      "start_ms": 600,
+      "end_ms": 1000
+    },
+    {
+      "text": "kavradı.",
+      "start_ms": 1000,
+      "end_ms": 1400
+    },
+    {
+      "text": "Çünkü",
+      "start_ms": 2000,
+      "end_ms": 2200
+    },
+    {
+      "text": "ilk",
+      "start_ms": 2200,
+      "end_ms": 2400
+    },
+    {
+      "text": "sözü",
+      "start_ms": 2400,
+      "end_ms": 2700
+    },
+    {
+      "text": "hediyeleyeye",
+      "start_ms": 2700,
+      "end_ms": 3200
+    },
+    {
+      "text": "verdik.",
+      "start_ms": 3200,
+      "end_ms": 3700
+    },
+    {
+      "text": "Diğer",
+      "start_ms": 4200,
+      "end_ms": 4500
+    },
+    {
+      "text": "boylar",
+      "start_ms": 4500,
+      "end_ms": 5100
+    },
+    {
+      "text": "ittifaka",
+      "start_ms": 5300,
+      "end_ms": 6000
+    },
+    {
+      "text": "el",
+      "start_ms": 6000,
+      "end_ms": 6100
+    },
+    {
+      "text": "bastı.",
+      "start_ms": 6100,
+      "end_ms": 6700
+    },
+    {
+      "text": "Herkes",
+      "start_ms": 7200,
+      "end_ms": 7600
+    },
+    {
+      "text": "bana",
+      "start_ms": 7600,
+      "end_ms": 7700
+    },
+    {
+      "text": "bakıyor.",
+      "start_ms": 7700,
+      "end_ms": 8300
+    },
+    {
+      "text": "Bir",
+      "start_ms": 8700,
+      "end_ms": 8900
+    },
+    {
+      "text": "boy",
+      "start_ms": 8900,
+      "end_ms": 9200
+    },
+    {
+      "text": "salondan",
+      "start_ms": 9200,
+      "end_ms": 9600
+    },
+    {
+      "text": "çıktı.",
+      "start_ms": 9600,
+      "end_ms": 10100
+    },
+    {
+      "text": "Kılıcı",
+      "start_ms": 10500,
+      "end_ms": 10800
+    },
+    {
+      "text": "elindeyydi.",
+      "start_ms": 10800,
+      "end_ms": 11400
+    },
+    {
+      "text": "Peki",
+      "start_ms": 11800,
+      "end_ms": 12000
+    },
+    {
+      "text": "peşinden",
+      "start_ms": 12000,
+      "end_ms": 12400
+    },
+    {
+      "text": "gidelim",
+      "start_ms": 12400,
+      "end_ms": 12800
+    },
+    {
+      "text": "mi?",
+      "start_ms": 12800,
+      "end_ms": 13000
+    },
+    {
+      "text": "B",
+      "start_ms": 13500,
+      "end_ms": 13600
+    },
+    {
+      "text": "şıkkı.",
+      "start_ms": 13600,
+      "end_ms": 14100
+    },
+    {
+      "text": "Peşinden",
+      "start_ms": 14400,
+      "end_ms": 14800
+    },
+    {
+      "text": "gidelim",
+      "start_ms": 14800,
+      "end_ms": 15300
+    },
+    {
+      "text": "ama",
+      "start_ms": 15600,
+      "end_ms": 15800
+    },
+    {
+      "text": "kurultay",
+      "start_ms": 15800,
+      "end_ms": 16200
+    },
+    {
+      "text": "dağılır.",
+      "start_ms": 16200,
+      "end_ms": 16700
+    },
+    {
+      "text": "A",
+      "start_ms": 17300,
+      "end_ms": 17400
+    },
+    {
+      "text": "şıkkı.",
+      "start_ms": 17400,
+      "end_ms": 17900
+    },
+    {
+      "text": "Bırakalım",
+      "start_ms": 18100,
+      "end_ms": 18500
+    },
+    {
+      "text": "gitsin",
+      "start_ms": 18500,
+      "end_ms": 18900
+    },
+    {
+      "text": "ama",
+      "start_ms": 19600,
+      "end_ms": 19800
+    },
+    {
+      "text": "ordu",
+      "start_ms": 19800,
+      "end_ms": 20100
+    },
+    {
+      "text": "topla.",
+      "start_ms": 20100,
+      "end_ms": 20600
+    },
+    {
+      "text": "Cevabını",
+      "start_ms": 21200,
+      "end_ms": 21700
+    },
+    {
+      "text": "yorumlara",
+      "start_ms": 21700,
+      "end_ms": 22200
+    },
+    {
+      "text": "yaz.",
+      "start_ms": 22200,
+      "end_ms": 22500
+    }
+  ]
+}
