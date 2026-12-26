@@ -6,13 +6,13 @@
       "end_ms": 400
     },
     {
-      "text": "bey",
+      "text": "Bey",
       "start_ms": 400,
-      "end_ms": 600
+      "end_ms": 500
     },
     {
       "text": "kılıcını",
-      "start_ms": 600,
+      "start_ms": 500,
       "end_ms": 1000
     },
     {
@@ -36,7 +36,7 @@
       "end_ms": 2700
     },
     {
-      "text": "hediyeleyeye",
+      "text": "Hedefliğe",
       "start_ms": 2700,
       "end_ms": 3200
     },
@@ -68,7 +68,7 @@
     {
       "text": "bastı.",
       "start_ms": 6100,
-      "end_ms": 6700
+      "end_ms": 6600
     },
     {
       "text": "Herkes",
@@ -78,11 +78,11 @@
     {
       "text": "bana",
       "start_ms": 7600,
-      "end_ms": 7700
+      "end_ms": 7800
     },
     {
       "text": "bakıyor.",
-      "start_ms": 7700,
+      "start_ms": 7800,
       "end_ms": 8300
     },
     {
@@ -103,7 +103,7 @@
     {
       "text": "çıktı.",
       "start_ms": 9600,
-      "end_ms": 10100
+      "end_ms": 10000
     },
     {
       "text": "Kılıcı",
@@ -111,7 +111,7 @@
       "end_ms": 10800
     },
     {
-      "text": "elindeyydi.",
+      "text": "elindeydi.",
       "start_ms": 10800,
       "end_ms": 11400
     },
@@ -133,55 +133,55 @@
     {
       "text": "mi?",
       "start_ms": 12800,
-      "end_ms": 13000
+      "end_ms": 12900
     },
     {
-      "text": "B",
+      "text": "A",
       "start_ms": 13500,
       "end_ms": 13600
     },
     {
-      "text": "şıkkı.",
+      "text": "şıkkı,",
       "start_ms": 13600,
       "end_ms": 14100
     },
     {
-      "text": "Peşinden",
-      "start_ms": 14400,
+      "text": "peşinden",
+      "start_ms": 14300,
       "end_ms": 14800
     },
     {
       "text": "gidelim",
       "start_ms": 14800,
-      "end_ms": 15300
+      "end_ms": 15200
     },
     {
       "text": "ama",
-      "start_ms": 15600,
-      "end_ms": 15800
+      "start_ms": 15500,
+      "end_ms": 15700
     },
     {
       "text": "kurultay",
-      "start_ms": 15800,
-      "end_ms": 16200
+      "start_ms": 15700,
+      "end_ms": 16100
     },
     {
       "text": "dağılır.",
-      "start_ms": 16200,
-      "end_ms": 16700
+      "start_ms": 16100,
+      "end_ms": 16600
     },
     {
-      "text": "A",
+      "text": "B",
+      "start_ms": 17200,
+      "end_ms": 17300
+    },
+    {
+      "text": "şıkkı,",
       "start_ms": 17300,
-      "end_ms": 17400
+      "end_ms": 17800
     },
     {
-      "text": "şıkkı.",
-      "start_ms": 17400,
-      "end_ms": 17900
-    },
-    {
-      "text": "Bırakalım",
+      "text": "bırakalım",
       "start_ms": 18100,
       "end_ms": 18500
     },
@@ -203,7 +203,7 @@
     {
       "text": "topla.",
       "start_ms": 20100,
-      "end_ms": 20600
+      "end_ms": 20500
     },
     {
       "text": "Cevabını",
@@ -213,11 +213,11 @@
     {
       "text": "yorumlara",
       "start_ms": 21700,
-      "end_ms": 22200
+      "end_ms": 22100
     },
     {
       "text": "yaz.",
-      "start_ms": 22200,
+      "start_ms": 22100,
       "end_ms": 22500
     }
   ]
