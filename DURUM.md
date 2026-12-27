@@ -2921,3 +2921,4 @@ Haberci atından düştü! Kurultay dağılmışken savaş geliyor. Karşı boy 
 - Bölüm 31 yayın: postId 4e80b65e-c72c-4701-a874-8188417cc426; publicationId: YT 516f99cc-5d99-432e-b706-38d04a867b8e, TikTok a680ca72-6ba5-49ad-afd9-15fd19a22c15, Threads 39b67a2f-f7e8-4729-97a9-658b498922ec, Facebook 055d5dad-e2cb-4d54-ac3a-ae0d56a2de46 (TikTok/Threads/Facebook 18:00 TSİ'ye zamanlı). vidIQ ücretsiz plan: bugün 2 YouTube yükleme hakkı kaldı. Video: https://raw.githubusercontent.com/erdemaksoy7777-ux/altay-bolumler/24738b7b5a780f9b875918e2175ecf40eb523cdf/bolum31/bolum31.mp4
 - Oylanacak (B32'ye gömülür): A = Önce askerimizi sayalım (ama vakit geçer) / B = Hemen üstlerine gidelim (ama hazırlıksız gideriz). Instagram bu görevde yayınlanmaz (20.12 kullanıcı kararı).
 - Ölçüt (B31 TikTok): 0→1 ≤%24, 1→2 kalanın <%30'u (B30 %39), 3. sn ≥%38, 3→4 <%25, ort. süre ≥4,0 sn.
+- YouTube video id: yH2eOTAAspw (public, 18:00 +03:00'te açılır).
