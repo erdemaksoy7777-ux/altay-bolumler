@@ -2942,3 +2942,6 @@ Haberci atından düştü! Kurultay dağılmışken savaş geliyor. Karşı boy 
 
 ## Oy durumu (27.12 12:35 TSİ, IG/TT yorum görevi)
 - B30 (son yayınlanan; A = Peşinden gidelim, B = Bırakalım gitsin): TikTok A 0 – B 0, Instagram okunmadı (kullanıcı kararı 20.12). Toplam A 0 – B 0. B29 (kapalı; A = Hediyeyle gelene, B = Şartla gelene): TikTok A 0 – B 0; kayıtlı sonuç değişmedi. Yeni yorum yok, yanıt gönderilmedi. Apify ~0,01 USD.
+
+## Oy durumu Threads/Facebook (27.12 12:48 TSİ, Threads/FB yorum görevi)
+- B30 (son yayınlanan; B31 18:00'de açılacak; A = Peşinden gidelim, B = Bırakalım gitsin): Threads A 0 – B 0, Facebook A 0 – B 0. B29 (kapalı; A = Hediyeyle gelene, B = Şartla gelene): iki platformda A 0 – B 0; kayıtlı sonuç değişmedi. İki platform okundu, önbellek yok (Threads 7 gönderi, yanıt satırı yok; Facebook 7 gönderinin hepsinde yorum sayısı 0, yorum sorgusu boş). Baştan izle B7–B9 ve ara içerik dahil yorum yok. Yanıt gönderilmedi.
