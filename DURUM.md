@@ -2939,3 +2939,6 @@ Haberci atından düştü! Kurultay dağılmışken savaş geliyor. Karşı boy 
 - Video: https://raw.githubusercontent.com/erdemaksoy7777-ux/altay-bolumler/6715922b82929681adedba6882d9a4ea23c7580e/ozet_hafta_2026-12-27/ozet_hafta.mp4 ; uploadId 7db82e3c-7acf-41b5-bb43-b74e5ab044b1.
 - vidIQ postId e01aa324-54ad-43cb-881b-033cfc2c3365. publicationId: TikTok ce9b2fda-b806-4781-905a-6abeeddba3b0, Threads be7903af-4303-42c0-a4ea-d3c3f0ab0139 (topicTag 'Türk Tarihi'), Facebook 3f8279ee-4c08-464c-b8fc-88409cef3c34; üçü 'scheduled' 10:00Z = 13:00 TSİ. TikTok: PUBLIC_TO_EVERYONE, yorum açık, isAiGenerated, musicUsageConfirmed.
 - vidIQ kredisi kullanılmadı (vidIQ'nun önerdiği altyazı/duraklama düzenlemeleri kredili, yapılmadı). Speko döküm ~0,002 USD.
+
+## Oy durumu (27.12 12:35 TSİ, IG/TT yorum görevi)
+- B30 (son yayınlanan; A = Peşinden gidelim, B = Bırakalım gitsin): TikTok A 0 – B 0, Instagram okunmadı (kullanıcı kararı 20.12). Toplam A 0 – B 0. B29 (kapalı; A = Hediyeyle gelene, B = Şartla gelene): TikTok A 0 – B 0; kayıtlı sonuç değişmedi. Yeni yorum yok, yanıt gönderilmedi. Apify ~0,01 USD.
