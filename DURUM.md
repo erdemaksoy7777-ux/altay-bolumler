@@ -2948,3 +2948,6 @@ Haberci atından düştü! Kurultay dağılmışken savaş geliyor. Karşı boy 
 
 ## Oy durumu (27.12 20:35 TSİ, IG/TT yorum görevi)
 - B31 (son yayınlanan; TikTok 7724000276172066069; A = Önce askerimizi sayalım, B = Hemen üstlerine gidelim): TikTok A 0 – B 0, Instagram okunmadı (kullanıcı kararı 20.12). Toplam A 0 – B 0. B30 (kapalı; A = Peşinden gidelim, B = Bırakalım gitsin): TikTok A 0 – B 0; kayıtlı sonuç değişmedi. Yeni yorum yok, yanıt gönderilmedi. UYARI: Windsor get_data (tüm okumalar) ücretsiz planda 4 hesap bağlı olduğu için duraklatıldı; okuma Apify ile yapıldı (~0,01 USD).
+
+## Oy durumu Threads/Facebook (27.12 20:48 TSİ, Threads/FB yorum görevi)
+- B31 (son yayınlanan; A = Önce askerimizi sayalım, B = Hemen üstlerine gidelim) ve B30 (kapalı; A = Peşinden gidelim, B = Bırakalım gitsin): Threads ve Facebook OKUNAMADI. Windsor get_data, ücretsiz planda 4 hesap bağlı olduğu için okumaları duraklattı (1 hesap izinli). Tekrar denenmedi; vidIQ analitik araçları kredili olduğu için kullanılmadı. Yanıt gönderilmedi. Çözüm: Windsor'da 3 hesabın bağlantısını kesmek ya da Standard plana geçmek (kullanıcı kararı).
