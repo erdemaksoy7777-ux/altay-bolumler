@@ -8,3 +8,4 @@ Windsor alanları: threads → post_id, post_text, post_timestamp, reply_id, rep
 
 ## Atlananlar
 - 27.12 20:48 | Threads + Facebook | B31/B30 | – | – | okuma yapılamadı (Windsor ücretsiz plan: 4 hesap bağlı, okumalar duraklatıldı) | hata
+- 27.12 23:48 | Threads + Facebook | B31/B30 | – | – | okuma yapılamadı (Windsor ücretsiz plan: 4 hesap bağlı, okumalar duraklatıldı) | hata
