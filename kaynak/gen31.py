@@ -14,7 +14,7 @@ Wh,Y,R='#ffffff','#ffd23f','#ff6a4a'
 tx=[[0,cut[2],'HABERCİ DÜŞTÜ!',92,Wh,None,0,0,Y],
  [cut[2],cut[4],'SAVAŞ GELİYOR!',100,R,None,0,0,Y],
  [cut[4],cut[6],'KARŞI BOY',120,Wh,'TOPLANIYOR',cut[5],110,Y,10],
- [cut[6],cut[8]-.04,'ATEŞLER TEPEYİ SARDI',80,Wh,'ONLARA GÖRE KÖTÜ BİZİZ',cut[7],62,Y,14],
+ [cut[6],cut[8]-.04,'ATEŞLER TEPEYİ SARDI',80,Wh,'ONLAR BİZDEN GÜÇLÜ',cut[7],78,Y,12],
  [cut[8],Q0,'DÜŞMAN',130,Wh,'GÜÇLÜ!',cut[9],120,R,10],
  [Q0,CARD,'ÖNCE NE',120,Wh,'YAPALIM?',Q0+.35,120,Y,10],
  [CALL,END,'CEVABINI',120,Wh,'YORUMLARA YAZ',CALL,96,Y]]
