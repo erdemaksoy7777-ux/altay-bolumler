@@ -2922,3 +2922,10 @@ Haberci atından düştü! Kurultay dağılmışken savaş geliyor. Karşı boy 
 - Oylanacak (B32'ye gömülür): A = Önce askerimizi sayalım (ama vakit geçer) / B = Hemen üstlerine gidelim (ama hazırlıksız gideriz). Instagram bu görevde yayınlanmaz (20.12 kullanıcı kararı).
 - Ölçüt (B31 TikTok): 0→1 ≤%24, 1→2 kalanın <%30'u (B30 %39), 3. sn ≥%38, 3→4 <%25, ort. süre ≥4,0 sn.
 - YouTube video id: yH2eOTAAspw (public, 18:00 +03:00'te açılır).
+
+## Baştan izle (27.12.2026, 11:00'e zamanlandı)
+- Facebook → B9: postId 5e5f3e50-2082-4c00-b632-28971f3a9cd6, publicationId 83cd8c38-2603-46c6-a4cb-093448744b93.
+- Threads → B9: aynı postId, publicationId 9bb7c1cf-8c02-48fc-a04d-92edbd90ee3c (topicTag 'Türk Tarihi').
+- Video: raw 3546bad…/bolum09/bolum09.mp4 (B sürümü, 1080x1920, 32,1 sn), uploadId fc3e45db-97fd-4858-aab1-746a68e942c4. Oy sonucu: A 4 – B 2 → erzağı paylaşmak; metin 'seyirciler erzağı paylaşmayı seçti', kriz cümlesi videodaki kanca ('İlk yurtları dağ eteğine diktik, ama kış bastırdı ve erzak tükeniyor.'), şıklar videodaki kartla aynı (A: Erzağı paylaşalım… / B: Erzağı kilitleyelim…).
+- Instagram → ATLANDI (B18): 20.12 kullanıcı kararı (hesap hacklendi); kurtarıldı bildirimi yok. Instagram sırası B18'de bekliyor.
+- Kopya kontrolü: vidIQ listesinde (Threads/Facebook, 20.09–28.12) B1–B8 completed, B9 yoktu; bugün 11:00'de başka gönderi yok. Sıradaki (28.12): Facebook + Threads B10; Instagram B18 (yalnız kullanıcı bildirirse).
