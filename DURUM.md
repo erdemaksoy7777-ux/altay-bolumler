@@ -2954,3 +2954,6 @@ Haberci atından düştü! Kurultay dağılmışken savaş geliyor. Karşı boy 
 
 ## Büyüme takibi (27.12.2026, 22:40 TSİ)
 - Toplam NÜFUS 46 (dün 45, +1: YouTube abone 15 → 16; vidIQ kanal sayacı 20.329, +681). TikTok, Threads, Facebook OKUNAMADI: UYARI Windsor get_data, ücretsiz planda 4 hesap bağlı olduğu için okumaları duraklattı (1 hesap izinli); kredili vidIQ analitiği kullanılmadı. Diğer platformlar son bilinen değerle sayıldı (TT 11, IG 18, Threads 0, FB 1). B31 izlenmesi hiçbir platformda okunamadı; yayın kontrolü (vidIQ listesi): B31 YouTube/TikTok/Threads/Facebook completed, eksik yayın yok. Haftalık (20.12 → 26.12, son tam veri, IG hariç): izlenme +10.560 (YT +4.658, FB +4.634, TT +1.193), nüfus 43 → 46. Öne çıkan: YouTube (haftada +2 abone). Çözüm: Windsor'da 3 hesabın bağlantısını kesmek ya da Standard plana geçmek (kullanıcı kararı).
+
+## Oy durumu (27.12 23:35 TSİ, IG/TT yorum görevi)
+- B31 (son yayınlanan; TikTok 7724000276172066069; A = Önce askerimizi sayalım, B = Hemen üstlerine gidelim): TikTok A 0 – B 0, Instagram okunmadı (kullanıcı kararı 20.12). Toplam A 0 – B 0. B30 (kapalı; A = Peşinden gidelim, B = Bırakalım gitsin): TikTok A 0 – B 0; kayıtlı sonuç değişmedi. Yeni yorum yok, yanıt gönderilmedi. Okuma Apify ile (Windsor get_data duraklatılmış). Apify ~0,01 USD.
