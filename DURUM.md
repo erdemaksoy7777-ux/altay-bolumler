@@ -2809,3 +2809,44 @@ Senaryo editörü, 07:52 TSİ. vidIQ kullanılmadı (0 kredi). Kaynak: Windsor T
 
 ## Oy durumu Threads/Facebook (26.12 23:48 TSİ, Threads/FB yorum görevi)
 - B30 (son yayınlanan; A = Peşinden gidelim, B = Bırakalım gitsin): Threads A 0 – B 0, Facebook A 0 – B 0. B29 (kapalı): iki platformda A 0 – B 0; kayıtlı sonuç değişmedi. İki platform okundu (Threads 9 gönderi, yanıt satırı yok; Facebook 9 gönderide yorum sayısı 0, yorum sorgusu boş). Baştan izle B6–B8 dahil yorum yok. Yanıt gönderilmedi.
+
+## TREND NOTU (B 31, 27.12.2026)
+Trend avcısı, 07:24 TSİ. vidIQ kredisi kullanılmadı (hiçbir vidIQ aracı çağrılmadı). yt-viral yüklenmedi (YouTube bu oturumun ağ izninde yok; kaynak yalnız web). Plan okundu (Claude Docs): B31 "Savaş haberi – Karşı boy toplanıyor"; kanca "Savaş geliyor, haberi ben duydum.", bitiş "Düşman düşündüğümden güçlü." B32 "Ordu sayımı – Asker ve silah", B33 "Keşif – Öncü atlılar". Bekleyen oy (B30): A = Peşinden gidelim (ama kurultay dağılır) / B = Bırakalım gitsin (ama ordu toplanır); 26.12 23:48'de tüm platformlarda A 0 – B 0. DEĞİŞMEZ. Mevsim BAHAR. Önceki notların trendleri (göz, pazar, en uzun gece, iç içe uzaklaşma, altın gündemi, hayal/gerçek, "herkes …, bir ben hariç", "paran nereye gitti", "Beni tanıdın mı?", "Seni neden kandırayım?", hediye kutusu, yıl özeti, "Beğendin mi? / Pek değil.", patron ve yeni gelen, "iki tür insan", boş → dolu, katılımcının gözünden) tekrar önerilmedi. Boş → dolu (sabit kadraj) hâlâ kullanılmadı; B32 "ordu sayımı"na da uyar, aşağıdaki Trend 2 ile aynı bölüme konmaz.
+
+**BUGÜN İÇİN TEK ÖNERİ (B31): Trend 1, "Kötü sen misin?" bakış ters köşesi.** Karşı boyun toplanışı bir anlığına ONLARIN tarafından gösterilir: uzak bir otağda yabancı bir bey, Altay'ın tuğunu taşıyan bir haberciyi dinler, ateşe bakar ve kendi atlılarına döner. Tek ekran yazısı «ONLARIN HİKÂYESİNDE KÖTÜ BİZİZ». Seslendirmeye kelime eklenmez (kanca ve bitiş cümleleri aynen kalır). Plan olayı, B30 oy sonucu ve yeni şıklar değişmez. Güç: ORTA (tek ikincil kaynak, rakam yok) → bildirim gönderilmedi.
+
+### Trend 1 – "You're the Villain But…" (kötü karakter girişi + ters köşe)
+- Nedir: görkemli bir "kötü" girişiyle açılıp beklenmedik bir dönüşle biten kısa skeç kalıbı; TikTok çıkışlı, Reels'e de taşınıyor. Zamansız özü: aynı olayın karşı taraftan bakınca başka görünmesi, "bu hikâyede kötü kim?" sorusu.
+- Kaynak: https://www.lightxeditor.com/blog/viral-video-trends-december-2026/ (24.12.2026, "You're the Villain But..." reveal/twist). Sayı yok.
+- Neden bugün: B31 savaş haberini getiriyor; izleyici karşı boyu ilk kez görüyor. Onları "kötü" diye sunmak yerine kısa bir bakış değişimi gerilimi artırır ve B30 oyunun iki şıkkına da bağlanır (A: peşine düşen biziz → saldırgan görünürüz; B: bıraktık → onlar ordu topladı). Tartışma doğurur ama ikinci yorum çağrısı gerektirmez.
+- 1206 hâli (sahne): gece, uzak bir otağ; ateş ışığında yüzü tam görünmeyen yabancı bey, diz çökmüş haberciyi dinler; habercinin sırtındaki tuğda Altay'ın işareti. Bey ayağa kalkar, kapı keçesini açar: dışarıda atlarını eyerleyen atlılar (sayı belirsiz, kalabalık hissi). Kan, çekilmiş kılıçla tehdit, yakın dövüş YOK. Beyin adı ve boyun adı verilmez (B32–B34'e açık kalır).
+- Ekran yazısı önerisi (seslendirme YOK): «ONLARIN HİKÂYESİNDE KÖTÜ BİZİZ» (yedek: «ONLAR DA BİZDEN KORKUYOR»). Tek satır, bitiş cümlesi "Düşman düşündüğümden güçlü." ile çakışmasın diye ondan önce kalkar.
+- Kanca açısı: kanca cümlesi değişmez; ilk 2 sn görseli habercinin ağzından değil, karşı otağın ateşinden açılabilir (izleyici "bu kim?" diye kalır), sonra Altay'a kesilir.
+- Dikkat: komik dönüş KULLANILMAZ (bölümün tonu gerilim); yalnız bakış değişimi. Karşı taraf din, millet ya da gerçek bir boy adıyla tanımlanmaz. Şıkları belirlemez.
+- Risk: düşük. Bölüm: B31 (bugün); kullanılmazsa B34 "Pusu" (pusu kuranın gözünden) için uygun.
+
+### Trend 2 – Dev kalabalık ölçeği ("100.000 kişilik savaş" merakı)
+- Nedir: binlerce kişinin aynı anda toplandığı büyük "savaş" simülasyonu videoları YouTube'un 23.12 dünya trend listesinde (bir oyun içi savaş videosu 4 saatlik uzunluğa rağmen 12 milyon izlenme). Zamansız özü: "kaç kişiler?" merakı, sayının büyüklüğüyle gelen ürperti.
+- Kaynak: https://blog.mean.ceo/viral-youtube-video-trends-december-2026/ (23.12.2026 trend verisi).
+- Neden: B32 "Ordu sayımı – Asker ve silah" tam bu merakı soruyor; B31 bitişi "Düşman düşündüğümden güçlü." de buna köprü kurar.
+- 1206 hâli (sahne): bir yüzbaşı, çadır önünde ok demetlerini onarlı yığınlar hâlinde sayar; her yığında çizik çizilen değnek (çetele). Ekran yazısında sayaç: «10… 100… 1000…» ve en sonda karşı boyun ateşleri için tek satır «ONLAR KAÇ KİŞİ?». Seslendirmeye kelime eklenmez. (Uzaklaşan kamera KULLANILMAZ; "iç içe uzaklaşma" daha önce önerildi.)
+- Kanca açısı: B32 kancasının önüne/üstüne ekran sayacı; kanca cümlesi plandan.
+- Dikkat: kaynak bir oyun videosu; oyun adı, kanal adı, karakter, logo KULLANILMAZ, yalnız ölçek merakı. Kesin tarihî asker sayısı uydurulmaz.
+- Risk: düşük. Bölüm: B32 (N+1). Boş → dolu ile aynı bölüme konmaz (ikisi de "kalabalık" etkisi).
+
+### Elenenler
+- "What's your wish for 2027?" (ilk görülme 21.12, 211 içerik üreticisi, 16,6 M izlenme; ama günlük üretici 23.12'de 94 → 25.12'de 6, düşüşte) – yılbaşına ve para/lüks gösterisine bağlı; hikâye mevsimi BAHAR (https://virlo.ai/trends/whats-your-wish-for-2027).
+- Virlo haftalık listesi (26.12): diğer 11 trend şarkı/lip-sync, çift içeriği, anime karakteri, Noel ya da önceki notlarda elendi ("herkes …, bir ben hariç" kalıbının "except me and my bros" türevi dahil) (https://virlo.ai/trends).
+- Virlo aylık ilk 10: değişmedi, yeni format yok (https://virlo.ai/trends/2026-12).
+- "Wearing vs Styling", "Cow Makeup", "Christmas Makeup" geçişleri – kıyafet/makyaj, modern; "Close the Door Prank" – komik skeç, ton dışı; "GTA 6 tarzı" – oyun markası (https://www.lightxeditor.com/blog/viral-video-trends-december-2026/).
+- YouTube 23.12 listesinin geri kalanı (film fragmanları, oyun fragmanları, Noel şarkıları, ünlü yayıncılar) – marka/telif/ünlü (https://blog.mean.ceo/viral-youtube-video-trends-december-2026/).
+- SocialPilot TikTok listesi 15.12'den beri güncellenmedi (https://www.socialpilot.co/blog/tiktok-trends).
+- Türkiye gündemi: bu sabah kaynak gösterilebilir siyaset dışı yeni ortak an bulunamadı; yılbaşı/kar hikâye mevsimi BAHAR olduğu için dışarıda.
+
+### Kaynaklar
+- https://www.lightxeditor.com/blog/viral-video-trends-december-2026/
+- https://blog.mean.ceo/viral-youtube-video-trends-december-2026/
+- https://virlo.ai/trends/whats-your-wish-for-2027
+- https://virlo.ai/trends
+- https://virlo.ai/trends/2026-12
+- https://www.socialpilot.co/blog/tiktok-trends
