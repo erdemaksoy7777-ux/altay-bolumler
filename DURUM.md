@@ -2945,3 +2945,6 @@ Haberci atından düştü! Kurultay dağılmışken savaş geliyor. Karşı boy 
 
 ## Oy durumu Threads/Facebook (27.12 12:48 TSİ, Threads/FB yorum görevi)
 - B30 (son yayınlanan; B31 18:00'de açılacak; A = Peşinden gidelim, B = Bırakalım gitsin): Threads A 0 – B 0, Facebook A 0 – B 0. B29 (kapalı; A = Hediyeyle gelene, B = Şartla gelene): iki platformda A 0 – B 0; kayıtlı sonuç değişmedi. İki platform okundu, önbellek yok (Threads 7 gönderi, yanıt satırı yok; Facebook 7 gönderinin hepsinde yorum sayısı 0, yorum sorgusu boş). Baştan izle B7–B9 ve ara içerik dahil yorum yok. Yanıt gönderilmedi.
+
+## Oy durumu (27.12 20:35 TSİ, IG/TT yorum görevi)
+- B31 (son yayınlanan; TikTok 7724000276172066069; A = Önce askerimizi sayalım, B = Hemen üstlerine gidelim): TikTok A 0 – B 0, Instagram okunmadı (kullanıcı kararı 20.12). Toplam A 0 – B 0. B30 (kapalı; A = Peşinden gidelim, B = Bırakalım gitsin): TikTok A 0 – B 0; kayıtlı sonuç değişmedi. Yeni yorum yok, yanıt gönderilmedi. UYARI: Windsor get_data (tüm okumalar) ücretsiz planda 4 hesap bağlı olduğu için duraklatıldı; okuma Apify ile yapıldı (~0,01 USD).
