@@ -2850,3 +2850,59 @@ Trend avcısı, 07:24 TSİ. vidIQ kredisi kullanılmadı (hiçbir vidIQ aracı �
 - https://virlo.ai/trends
 - https://virlo.ai/trends/2026-12
 - https://www.socialpilot.co/blog/tiktok-trends
+
+## SENARYO NOTU (B 31, 27.12.2026)
+Senaryo editörü, 07:52 TSİ. vidIQ kullanılmadı (0 kredi). Kaynak: Windsor TikTok (saniye saniye, 24–26.12; önbellek yok), bolum30/parca_zaman.json, tiktok_aciklama.txt, bolum30.mp4'ten kare kontrolü (0,1 / 0,8 / 0,9 / 0,95 / 1,0 / 1,1 / 1,25 / 1,5 / 1,9 / 2,6 / 3,3 sn), plan bilgisi bugünkü TREND NOTU'ndan (B31 "Savaş haberi – Karşı boy toplanıyor"; kanca "Savaş geliyor, haberi ben duydum."; bitiş "Düşman düşündüğümden güçlü."; B32 "Ordu sayımı – Asker ve silah", B33 "Keşif – Öncü atlılar"; plan dokümanı ayrıca açılmadı). YouTube OKUNAMADI (Windsor günlük YouTube kotası dolu, 7. gün). Instagram okunmadı (20.12 kullanıcı kararı); Facebook reel süre alanı önceki günlerde 0/boş döndüğü için denenmedi; Threads'te süre alanı yok. yt-retention ve yt-script Skill ile yüklendi; kanca puanı elle (hookscore Türkçe ayırt etmiyor, 23.12 notu). Plan olayı ve bekleyen B30 oyu (A = Peşinden gidelim, ama kurultay dağılır / B = Bırakalım gitsin, ama ordu toplanır; 26.12 23:48'de her yerde A 0 – B 0 → oy gelmezse A) DEĞİŞMEDİ.
+
+### Hata analizi (TikTok, ~100 izlenme: hepsi İPUCU)
+| Video | izl. / ort. sn / tam izl. | 1s | 2s | 3s | 4s | 5s | 6s | 8s | 0→1 kayıp | 1→2 (kalanın %) | 2→3 (kalanın %) | 3→4 (kalanın %) |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| B28 | 86 / 4,13 / %1,4 | %81 | %59 | %38 | %26 | %20 | %15 | %11 | %19 | %27 | %36 | %32 |
+| B29 | 93 / 4,50 / %2,8 | %77 | %54 | %40 | %27 | %22 | %19 | %15 | %23 | %30 | %26 | %33 |
+| **B30** | 102 / **3,46** / %1,3 | **%70** | **%43** | %33 | %25 | %19 | %17 | %9 | **%30** | **%39** | %23 | **%24** |
+| Ara 26.12 (aynı gün, 12,6 sn) | 74 / 3,46 / %6,0 | %74 | %49 | %34 | %27 | %19 | %12 | %9 | %26 | %34 | %31 | %21 |
+| Ara 25.12 | 104 / 4,40 / %10,3 | %74 | %48 | %37 | %32 | %24 | %21 | %18 | %26 | %35 | %23 | %14 |
+- **EN BÜYÜK HATA (B30): 1→2 sn, %70→%43 (kalanın %39'u; serinin son 3 bölümünün en kötüsü, B29 %30, B28 %27).** O pencerede: kanca 1,56'da biter; 0,9'da **beyaz flaş geçişi** (0,9 karesi soluk, kontrast yarıya iner) ve ardından 0,9–1,78 arası **yüzsüz, bulanık arka planda tek el yakın planı** (bilgi taşımayan soyut kare); 1,78'de h2 "Çünkü ilk sözü hediyeli beye verdik." = **geri-açıklama cümlesi** + yeşil kaftanlı beyin **sakin, nötr yüzü**. Kalıp adı: **"iç jargon + geri açıklama"**: kanca ve 2. cümle önceki bölümü bilmeyi gerektiren etiketlere ("şartlı bey", "hediyeli bey") dayanıyor; TikTok izleyicisinin çoğu seriyi ilk kez görüyor, ne olduğunu çözemeden kaydırıyor.
+- 0→1 kayıp da kötüleşti: %30 (B29 %23, B28 %19). İlk kare kimliği bilinmeyen bir yüz + jargon kanca ("Şartlı bey…"); aynı gün ara içerikte 0→1 %26 → günün kitlesi de zayıftı (ara içerik ort. süresi 4,40 → 3,46), yani düşüşün bir kısmı gün etkisi. Ama bölüm/ara farkı tersine döndü: 1→2'de B29 ara içerikten 5 puan iyiydi, B30 5 puan kötü.
+- 3→4 "sakin orta" çukuru KAPANDI: kalanın %35'i → %24'ü. Kayıp öne (1–2. sn) kaydı. YouTube eğrisi yok; tahmindir.
+
+### Önceki değişiklik (B30) işe yaradı mı?
+- **Değişiklik 1 (3–4. sn'de somut sebep + hareketli yakın plan, nötr yüz yok) → EVET (ipucu).** 3→4 kayıp %35 → %24 (ölçüt <%25 TUTTU). Kural kalsın.
+- **Değişiklik 2 (kanca ≤5 kelime virgülsüz, 1,56 sn; 2. kesme h2'nin ilk hecesinde) → uygulandı, ama yetmedi.** 0→1 %30 (ölçüt ≤%22 ✗), 3. sn %33 (ölçüt ≥%42 ✗), ort. süre 3,46 (ölçüt ≥4,4 ✗). Kısalık tek başına izleyiciyi tutmuyor: kısa ama jargonlu kanca + flaşlı/yüzsüz 2. kare 1–2. sn'yi deldi. Kısa kanca kuralı kalır, içerik kuralı eklenir.
+
+### B31'de UYGULANACAK değişiklikler (2)
+1. **Jargonsuz açılış: h1 ve h2'de önceki bölümü bilmeyi gerektiren hiçbir etiket/ad yok** ("şartlı", "hediyeli", "o bey" gibi). Kanca, seriyi hiç görmemiş biri için tek başına anlaşılır somut bir olay. h2 "Çünkü…" ile geriye açıklamaz; oy sonucunu (kullanıcı kuralı 30.11: kriz → oy sonucu) **ileri giden yeni tehlikeyle aynı cümlede** söyler. h2 ekran yazısı karakter etiketi değil, olay ("SAVAŞ GELİYOR!").
+2. **0–4 sn'de beyaz flaş/bulanık geçiş YOK ve yüzsüz soyut yakın plan YOK:** her kare bir yüz ya da tam gövde hareketi taşır, sert kesme, kontrast düşmez. 2. kesme (~0,8) kancanın sonucunu gösterir (haberci yerde, yüzü kameraya, eliyle ufku gösterir). B28–B30 kuralları korunur: kanca ≤5 kelime virgülsüz ≤1,9 sn, 2. kesme ve yazı h2'nin ilk hecesinde, 0–5 sn ışık düşmez, 3–4. sn'de nötr/bekleyen yüz yok, aynı yüz üst üste iki kesmede yok, kelime eklenip hızlandırma yapılmaz.
+
+### Kancalar (açıklık 3, tehlike 3, somutluk 2, ≤1,8 sn 2)
+1. **SEÇİLEN: "Haberci atından düştü!"** 9,0 (2,5/2,5/2/2). 3 kelime virgülsüz (~1,2–1,4 sn); jargon yok; ilk karede hareket (düşen atlı) ve "neden?" sorusu; cevabı (savaş) 2. cümlede ileri akar.
+2. "Kurultay dağıldı, savaş geliyor!" 7,5 (2/3/1/1,5). Oy sonucu içinde, ama "kurultay" yeni izleyici için soyut, virgül duraklı (~1,9 sn).
+3. "Savaş geliyor, haberi ben duydum." 6,0 (2/2,5/0,5/1). Plan kancası; 5 kelime + virgül ~2,3 sn, ilk karesi soyut.
+
+### Önerilen seslendirme (42 kelime; tahmin ~21 sn ses + 1,2 sn kart ≈ 22–23 sn; B30: 45 kelime, 23,9 sn)
+Haberci atından düştü! Kurultay dağılmışken savaş geliyor. Karşı boy bütün obaları topluyor. Ateşleri bütün tepeyi sardı. Düşman düşündüğümden güçlü. Peki önce ne yapalım? A şıkkı. Önce askerimizi sayalım, ama vakit geçer. B şıkkı. Hemen üstlerine gidelim, ama hazırlıksız gideriz. Cevabını yorumlara yaz.
+- Parçalar (11, her biri ≤10 kelime): h1 (3) · h2 (4, oy sonucu A = kurultay dağıldı, ileri akar) · r (5, plan olayı: karşı boy toplanıyor) · t (4, trend sahnesi) · s (3, plan bitişi AYNEN) · q (4) · A harf · A (6) · B harf · B (6) · çağrı (3).
+- **Oy:** 26.12 23:48 okumasında B30 A 0 – B 0 → oy gelmezse A: metin aynen. Sabah yeniden say. **B kazanırsa** yalnız h2: "Bıraktığımız bey savaş açıyor." (4); ekran yazısı aynı «SAVAŞ GELİYOR!».
+- TREND NOTU Trend 1 ("Onların hikâyesinde kötü biziz" bakış ters köşesi) KULLANILDI: t cümlesi karşı otaktan gösterilir, tek ekran yazısı, seslendirmeye trend için kelime eklenmedi (t cümlesi plan olayının görsel karşılığı). Trend 2 (dev kalabalık/sayaç) B32 "Ordu sayımı" için bırakıldı; A şıkkı ("askerimizi sayalım") ona köprü.
+- Oylanacak (B32'ye gömülür): A = Önce askerimizi sayalım (ama vakit geçer) / B = Hemen üstlerine gidelim (ama hazırlıksız gideriz). İkisi ≤7 kelime, bedelli; B32 "Ordu sayımı"na iki yönden bağlanır (A → sakin sayım, düşman yaklaşıyor; B → yolda telaşlı sayım, eksik silah). Sabah görevi başka şık seçerse bu öneriyi geçersiz say.
+- Süre 20 sn'nin altında kalırsa kelime ekleme; bitiş kartı 1,2 → en çok 1,6 sn. Kanca 1,9 sn'yi aşarsa hızlandırma yok, kanca aynen kalır (3 kelime aşmaz).
+
+### Sahne, ekran yazısı, kesme (saniyeler tahmin; gerçek parca_zaman.json'a göre kaydır)
+| Sn | Cümle | Sahne | Ekran yazısı |
+|---|---|---|---|
+| 0–1,3 | Haberci atından düştü! | 0: alacakaranlık oba, ORTADA dörtnala gelen atlı haberci yere yuvarlanır, toz kalkar (tam gövde hareket). 0,8 (sert kesme, FLAŞ YOK): haberci yerde doğrulur, yüzü kameraya, eliyle ufku gösterir | HABERCİ DÜŞTÜ! |
+| ~1,8–3,6 | Kurultay dağılmışken savaş geliyor. | 1,8 (h2 ilk hecesinde): Altay ayakta, yüzü kameraya, arkasında boş kalmış kurultay çemberi, devrik tuğ. 2,8: haberci tozlu ok demetini Altay'a uzatır (hareket; nötr yüz YOK) | SAVAŞ GELİYOR! |
+| ~4,1–6,4 | Karşı boy bütün obaları topluyor. | 4,1: uzak vadide çadırlar sökülür, atlılar bir tuğun altında birleşir. 5,3: yeni tuğlar birbiri ardına dikilir | KARŞI BOY TOPLANIYOR |
+| ~6,8–8,3 | Ateşleri bütün tepeyi sardı. | TREND: karşı otak, gece; yüzü ateş gölgesinde yabancı bey ayağa kalkar, kapı keçesini açar; dışarıda eyerlenen atlılar, tepede sayısız ateş | «ONLARIN HİKÂYESİNDE KÖTÜ BİZİZ» (s başlamadan kalkar) |
+| ~8,8–10,4 | Düşman düşündüğümden güçlü. | Altay tepeden ateş denizine bakar (yüz yarım profil, rüzgâr), 9,7: Altay'ın eli kınlı kılıcında | DÜŞMAN GÜÇLÜ! |
+| ~10,9–12,2 | Peki önce ne yapalım? | Altay kameraya döner | ÖNCE NE YAPALIM? + seri şeridi |
+| ~12,5–19,5 | A / B | A ve bedeli (2 kesme: çadır önünde ok demetleri ve atlılar sayılır → kum saati/ufukta yaklaşan toz); B ve bedeli (2 kesme: Altay atlıları dörtnala çıkarır → yarım kalan sadaklar, eyersiz atlar) | Önce askerimizi sayalım / Ama vakit geçer · Hemen üstlerine gidelim / Ama hazırlıksız gideriz |
+| ~19,9–21,3 | Cevabını yorumlara yaz. | iki şık yan yana | CEVABINI YORUMLARA YAZ |
+| ~21,6–22,8 | (bitiş kartı 1,2 sn) | tepede ateşler, ufukta toz → ilk kareye (gelen atlı) bağlanır | Takip et / ABONE OL |
+- CUT taslağı: 0, .8, h2 başı (~1.8), 2.8, r başı (~4.1), 5.3, t başı (~6.8), s başı (~8.8), 9.7, q başı (~10.9), ~12.5 (kart), ~13.8, B, ~18.0, çağrı−.05, bitiş, son = bitiş +1,2. 0–4 sn arası tüm geçişler sert kesme (flaş/blur/fade yok); soruya kadar ~1–1,2 sn'de bir kesme; son 10 sn'de ≥4 kesme.
+- Mevsim bahar; kan, ölüm, çekilmiş kılıçla tehdit, yakın dövüş yok (haberci yaralı gösterilmez, yalnız düşer ve kalkar). Karşı taraf gerçek boy/millet/din adıyla anılmaz. Gerçek kişi/film/oyun adı, sesi, görüntüsü yok.
+- Ölçüt (B31 TikTok): 0→1 ≤%24, 1→2 kalanın <%30'u (B30 %39), 3. sn ≥%38, 3→4 <%25 kalsın, ort. süre ≥4,0 sn. Aynı günün ara içeriğiyle de kıyasla (1→2'de bölüm ara içerikten iyi olmalı). 1→2 tutmazsa "iç jargon + geri açıklama" açıklaması yanlış say; o zaman bakılacak şey gün etkisi/dağıtım (ara içerik de aynı oranda düşerse).
+
+### KULLANICI ONAYI GEREKİR
+- Bugün yeni öneri yok. "Tek seferlik 17–18 sn deneme" (19.12'den beri) yanıtsız; 'KULLANICI KARARI (senaryo)' yok, UYGULANMAZ (YouTube deneyi 01.01'de bitince yeniden değerlendirilebilir).
+- Senaryo dışı not: Windsor YouTube kotası 7. gün dolu; YouTube eğrisi yalnız Studio'dan okunabilir (kullanıcı B29/B30 Studio tutma grafiğini DURUM.md'ye yazarsa öncelikli sayılır).
