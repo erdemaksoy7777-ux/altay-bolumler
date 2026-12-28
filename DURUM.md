@@ -3143,3 +3143,6 @@ Maliyet: günlük hazırlık görevi mevcut akışla, ek saat yok. Hafta bozulur
 
 ## Oy durumu Threads/Facebook (28.12 20:48 TSİ, Threads/FB yorum görevi)
 - B32 (son yayınlanan; A = Öncü atlı gönderelim, B = Burada bekleyelim) ve B31 (kapalı; A = Önce askerimizi sayalım, B = Hemen üstlerine gidelim): Threads ve Facebook yine OKUNAMADI (Windsor get_data ücretsiz planda 4 hesap bağlı → okumalar duraklatıldı). Tekrar denenmedi, yanıt gönderilmedi. Çözüm aynı: Windsor'da 3 hesabın bağlantısını kesmek ya da Standard plana geçmek (kullanıcı kararı).
+
+## Büyüme takibi (28.12.2026)
+- 22:40 TSİ. Toplam NÜFUS 46 (YT 16 okundu; TT 11, IG 18, Threads 0, FB 1 son bilinen) → günlük 0, haftalık +3 (21.12: 43). Öne çıkan: YouTube kanal sayacı 20.329 → 20.634 (+305). B32 YouTube/TikTok/Threads/Facebook'ta vidIQ listesinde completed (yayın eksiği yok). UYARI: Windsor okumaları hâlâ duraklatılmış (ücretsiz planda 4 hesap bağlı, 1 izinli) → B32 izlenmesi, TikTok/Threads/FB takipçi ve izlenme 2. gün OKUNAMADI. Çözüm (kullanıcı kararı): Windsor'da 3 hesabın bağlantısını kesmek ya da Standard plana geçmek. vidIQ'da yalnız 0 kredilik araçlar kullanıldı.
