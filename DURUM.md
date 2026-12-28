@@ -3072,3 +3072,10 @@ Kaç askerim var? Saydık bitirdik, cevap çok kısa. Bu sırada düşman bir g�
 - Bölüm 32 yayın: postId babc6232-ed46-4ea9-ba4f-916975721538; publicationId: YT c7011b49-0abb-4525-9690-566c1ce41a40, TikTok c22224cc-5cf9-4906-a4e5-4fac8368a3b3, Threads f8a05456-8445-4551-a21a-de40f246c5cf, Facebook 4a129380-ec32-4f8c-925e-ad9076a2c3ff (TikTok/Threads/Facebook 18:00 TSİ'ye zamanlı; YouTube yüklemesi 18:00 publishAt ile). Instagram bu görevde yayınlanmaz (20.12 kararı). vidIQ ücretsiz plan: bugün 2 YouTube yükleme hakkı kaldı (B32 öncesi). Video: https://raw.githubusercontent.com/erdemaksoy7777-ux/altay-bolumler/791ee695dadb00d8aff720b4be650d4df2fcac98/bolum32/bolum32.mp4
 - Ölçüt (B32 TikTok): 0→1 ≤%24, 1→2 kalanın <%30'u, ort. süre ≥4,0 sn (Windsor açılınca ölç).
 - YouTube video id (B32): 53byqQ7Lkf8 (private, 18:00 +03:00'te public olur).
+
+## Baştan izle (28.12.2026, 11:00'e zamanlandı)
+- Facebook → B10: postId 2fd974d2-662e-45ad-93ac-68d531bf107d, publicationId d83550be-23be-43d9-a1fb-f4e958cb3a2e.
+- Threads → B10: aynı postId, publicationId 9943681d-9f6f-494f-b056-da1a376467eb (topicTag 'Türk Tarihi').
+- Video: raw 17bc6b0…/bolum10/bolum10.mp4 (1080x1920, 29,27 sn), uploadId 4c2a18f3-2365-4188-b672-405626db0326. Oy sonucu: A 1 – B 0 → Tuğrul affedildi; metin 'seyirciler Tuğrul'u affetmeyi seçti', kriz cümlesi videodaki kanca ('Erzağı paylaştık, ama hırsız yakalandı: Tuğrul!'), şıklar videodaki kartla aynı (A: Affedelim… / B: Cezalandıralım…).
+- Instagram → ATLANDI (B18): 20.12 kullanıcı kararı (hesap hacklendi); kurtarıldı bildirimi yok. Instagram sırası B18'de bekliyor.
+- Kopya kontrolü: vidIQ listesinde (Threads/Facebook) B1–B9 completed, B10 yoktu; bugün 11:00'de başka gönderi yok. Sıradaki (29.12): Facebook + Threads B11; Instagram B18 (yalnız kullanıcı bildirirse).
