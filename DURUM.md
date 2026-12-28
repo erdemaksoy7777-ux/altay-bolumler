@@ -3137,3 +3137,6 @@ Maliyet: günlük hazırlık görevi mevcut akışla, ek saat yok. Hafta bozulur
 2. KULLANICI ONAYI GEREKİR: Windsor'da 3 hesabın bağlantısını kesmek ya da Standard plana geçmek (ölçüm/oy sayımı açılır; şu an eğri, oy ve büyüme okunamıyor). Tek hesap kalacaksa TikTok önerilir.
 3. KULLANICI ONAYI GEREKİR: 100 izlenme tavanı sürerse (deney bitişi 01.01 sonrası) haftada 1 bölümde B8 formülü: çağrıdan sonra ~10–12 sn tırmanan gizem kuyruğu (28–32 sn). Çelişki: süre kuralı 22–25 sn. Ölçüt: TikTok >1.000 izlenme veya ort. süre >6 sn.
 - Okunamayanlar: Instagram tümü (kullanıcı kararı); YouTube video bazlı 30 gün (Metricool boş, Windsor duraklatılmış); TikTok B28–B32, ort. süre/tam izleme, takipçi; Threads/Facebook; niş geneli viral videolar (kredisiz kaynak yok).
+
+## Oy durumu (28.12 20:35 TSİ, IG/TT yorum görevi)
+- B32 (son yayınlanan; TikTok 7724371359324998933; A = Öncü atlı gönderelim, B = Burada bekleyelim): TikTok A 0 – B 0, Instagram okunmadı (kullanıcı kararı 20.12). Toplam A 0 – B 0. B31 (kapalı; A = Önce askerimizi sayalım, B = Hemen üstlerine gidelim): TikTok A 0 – B 0; kayıtlı sonuç değişmedi. Yeni yorum yok, yanıt gönderilmedi. Okuma Apify ile (Windsor get_data duraklatılmış). Apify ~0,02 USD.
