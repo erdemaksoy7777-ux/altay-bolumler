@@ -2960,3 +2960,42 @@ Haberci atından düştü! Kurultay dağılmışken savaş geliyor. Karşı boy 
 
 ## Oy durumu Threads/Facebook (27.12 23:48 TSİ, Threads/FB yorum görevi)
 - B31 (son yayınlanan; A = Önce askerimizi sayalım, B = Hemen üstlerine gidelim) ve B30 (kapalı; A = Peşinden gidelim, B = Bırakalım gitsin): Threads ve Facebook yine OKUNAMADI (Windsor get_data ücretsiz planda 4 hesap bağlı → okumalar duraklatıldı). Tekrar denenmedi, yanıt gönderilmedi. Çözüm aynı: Windsor'da 3 hesabın bağlantısını kesmek ya da Standard plana geçmek (kullanıcı kararı).
+
+## TREND NOTU (B 32, 28.12.2026)
+Trend avcısı, 07:24 TSİ. vidIQ kredisi kullanılmadı (hiçbir vidIQ aracı çağrılmadı). yt-viral yüklenmedi (YouTube bu oturumun ağ izninde yok; kaynak yalnız web). Plan okundu (Claude Docs): B32 "Ordu sayımı – Asker ve silah"; kanca "Kaç askerim var? Cevap çok kısa.", bitiş "Bir kişi daha ordudan ayrıldı." B33 "Keşif – Öncü atlılar" (kanca "Öncü atlılar bir şey gördü ve geri dönmedi."), B34 "Pusu". Bekleyen oy (B31): A = Önce askerimizi sayalım (ama vakit geçer) / B = Hemen üstlerine gidelim (ama hazırlıksız gideriz); 27.12 23:35'te TikTok A 0 – B 0, Threads/FB okunamadı → oy gelmezse A. DEĞİŞMEZ. Mevsim BAHAR. Önceki notların trendleri tekrar önerilmedi (göz, pazar, en uzun gece, iç içe uzaklaşma, altın, hayal/gerçek, "herkes …, bir ben hariç", "paran nereye gitti", "Beni tanıdın mı?", "Seni neden kandırayım?", hediye kutusu, yıl özeti, "Beğendin mi? / Pek değil.", patron ve yeni gelen, "iki tür insan", boş → dolu, katılımcının gözünden, kötü kim, dev kalabalık/sayaç). Dünkü notun Trend 2'si (kalabalık sayacı «10… 100… 1000…») zaten B32 için ayrıldı; aşağıdaki Trend 1 onunla birlikte kullanılabilir (soru → cevap), ama "boş → dolu" ile aynı bölüme konmaz.
+
+**BUGÜN İÇİN TEK ÖNERİ (B32): Trend 1, "Tahmin et" bilmece-açılış (quiz reveal).** Plan kancası zaten bir soru ("Kaç askerim var?"); ilk 1 sn'de ekran yazısı «TAHMİN ET: KAÇ ATLI?» ile izleyiciye kısa bir tahmin anı verilir, cevap aynı cümlede gelir ("Cevap çok kısa." → sayım yığınının küçüklüğü görünür). Seslendirmeye kelime eklenmez. Yorum çağrısı TEK kalır (A/B); "tahminini yaz" denmez. Plan olayı, B31 oy sonucu ve yeni şıklar değişmez. Güç: ORTA (tek ikincil kaynak; rakam bir dünya listesi videosuna ait) → bildirim gönderilmedi.
+
+### Trend 1 – "Guess the …" bilmece formatı (tahmin → cevap)
+- Nedir: izleyiciye bir şeyi tahmin ettiren, cevabı birkaç saniye sonra açan kısa format. 23.12 dünya Shorts listesinde en üstteki "quiz" örneği 231 M izlenme (bir bayrak tahmin videosu; kanal/ad kullanılmaz). Zamansız özü: "sence kaç?" merakı, cevabı görmek için kalma.
+- Kaynak: https://blog.mean.ceo/youtube-shorts-trends-december-2026/ (23.12.2026 verisi, Trends24 üzerinden; "Quiz format" + "fast story payoff").
+- Neden bugün: B32 kancası birebir bir sayı sorusu; tahmin anı 0→1 ve 1→2 sn kaybını azaltmaya yönelik (izleyici cevabı görmek için kalır), B31 ölçütleriyle doğrudan sınanabilir. Ayrılmış sayaç (dünkü Trend 2) cevap görseli olur.
+- 1206 hâli (sahne): 0 sn: Altay çadır önünde, yüzü kameraya, elinde çetele değneği; arkasında atlılar dizilmiş ama sıra kısa. Ekran yazısı «TAHMİN ET: KAÇ ATLI?» (tek satır, ≤0,9 sn). "Cevap çok kısa." üstünde sert kesme: çetele değneğinde birkaç çentik / küçük ok yığını (kesin tarihî sayı uydurulmaz; rakam söylenecekse yalnız hikâyenin kendi küçük sayısı, ör. «YETMİYOR» yazısı da olur).
+- Kanca açısı: kanca cümlesi aynen; tahmin yazısı kancanın üstünde, cevap 2. yarıda. Seslendirme değişmez.
+- Dikkat: oyun, bayrak, ülke, kanal ya da ünlü adı/görseli YOK; ikinci yorum çağrısı YOK; yazı ile soru kartı (A/B) çakışmasın.
+- Risk: düşük. Bölüm: B32 (bugün).
+
+### Trend 2 – Yavaş çekim, kalabalıkta kımıldamayan tek kişi (etrafında dönen kamera)
+- Nedir: kamera yavaş çekimde bir kişinin etrafında döner, çevredeki kalabalık hızla akıp giderken o yerinde durur; Ekim sonundan beri süren, şu an "Peaking" (7 günde 168 üretici, örnek video 1,2 M). Kaynaktaki ŞARKI ve klip KULLANILMAZ; yalnız görsel kalıp.
+- Kaynak: https://virlo.ai/trends (27.12.2026 güncellemesi).
+- Neden: B32 bitişi "Bir kişi daha ordudan ayrıldı." yalnızlık ve çözülme duygusu; ayrılan askerler yanından geçip giderken yerinde duran Altay bu cümlenin görsel karşılığı. Bölümün son 10 sn kesme kuralına (≥4 kesme) dikkat: tek dönen plan en fazla ~1,5 sn.
+- 1206 hâli (sahne): ordugâhta alacakaranlık; Altay ortada kımıldamadan durur, kamera yavaşça çevresinde yarım tur atar; arkasında birkaç atlı atlarını çevirip ufka doğru ayrılır (yüzleri görünmez, silah çekilmez). Ekran yazısı önerisi: «BİRİ DAHA GİTTİ» (seslendirme YOK; bitiş cümlesi aynen).
+- Kanca açısı: yok (bitiş sahnesi); bitiş kartına bağlanır, B33'ün "geri dönmedi" merakına köprü.
+- Dikkat: yavaş çekim yalnız bitişte; 0–4 sn'de kullanılmaz (hız kuralı). Telifli müzik, müzik videosu taklidi yok.
+- Risk: düşük. Bölüm: B32 (bitiş sahnesi) ya da B33.
+
+### Elenenler
+- "Careful peeker vs. paper ripper" karşılaştırma (52 M) – "iki tür" kalıbı B29'da kullanıldı; konusu hediye paketi (https://blog.mean.ceo/youtube-shorts-trends-december-2026/).
+- Oyuncunun gözünden tenis çekimi (41 M) – "katılımcının gözünden" B30'da kullanıldı (aynı kaynak).
+- Virlo listesi (27.12): anime replikleri, çift/kıyafet lip-sync, Noel cümlesi, ünlü röportaj replikleri, şarkılı slayt, 2026 seyahat özeti, "wish for 2027" (lüks, yılbaşı; dün de elendi) – telif/ünlü/modern/mevsim dışı (https://virlo.ai/trends).
+- Reels: yıl sonu karalama defteri özeti, "Christmas list", kış edit'leri, "GTA6" kalıbı – yılbaşı/marka/mevsim dışı; "If you don't fail" (başarısızlık montajı) zayıf kaynak, sayı yok (https://blog.mean.ceo/instagram-reels-trends-december-2026/).
+- Virlo 22.12 gündem listesi: film, ünlü, spor kişisi, siyaset, suç haberi – hepsi sınır dışı (https://virlo.ai/trending/2026-12-22).
+- 2026 TikTok yıl listesi (futbolcular, dans, şarkı yanlış duyma) – gerçek kişi/telif, yeni değil (https://www.buzzfeed.com/beccamonaghan/biggest-tiktok-trends-2026).
+- Türkiye gündemi: kaynak gösterilebilir siyaset dışı yeni ortak an bulunamadı; yılbaşı/kar hikâye mevsimi BAHAR olduğu için dışarıda.
+
+### Kaynaklar
+- https://blog.mean.ceo/youtube-shorts-trends-december-2026/
+- https://virlo.ai/trends
+- https://blog.mean.ceo/instagram-reels-trends-december-2026/
+- https://virlo.ai/trending/2026-12-22
+- https://www.buzzfeed.com/beccamonaghan/biggest-tiktok-trends-2026
