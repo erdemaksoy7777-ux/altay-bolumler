@@ -3094,3 +3094,46 @@ Kaç askerim var? Saydık bitirdik, cevap çok kısa. Bu sırada düşman bir g�
 
 ## Oy durumu Threads/Facebook (28.12 12:48 TSİ, Threads/FB yorum görevi)
 - B31 (son yayınlanan; B32 18:00'de açılacak; A = Önce askerimizi sayalım, B = Hemen üstlerine gidelim) ve B30 (kapalı; A = Peşinden gidelim, B = Bırakalım gitsin): Threads ve Facebook yine OKUNAMADI (Windsor get_data ücretsiz planda 4 hesap bağlı → okumalar duraklatıldı). Baştan izle B10 ve ara içerik de okunamadı. Tekrar denenmedi, yanıt gönderilmedi. Çözüm aynı: Windsor'da 3 hesabın bağlantısını kesmek ya da Standard plana geçmek (kullanıcı kararı).
+
+## Haftalık rapor (28.12.2026) – YouTube Agent (yt-audit, yt-viral, yt-plan yüklendi)
+Kaynaklar: Metricool brandId 8440712 (TikTok; son 30 gün; YouTube 'all videos' yine BOŞ), vidIQ yalnız 0 kredilik `vidiq_user_channels`. Windsor get_data ücretsiz planda 4 hesap bağlı olduğu için duraklatılmış (YouTube/TikTok/FB/Threads okunamadı). Kredili vidIQ araçları (outliers, channel_audit, channel_stats, user_videos, 5–10 kredi) ÇAĞRILMADI. Hiçbir şey yayınlanmadı/zamanlanmadı/yanıtlanmadı.
+
+### Rakamlar (son 30 gün)
+- YouTube: abone 16, kanal toplam izlenme 20.627, 39 video (vidIQ kanal listesi, 28.12). 30 günlük video bazlı izlenme, ort. izlenen %, beğeni/yorum OKUNAMADI (Windsor duraklatılmış, Metricool boş). Son bilinen: 21.12 raporu (B18–B22 ort. 916 izlenme, ort. izlenen ≈ %50).
+- TikTok (Metricool; veri 23.12'de bitiyor, B28–B32 henüz yansımamış): 32 video, toplam 38.440 izlenme, bunun 35.483'ü B8 (%92); medyan 102,5; B17–B27 ort. ≈ 101 (aralık 86–113). Toplam 158 beğeni, 44 yorum (B8'de 24), 0 paylaşım. Ort. izlenme süresi ve tam izleme Metricool'da boş: OKUNAMADI. Takipçi bugün okunamadı (son bilinen 11).
+- Instagram: OKUNMADI (20.12 kullanıcı kararı, hesap hacklendi; bağlantı kurulmadı). Son bilinen takipçi 18.
+- Threads/Facebook: OKUNAMADI (Windsor). Son bilinen: Threads 0, Facebook 1.
+- NÜFUS 46 (27.12 kaydı: YT 16 + TT 11 + IG 18 + Threads 0 + FB 1; bugün YT 16 doğrulandı); hedef 100'e 54 kaldı. En geride: bölüm başına 5+ oy (0 oy) ve ölçüm körlüğü.
+
+### Denetim (yt-audit) – ilk 3 düzeltme
+1. ÖLÇÜMÜ AÇ (kullanıcı kararı): Windsor 3 hesabın bağlantısını keserek (tek hesap kalacaksa TikTok, saniye saniye eğri orada) ya da Standard plana geçerek okumayı aç. 27.12'den beri hiçbir eğri/oy okunamıyor; B31–B32 kanca değişikliklerinin etkisi ölçülemedi. Ölçüm olmadan diğer düzeltmeler kördür.
+2. 100 izlenme tavanı: son 11 bölüm TikTok'ta 86–113 izlenmede duruyor; format, süre (12/22/57 sn) ve kanca ne olursa olsun kırılma yok (B8 hariç). Yorum 30 günde 44, son 10 videoda 0; paylaşım 0. Oy kartı yanıt almıyor. Düzeltme: A/B şıkları kişisel ve tek harfle cevaplanır olsun, çağrı "A mı, B mi? Tek harf yaz" biçiminde kısa (kart 8. sn'de kuralı aynen).
+3. Kapak/başlık ve YouTube deneyi: başlıklar 'kanca | Altay GÜN N/60 #Shorts' kalıbında tutarlı (seri için doğru; küçük resim API ile ayarlanamaz, elle). YouTube deneyi (26.12–01.01, yalnız 18:00 bölümü) 01.01'de bitiyor; 02.01'de YouTube sonuçları Studio'dan okunup karar verilsin. O güne kadar yeni kalıp/yeniden yükleme yok.
+- İlk 15 sn: kural seti (kanca ≤1,9 sn, 2. kesme h2'nin ilk hecesinde, 0–4 sn yüz/hareket) uygulanıyor; B31–B32 etkisi ÖLÇÜLEMEDİ. Tutarlılık: günlük 18:00 düzeni bozulmadan sürüyor (B32'ye kadar boşluk yok).
+- İşleyen 3 şey (bozma): (a) tek ip + adlı kişi + tehlike kancası, (b) günlük 18:00 düzeni, (c) kanalın kendi A/B bedelli şık yapısı ve tutarlı başlık kalıbı.
+
+### Nişte işe yarayan formüller (yt-viral)
+- Niş geneli (Türk tarihi / bozkır / strateji / interaktif Shorts): vidIQ outliers/trending kredili → ATLANDI; WebSearch yalnız genel rehber bağlantıları verdi, kullanılabilir video listesi YOK (okunamadı). Aşağıdakiler kanalın KENDİ medyanını aşanlardır:
+  1. B8 (TikTok 35.483 ≈ 350× medyan; 31,6 sn): çağrıdan sonra ~12 sn tırmanan gizem kuyruğu, her ~1,3–2,4 sn'de kesme. Tek örnek, tekrarlanmadı (süre kuralı) → KULLANICI ONAYI GEREKİR.
+  2. 'Sen olsan?' mini ikilem ara içeriği (YouTube 1.085 izlenme/4 yorum, 21.12 kaydı; TikTok'ta medyan civarı) ve GÜN 5 (TikTok 184 ≈ 1,8×): kısa, kişisel, tek soru; bölüm oyundan ayrı eğlence sorusu.
+  3. Temel ihtiyaç krizi + adlı kişi + somut nesne (B6/B7 YouTube ≈ 1,6× medyan): kuyu, erzak, 'tek ok'.
+- Ortak yapı: ilk saniyede adlı kişi + somut kayıp; açık bırakılan gizem. Bunların hiçbiri 100 tavanını sürekli kırmadı; veri küçük örnek.
+
+### 7 bölümlük plan (yt-plan; günde 1, 18:00; plan olayları ve bekleyen A/B oylaması DEĞİŞMEDİ)
+Bekleyen oy (B32, B33'e gömülür): A = Öncü atlı gönderelim (ama ordu daha azalır) / B = Obada bekleyelim (ama düşmanı göremeyiz). Hikâye planı (Claude Docs, doc 5cdf601e…) Perde IV olayları aynen. Öneriler yalnız kanca/başlık/tempo; kancaya seçenek, 'takip et', ABONE OL girmez; ≤5 kelime, adlı kişi + tehlike, kan/ölüm yok.
+| Gün | Bölüm | Plan olayı | Kanca önerisi | Başlık önerisi | Tempo |
+|---|---|---|---|---|---|
+| 29.12 | 33 | Keşif: öncü atlılar | A: 'Öncü atlılar geri dönmedi!' · B: 'Bekledik, kimse gelmedi!' | Öncü Atlılar Geri Dönmedi | Oy sonucu h2'ye gömülür; son kare tek atlı silueti |
+| 30.12 | 34 | Pusu: kurma ya da kaçınma | 'Börte, yolda pusu var!' | Yolda Pusu Var! | Pusu adı/yüzü açılmaz; son 10 sn ≥4 kesme |
+| 31.12 | 35 | Kuşatma: komşu kale | 'Kale kapıları kapandı!' | Komşu Kale Kapandı | Kapı kapanışı 0–1,5 sn'de; yılbaşı göndermesi yok |
+| 01.01 | 36 | Su baskını: nehir taktiği | 'Nehir taşıyor, ordugâh suda!' | Nehir Ordumuzu Yutuyor | Su yükselişi her kesmede bir seviye; soruya ≤3 cümle |
+| 02.01 | 37 | Esirler: ne yapılacak | 'Esirler bize yalvarıyor!' | Esirlere Ne Yapmalı? | Şiddet yok; esir yüzü ilk karede, bedel iki şıkta |
+| 03.01 | 38 | Dönek: karşı taraftan biri geçer | 'Düşmandan biri bize geldi!' | Düşman Saflarından Biri Bize Geldi | Güven/tuzak ikilemi; dönek adı ilk 3 sn'de verilir |
+| 04.01 | 39 | Gece baskını: ordugâh saldırısı | 'Gece ordugâha atlı daldı!' | Gece Baskını! | Karanlık ama yüzlü kareler; B40 (sabit meydan savaşı) için açık merak |
+Maliyet: günlük hazırlık görevi mevcut akışla, ek saat yok. Hafta bozulursa ilk bırakılacak: ara içerik (13:00–16:30). 01.01'de YouTube deneyi biter; 02.01'de ara içerik/özetin YouTube'a dönüşü kullanıcı kararıyla.
+
+### Günlük hazırlık görevinin uygulayacağı öneriler (en fazla 3)
+1. B33–B39 için yukarıdaki kanca/başlık/tempo (kurallarla çelişmez); oy çağrısı 'A mı, B mi? Tek harf yaz' kısa biçiminde, kart ≤8. sn.
+2. KULLANICI ONAYI GEREKİR: Windsor'da 3 hesabın bağlantısını kesmek ya da Standard plana geçmek (ölçüm/oy sayımı açılır; şu an eğri, oy ve büyüme okunamıyor). Tek hesap kalacaksa TikTok önerilir.
+3. KULLANICI ONAYI GEREKİR: 100 izlenme tavanı sürerse (deney bitişi 01.01 sonrası) haftada 1 bölümde B8 formülü: çağrıdan sonra ~10–12 sn tırmanan gizem kuyruğu (28–32 sn). Çelişki: süre kuralı 22–25 sn. Ölçüt: TikTok >1.000 izlenme veya ort. süre >6 sn.
+- Okunamayanlar: Instagram tümü (kullanıcı kararı); YouTube video bazlı 30 gün (Metricool boş, Windsor duraklatılmış); TikTok B28–B32, ort. süre/tam izleme, takipçi; Threads/Facebook; niş geneli viral videolar (kredisiz kaynak yok).
