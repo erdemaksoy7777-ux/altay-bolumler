@@ -3071,3 +3071,4 @@ Kaç askerim var? Saydık bitirdik, cevap çok kısa. Bu sırada düşman bir g�
 - Oylanacak (B33'e gömülür): A = Öncü atlı gönderelim (ama ordu eksilir) / B = Burada bekleyelim (ama düşmanı göremeyiz).
 - Bölüm 32 yayın: postId babc6232-ed46-4ea9-ba4f-916975721538; publicationId: YT c7011b49-0abb-4525-9690-566c1ce41a40, TikTok c22224cc-5cf9-4906-a4e5-4fac8368a3b3, Threads f8a05456-8445-4551-a21a-de40f246c5cf, Facebook 4a129380-ec32-4f8c-925e-ad9076a2c3ff (TikTok/Threads/Facebook 18:00 TSİ'ye zamanlı; YouTube yüklemesi 18:00 publishAt ile). Instagram bu görevde yayınlanmaz (20.12 kararı). vidIQ ücretsiz plan: bugün 2 YouTube yükleme hakkı kaldı (B32 öncesi). Video: https://raw.githubusercontent.com/erdemaksoy7777-ux/altay-bolumler/791ee695dadb00d8aff720b4be650d4df2fcac98/bolum32/bolum32.mp4
 - Ölçüt (B32 TikTok): 0→1 ≤%24, 1→2 kalanın <%30'u, ort. süre ≥4,0 sn (Windsor açılınca ölç).
+- YouTube video id (B32): 53byqQ7Lkf8 (private, 18:00 +03:00'te public olur).
