@@ -3091,3 +3091,6 @@ Kaç askerim var? Saydık bitirdik, cevap çok kısa. Bu sırada düşman bir g�
 
 ## Oy durumu (28.12 12:35 TSİ, IG/TT yorum görevi)
 - B31 (son yayınlanan; TikTok 7724000276172066069; A = Önce askerimizi sayalım, B = Hemen üstlerine gidelim): TikTok A 0 – B 0, Instagram okunmadı (kullanıcı kararı 20.12). Toplam A 0 – B 0. B30 (kapalı; A = Peşinden gidelim, B = Bırakalım gitsin): TikTok A 0 – B 0; kayıtlı sonuç değişmedi. Yeni yorum yok, yanıt gönderilmedi. B32 18:00'de açılacak. Okuma Apify ile (Windsor get_data duraklatılmış). Apify ~0,01 USD.
+
+## Oy durumu Threads/Facebook (28.12 12:48 TSİ, Threads/FB yorum görevi)
+- B31 (son yayınlanan; B32 18:00'de açılacak; A = Önce askerimizi sayalım, B = Hemen üstlerine gidelim) ve B30 (kapalı; A = Peşinden gidelim, B = Bırakalım gitsin): Threads ve Facebook yine OKUNAMADI (Windsor get_data ücretsiz planda 4 hesap bağlı → okumalar duraklatıldı). Baştan izle B10 ve ara içerik de okunamadı. Tekrar denenmedi, yanıt gönderilmedi. Çözüm aynı: Windsor'da 3 hesabın bağlantısını kesmek ya da Standard plana geçmek (kullanıcı kararı).
