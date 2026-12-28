@@ -3088,3 +3088,6 @@ Kaç askerim var? Saydık bitirdik, cevap çok kısa. Bu sırada düşman bir g�
 - Video: raw 17bc6b0…/bolum10/bolum10.mp4 (1080x1920, 29,27 sn), uploadId 4c2a18f3-2365-4188-b672-405626db0326. Oy sonucu: A 1 – B 0 → Tuğrul affedildi; metin 'seyirciler Tuğrul'u affetmeyi seçti', kriz cümlesi videodaki kanca ('Erzağı paylaştık, ama hırsız yakalandı: Tuğrul!'), şıklar videodaki kartla aynı (A: Affedelim… / B: Cezalandıralım…).
 - Instagram → ATLANDI (B18): 20.12 kullanıcı kararı (hesap hacklendi); kurtarıldı bildirimi yok. Instagram sırası B18'de bekliyor.
 - Kopya kontrolü: vidIQ listesinde (Threads/Facebook) B1–B9 completed, B10 yoktu; bugün 11:00'de başka gönderi yok. Sıradaki (29.12): Facebook + Threads B11; Instagram B18 (yalnız kullanıcı bildirirse).
+
+## Oy durumu (28.12 12:35 TSİ, IG/TT yorum görevi)
+- B31 (son yayınlanan; TikTok 7724000276172066069; A = Önce askerimizi sayalım, B = Hemen üstlerine gidelim): TikTok A 0 – B 0, Instagram okunmadı (kullanıcı kararı 20.12). Toplam A 0 – B 0. B30 (kapalı; A = Peşinden gidelim, B = Bırakalım gitsin): TikTok A 0 – B 0; kayıtlı sonuç değişmedi. Yeni yorum yok, yanıt gönderilmedi. B32 18:00'de açılacak. Okuma Apify ile (Windsor get_data duraklatılmış). Apify ~0,01 USD.
