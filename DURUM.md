@@ -3140,3 +3140,6 @@ Maliyet: günlük hazırlık görevi mevcut akışla, ek saat yok. Hafta bozulur
 
 ## Oy durumu (28.12 20:35 TSİ, IG/TT yorum görevi)
 - B32 (son yayınlanan; TikTok 7724371359324998933; A = Öncü atlı gönderelim, B = Burada bekleyelim): TikTok A 0 – B 0, Instagram okunmadı (kullanıcı kararı 20.12). Toplam A 0 – B 0. B31 (kapalı; A = Önce askerimizi sayalım, B = Hemen üstlerine gidelim): TikTok A 0 – B 0; kayıtlı sonuç değişmedi. Yeni yorum yok, yanıt gönderilmedi. Okuma Apify ile (Windsor get_data duraklatılmış). Apify ~0,02 USD.
+
+## Oy durumu Threads/Facebook (28.12 20:48 TSİ, Threads/FB yorum görevi)
+- B32 (son yayınlanan; A = Öncü atlı gönderelim, B = Burada bekleyelim) ve B31 (kapalı; A = Önce askerimizi sayalım, B = Hemen üstlerine gidelim): Threads ve Facebook yine OKUNAMADI (Windsor get_data ücretsiz planda 4 hesap bağlı → okumalar duraklatıldı). Tekrar denenmedi, yanıt gönderilmedi. Çözüm aynı: Windsor'da 3 hesabın bağlantısını kesmek ya da Standard plana geçmek (kullanıcı kararı).
