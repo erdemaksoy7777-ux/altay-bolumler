@@ -2999,3 +2999,60 @@ Trend avcısı, 07:24 TSİ. vidIQ kredisi kullanılmadı (hiçbir vidIQ aracı �
 - https://blog.mean.ceo/instagram-reels-trends-december-2026/
 - https://virlo.ai/trending/2026-12-22
 - https://www.buzzfeed.com/beccamonaghan/biggest-tiktok-trends-2026
+
+## SENARYO NOTU (B 32, 28.12.2026)
+Senaryo editörü, 07:52 TSİ. vidIQ kullanılmadı (0 kredi; TikTok/YouTube analitik araçları 5 kredi/çağrı olduğu için çağrılmadı). **Saniye saniye eğri YOK:** Windsor get_data ücretsiz planda 4 hesap bağlı olduğu için tüm okumaları duraklattı (TikTok, YouTube, Facebook, Threads; 27.12 20:35'ten beri). Tek veri: Apify profil taraması (clockworks/tiktok-profile-scraper, ~0,01 USD, 28.12 07:53): izlenme/beğeni/yorum. Instagram okunmadı (20.12 kullanıcı kararı). Kaynak: bolum31/parca_zaman.json, senaryo.txt, bugünkü TREND NOTU (plan: B32 "Ordu sayımı – Asker ve silah"; kanca "Kaç askerim var? Cevap çok kısa."; bitiş "Bir kişi daha ordudan ayrıldı."; B33 "Keşif – Öncü atlılar", kanca "Öncü atlılar bir şey gördü ve geri dönmedi."). yt-retention ve yt-script Skill ile yüklendi; kanca puanı elle (hookscore Türkçe ayırt etmiyor, 23.12 notu). Plan olayı ve bekleyen B31 oyu (A = Önce askerimizi sayalım, ama vakit geçer / B = Hemen üstlerine gidelim, ama hazırlıksız gideriz; 27.12 23:35'te TikTok A 0 – B 0, Threads/FB okunamadı → oy gelmezse A) DEĞİŞMEDİ.
+
+### Hata analizi (TikTok toplam sayılar; eğri yok, HEPSİ İPUCU)
+| Video | süre | izl. | beğeni | yorum |
+|---|---|---|---|---|
+| B27 (23.12) | 21 sn | 105 | 0 | 0 |
+| B28 (24.12) | 21 | 87 | 0 | 0 |
+| B29 (25.12) | 22 | 95 | 8 | 0 |
+| B30 (26.12) | 23 | 103 | 1 | 0 |
+| **B31 (27.12)** | 22 | **104** | **1** | **0** |
+| Ara içerikler 23–26.12 | 12 | 95–104 | 1–6 | 0 |
+| Haftalık özet 27.12 | 57 | 86 | 7 | 0 |
+- **B31'in tutma eğrisi okunamadı; B31 değişiklikleri (jargonsuz açılış, 0–4 sn'de flaş/yüzsüz kare yok) ÖLÇÜLEMEDİ.** Ölçütler (0→1 ≤%24, 1→2 <%30, 3. sn ≥%38, ort. ≥4,0 sn) Windsor açılınca geriye dönük ölçülmeli.
+- **Tekrar eden kalıp: "100 izlenme tavanı".** Son 10 TikTok videosunun HEPSİ 86–105 izlenmede duruyor; içerik, süre (12/22/57 sn) ve kanca ne olursa olsun. TikTok ilk deneme havuzunu (~100) veriyor, hiçbiri ikinci havuza geçmiyor. B27–B30'da ort. süre 3,0–4,5 sn (22 sn videonun ~%15–20'si) bunun nedeni olarak duruyor: 0–3 sn düzeltmeleri bir çukuru kapatıyor, kayıp bir sonrakine kayıyor (B29 3→4, B30 1→2).
+- **Düşük etkileşim:** son 10 videoda 0 yorum, bölümlerde beğeni/izlenme %0–8 (B31 %1). Oy kartı hiç yanıt almıyor; şıklar oy için yeterince kişisel/kolay değil ya da izleyici karta (~11,6 sn) ulaşmıyor (B30'da 10. sn'de ~%9 kalıyordu → karta ~9 kişi).
+- B31 yapısı (parca_zaman): kanca 1,32 sn (kural ≤1,9 ✓), h2 1,54–3,63, r 3,99'da (≤4,4 ✓), soru 10,36, kart 11,63 → kurallara uygun hazırlandı; sorun yapısal değilse dağıtımda.
+
+### Önceki değişiklik (B31) işe yaradı mı?
+- **Ölçülemedi** (eğri yok). Toplam izlenme B30 ile aynı (104 / 103), beğeni 1 / 1: ne iyileşme ne kötüleşme işareti. B30'un kuralları (jargonsuz açılış, h2 ileri akar, 0–4 sn sert kesme ve yüzlü kare) KALIR; Windsor açılınca B31 eğrisi B30 ile kıyaslanmalı.
+
+### B32'de UYGULANACAK değişiklik (1; eğri olmadığı için ikinci değişiklik önerilmedi)
+1. **Soru-kanca + cevap h2'nin İLK HECESİNDE (TREND NOTU Trend 1, "tahmin et").** h1 yalnız soru: "Kaç askerim var?" (3 kelime, ~1,1–1,3 sn), ekran yazısı «TAHMİN ET: KAÇ ATLI?». Cevap görseli (kısa atlı sırası / az çentikli çetele) h2'nin ilk hecesinde sert kesmeyle gelir; h2 cevabı ve oy sonucunu birlikte ileri akıtır. Amaç: 0→2 sn'de izleyiciye "cevabı görmek için kal" sebebi (B30'da kaybın çoğu 1→2 sn'deydi). Ölçüt Windsor açılınca: 0→1 ≤%24, 1→2 kalanın <%30'u, ort. süre ≥4,0 sn. Plan kancası iki cümleye bölündü, kelimeleri aynı.
+- B28–B31 kuralları aynen: kanca ≤5 kelime virgülsüz ≤1,9 sn; 2. kesme ve yazı h2'nin ilk hecesinde; 0–5 sn ışık düşmez; 0–4 sn flaş/bulanık/fade yok, her karede yüz ya da tam gövde hareket; 3–4. sn'de nötr/bekleyen yüz yok; aynı yüz üst üste iki kesmede yok; h1/h2'de önceki bölüme ait etiket yok; hızlandırma yok, parça ≤10 kelime.
+
+### Kancalar (açıklık 3, tehlike 3, somutluk 2, ≤1,8 sn 2)
+1. **SEÇİLEN: "Kaç askerim var?"** 8,5 (3/2/1,5/2). 3 kelime, soru, jargon yok; seriyi bilmeyen anlar; cevap 1,5 sn'de görsel. Plan kancasının ilk yarısı.
+2. "Ordumuz bir avuç kaldı!" 8,0 (2,5/2,5/1,5/1,5). Cevabı baştan verir, merak boşluğu dar.
+3. "Kaç askerim var? Cevap çok kısa." 6,5 (2,5/2/1/1). Plan kancası tek parça; 6 kelime + nokta ~2,3 sn (kural dışı uzun).
+
+### Önerilen seslendirme (46 kelime; tahmin ~21 sn ses + 1,2 sn kart ≈ 22–23 sn; B31: 42 kelime, 22,25 sn)
+Kaç askerim var? Saydık bitirdik, cevap çok kısa. Bu sırada düşman bir gün yaklaştı. Okların yarısı kırık çıktı. Bir kişi daha ordudan ayrıldı. Peki şimdi ne yapalım? A şıkkı. Öncü atlı gönderelim, ama ordu daha azalır. B şıkkı. Obada bekleyelim, ama düşmanı göremeyiz. Cevabını yorumlara yaz.
+- Parçalar (11, her biri ≤10 kelime): h1 (3, soru) · h2 (5, cevap + oy A sonucu "saydık") · r (6, oy A bedeli "vakit geçer" ileri akar) · t (5, plan olayı: silah) · s (5, plan bitişi AYNEN) · q (4) · A harf · A (6) · B harf · B (6) · çağrı (3).
+- **Oy:** 27.12 23:35'te B31 TikTok A 0 – B 0 → oy gelmezse A: metin aynen. Sabah yeniden say. **B kazanırsa** yalnız h2 ve r: "Yolda saydık, cevap çok kısa." (5) ve "Erzağı bile obada bıraktık." (5); ekran yazısı «YOLDA SAYDIK».
+- TREND NOTU: Trend 1 (tahmin et) açılışta KULLANILDI; seslendirmeye trend için kelime eklenmedi, "tahminini yaz" denmez (tek çağrı A/B). Trend 2 (yavaş çekim, kalabalıkta kımıldamayan tek kişi) bitiş cümlesinde KULLANILABİLİR: s sırasında ≤1,5 sn yarım tur, sonra soruya sert kesme; son 10 sn ≥4 kesme kuralı bozulmaz. Dünkü ayrılmış "10… 100… 1000…" sayacı KULLANILMAZ (cevap "çok kısa" ile çelişir; yerine çetele).
+- Oylanacak (B33'e gömülür): A = Öncü atlı gönderelim (ama ordu daha azalır) / B = Obada bekleyelim (ama düşmanı göremeyiz). İkisi ≤6 kelime, bedelli; B33 "Keşif – Öncü atlılar … geri dönmedi"ye iki yönden bağlanır (A → gönderdik, dönmediler; B → bekledik, sonunda göndermek zorunda kaldık). Sabah görevi başka şık seçerse bu öneriyi geçersiz say.
+- Süre 20 sn'nin altında kalırsa kelime ekleme; bitiş kartı 1,2 → en çok 1,6 sn.
+
+### Sahne, ekran yazısı, kesme (saniyeler tahmin; gerçek parca_zaman.json'a göre kaydır)
+| Sn | Cümle | Sahne | Ekran yazısı |
+|---|---|---|---|
+| 0–1,2 | Kaç askerim var? | 0: alacakaranlık ordugâh, Altay ORTADA, yüzü kameraya, elinde çetele değneği kaldırır; arkasında atlılar dizili ama sıranın sonu görünmüyor (gizli). 0,7: değneği bıçakla çentikler (hareket) | TAHMİN ET: KAÇ ATLI? |
+| ~1,5–3,4 | Saydık bitirdik, cevap çok kısa. | 1,5 (h2 ilk hecesinde, sert kesme): yüksekten geniş plan, sıra birden bitiyor, arkası boş bozkır (CEVAP). 2,6: çetele yakın planı az çentik + Altay'ın yüzü kenarda (yüzsüz kare yok) | CEVAP: ÇOK AZ! |
+| ~3,8–5,9 | Bu sırada düşman bir gün yaklaştı. | 3,8: ufukta toz bulutu ve tepelerde ateşler bir adım daha yakın. 4,9: nöbetçi atlı dörtnala gelip ufku gösterir | DÜŞMAN 1 GÜN YAKIN |
+| ~6,3–7,9 | Okların yarısı kırık çıktı. | 6,3: sadaktan dökülen oklar, yarısı kırık; demirci elleriyle ikiye ayırır. 7,2: kırık yay kirişi kopar | OKLARIN YARISI KIRIK |
+| ~8,3–10,0 | Bir kişi daha ordudan ayrıldı. | TREND 2: Altay kımıldamadan durur, kamera ≤1,5 sn yavaş yarım tur; arkasında bir atlı atını çevirip ufka gider (yüzü görünmez). 9,4: sert kesme, uzaklaşan atlı | BİRİ DAHA GİTTİ |
+| ~10,4–11,6 | Peki şimdi ne yapalım? | Altay kameraya döner | ŞİMDİ NE YAPALIM? + seri şeridi |
+| ~11,9–19,2 | A / B | A ve bedeli (2 kesme: iki öncü atlı dörtnala çıkar → sıra bir daha kısalır); B ve bedeli (2 kesme: oba çevresi çitlenir → sisli ufuk, hiçbir şey görünmez) | Öncü atlı gönderelim / Ama ordu daha azalır · Obada bekleyelim / Ama düşmanı göremeyiz |
+| ~19,5–20,9 | Cevabını yorumlara yaz. | iki şık yan yana | CEVABINI YORUMLARA YAZ |
+| ~21,1–22,3 | (bitiş kartı 1,2 sn) | sisli ufuk, uzakta tek atlı silueti → B33 "geri dönmedi" merakı; ilk kareye bağlanır | Takip et / ABONE OL |
+- CUT taslağı: 0, .7, h2 başı (~1.5), 2.6, r başı (~3.8), 4.9, t başı (~6.3), 7.2, s başı (~8.3), 9.4, q başı (~10.4), ~11.9 (kart), ~13.2, B, ~17.6, çağrı−.05, bitiş, son = bitiş +1,2. 0–4 sn sert kesme; soruya kadar ~1–1,2 sn'de bir kesme (s'deki yavaş tur tek istisna, ≤1,5 sn).
+- Mevsim bahar; kan, ölüm, çekilmiş kılıçla tehdit, yakın dövüş yok. Kesin tarihî asker sayısı söylenmez/yazılmaz. Gerçek kişi/oyun/bayrak/kanal adı, telifli müzik yok.
+
+### KULLANICI ONAYI GEREKİR
+- Senaryo için bugün yeni öneri yok. "Tek seferlik 17–18 sn deneme" (19.12'den beri) yanıtsız; 'KULLANICI KARARI (senaryo)' yok, UYGULANMAZ (YouTube deneyi 01.01'de bitince yeniden değerlendirilebilir; "100 izlenme tavanı" sürerse en güçlü aday bu).
+- Senaryo dışı, KULLANICI EYLEMİ: Windsor okumaları ücretsiz planda 4 hesap bağlı olduğu için duraklatıldı. 3 hesabın bağlantısını kesmek ya da Standard plana geçmek gerekiyor; yoksa hata analizi, oy sayımı (Threads/FB) ve büyüme takibi eğri/sayı okuyamaz. Tek hesap kalacaksa TikTok (saniye saniye eğri yalnız orada).
