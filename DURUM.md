@@ -3146,3 +3146,6 @@ Maliyet: günlük hazırlık görevi mevcut akışla, ek saat yok. Hafta bozulur
 
 ## Büyüme takibi (28.12.2026)
 - 22:40 TSİ. Toplam NÜFUS 46 (YT 16 okundu; TT 11, IG 18, Threads 0, FB 1 son bilinen) → günlük 0, haftalık +3 (21.12: 43). Öne çıkan: YouTube kanal sayacı 20.329 → 20.634 (+305). B32 YouTube/TikTok/Threads/Facebook'ta vidIQ listesinde completed (yayın eksiği yok). UYARI: Windsor okumaları hâlâ duraklatılmış (ücretsiz planda 4 hesap bağlı, 1 izinli) → B32 izlenmesi, TikTok/Threads/FB takipçi ve izlenme 2. gün OKUNAMADI. Çözüm (kullanıcı kararı): Windsor'da 3 hesabın bağlantısını kesmek ya da Standard plana geçmek. vidIQ'da yalnız 0 kredilik araçlar kullanıldı.
+
+## Oy durumu (28.12 23:35 TSİ, IG/TT yorum görevi)
+- B32 (son yayınlanan; TikTok 7724371359324998933; A = Öncü atlı gönderelim, B = Burada bekleyelim): TikTok A 0 – B 0, Instagram okunmadı (kullanıcı kararı 20.12). Toplam A 0 – B 0. B31 (kapalı; A = Önce askerimizi sayalım, B = Hemen üstlerine gidelim): TikTok A 0 – B 0; kayıtlı sonuç değişmedi. Yeni yorum yok, yanıt gönderilmedi. Okuma Apify ile (Windsor get_data duraklatılmış). Apify ~0,01 USD.
