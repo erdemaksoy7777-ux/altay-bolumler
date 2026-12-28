@@ -1,4 +1,4 @@
-"""Bolum 31: parcalari kirp + es ekle. bolum22 klasorunde: python3 ../kaynak/es21.py"""
+"""Bolum 32: parcalari kirp + es ekle. bolum22 klasorunde: python3 ../kaynak/es21.py"""
 import numpy as np, json, subprocess
 from scipy.io import wavfile
 sr=24000
