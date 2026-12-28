@@ -7,7 +7,7 @@ W=[[w,round(a['start_ms']/1000,2),round(a['end_ms']/1000,2)] for w,a in zip(sen,
 pz=json.load(open('../bolum32/parca_zaman.json'))
 CARD=round(pz['q'][1]+.03,2); A=pz['pA_harf'][0]; B=pz['pB_harf'][0]; CALL=pz['call'][0]; END=round(pz['call'][1]+.12,2); DUR=round(END+1.25,2)
 Q0=pz['q'][0]
-cut=[0,.7,pz['h2'][0],2.6,pz['r'][0],4.9,pz['t'][0],7.2,pz['s'][0],9.4,Q0,CARD,round((CARD+B)/2,2),B,round((B+CALL)/2,2),round(CALL-.05,2),END]
+cut=[0,.7,pz['h2'][0],2.6,pz['r'][0],round(pz['r'][0]+1.3,2),pz['t'][0],round(pz['t'][0]+1.05,2),pz['s'][0],round(pz['s'][0]+.95,2),Q0,CARD,round((CARD+B)/2,2),B,round((B+CALL)/2,2),round(CALL-.05,2),END]
 fn=['hook32','tally32','ans32','count32','fires31','scout32','broke32','bow32','spin32','leave32','ask31','send32','thin32','camps31','fog32','split30','end32']
 assert len(cut)==len(fn)
 Wh,Y,R='#ffffff','#ffd23f','#ff6a4a'
@@ -19,7 +19,7 @@ tx=[[0,cut[2],'TAHMİN ET:',100,Wh,'KAÇ ATLI?',.25,120,Y,10],
  [Q0,CARD,'ŞİMDİ NE',120,Wh,'YAPALIM?',Q0+.35,120,Y,10],
  [CALL,END,'CEVABINI',120,Wh,'YORUMLARA YAZ',CALL,96,Y]]
 d={'dur':DUR,'words':W,'tim':{'card':CARD,'a':A,'b':B,'call':CALL,'sub':END+.1,'lab':None},'cut':cut,'fn':fn,
- 'opts':['Öncü atlı gönderelim','Ama ordu daha azalır','Obada bekleyelim','Ama düşmanı göremeyiz'],'tx':tx,'end':['ÖNCÜLER','NEREDE?']}
+ 'opts':['Öncü atlı gönderelim','Ama ordu eksilir','Burada bekleyelim','Ama düşmanı göremeyiz'],'tx':tx,'end':['ÖNCÜLER','NEREDE?']}
 open('b32.js','w').write('window.B16='+json.dumps(d,ensure_ascii=False)+';')
 open('../bolum32/sfx32.json.js','w').write('x='+json.dumps({'dur':DUR,'cut':cut,'tim':d['tim']}))
 s=open('scene31.html').read()

@@ -6,7 +6,7 @@ JS="""()=>{
  ctx.fillStyle=lg(0,1300,0,1920,[[0,'rgba(10,8,30,0)'],[1,'rgba(10,8,30,.92)']]);ctx.fillRect(0,1300,W,620);
  const t=(s,y,fs,col)=>{ctx.font='900 '+fs+'px '+FONT;ctx.textAlign='center';ctx.textBaseline='middle';ctx.lineJoin='round';ctx.lineWidth=fs*.23;ctx.strokeStyle='#07050f';ctx.strokeText(s,540,y);ctx.fillStyle=col;ctx.fillText(s,540,y);};
  t('GÜN 32/60',230,110,'#ffffff');
- t('KAÇ ASKER',1540,170,'#ffffff');t('VAR?',1760,135,'#ffd23f');
+ t('ÇOK',1540,190,'#ffffff');t('AZ!',1760,170,'#ff6a4a');
  return cv.toDataURL('image/png').slice(22);}"""
 with sync_playwright() as p:
     b=p.chromium.launch();pg=b.new_page(viewport={'width':1080,'height':1920})
