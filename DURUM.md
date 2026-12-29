@@ -3179,7 +3179,7 @@ Trend avcısı, 07:24 TSİ. vidIQ kredisi kullanılmadı (hiçbir vidIQ aracı �
 ### Elenenler
 - "My 2026 exit song" / 2027 "intro song" (Fast Company, 28.12) – yıl sonu, şarkı, algoritma araması; mevsim BAHAR, telifli müzik (https://www.fastcompany.com/91663078/tiktok-users-are-discovering-their-2026-exit-song-heres-how-to-find-yours?partner=rss).
 - Virlo 28.12 listesinin geri kalanı: anime büyü/kötü gülüş replikleri (telifli karakter), "wish for 2027" (3. kez elendi; lüks/yılbaşı), Noel şarkı lip-sync'leri, çift kıyafeti, "two boyfriends", şarkılı slayt, yavaş çekim müzik videosu (B32'de kullanıldı), "baby faces" (düşüşte), ünlü röportaj repliği (https://virlo.ai/trends?via=virlomedia).
-- "$54 lobster salad" fiyat tartışması, "In my hood, everybody… except me" (B27'den önce kullanıldı), şarkı sesleri – modern/telif/tekrar (https://blog.mean.ceo/tiktok-trends-december-2026/, 23.12).
+- "$54 lobster salad" fiyat tartışması, "In my hood, everybody… except me" (önceki notlarda önerildi), şarkı sesleri – modern/telif/tekrar (https://blog.mean.ceo/tiktok-trends-december-2026/, 23.12).
 - Reels: "ChatGPT Wrapped", "December Really Said…", Elf on the Shelf, Noel şarkıları – marka/modern/yılbaşı (https://www.socialpilot.co/blog/instagram-reels-trends).
 - YouTube Shorts: 23.12'den sonra yeni veri yok; quiz/karşılaştırma/kamera açısı önceki notlarda kullanıldı (https://blog.mean.ceo/youtube-shorts-trends-december-2026/).
 - Türkiye gündemi: yoğun kar ve okul tatilleri (ör. https://www.karar.com/guncel-haberler/son-dakika-valilikler-pes-pese-duyurdu-4-ilde-egitime-kar-engeli-2017630) – hikâye mevsimi BAHAR, dışarıda; tarihi doğrulanabilen sis/pus haberi bulunamadı.
