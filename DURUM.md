@@ -3289,3 +3289,6 @@ Senaryo editörü, 07:52 TSİ. vidIQ kullanılmadı (0 kredi). **Saniye saniye e
 
 ## Oy durumu (29.12 20:35 TSİ, IG/TT yorum görevi)
 - B33 (son yayınlanan; TikTok 7724742803389009170; A = Gizlice yaklaşalım, B = Hızla ilerleyelim): TikTok A 0 – B 0, Instagram okunmadı (kullanıcı kararı 20.12). Toplam A 0 – B 0. B32 (kapalı; A = Öncü atlı gönderelim, B = Burada bekleyelim): TikTok A 0 – B 0; kayıtlı sonuç değişmedi. Yeni yorum yok, yanıt gönderilmedi. Okuma Apify ile (Windsor get_data duraklatılmış). Apify ~0,03 USD.
+
+## Oy durumu Threads/Facebook (29.12 20:48 TSİ, Threads/FB yorum görevi)
+- B33 (son yayınlanan; A = Gizlice yaklaşalım, B = Hızla ilerleyelim) ve B32 (önceki; A = Öncü atlı gönderelim, B = Burada bekleyelim): Threads ve Facebook yine OKUNAMADI (Windsor get_data ücretsiz planda 4 hesap bağlı → okumalar duraklatıldı; üst üste 7. çalıştırma). Tekrar denenmedi, yanıt gönderilmedi. Çözüm (kullanıcı kararı): Windsor'da 3 hesabın bağlantısını kesmek ya da Standard plana geçmek.

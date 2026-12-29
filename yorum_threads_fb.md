@@ -13,3 +13,4 @@ Windsor alanları: threads → post_id, post_text, post_timestamp, reply_id, rep
 - 28.12 20:48 | Threads + Facebook | B32/B31 | – | – | okuma yapılamadı (Windsor ücretsiz plan: 4 hesap bağlı, okumalar duraklatıldı) | hata
 - 28.12 23:48 | Threads + Facebook | B32/B31 | – | – | okuma yapılamadı (Windsor ücretsiz plan: 4 hesap bağlı, okumalar duraklatıldı) | hata
 - 29.12 12:48 | Threads + Facebook | B32/B31 | – | – | okuma yapılamadı (Windsor ücretsiz plan: 4 hesap bağlı, okumalar duraklatıldı) | hata
+- 29.12 20:48 | Threads + Facebook | B33/B32 | – | – | okuma yapılamadı (Windsor ücretsiz plan: 4 hesap bağlı, okumalar duraklatıldı) | hata
