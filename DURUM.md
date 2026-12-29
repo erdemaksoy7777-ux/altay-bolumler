@@ -3152,3 +3152,42 @@ Maliyet: günlük hazırlık görevi mevcut akışla, ek saat yok. Hafta bozulur
 
 ## Oy durumu Threads/Facebook (28.12 23:48 TSİ, Threads/FB yorum görevi)
 - B32 (son yayınlanan; A = Öncü atlı gönderelim, B = Burada bekleyelim) ve B31 (kapalı): Threads ve Facebook yine OKUNAMADI (Windsor get_data ücretsiz planda 4 hesap bağlı → okumalar duraklatıldı; üst üste 5. çalıştırma). Tekrar denenmedi, yanıt gönderilmedi. Çözüm (kullanıcı kararı): Windsor'da 3 hesabın bağlantısını kesmek ya da Standard plana geçmek.
+
+## TREND NOTU (B 33, 29.12.2026)
+Trend avcısı, 07:24 TSİ. vidIQ kredisi kullanılmadı (hiçbir vidIQ aracı çağrılmadı). yt-viral yüklenmedi (YouTube bu oturumun ağ izninde yok; kaynak yalnız web). Plan okundu (Claude Docs): B33 "Keşif – Öncü atlılar" (kanca "Öncü atlılar bir şey gördü ve geri dönmedi."), B34 "Pusu – Pusu kurma ya da kaçınma", B35 "Kuşatma – Komşu kale". Bekleyen oy (B32, B33'e gömülür): A = Öncü atlı gönderelim (ama ordu daha azalır) / B = Obada bekleyelim (ama düşmanı göremeyiz); 28.12 23:35'te TikTok A 0 – B 0, Threads/FB okunamadı. DEĞİŞMEZ. Mevsim BAHAR. Önceki notların trendleri tekrar önerilmedi (göz, pazar, en uzun gece, iç içe uzaklaşma, altın, hayal/gerçek, "herkes …, bir ben hariç", "paran nereye gitti", "Beni tanıdın mı?", "Seni neden kandırayım?", hediye kutusu, yıl özeti, "Beğendin mi? / Pek değil.", patron ve yeni gelen, "iki tür insan", boş → dolu, katılımcının gözünden, kötü kim, dev kalabalık/sayaç, tahmin et, yavaş çekimde kımıldamayan kişi). Dünkü Trend 2 (yavaş tur) B32 bitişinde kullanıldı; B33'te tekrar edilmez.
+
+**BUGÜN İÇİN TEK ÖNERİ (B33): Trend 1, rota çizgisi haritası ("Travel Wrapped" kalıbının zamansız özü).** Öncü atlıların yolu deri bir harita üstünde ilerleyen tek bir çizgiyle gösterilir; çizgi bir tepenin ardında aniden durur. Ekran yazısı «İZ BURADA BİTTİ». Seslendirmeye kelime eklenmez; kanca cümlesi plandan aynen. Plan olayı, B32 oy sonucu ve yeni şıklar değişmez. Güç: ORTA (tek kaynak, trend küçük-orta: 85 üretici) → bildirim gönderilmedi.
+
+### Trend 1 – "2026 Travel Wrapped": haritada çizilen rota
+- Nedir: kişinin bir yıllık yolculuklarını, dünyada uçuş çizgileri çizilen 3B bir küreyle özetleyen format. Virlo 28.12: "Fresh", haftalık 85 üretici (+%158), örnek videolar 1,8 M ve 564 B. Zamansız özü: haritada ilerleyen bir çizginin izleyiciyi "nereye varacak?" diye tutması. (27.12'de "2026 seyahat özeti" yıl özeti olarak elenmişti; burada yıl özeti, küre, uçak, yılbaşı KULLANILMAZ, yalnız çizilen rota.)
+- Kaynak: https://virlo.ai/trends?via=virlomedia (28.12.2026 güncellemesi).
+- Neden bugün: B33 "Keşif" doğrudan bir yol hikâyesi; çizginin durduğu nokta kancadaki "geri dönmedi" cümlesinin görsel karşılığı ve B32 oy sonucunun iki yönüne de uyar (A: gönderdik, çizgi durdu / B: bekledik, sonunda gönderdik, çizgi durdu). Tarih/strateji nişinde haritalı Shorts zaten tanıdık; izleyiciye 0–2 sn'de takip edecek bir hareket verir.
+- 1206 hâli (sahne): 0 sn: Altay'ın elinde deri üstüne kömürle çizilmiş bozkır haritası (oba, nehir, iki tepe; yazı/ülke adı yok). Kırmızı aşı boyasıyla bir çizgi obadan çıkıp tepelere doğru ilerler (≤1,2 sn), ikinci tepenin ardında aniden durur; sert kesme → gerçek bozkırda boş tepe, rüzgârda otlar, tek başıboş eyerli at. Ekran yazısı önerisi: «İZ BURADA BİTTİ» (yedek: «ÜÇ ATLI GİTTİ. DÖNEN YOK.» — sayı plana/senaryoya uymuyorsa kullanılmaz).
+- Kanca açısı: kanca cümlesi değişmez; çizgi kancanın ilk kelimesiyle başlar, "geri dönmedi" kelimesinde durur (cümle bitmeden). Bitiş kartı aynı haritaya dönebilir: çizginin durduğu noktada küçük bir ateş/duman işareti → B34 "Pusu" merakı.
+- Dikkat: 3B küre, uçak, modern harita yazısı, şablon/uygulama adı, şarkı YOK. Gerçek ülke/sınır/şehir adı yazılmaz. Kan ve ölüm gösterilmez (başıboş at yeterli). İkinci yorum çağrısı yok.
+- Risk: düşük. Bölüm: B33 (bugün); kullanılmazsa B34 (pusu yeri haritada işaretlenir).
+
+### Trend 2 – "Curl Your Toes Rhythm Game" (ritme uy, vuruşları yakala)
+- Nedir: notalar bir çizgiye düşerken kişinin ritimle ayak parmaklarını kıvırdığı oyun formatı. Virlo: ilk görülme 22.12.2026, 7 günde 63 üretici (önceki hafta 0), 85 video, toplam 10,5 M izlenme, en iyi video 1,7 M; 28.12'de "Fresh / erken". Zamansız özü: izleyicinin bir ritmi içinden takip etmesi ve ritim bozulunca irkilmesi.
+- Kaynak: https://virlo.ai/trends/curl-your-toes-rhythm-game (28.12.2026).
+- Neden: kısa videoda ses kancası; ritmin bir vuruşu eksildiğinde izleyici "ne oldu?" diye kalır. Pusu bölümünde dinleme anı için doğal.
+- 1206 hâli (sahne): pusudaki atlılar yere kulak verir; ekranın altında nal vuruşları küçük noktalar hâlinde bir çizgiye düşer (dörtnala ritim: tak-tak-tak). Bir vuruş eksilir, ritim durur, tam sessizlik → başını kaldıran Börte/Altay. Ekran yazısı önerisi: «NAL SESİ KESİLDİ». Seslendirmeye kelime eklenmez.
+- Kanca açısı: ilk 1 sn'de yalnız ritim (görsel nokta + ses), kanca cümlesi ritmin üstüne; kesilme anı ilk 2 sn içinde.
+- Dikkat: kaynaktaki ses/şarkı ve oyun arayüzü KULLANILMAZ; yalnız nal ritmi (kendi ses efekti). Ayak/beden şakası yok, ton gerilim. "Sen de dene" çağrısı yok.
+- Risk: orta (çok yeni, tek kaynak; ritim noktaları modern arayüz gibi görünebilir → yalnız ses kullanmak da yeterli). Bölüm: B34 (N+1); B33'te Trend 1 ile birlikte KULLANILMAZ (ikisi birden ağır).
+
+### Elenenler
+- "My 2026 exit song" / 2027 "intro song" (Fast Company, 28.12) – yıl sonu, şarkı, algoritma araması; mevsim BAHAR, telifli müzik (https://www.fastcompany.com/91663078/tiktok-users-are-discovering-their-2026-exit-song-heres-how-to-find-yours?partner=rss).
+- Virlo 28.12 listesinin geri kalanı: anime büyü/kötü gülüş replikleri (telifli karakter), "wish for 2027" (3. kez elendi; lüks/yılbaşı), Noel şarkı lip-sync'leri, çift kıyafeti, "two boyfriends", şarkılı slayt, yavaş çekim müzik videosu (B32'de kullanıldı), "baby faces" (düşüşte), ünlü röportaj repliği (https://virlo.ai/trends?via=virlomedia).
+- "$54 lobster salad" fiyat tartışması, "In my hood, everybody… except me" (B27'den önce kullanıldı), şarkı sesleri – modern/telif/tekrar (https://blog.mean.ceo/tiktok-trends-december-2026/, 23.12).
+- Reels: "ChatGPT Wrapped", "December Really Said…", Elf on the Shelf, Noel şarkıları – marka/modern/yılbaşı (https://www.socialpilot.co/blog/instagram-reels-trends).
+- YouTube Shorts: 23.12'den sonra yeni veri yok; quiz/karşılaştırma/kamera açısı önceki notlarda kullanıldı (https://blog.mean.ceo/youtube-shorts-trends-december-2026/).
+- Türkiye gündemi: yoğun kar ve okul tatilleri (ör. https://www.karar.com/guncel-haberler/son-dakika-valilikler-pes-pese-duyurdu-4-ilde-egitime-kar-engeli-2017630) – hikâye mevsimi BAHAR, dışarıda; tarihi doğrulanabilen sis/pus haberi bulunamadı.
+
+### Kaynaklar
+- https://virlo.ai/trends?via=virlomedia
+- https://virlo.ai/trends/curl-your-toes-rhythm-game
+- https://www.fastcompany.com/91663078/tiktok-users-are-discovering-their-2026-exit-song-heres-how-to-find-yours?partner=rss
+- https://blog.mean.ceo/tiktok-trends-december-2026/
+- https://www.socialpilot.co/blog/instagram-reels-trends
+- https://blog.mean.ceo/youtube-shorts-trends-december-2026/
