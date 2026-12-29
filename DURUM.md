@@ -3191,3 +3191,59 @@ Trend avcısı, 07:24 TSİ. vidIQ kredisi kullanılmadı (hiçbir vidIQ aracı �
 - https://blog.mean.ceo/tiktok-trends-december-2026/
 - https://www.socialpilot.co/blog/instagram-reels-trends
 - https://blog.mean.ceo/youtube-shorts-trends-december-2026/
+
+## SENARYO NOTU (B 33, 29.12.2026)
+Senaryo editörü, 07:52 TSİ. vidIQ kullanılmadı (0 kredi). **Saniye saniye eğri YOK (3. gün):** Windsor get_data 07:53'te yine reddetti (ücretsiz plan 1 hesap, 4 bağlı → TikTok/YouTube/Threads/Facebook okunamadı). Tek veri: Apify profil taraması (clockworks/tiktok-profile-scraper, ~0,01 USD, 29.12 07:53; izlenme/beğeni/yorum). Instagram okunmadı (20.12 kullanıcı kararı). Plan Claude Docs'tan okundu: B33 "Keşif – Öncü atlılar"; kanca "Öncü atlılar bir şey gördü ve geri dönmedi."; bitiş "Biri döndü, yarısı kanlıydı." (kan yasak → aşağıda kansız karşılığı); B34 "Pusu" (kanca "Düşman pusuya yakalanmak üzere. Ya da biz."). yt-retention ve yt-script Skill ile yüklendi; kanca puanı elle (hookscore Türkçe ayırt etmiyor). Plan olayı ve bekleyen B32 oyu (A = Öncü atlı gönderelim, ama ordu eksilir / B = Burada bekleyelim, ama düşmanı göremeyiz; 28.12 23:35 TikTok A 0 – B 0, Threads/FB okunamadı → oy gelmezse A) DEĞİŞMEDİ.
+
+### Hata analizi (TikTok toplam sayılar; eğri yok, HEPSİ İPUCU)
+| Video | süre | izl. | beğeni | yorum |
+|---|---|---|---|---|
+| B29 (25.12) | 22 sn | 95 | 8 | 0 |
+| B30 (26.12) | 23 | 104 | 1 | 0 |
+| B31 (27.12) | 22 | 104 | 1 | 0 |
+| **B32 (28.12, ~13 sa)** | 23 | **98** | **4** | **0** |
+| Ara içerik 28.12 | 12 | 103 | 3 | 0 |
+- **En büyük hata (tekrar eden): "100 izlenme tavanı + sıfır yorum".** Son 12 TikTok videosunun hepsi 86–105 izlenme, 12'sinde de 0 yorum, 0 paylaşım; takipçi 11'de sabit. TikTok ilk havuzdan (~100) ileri itmiyor. Son bilinen eğrilerde (B27–B30) karta (~11–12 sn) izleyicinin ~%9'u ulaşıyordu → karta ~9 kişi; "Cevabını yorumlara yaz" bu kişilerden de yanıt almıyor.
+- Kalıp adı: **"geç ve zahmetli oy çağrısı"**: soru 10–11. sn'de, çağrı cümlesi genel ("cevabını yaz" = cümle kurmak gerekir gibi okunuyor). Eğri olmadığı için kayıp saniyesi bugün eşleştirilemedi; B30'da en sert düşüş 1→2 sn idi (kalanın %39'u), o tarihten sonra ölçülemedi.
+- Plan kancası 8 kelime ("…bir şey gördü ve geri dönmedi", ~2,6 sn) → ≤1,9 sn kuralını aşar; plan bitişi kan içerir → ikisi de kısaltılmalı/yumuşatılmalı.
+
+### Önceki değişiklik (B32) işe yaradı mı?
+- **Ölçülemedi** (eğri yok). İpucu: B32 izlenme 98 (B31 104), beğeni 4 (B31 1) → beğeni/izlenme %1 → %4; ~100 izlenmede 3 beğenilik fark gürültü sayılır. "Soru-kanca + cevap h2'nin ilk hecesinde" kuralı ZARAR işareti yok, KALIR; Windsor açılınca B31/B32 eğrileri B30 ile kıyaslanmalı.
+
+### B33'te UYGULANACAK değişiklikler (2)
+1. **Kısa kanca + TREND NOTU Trend 1 (rota çizgisi) aynı anda:** h1 = "Öncü atlılar geri dönmedi!" (4 kelime, ~1,3 sn; plan kancasının özü). 0. sn'den itibaren deri harita üstünde kırmızı çizgi obadan ilerler ve "dönmedi" hecesinde tepenin ardında DURUR; h2'nin ilk hecesinde sert kesme → gerçek bozkırda boş tepe ve başıboş eyerli at. Ekran yazısı h1: «İZ BURADA BİTTİ». Amaç: 0–2 sn'de göz takip edecek tek hareket + "nereye vardı?" merakı. Plan cümlesinin "bir şey gördü" kısmı s cümlesinde ödenir.
+2. **Kolay oy çağrısı (kural içi kelime değişikliği):** çağrı cümlesi "Tek harf yeter, yorumlara yaz." (5 kelime; yorum çağrısı soruya bağlı ve sonda, YENİ VİDEO YAPISI sırası aynı). Ekran yazısı «A MI, B Mİ? TEK HARF YAZ». Haftalık raporun (28.12) 1. önerisini uygular. Sesli "A mı B mi" denmez (ASR tek harfleri kaçırabilir). Ölçüt: B33'te ≥1 yorum/oy (son 12 videoda 0).
+- B28–B32 kuralları aynen: kanca ≤5 kelime virgülsüz ≤1,9 sn; 2. kesme ve yazı h2'nin ilk hecesinde; 0–5 sn ışık düşmez; 0–4 sn flaş/bulanık/fade yok, her karede yüz ya da tam gövde hareket (harita karesinde Altay'ın eli ve yüzü kenarda); 3–4. sn'de nötr/bekleyen yüz yok; aynı yüz üst üste iki kesmede yok; h1/h2'de önceki bölüme ait etiket yok; hızlandırma yok, parça ≤10 kelime.
+
+### Kancalar (açıklık 3, tehlike 3, somutluk 2, ≤1,8 sn 2)
+1. **SEÇİLEN: "Öncü atlılar geri dönmedi!"** 9,0 (3/2,5/1,5/2). 4 kelime, jargon yok, kayıp + "neden?" boşluğu; görselde duran çizgi.
+2. "İz bu tepede bitti!" 7,5 (2/2/2/1,5). Görsel güçlü, ama kimin izi belirsiz.
+3. "Öncü atlılar bir şey gördü ve geri dönmedi." 6,0 (3/2,5/0,5/0). Plan kancası; 8 kelime ~2,6 sn, kural dışı uzun.
+
+### Önerilen seslendirme (45 kelime; tahmin ~21,5 sn ses + 1,2 sn kart ≈ 22–23 sn; B32: 45 kelime, 23,08 sn)
+Öncü atlılar geri dönmedi! İki atlı gönderdik, izleri bir tepede bitti. Sonra biri döndü, yüzü bembeyazdı. Tepenin ardında bir ordu bekliyor, dedi. Peki şimdi ne yapalım? A şıkkı. Gizlice yaklaşalım, ama yavaş kalırız. B şıkkı. Dörtnala gidelim, ama tozumuz görünür. Tek harf yeter, yorumlara yaz.
+- Parçalar (10, her biri ≤10 kelime): h1 (4) · h2 (7, oy A sonucu "gönderdik" + ordu eksildi) · t (5, plan bitişinin kansız hâli) · s (6, "bir şey gördü"nün cevabı, B34 pusu merakı) · q (4) · A harf · A (5) · B harf · B (5) · çağrı (5). Ayrı r parçası yok (kelime bütçesi; sahne tablosunda r'nin görsel karşılığı h2'de).
+- **Oy:** 28.12 23:35'te B32 TikTok A 0 – B 0 → oy gelmezse A: metin aynen. Sabah yeniden say. **B kazanırsa** yalnız h2: "Bekledik, sonunda iki atlı gönderdik; iz bitti." yerine parça kuralına uygun "Sonunda iki atlı gönderdik, iz tepede bitti." (7); ekran yazısı aynı.
+- TREND NOTU Trend 1 (rota çizgisi) KULLANILDI (h1–h2 görseli + bitiş kartında çizginin durduğu noktada ince duman → B34 pusu); seslendirmeye trend için kelime eklenmedi. Trend 2 (nal ritmi) B34'e bırakıldı.
+- Oylanacak (B34'e gömülür): A = Gizlice yaklaşalım (ama yavaş kalırız) / B = Dörtnala gidelim (ama tozumuz görünür). İkisi ≤5 kelime, bedelli; B34 "Düşman pusuya yakalanmak üzere. Ya da biz."e iki yönden bağlanır (A → sessiz yaklaşıp pusuyu biz kurarız / B → toz bizi ele verir, pusu bize kurulur). Sabah görevi başka şık seçerse bu öneriyi geçersiz say.
+- Kelime riski: "bembeyazdı", "tozumuz" ASR'de bölünebilir; kelime_kontrol 'eksik' derse yedek: "yüzü sapsarıydı" / "ama toz kaldırırız".
+- Süre 20 sn'nin altında kalırsa kelime ekleme; bitiş kartı 1,2 → en çok 1,6 sn.
+
+### Sahne, ekran yazısı, kesme (saniyeler tahmin; gerçek parca_zaman.json'a göre kaydır)
+| Sn | Cümle | Sahne | Ekran yazısı |
+|---|---|---|---|
+| 0–1,3 | Öncü atlılar geri dönmedi! | 0: Altay'ın eli deri haritayı tutar (yüzü üst kenarda, ciddi), kırmızı çizgi obadan ilerler; 0,7: çizgi tepenin ardında durur (TREND 1). Yazı/ülke adı yok | İZ BURADA BİTTİ |
+| ~1,5–3,9 | İki atlı gönderdik, izleri bir tepede bitti. | 1,5 (h2 ilk hecesi, sert kesme): gerçek bozkır, boş tepe, rüzgârda otlar, başıboş eyerli at dörtnala geri koşar (hareket). 2,7: nal izleri tepenin sırtında kesilir, Altay ve Börte iz başında çömelir (yüzler) | İZ TEPEDE BİTTİ |
+| ~4,3–6,2 | Sonra biri döndü, yüzü bembeyazdı. | 4,3: alacakaranlık, tek atlı sendeleyerek obaya girer (tam gövde, yara/kan YOK). 5,3: atlının solgun yüzü yakın plan, gözleri ufukta (korkmuş, nötr değil) | BİRİ DÖNDÜ |
+| ~6,6–8,8 | Tepenin ardında bir ordu bekliyor, dedi. | 6,6: atlı titreyen eliyle tepeyi gösterir. 7,7: tepenin ardından görünen sayısız mızrak ucu/tuğ siluet (yüz yok, uzak) | TEPENİN ARDINDA ORDU! |
+| ~9,2–10,3 | Peki şimdi ne yapalım? | Altay kameraya döner | ŞİMDİ NE YAPALIM? + seri şeridi |
+| ~10,6–18,0 | A / B | A ve bedeli (2 kesme: atlılar yaya, atlarını yedekte çekerek çalılardan sessiz ilerler → güneş batar, hâlâ yoldalar); B ve bedeli (2 kesme: dörtnala atlılar → arkalarında yükselen büyük toz bulutu, tepede bir gözcü görür) | Gizlice yaklaşalım / Ama yavaş kalırız · Dörtnala gidelim / Ama tozumuz görünür |
+| ~18,4–19,9 | Tek harf yeter, yorumlara yaz. | iki şık yan yana, büyük A ve B | A MI, B Mİ? TEK HARF YAZ |
+| ~20,2–21,4 | (bitiş kartı 1,2 sn) | deri haritaya dönüş: çizginin durduğu noktada ince duman → B34 pusu merakı; ilk kareye bağlanır | Takip et / ABONE OL |
+- CUT taslağı: 0, .7, h2 başı (~1.5), 2.7, t başı (~4.3), 5.3, s başı (~6.6), 7.7, q başı (~9.2), ~10.6 (kart), ~11.9, B, ~16.6, çağrı−.05, bitiş, son = bitiş +1,2. 0–4 sn sert kesme; soruya kadar ~1–1,2 sn'de bir kesme; son 10 sn ≥4 kesme.
+- Mevsim bahar; kan, yara, ölüm, çekilmiş kılıçla tehdit yok (plan bitişindeki "kanlıydı" KULLANILMAZ). Düşman gerçek boy/millet adıyla anılmaz; kesin tarihî sayı yok. Harita: modern yazı/sınır/küre/uçak yok. Telifli müzik yok.
+- Ölçüt (Windsor açılınca, B33 TikTok): 0→1 ≤%24, 1→2 kalanın <%30'u, ort. süre ≥4,0 sn; şimdilik ölçülebilen: ≥1 yorum/oy, izlenme >110 (tavan kırılması).
+
+### KULLANICI ONAYI GEREKİR
+- Senaryo için bugün yeni öneri yok. "Tek seferlik 17–18 sn deneme" (19.12'den beri) ve "haftada 1 bölümde B8 gizem kuyruğu (28–32 sn)" yanıtsız; 'KULLANICI KARARI (senaryo)' yok, UYGULANMAZ (YouTube deneyi 01.01'de bitince yeniden değerlendirilebilir).
+- Senaryo dışı, KULLANICI EYLEMİ (3. gün): Windsor okumaları duraklatılmış (ücretsiz plan 1 hesap, 4 bağlı). 3 hesabın bağlantısını kesmek (TikTok kalsın: saniye saniye eğri yalnız orada) ya da Standard plana geçmek gerekiyor; yoksa B31–B33 değişikliklerinin etkisi ölçülemiyor.
