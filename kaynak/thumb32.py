@@ -2,7 +2,7 @@ import base64, pathlib, sys
 from playwright.sync_api import sync_playwright
 HERE=pathlib.Path(__file__).resolve().parent
 JS="""()=>{
- ctx.clearRect(0,0,W,H);hook32(1.0,.8);
+ ctx.clearRect(0,0,W,H);hook33(1.0,.8);
  ctx.fillStyle=lg(0,1300,0,1920,[[0,'rgba(10,8,30,0)'],[1,'rgba(10,8,30,.92)']]);ctx.fillRect(0,1300,W,620);
  const t=(s,y,fs,col)=>{ctx.font='900 '+fs+'px '+FONT;ctx.textAlign='center';ctx.textBaseline='middle';ctx.lineJoin='round';ctx.lineWidth=fs*.23;ctx.strokeStyle='#07050f';ctx.strokeText(s,540,y);ctx.fillStyle=col;ctx.fillText(s,540,y);};
  t('GÜN 32/60',230,110,'#ffffff');
