@@ -3263,3 +3263,10 @@ Senaryo editörü, 07:52 TSİ. vidIQ kullanılmadı (0 kredi). **Saniye saniye e
 - Bölüm 33 yayın: postId 8714160e-3015-49d5-8060-0b3cf95e2309; publicationId: YT 2aadb0ed-6646-4d03-8ea4-34f8049d7304, TikTok aa2e77a3-4c39-4437-ac18-493dcf8c29c9, Threads 18d0dd7c-0d9c-454e-8187-a69acb598306, Facebook ff237d13-d0aa-467b-a627-f35c92960092 (TikTok/Threads/Facebook 18:00 TSİ'ye zamanlı; YouTube private yüklendi, 18:00 +03:00'te public). Instagram bu görevde yayınlanmaz (20.12 kararı). Video: https://raw.githubusercontent.com/erdemaksoy7777-ux/altay-bolumler/7b84dc0a9f3b387bd060e850a010148714cfeb09/bolum33/bolum33.mp4
 - YouTube video id (B33): iLymSifFc-I. vidIQ ücretsiz plan: bugün 2 YouTube yükleme hakkı kaldı (B33 sonrası).
 - Ölçüt (B33 TikTok): ≥1 yorum/oy, izlenme >110; 0→1 ≤%24, 1→2 kalanın <%30'u, ort. süre ≥4,0 sn (Windsor açılınca ölç).
+
+## Baştan izle (29.12.2026, 11:00'e zamanlandı)
+- Facebook → B11: postId f83d8114-ece2-4d32-a8f7-11b0ed690d0b, publicationId b4e4a989-3e06-43ca-b4b2-0fec38089230.
+- Threads → B11: aynı postId, publicationId a035cbdd-c679-4566-b203-f9c54f7c703d (topicTag 'Türk Tarihi').
+- Video: raw 8c37a98…/bolum11/bolum11.mp4 (1080x1920, 28,83 sn), uploadId d044f3c4-cbb1-4df5-9c62-e8c7b80ba4ad. Oy sonucu: A 0 – B 1 → komşudan yardım; metin 'seyirciler komşudan yardım istemeyi seçti', kriz cümlesi videodaki kanca ('Tuğrul'u affettik, ama halkı sayınca erzak yetmiyor!'), şıklar aciklama.txt / videodaki kartla aynı (A: Avlanalım… / B: Komşudan isteyelim…).
+- Instagram → ATLANDI (B18): 20.12 kullanıcı kararı (hesap hacklendi); kurtarıldı bildirimi yok. Instagram sırası B18'de bekliyor.
+- Kopya kontrolü: vidIQ listesinde (Threads/Facebook, 21.09–29.12) B1–B10 completed, B11 yoktu; bugün 11:00'de başka gönderi yok (yalnız B33 18:00). Publish 10:28 TSİ. Sıradaki (30.12): Facebook + Threads B12; Instagram B18 (yalnız kullanıcı bildirirse).
