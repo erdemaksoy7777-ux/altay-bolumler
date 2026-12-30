@@ -3431,3 +3431,7 @@ Pusu kimin için kuruldu? Bizim için! Çalıların ardında okçular bekliyordu
 
 ## Oy durumu Threads/Facebook (30.12 12:48 TSİ, Threads/FB yorum görevi)
 - B33 (son yayınlanan; B34 18:00'de çıkacak; A = Gizlice yaklaşalım, B = Hızla ilerleyelim) ve B32 (önceki; A = Öncü atlı gönderelim, B = Burada bekleyelim): Threads ve Facebook yine OKUNAMADI (Windsor get_data ücretsiz planda 4 hesap bağlı → okumalar duraklatıldı; üst üste 9. çalıştırma). Tekrar denenmedi, yanıt gönderilmedi. Çözüm (kullanıcı kararı): Windsor'da 3 hesabın bağlantısını kesmek ya da Standard plana geçmek.
+## KULLANICI KARARI (30.12.2026): SERİ İPTAL
+- Kullanıcı: "Seriyi iptal ediyoruz". B34 zamanlaması iptal edildi (postId 7c03bbab-67e9-4409-80e2-f042b88bf490): TikTok, Threads, Facebook taslağa döndü; YouTube NPfZ-kNVj3w private, yayın zamanı kaldırıldı (taslak). Hiçbir şey silinmedi.
+- Günlük bölüm hazırlama görevi (09:41, trig_011jJgsLkJ6uSQaKjCemkM8B) kapatıldı. Diğer görevler (baştan izle, ara içerik, trend avcısı, senaryo editörü, büyüme takibi, yorum görevleri, Instagram 17:57) bu kararda dokunulmadı; kullanıcı ayrıca karar verecek.
+- Yeni bölüm hazırlanmaz, yayınlanmaz. Son hazırlanan: 34 (yayınlanmadı).
