@@ -3301,3 +3301,39 @@ Senaryo editörü, 07:52 TSİ. vidIQ kullanılmadı (0 kredi). **Saniye saniye e
 
 ## Oy durumu Threads/Facebook (29.12 23:48 TSİ, Threads/FB yorum görevi)
 - B33 (son yayınlanan; A = Gizlice yaklaşalım, B = Hızla ilerleyelim) ve B32 (önceki; A = Öncü atlı gönderelim, B = Burada bekleyelim): Threads ve Facebook yine OKUNAMADI (Windsor get_data ücretsiz planda 4 hesap bağlı → okumalar duraklatıldı; üst üste 8. çalıştırma). Tekrar denenmedi, yanıt gönderilmedi. Çözüm (kullanıcı kararı): Windsor'da 3 hesabın bağlantısını kesmek ya da Standard plana geçmek.
+
+## TREND NOTU (B 34, 30.12.2026)
+Trend avcısı, 07:24 TSİ. vidIQ kredisi kullanılmadı (trending/outliers/youtube_search 5 kredi/çağrı → çağrılmadı); yt-viral yüklenmedi (kredili adımlar). Kaynak yalnız web (WebSearch standard + WebFetch). Plan okundu (Claude Docs): B34 "Pusu – Pusu kurma ya da kaçınma", kanca "Düşman pusuya yakalanmak üzere. Ya da biz.", bitiş "Pusuda kim saklanıyordu?"; B35 "Kuşatma – Komşu kale" (kanca "Kalenin duvarları çok yüksek.", bitiş "Kale kapısı içeriden açıldı."); B36 "Su baskını – Nehir taktiği". Bekleyen oy (B33, B34'e gömülür): A = Gizlice yaklaşalım (ama yavaş kalırız) / B = Hızla ilerleyelim (ama tozumuz görünür); 29.12 23:40'ta TikTok A 0 – B 0, Threads/FB okunamadı. DEĞİŞMEZ. Mevsim BAHAR. Önceki notların trendleri tekrar önerilmedi (dünkü listeye ek: rota çizgisi B33'te kullanıldı). Dünkü Trend 2 (nal ritmi) B34'e ayrılmıştı; aşağıdaki Trend 1 onu tamamlar, yerine geçmez.
+
+**BUGÜN İÇİN TEK ÖNERİ (B34): Trend 1, vuruşa oturan kesme (beat-sync slayt kalıbının zamansız özü) + dünkü nal ritmi vuruş kaynağı olarak.** Açılışta dörtnala nal sesi (kendi efektimiz) tak-tak-tak; her vuruşta bir sert kesme (en çok 3 kesme, ilk 1,9 sn içinde): pusudaki göz → kımıldayan çalı → yaklaşan atlılar. Kancanın ikinci yarısı ("Ya da biz.") gelirken ritim KESİLİR, tam sessizlik, Altay başını kaldırır. Ekran yazısı «PUSU KİMDE?» (B33 bitiş kartındaki açık merakla aynı; yeni karakter/kelime yükü yok). Seslendirmeye trend için kelime eklenmez; plan olayı, B33 oy sonucu ve yeni şıklar değişmez. Güç: ORTA (Virlo tek kaynak, üretici sayıları küçük) → bildirim gönderilmedi.
+
+### Trend 1 – "Sunshine Moonlight" vuruşa kesilen slayt (beat-sync, kelime başına kesme)
+- Nedir: fotoğraf/kliplerin bir sesin vuruşlarına tam oturarak kesildiği slayt formatı, çoğu kez her kelimede bir ekran yazısı. Virlo 30.12: "Fresh", haftalık 78 üretici (+%2500); trend sayfası: ilk görülme 15.11.2026, 7 günde 104 üretici, toplam ~68,5 M izlenme, en iyi video ~2,2 M. Zamansız özü: görüntü değişiminin bir ritme kilitlenmesi ve ritim bozulunca izleyicinin irkilmesi. Aynı hafta "Curl your toes rhythm game" de Fresh, 73 üretici, +%3550 (dünkü Trend 2'nin kanıtı güçlendi).
+- Kaynak: https://virlo.ai/trends?via=virlomedia (30.12.2026 güncellemesi), https://virlo.ai/trends/sunshine-moonlight-good-times-boogie-slideshow
+- Neden bugün: plan kancası iki parçalı bir ters köşe ("Düşman pusuya yakalanmak üzere. / Ya da biz."); ritmin kesildiği an bu dönüşün sesli/görsel karşılığı olur. B30'da kaybın en serti 1→2 sn'deydi; 0–2 sn'de ritimli 3 kesme göz için hareket sağlar. Oyun iki yönde de çalışır: A çıkarsa sessiz yaklaşanlar biziz (nal sesi düşmanın), B çıkarsa dörtnala giden biziz (nal sesi bizim, toz bizi ele verir).
+- 1206 hâli (sahne): 0 sn kararmış çalılıkta tek göz yakın plan (yüz kuralı) → vuruş 2: rüzgârda kımıldayan çalı/ok ucu → vuruş 3: vadiden gelen atlıların tam gövde hareketi; "Ya da biz" hecesinde ses tamamen kesilir, sert kesme → Altay başını kaldırır, sırtının arkasındaki tepede bir siluet. Ekran yazısı önerisi: «PUSU KİMDE?» (yedek: «NAL SESİ KESİLDİ» — dünkü önerinin yazısı; ikisinden yalnız biri).
+- Kanca açısı: plan kancası 7 kelime (~2,3 sn, ≤5 kelime/≤1,9 sn kuralını aşar); senaryo editörü kısaltırsa ritim de ona göre: ör. 3 vuruş + "Pusu kuruldu. Ama kime?" gibi iki parçalı bir kısaltma (karar editörün). Ritim kesilmesi ikinci parçanın İLK hecesinde.
+- Dikkat: kaynaktaki ses/şarkı, CapCut şablonu, kelime kelime modern yazı animasyonu KULLANILMAZ; yalnız kendi nal efektimiz ve sert kesmeler. 0–4 sn flaş/bulanık/fade yok; aynı yüz üst üste iki kesmede yok; kan/yara yok, pusu yalnız siluet ve ok ucu ile; ikinci yorum çağrısı yok.
+- Risk: düşük. Bölüm: B34 (bugün); kullanılmazsa B36 (su sesi ritmi, "Su yükselirken bir ses duydum").
+
+### Trend 2 – "Tek kurallı oyun" Shorts'u (ör. tuzak kapılı taş-kâğıt-makas)
+- Nedir: tek ve açık bir kuralla kurulan, yanlış seçimin anında cezalandırıldığı oyun Shorts'ları. mean.ceo 29.12 güncellemesi: 22–27.12 arasında yayımlanan Shorts'ta öne çıkan dört formattan biri; örnek "Rock Paper Scissors Trapdoors" 101 M izlenme. Zamansız özü: izleyiciye kuralı 1 saniyede vermek ve "yanlış seçersen düşersin" gerilimi.
+- Kaynak: https://blog.mean.ceo/youtube-shorts-trends-december-2026/ (29.12.2026).
+- Neden: pusu = yanlış yolu seçenin tuzağa düşmesi; A/B oy yapımızla zaten uyumlu. Kural ekran yazısıyla verilir, seslendirme değişmez.
+- 1206 hâli (sahne): yukarıdan çekilmiş vadi; iki yol (çalılı patika / açık ova) — şıkların görsel karşılığı; ekran yazısı «TEK KURAL: YANLIŞ YOL = PUSU». Kart bölümünde (A/B) kullanılır, kancada değil (Trend 1 ile çakışmasın).
+- Dikkat: tuzak kapı/oyun arayüzü, ünlü yapımcı adı yok; düşme/ölüm gösterilmez; üçüncü şık eklenmez.
+- Risk: düşük. Bölüm: B34 kartında isteğe bağlı (Trend 1'le birlikte ağır gelirse atlanır) ya da B35/B37 (esirler: "tek kural: yanlış esire güvenme").
+
+### Elenenler
+- "Define aura" (Virlo 29.12: haftalık 44 üretici, %−35, ~58,8 M izlenme) – "aura" modern argo, ses bir film şarkısı; zamansız özü (güç anı) önceki "kimse kımıldamıyor"a yakın (https://virlo.ai/trends/define-aura).
+- Virlo 30.12 listesinin geri kalanı: anime büyü efekti (telifli karakter), evcil hayvan "diyet" sesi (şarkı/modern), Noel/yılbaşı sesleri, "wish for 2027" (4. kez), şarkılı yavaş çekim, iki erkek arkadaş lip-sync, konfeti pop, "baby faces" (düşüşte), Teen Titans gizemli şarkı (telifli karakter), Zara/old money (marka) (https://virlo.ai/trends?via=virlomedia).
+- SocialPilot TikTok (28.12 metaveri): ıstakoz salatası, foto geçişi, "In my hood…", patron ve yeni gelen, Vlogmas – modern/tekrar/yılbaşı (https://www.socialpilot.co/blog/tiktok-trends).
+- mean.ceo Shorts: bebek komedisi, sıralama (önceki notlarda), tek soruluk açıklama (uçak/pilot; modern) (https://blog.mean.ceo/youtube-shorts-trends-december-2026/).
+- Türkiye gündemi: yılbaşı ve kar – hikâye mevsimi BAHAR, yılbaşı ögesi kullanılmaz; doğrulanabilir zararsız ortak an bulunamadı.
+
+### Kaynaklar
+- https://virlo.ai/trends?via=virlomedia
+- https://virlo.ai/trends/sunshine-moonlight-good-times-boogie-slideshow
+- https://virlo.ai/trends/define-aura
+- https://blog.mean.ceo/youtube-shorts-trends-december-2026/
+- https://www.socialpilot.co/blog/tiktok-trends
