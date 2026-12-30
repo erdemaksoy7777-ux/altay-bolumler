@@ -3408,3 +3408,4 @@ Pusu kimin için kuruldu? Bizim için! Çalıların ardında okçular bekliyordu
 - Oylanacak (B35'e gömülür): A = Onlara biz pusu kuralım (ama gece bekleriz) / B = Başka yoldan dolaşalım (ama yolumuz uzar).
 - Bölüm 34 yayın: postId 7c03bbab-67e9-4409-80e2-f042b88bf490; publicationId: YT 245c40fb-fe82-4691-b26b-0a432adf7b25, TikTok f94b6cab-7e8d-4081-b52d-0e124c54610c, Threads 202fc546-4d54-43cb-ac24-4f9ff1f414fb, Facebook f6115a98-adf5-48cf-86cf-c9f83bd065ec (TikTok/Threads/Facebook 18:00 TSİ'ye zamanlı; YouTube private yüklenir, 18:00 +03:00'te public). Video: https://raw.githubusercontent.com/erdemaksoy7777-ux/altay-bolumler/ae9a36ee4121bcb8cd562630a4ac765633bdd7e9/bolum34/bolum34.mp4
 - Ölçüt (B34 TikTok): ≥1 yorum/oy, izlenme aynı günkü ara içeriğe ≥ eşit; Windsor açılınca 8. sn'de kalan ≥%12, ort. süre ≥4,0 sn.
+- YouTube video id (B34): NPfZ-kNVj3w (yüklendi, 18:00 +03:00'te public olacak). vidIQ ücretsiz plan: bugün 2 YouTube yükleme hakkı kaldı.
