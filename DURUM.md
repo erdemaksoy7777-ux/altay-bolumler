@@ -3337,3 +3337,59 @@ Trend avcısı, 07:24 TSİ. vidIQ kredisi kullanılmadı (trending/outliers/yout
 - https://virlo.ai/trends/define-aura
 - https://blog.mean.ceo/youtube-shorts-trends-december-2026/
 - https://www.socialpilot.co/blog/tiktok-trends
+
+## SENARYO NOTU (B 34, 30.12.2026)
+Senaryo editörü, 07:53 TSİ. vidIQ kullanılmadı (0 kredi). **Saniye saniye eğri YOK (4. gün):** Windsor get_data 07:53'te yine reddetti (ücretsiz plan 1 hesap, 4 bağlı → TikTok/YouTube/Threads/Facebook okunamadı). Tek veri: Apify profil taraması (clockworks/tiktok-profile-scraper, ~0,01 USD, 30.12 07:53). Instagram okunmadı (20.12 kullanıcı kararı). Plan Claude Docs'tan okundu: B34 "Pusu – Pusu kurma ya da kaçınma"; kanca "Düşman pusuya yakalanmak üzere. Ya da biz." (7 kelime); bitiş "Pusuda kim saklanıyordu?"; B35 "Kuşatma – Komşu kale". yt-retention ve yt-script Skill ile yüklendi; kanca puanı elle. Plan olayı ve bekleyen B33 oyu (A = Gizlice yaklaşalım, ama yavaş kalırız / B = Hızla ilerleyelim, ama tozumuz görünür; 29.12 23:40 TikTok A 0 – B 0, Threads/FB okunamadı → oy gelmezse A) DEĞİŞMEDİ. B33 zamanları (bolum33/parca_zaman.json): h1 0–1,44 · h2 1,66–4,34 · t 4,70–7,04 · s 7,40–9,80 · **q 10,16** · A 11,65 · B 15,17 · çağrı 18,78–20,83 · son 22,2.
+
+### Hata analizi (TikTok toplam sayılar; eğri yok, HEPSİ İPUCU, örneklem <110)
+| Video | süre | izl. | beğeni | yorum |
+|---|---|---|---|---|
+| B30 (26.12) | 23 sn | 104 | 1 | 0 |
+| B31 (27.12) | 22 | 104 | 1 | 0 |
+| B32 (28.12) | 23 | 98 | 4 | 0 |
+| **B33 (29.12, ~13 sa)** | 22 | **87** | **3** | **0** |
+| Ara içerik 29.12 | 12 | 87 | 2 | 0 |
+- **En büyük hata (tekrar eden): "geç gelen soru".** Soru 10,16. sn'de; son ölçülebilen eğrilerde (B27–B30) 10. sn'de izleyicinin yalnız ~%8–10'u kalıyordu → ~90 izlenmede soruyu/şıkları ~8 kişi görüyor. 13 videodur 0 yorum, 0 paylaşım, takipçi 11'de sabit. Oy çağrısının kelimesini değiştirmek (B33 "Tek harf yeter") bunu çözmedi; çağrıya ulaşan kişi sayısı çok az.
+- B33'ün düşük izlenmesi (87) bölüme özgü değil: aynı gün ara içerik de 87 → günlük dağıtım düşüşü, kanca suçlanamaz.
+- Kalıp adları: "geç gelen soru" (kanca → 3 hikâye cümlesi → soru), "ilk havuz tavanı" (~86–105 izlenme, 12+ video). B29–B33'te kanca 5 kez değişti, tavan kıpırdamadı → kanca kelimesi tek başına kaldıraç değil.
+
+### Önceki değişiklik (B33) işe yaradı mı?
+- **Kısa kanca + rota çizgisi:** ölçülemedi (eğri yok). İzlenme 87 (B32 98) ama aynı gün ara içerik de 87 → nötr say. Zarar işareti yok; "kanca ≤5 kelime, ilk 2 sn'de tek hareket" kuralı KALIR.
+- **"Tek harf yeter, yorumlara yaz.":** ölçüt (≥1 yorum, izlenme >110) TUTMADI: 0 yorum, 87 izlenme. Zararsız, kısa olduğu için kalabilir; ama sorun çağrının kelimesi değil, çağrıya ulaşan kişi sayısı → bugünkü 1. değişiklik.
+
+### B34'te UYGULANACAK değişiklikler (2)
+1. **Soru öne: hikâye 3 cümleden 2 cümleye (kural içi).** Kanca → 2 hikâye cümlesi → soru. Soru ~10,2 sn yerine **~8,0 sn**'de. YENİ VİDEO YAPISI sırası aynı (aksiyon kancası → ipucu → sonda soru → A/B → bağlı çağrı); süre ~20 sn (kural ~20–22; 17–18 sn denemesi DEĞİL). Kaybedilen ~6 kelime şık bedellerine verildi. Amaç: 8. sn'de kalan izleyici (son eğrilerde ~%11–17) 10. sn'dekinin (~%8–10) ~1,5 katı → soruyu gören kişi artar.
+2. **Soru-kanca + TREND NOTU Trend 1 (nal ritmine kesme).** h1 "Pusu kimin için kuruldu?" boyunca kendi nal efektimiz tak-tak-tak; her vuruşta sert kesme (3 kare: çalının ardında tek göz → kımıldayan ok ucu → vadiden gelen atlılar). Ritim h2'nin ilk hecesinde ("Bizim") KESİLİR: ~0,2 sn tam sessizlik + sert kesme, Altay başını kaldırır. Cevap h2'nin ilk hecesinde (B32 kuralı). Ekran yazısı «PUSU KİMDE?» (B33 bitiş kartındaki açık merakla aynı).
+- B28–B33 kuralları aynen: kanca ≤5 kelime virgülsüz ≤1,9 sn; 2. kesme ve yazı h2'nin ilk hecesinde; 0–5 sn ışık düşmez; 0–4 sn flaş/bulanık/fade yok, her karede yüz ya da tam gövde hareket (göz karesi yüz sayılır, ok ucu karesinde okçunun eli/omzu görünür); 3–4. sn'de nötr yüz yok; aynı yüz üst üste iki kesmede yok; h1/h2'de önceki bölüme ait etiket yok; hızlandırma yok, parça ≤10 kelime; ses durakları (virgül ~0,35, cümle sonu ~0,5 sn).
+
+### Kancalar (açıklık 3, tehlike 3, somutluk 2, ≤1,8 sn 2)
+1. **SEÇİLEN: "Pusu kimin için kuruldu?"** 9,0 (3/2,5/1,5/2). 4 kelime, soru-kanca, cevap h2'nin ilk hecesinde ("Bizim için!"); plan kancasının ters köşesi ("ya da biz") korunur.
+2. "Pusuya düşmek üzereydik!" 8,0 (2,5/3/1/1,5). Tehlike güçlü, ama merak boşluğu dar ("düşmedik demek").
+3. "Düşman pusuya yakalanmak üzere. Ya da biz." 6,0 (3/2,5/0,5/0). Plan kancası; 7 kelime + nokta duraklaması ~2,6 sn, kural dışı.
+
+### Önerilen seslendirme (44 kelime; tahmin ~19 sn ses + 1,2 sn kart ≈ 20 sn; B33: 45 kelime, 22,2 sn)
+Pusu kimin için kuruldu? Bizim için! Çalıların ardında okçular bekliyordu. Gizlice yaklaştığımız için onları önce biz gördük. Peki şimdi ne yapalım? A şıkkı. Onlara biz pusu kuralım, ama gece bekleriz. B şıkkı. Başka yoldan dolaşalım, ama yolumuz uzar. Tek harf yeter, yorumlara yaz.
+- Parçalar (9, her biri ≤10 kelime): h1 (4) · h2 (6; cevap "Bizim" ilk hecede) · t (7; B33 oy A sonucunu öder: gizli yaklaşma → pusuyu önce biz gördük) · q (4) · A harf · A (7) · B harf · B (6) · çağrı (5). Ayrı s parçası YOK (1. değişiklik).
+- **Oy:** 29.12 23:40'ta B33 TikTok A 0 – B 0 → oy gelmezse A: metin aynen. Sabah yeniden say. **B kazanırsa** h2+t ve şıklar: "Bizim için! Tozumuzu görüp yolumuzu kestiler. Okçular iki yanımızda, biz tam ortadaydık." / A: "Hemen geri çekilelim, ama yükler kalır." / B: "Dörtnala yarıp geçelim, ama atlar yorulur." (kan/çatışma gösterilmez).
+- Oylanacak (B35'e gömülür): A = Onlara biz pusu kuralım (ama gece bekleriz) / B = Başka yoldan dolaşalım (ama yolumuz uzar). İkisi ≤7 kelime, bedelli, plan "Pusu kurma ya da kaçınma" ile birebir; B35 "Kuşatma – Komşu kale"ye iki yönden bağlanır (A → pusuyu bozup kaleye ulaşırız / B → uzun yoldan kalenin arka duvarına çıkarız). Sabah görevi başka şık seçerse bu öneriyi geçersiz say.
+- Kelime riski: "yaklaştığımız" ASR'de bölünebilir; kelime_kontrol 'eksik' derse yedek t: "Gizlice geldik, onları önce biz gördük." (6).
+- Süre 19,5 sn'nin altında kalırsa çağrıyı "Tek harf yeter, hemen yorumlara yaz." yap (+1 kelime) ya da bitiş kartını en çok 1,6 sn'ye uzat; soruyu geri itecek cümle EKLEME.
+- TREND NOTU Trend 1 KULLANILDI (h1 nal ritmi + h2'de kesilme). Trend 2 ("tek kural: yanlış yol = pusu") kart bölümünde İSTEĞE BAĞLI: A/B karelerinde yukarıdan vadi ve iki yol; ağır gelirse atla.
+
+### Sahne, ekran yazısı, kesme (saniyeler tahmin; gerçek parca_zaman.json'a göre kaydır)
+| Sn | Cümle | Sahne | Ekran yazısı |
+|---|---|---|---|
+| 0–1,3 | Pusu kimin için kuruldu? | Nal sesi vuruşları: 0 çalının ardında tek göz yakın plan → 0,45 kımıldayan ok ucu (okçunun eli) → 0,9 vadiden gelen atlılar tam gövde. Yazı/şık yok | PUSU KİMDE? |
+| ~1,6–4,4 | Bizim için! Çalıların ardında okçular bekliyordu. | 1,6 ("Bizim" ilk hecesi): ritim kesilir, ~0,2 sn sessizlik, sert kesme → Altay başını kaldırır, gözleri kısılır (yüz, nötr değil). 2,9: alçak açı, çalılıkta sıra sıra eğilmiş okçu sırtları (yüz yok, siluet) | BİZİM İÇİN! |
+| ~4,8–7,6 | Gizlice yaklaştığımız için onları önce biz gördük. | 4,8: Altay ve Börte yaya, atları yedekte, çalılardan sürünür (tam gövde hareket). 6,2: Börte'nin yüzü yakın, parmağını dudağına götürür | ÖNCE BİZ GÖRDÜK |
+| ~8,0–9,1 | Peki şimdi ne yapalım? | Altay kameraya döner | ŞİMDİ NE YAPALIM? + seri şeridi |
+| ~9,5–16,3 | A / B | A ve bedeli (2 kesme: Altay'ın adamları okçuların arkasındaki tepeye sessizce dağılır → ay doğar, hâlâ bekliyorlar); B ve bedeli (2 kesme: kafile geri dönüp uzak patikaya sapar → uzayan yol, yorgun atlar). İsteğe bağlı Trend 2: yukarıdan vadi, iki yol | Biz pusu kuralım / Ama gece bekleriz · Başka yoldan dolaşalım / Ama yolumuz uzar |
+| ~16,7–18,7 | Tek harf yeter, yorumlara yaz. | iki şık yan yana, büyük A ve B | A MI, B Mİ? TEK HARF YAZ |
+| ~19,0–20,2 | (bitiş kartı 1,2 sn) | okçulardan birinin yüzü yarım gölgede, boynunda tanıdık bir muska → "Pusuda kim saklanıyordu?" merakı (B35'e); ilk kareye (göz) bağlanır | Takip et / ABONE OL |
+- CUT taslağı: 0, .45, .9, h2 başı (~1.6), 2.9, t başı (~4.8), 6.2, q başı (~8.0), ~9.5 (A kartı), ~11.0, B (~13.2), ~14.8, çağrı−.05, bitiş, son = bitiş +1,2. 0–2 sn 3 ritim kesmesi; soruya kadar ~1,3 sn'de bir kesme; son 10 sn ≥4 kesme.
+- Mevsim bahar; kan, yara, ölüm, birine doğrultulmuş ok/kılıç yok (ok ucu yalnız çalıdan görünür, hedefsiz). Düşman gerçek boy/millet adıyla anılmaz; kesin tarihî sayı yok. Telifli müzik/ses yok (nal sesi kendi efektimiz).
+- Ölçüt (B34 TikTok, şimdilik ölçülebilen): ≥1 yorum/oy, izlenme aynı günkü ara içeriğe ≥ eşit. Windsor açılınca: 8. sn'de kalan ≥%12, ort. süre ≥4,0 sn.
+
+### KULLANICI ONAYI GEREKİR
+- Senaryo için bugün yeni öneri yok. "Tek seferlik 17–18 sn deneme" (19.12'den beri) ve "haftada 1 bölümde B8 gizem kuyruğu (28–32 sn)" yanıtsız; 'KULLANICI KARARI (senaryo)' yok, UYGULANMAZ. YouTube deneyi 01.01'de bitiyor; B34'te soruyu 8. sn'ye almak işe yararsa 17–18 sn denemesine gerek kalmayabilir.
+- Senaryo dışı, KULLANICI EYLEMİ (4. gün): Windsor okumaları duraklatılmış (ücretsiz plan 1 hesap, 4 bağlı). 3 hesabın bağlantısını kesmek (TikTok kalsın: saniye saniye eğri yalnız orada) ya da Standard plana geçmek gerekiyor; yoksa B31–B34 değişikliklerinin etkisi ölçülemiyor.
